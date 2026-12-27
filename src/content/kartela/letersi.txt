@@ -1,0 +1,43 @@
+# Analiza e teksteve
+Krahasimi => dy gjëra bashkë, me “si” ose “sikur”
+Metafora => krahasim i fshehur, pa “si”
+Personifikimi => sendit i jepet veti njeriu
+Hiperbola => zmadhim i qëllimshëm
+Epiteti => mbiemër me ngjyrë poetike
+Antiteza => dy të kundërta përballë
+Rima ABAB => e kryqëzuar
+Rima ABBA => e puthur
+Rima AABB => çiftore
+Soneti => 14 vargje
+Katrena => strofë me 4 vargje
+# Letërsia shqipe
+Gjon Buzuku => “Meshari”, 1555
+Pjetër Bogdani => “Çeta e profetëve”, 1685
+Frang Bardhi => fjalori latinisht-shqip, 1635
+Jeronim De Rada => “Këngët e Milosaos”
+Naim Frashëri => “Bagëti e bujqësi”
+Gjergj Fishta => “Lahuta e Malcís”
+Faik Konica => kritika moderne dhe “Doktor Gjëlpëra”
+Migjeni => “Vargjet e lira”
+Lasgush Poradeci => poeti i liqenit të Pogradecit
+Mitrush Kuteli => “Vjeshta e Xheladin beut”
+Dritëro Agolli => “Shkëlqimi dhe rënia e shokut Zylo”
+Ismail Kadare, romani alegorik i vitit 1981 => “Pallati i ëndrrave”
+Martin Camaj => “Djella”
+Anton Pashku => “Oh”, 1971
+Ali Podrimja => “Lum Lumi”
+# Letërsia botërore
+Homeri => “Iliada” dhe “Odisea”
+Eskili => “Prometeu i mbërthyer”
+Dante Aligeri => “Komedia hyjnore”
+Shekspiri => “Hamleti”
+Gëte => “Fausti”
+Hygo => “Katedralja e Parisit”
+Kafka => “Metamorfoza”
+Kamy => “I huaji”
+Heminguej => “Plaku dhe deti”
+García Márquez => “Njëqind vjet vetmi”
+Xhojs => “Uliksi”
+Realizmi magjik => e jashtëzakonshmja si e përditshme
+Romantizmi => ndjenjë, natyrë, atdhe
+Realizmi => shoqëria siç është

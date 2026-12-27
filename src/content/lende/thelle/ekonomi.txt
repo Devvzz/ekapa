@@ -1,0 +1,455 @@
+// Niveli i lartë i ekonomisë. Shembujt me numra janë të shpikur për ushtrim; normat dhe objektivat zyrtare kanë burimin te mësimi.
+
+# elasticiteti | 11 | Tregu dhe firma | Elasticiteti: sa reagon tregu | elasticitet kerkese cmim te ardhura kryqezuar jo elastike zevendesues
+. Çmimi i kripës dyfishohet dhe ti blen po aq. Çmimi i një marke patatinash dyfishohet dhe ti merr një tjetër. **Elasticiteti** e mat këtë dallim.
+> E = {ndryshimi % i sasisë/ndryshimi % i çmimit}, në vlerë absolute. E > 1: elastike. E < 1: joelastike. E = 1: njësi. Me E < 1, rritja e çmimit i **rrit** të ardhurat; me E > 1 i ul.
+~ Çmimi rritet nga 100 në 110 lekë, sasia bie nga 200 në 160. A është elastike kërkesa?
++ Sasia | 40 më pak nga 200: 20%.
++ Çmimi | 10 nga 100: 10%.
++ Elasticiteti | 20 : 10 = 2.
+= Elastike: të ardhurat bien nga 20 000 në 17 600 lekë
+! Elasticiteti nuk është pjerrësia. Në të njëjtën drejtëz ai ndryshon: i madh ku çmimi është i lartë, i vogël ku çmimi është i ulët.
+& Çfarë e bën kërkesën elastike | Zëvendësues të shumtë, pjesë e madhe e buxhetit, mall luksi, kohë e gjatë për t'u përshtatur. Benzina është joelastike për një muaj, por më elastike në dhjetë vjet: njerëzit ndërrojnë makinën.
+& Dy elasticitete të tjera | Ndaj të ardhurave: pozitiv për mallra normalë, negativ për mallra inferiorë. I kryqëzuar: pozitiv kur mallrat zëvendësohen (kafe dhe çaj), negativ kur plotësohen (printer dhe bojë).
+& Kush e paguan taksën | Taksa bie më shumë mbi atë që reagon **më pak**. Te duhani kërkesa është joelastike, prandaj çmimi rritet pothuajse sa taksa dhe e paguan blerësi.
+~ Metoda e mesit: çmimi nga 40 në 60, sasia nga 120 në 80. Sa është elasticiteti?
++ Sasia | 40 mbi mesataren 100: 40%.
++ Çmimi | 20 mbi mesataren 50: 40%.
+= 1, njësi: të ardhurat mbeten 4800
+? Çmimi rritet 5%, sasia bie 15%. Sa është elasticiteti?
+$ 3 | | 15:5
+: Kërkesa është elastike.
+? Cili mall ka kërkesë më joelastike?
+* Insulina
+- Një markë çokollate
+- Pushimet në det
+- Një bluzë mode
+: Nuk ka zëvendësues.
+? Kërkesa është joelastike dhe çmimi rritet. Të ardhurat e shitësit
+* rriten
+- bien
+- nuk ndryshojnë
+- bëhen zero
+: Sasia bie më pak se rritet çmimi.
+? Elasticiteti i kryqëzuar mes dy mallrave është −1,5. Ata janë
+* plotësues
+- zëvendësues
+- luksi
+- pa lidhje
+: Kur njëri shtrenjtohet, bie edhe tjetri.
+? Elasticiteti është 0,4 dhe çmimi rritet 10%. Me sa % bie sasia?
+$ 4 | % | 0,4*10
+: E herë ndryshimin e çmimit.
+?? Çmimi 200 lekë, sasia 500, elasticiteti 2. Çmimi ulet 10%. Sa bëhen të ardhurat, në lekë?
+$ 108000 | lekë | 180*600
+: Sasia rritet 20%: 600 copa me 180 lekë.
+?? Qeveria do të mbledhë sa më shumë nga një akcizë. Zgjedh mallra me kërkesë
+* joelastike
+- elastike
+- me shumë zëvendësues
+- luksi
+: Sasia nuk ikën, prandaj baza mbetet.
+?? Të ardhurat e njerëzve rriten 8% dhe kërkesa për udhëtime 20%. Sa është elasticiteti ndaj të ardhurave?
+$ 2,5 | | 20:8
+: Mbi 1: mall luksi.
+?? Kërkesa është Q = 100 − 2P. Në cilin çmim të ardhurat janë më të mëdha?
+$ 25 | | 100:4
+: T = 100P − 2P², derivati 100 − 4P është zero. Atje elasticiteti është 1.
+
+# kostoja-marxhinale | 12 | Tregu dhe firma | Kostoja marxhinale dhe sa të prodhosh | mc mr kosto mesatare fitim maksimal rendimente zbritese shkalle
+. A ia vlen të pjekësh edhe një bukë? Mos shiko koston gjithsej: shiko vetëm çfarë kushton dhe çfarë sjell **buka tjetër**.
+> Kostoja marxhinale MC = ndryshimi i kostos për një njësi më shumë. Fitimi është më i madh kur **MR = MC**. Në konkurrencë të plotë MR është vetë çmimi.
+~ Kostoja është K(q) = 100 + 4q + q². Çmimi i tregut 24. Sa duhet prodhuar?
++ Marxhinalja | K′(q) = 4 + 2q.
++ Barazo | 4 + 2q = 24, pra q = 10.
++ Fitimi | 240 − 240 = 0.
+= 10 njësi. Fitimi ekonomik është zero, por çdo sasi tjetër sjell humbje
+! Kostoja fikse nuk hyn në vendimin "edhe një njësi": ajo paguhet njësoj.
+& Pse MR = MC | Fitimi F(q) = T(q) − K(q). Te maksimumi F′ = 0, pra T′ = K′. Para asaj pike njësia tjetër sjell më shumë se kushton; pas saj, më pak.
+& Kurba e kostos mesatare | Kur MC është nën mesataren, e tërheq poshtë; kur është mbi të, e tërheq lart. Prandaj MC e pret koston mesatare pikërisht te minimumi, si nota e re që ndryshon mesataren tënde.
+& Të mbyllesh apo jo | Në afat të shkurtër firma vazhdon sa kohë çmimi mbulon koston **variabile** mesatare, edhe me humbje: ndryshe humb gjithë koston fikse. Në afat të gjatë duhet të mbulojë gjithçka.
+& Ekonomitë e shkallës | Kur prodhon më shumë, kostoja mesatare bie: makineria ndahet në më shumë copa. Shumë e madhe, firma ngadalësohet nga vetja dhe kostoja rritet përsëri.
+~ Hoteli ka dhoma bosh. Kostoja mesatare e një nate është 5000 lekë, marxhinalja 1200. Një klient ofron 2500. Të pranohet?
++ Shtesa | Sjell 2500, kushton 1200.
++ Kujdes | Të mos i ulë çmimin klientëve që do të paguanin plot.
+= Po, shton 1300 lekë
+? Kostoja e 10 copave është 500, e 11 copave 540. Sa është MC e copës së njëmbëdhjetë?
+$ 40 | | 540-500
+: Vetëm ndryshimi.
+? MR është 30 dhe MC 22. Firma duhet
+* të prodhojë më shumë
+- të prodhojë më pak njësi
+- ta ndalë fare prodhimin
+- ta mbajë sasinë të njëjtë
+: Njësia tjetër shton 8.
+? Cila kosto nuk ndryshon me sasinë në afat të shkurtër?
+* Qiraja
+- Mielli
+- Ambalazhi
+- Karburanti i dorëzimit
+: Është kosto fikse.
+? Kosto fikse 600, variabile 12 për copë. Sa është kostoja mesatare për 100 copa?
+$ 18 | | 600:100+12
+: 6 fikse dhe 12 variabile.
+? Kur MC është më e ulët se kostoja mesatare, mesatarja
+* bie
+- rritet
+- nuk lëviz
+- bëhet negative
+: Si një notë e dobët në ditar.
+?? K(q) = 50 + 2q² dhe çmimi 40. Cila sasi jep fitimin më të madh?
+$ 10 | | 40:4
+: MC = 4q = 40.
+?? Sa është fitimi në rastin K(q) = 50 + 2q², çmimi 40, q = 10?
+$ 150 | | 400-250
+: Të ardhurat 400, kostoja 250.
+?? Çmimi është 9, kostoja variabile mesatare 7, kostoja mesatare gjithsej 12. Në afat të shkurtër firma
+* vazhdon punën
+- mbyllet menjëherë
+- rrit çmimin në 12
+- ka fitim
+: Çdo copë jep 2 për të mbuluar një pjesë të kostos fikse.
+?? Monopolisti ka kërkesën P = 60 − q dhe MC = 20. Sa është çmimi që vendos?
+$ 40 | | 60-20
+: MR = 60 − 2q = 20, q = 20.
+
+# deshtimet-e-tregut | 12 | Shteti dhe paraja | Kur tregu dështon | eksternalitet ndotje mall publik informacion asimetrik takse subvencion monopol
+. Tregu i lirë është i mirë për të ndarë bukën dhe këpucët. Por nuk e sheh tymin e fabrikës, sepse tymi nuk ka çmim.
+. Kur çmimi nuk i tregon të gjitha kostot ose dobitë, tregu **dështon**.
+> Katër raste: **eksternalitetet** (ndotja, vaksina), **mallrat publike** (drita e rrugës), **fuqia e tregut** (monopoli), **informacioni i pabarabartë** (makina e përdorur).
+~ Fabrika e çimentos ka kosto 50 për ton dhe dëmton fqinjët me 15 për ton. Çfarë takse e rregullon?
++ Kostoja shoqërore | 50 + 15 = 65.
++ Taksa | Sa dëmi: 15 për ton.
+= Me taksën 15 fabrika llogarit edhe dëmin (taksa e Pigut)
+! Ndotja më e mirë për shoqërinë zakonisht nuk është zero, por aty ku ulja e saj kushton sa dëmi që shmang.
+& Mallrat publike | Dy veti: askush nuk përjashtohet dhe përdorimi im nuk e pakëson tëndin. Prandaj secili pret që të paguajë tjetri ("udhëtari pa biletë") dhe tregu prodhon shumë pak. Zgjidhja e zakonshme janë taksat.
+& Tregu i limonëve | Blerësi nuk e dallon makinën e mirë nga e keqja, prandaj ofron çmim mesatar. Pronarët e makinave të mira tërhiqen, cilësia bie, çmimi bie përsëri. Garancia, kontrolli teknik dhe vlerësimet e klientëve e ndalin këtë rrëshqitje.
+& Edhe shteti dështon | Informacion i mangët, interesa të ngushta, korrupsion, vonesa. Pyetja e mirë nuk është "treg apo shtet", por cila zgjidhje ka më pak gabime në këtë rast.
+~ Peshkatarët e një liqeni kapin gjithnjë e më shumë derisa peshku mbaron. Pse dhe si ndalet?
++ Pse | Peshku është i përbashkët: secili fiton nga kapja, humbjen e ndajnë të gjithë.
++ Si | Kuota, stinë e mbyllur ose rregulla që i mban vetë komuniteti.
+= Tragjedia e të përbashkëtave zgjidhet me rregulla, jo me këshilla
+? Vaksina mbron edhe të tjerët. Kjo është eksternalitet
+* pozitiv
+- negativ
+- monopol
+- mall publik i pastër
+: Tregu vetë do të jepte më pak sesa duhet.
+? Cili është mall publik?
+* Drita e rrugës
+- Një biletë kinemaje
+- Një kafe
+- Një libër i ri
+: Askush nuk përjashtohet dhe nuk harxhohet.
+? Ndotësi nuk paguan dëmin. Tregu prodhon
+* tepër
+- pak
+- saktësisht sa duhet
+- asgjë
+: Kostoja duket më e vogël se është.
+? Kostoja private 80, dëmi për të tjerët 20. Sa është kostoja shoqërore?
+$ 100 | | 80+20
+: Të dyja mblidhen.
+? Garancia dyvjeçare e shitësit ndihmon kundër
+* informacionit të pabarabartë
+- ndotjes
+- inflacionit
+- mallrave publike
+: Shitësi tregon që beson te cilësia.
+?? Kërkesa është P = 100 − q, kostoja private 20, dëmi 10 për njësi. Sa është sasia më e mirë për shoqërinë?
+$ 70 | | 100-30
+: Çmimi duhet të jetë 30. Tregu vetë jep 80.
+?? Dy fabrika duhet të ulin ndotjen gjithsej 100 ton. Për A kushton 10 për ton, për B 30. Kostoja më e ulët gjithsej është
+$ 1000 | | 100*10
+: I ul të gjitha A. Lejet e tregtueshme arrijnë pikërisht këtë.
+?? Pse sigurimi i shëndetit bëhet shpesh i detyrueshëm?
+* Që të mos mbeten vetëm të sëmurët
+- Që të rriten çmimet
+- Që mjekët të punojnë më pak
+- Që të hiqet konkurrenca
+: Përndryshe të shëndetshmit ikin dhe çmimi rritet pa fund.
+
+# multiplikatori-fiskal | 12 | Shteti dhe paraja | Multiplikatori dhe politika fiskale | shpenzime publike prirja per konsum mpc deficit stimul rrjedhje kejns
+. Shteti paguan 100 milionë për një rrugë. Punëtorët shpenzojnë një pjesë te furrtari, ai te mullixhiu… Paraja kalon dorë më dorë dhe të ardhurat rriten **më shumë** se 100.
+> MPC është pjesa e çdo leku shtesë që shpenzohet. Multiplikatori i shpenzimeve: {1/1 − MPC}. I taksave: −{MPC/1 − MPC}. Ndryshimi i të ardhurave = multiplikatori × ndryshimi i shpenzimeve.
+~ MPC = 0,8 dhe shteti shpenzon 50 miliardë më shumë. Sa rriten të ardhurat në model?
++ Multiplikatori | {1/0,2} = 5.
++ Ndryshimi | 5 × 50 = 250.
+= 250 miliardë
+! Ky është kufiri i sipërm i modelit. Në jetë multiplikatori është shumë më i vogël: ka taksa, importe, çmime që rriten.
+& Vërtetimi | Raundet janë 1 + MPC + MPC² + …, një progresion gjeometrik i pafund me herës më të vogël se 1. Shuma është {1/1 − MPC}: e njëjta formulë si në matematikë.
+& Rrjedhjet | Me taksë t dhe prirje për import m, multiplikatori bëhet {1/1 − MPC × (1 − t) + m}. Në një vend të vogël që importon shumë, si Shqipëria, një pjesë e stimulit shkon jashtë.
+& Kundër ciklit | Në recesion shteti shpenzon më shumë ose ul taksat, në bum e kundërta. Disa mjete punojnë vetë: në krizë taksat bien dhe ndihma rritet. Problemi: vendimet vonohen dhe borxhi mbetet.
+& Balanca e barabartë | Kur shpenzimet dhe taksat rriten me të njëjtën shumë, multiplikatorët mblidhen: {1/1 − MPC} − {MPC/1 − MPC} = 1. Të ardhurat rriten saktësisht aq.
+~ MPC = 0,75. Taksat ulen me 40. Sa rriten të ardhurat? Krahaso me 40 shpenzime.
++ Taksat | {0,75/0,25} = 3, pra 3 × 40 = 120.
++ Shpenzimet | {1/0,25} = 4, pra 4 × 40 = 160.
+= Shpenzimet veprojnë më fort, sepse nga ulja e taksës një pjesë kursehet
+? MPC = 0,5. Sa është multiplikatori i shpenzimeve?
+$ 2 | | 1:(1-0,5)
+: {1/0,5}.
+? Një familje merr 10 000 lekë më shumë dhe shpenzon 7000. Sa është MPC?
+$ 0,7 | | 7000:10000
+: Pjesa e shpenzuar.
+? Politika fiskale zgjeruese do të thotë
+* më shumë shpenzime ose më pak taksa
+- interes më i ulët nga banka qendrore
+- më pak shpenzime dhe më shumë taksa
+- shtypje parash nga bankat tregtare
+: Interesi i përket bankës qendrore.
+? Buxheti: të ardhura 700, shpenzime 760. Sa është deficiti?
+$ 60 | | 760-700
+: Mungesa mbulohet me borxh.
+? Sa më shumë importon një vend, aq multiplikatori është
+* më i vogël
+- më i madh
+- i njëjtë
+- negativ
+: Paraja del jashtë.
+?? MPC = 0,9. Sa duhet të rriten shpenzimet që të ardhurat të rriten me 200?
+$ 20 | | 200:10
+: Multiplikatori është 10.
+?? MPC = 0,8, taksa 25%, importi 0,1. Sa është multiplikatori?
+$ 2 | | 1:(1-0,8*0,75+0,1)
+: {1/1 − 0,6 + 0,1} = {1/0,5}.
+?? Shpenzimet dhe taksat rriten të dyja me 30. Në modelin e thjeshtë të ardhurat rriten me
+$ 30 | | 30
+: Multiplikatori i buxhetit të balancuar është 1.
+?? Borxhi është 60% e PBB-së. PBB rritet dhe borxhi mbetet i njëjtë. Raporti
+* bie
+- rritet
+- nuk lëviz
+- bëhet zero
+: Emëruesi rritet. Rritja është mënyrë për ta ulur barrën.
+
+# politika-monetare | 12 | Shteti dhe paraja | Politika monetare dhe inflacioni | banka qendrore norma baze inflacion ick real nominal ekuacioni i kembimit pritjet
+. Banka qendrore nuk i vendos dot çmimet e domateve. Por vendos **sa kushton paraja**, dhe kjo ndikon në gjithçka.
+. Banka e Shqipërisë synon inflacion 3% në vit në periudhë afatmesme.
+> Inflacioni: ndryshimi vjetor i indeksit të çmimeve të konsumit. Interesi real ≈ interesi nominal − inflacioni. Norma bazë lart: kredi më e shtrenjtë, më pak shpenzim, çmime më të qeta.
+~ Shporta kushtonte 50 000 lekë, tani 52 500. Banka jep 3% interes. Sa fiton vërtet kursimtari?
++ Inflacioni | {2500/50 000} = 5%.
++ Interesi real | 3% − 5%.
+= Rreth −2%: ka më shumë lekë, por blen më pak
+! Kur inflacioni bie nga 8% në 3%, çmimet **nuk** bien. Rriten më ngadalë.
+@ Banka e Shqipërisë: Objektivi dhe strategjia | https://www.bankofalbania.org/Politika_Monetare/Objektivi_dhe_strategjia/
+& Rruga nga norma te çmimet | Norma bazë → interesat e bankave → kredia dhe kursimi → kërkesa → çmimet. Ndikojnë edhe kursi i lekut dhe **pritjet**: nëse të gjithë presin 3%, pagat dhe çmimet vendosen për 3%. Efekti vjen me vonesë, prandaj vendoset sipas parashikimit.
+& Ekuacioni i këmbimit | M × V = P × Y: sasia e parasë herë shpejtësinë e qarkullimit është sa çmimet herë prodhimin. Nëse V dhe Y nuk ndryshojnë dhe M dyfishohet, dyfishohen çmimet. Kështu lind hiperinflacioni.
+& Dy lloje inflacioni | Nga kërkesa: të gjithë blejnë, prodhimi nuk e arrin. Nga kostoja: shtrenjtohet nafta ose gruri. Te i dyti banka ka zgjedhje të vështirë, sepse interesi i lartë ul çmimet, por edhe punësimin.
+& Deflacioni | Kur çmimet bien vazhdimisht, njerëzit presin të blejnë më vonë, firmat ulin prodhimin dhe borxhet rëndohen. Prandaj objektivi është pak mbi zero, jo zero.
+~ Çmimet rriten 4% në vit. Pas sa vjetësh dyfishohen, afërsisht?
++ Rregulli i 70 | 70 : 4 = 17,5.
++ Saktë | {ln 2/ln 1,04} ≈ 17,7.
+= Rreth 18 vjet
+? Indeksi i çmimeve shkon nga 120 në 126. Sa % është inflacioni?
+$ 5 | % | 6:120*100
+: {6/120}.
+? Interesi nominal 6%, inflacioni 4%. Sa % është afërsisht interesi real?
+$ 2 | % | 6-4
+: Ekuacioni i Fisherit, i thjeshtuar.
+? Kur banka qendrore rrit normën bazë, kredia
+* shtrenjtohet
+- lirohet
+- zhduket
+- nuk ndryshon
+: Dhe kursimi bëhet më tërheqës.
+? Kush **fiton** nga një inflacion i papritur?
+* Kush ka borxh me interes fiks
+- Kush i mban kursimet nën dyshek
+- Pensionisti me pension të pandryshuar
+- Kursimtari me depozitë me interes fiks
+: Borxhi kthehet me lekë që vlejnë më pak.
+? Objektivi i Bankës së Shqipërisë për inflacionin është
+$ 3 | % | 3
+: Në periudhë afatmesme.
+?? Paga rritet 8%, çmimet 5%. Sa % rritet afërsisht fuqia blerëse?
+$ 3 | % | 8-5
+: Saktë: {1,08/1,05} ≈ 1,029.
+?? M rritet 7%, V nuk ndryshon, prodhimi rritet 4%. Sa % është afërsisht inflacioni?
+$ 3 | % | 7-4
+: Nga M × V = P × Y.
+?? Sipas rregullit të 70, me 7% në vit çmimet dyfishohen pas sa vjetësh?
+$ 10 | vjet | 70:7
+: Përafrim i mirë për norma të vogla.
+?? Nafta botërore shtrenjtohet fort. Pse banka qendrore ndonjëherë pret para se të rrisë interesin?
+* Interesi nuk krijon naftë dhe e rëndon krizën
+- Nafta nuk hyn në çmimet e konsumit
+- Interesi i lartë i rrit çmimet gjithmonë
+- E ndalon ligji
+: Vepron nëse pritjet dhe pagat fillojnë të ndjekin çmimet.
+
+# avantazhi-krahasues | 12 | Tregtia ndërkombëtare | Avantazhi krahasues dhe kursi i këmbimit | rikardo specializim kosto oportune eksport import leku euro bilanc pagesash dogane
+. Një avokate shkruan në kompjuter më shpejt se sekretari. A duhet t'i shkruajë vetë letrat? Jo: ora e saj vlen më shumë në gjyq.
+. E njëjta ide shpjegon pse fitojnë nga tregtia edhe vendet që bëjnë gjithçka më ngadalë.
+> Avantazh **absolut**: e bën më shpejt. Avantazh **krahasues**: e bën me kosto oportune më të ulët. Tregtia mbështetet te i dyti.
+~ Në një ditë vendi A bën 6 verë ose 3 pëlhura; vendi B bën 2 verë ose 2 pëlhura. Kush specializohet në çfarë?
++ Kostoja e një pëlhure | A humb 2 verë, B humb 1 verë.
++ Kostoja e një vere | A humb 0,5 pëlhurë, B humb 1.
+= A bën verë, B pëlhurë, edhe pse A është më i shpejtë në të dyja
+! Çmimi mes tyre duhet të jetë **mes** dy kostove: këtu një pëlhurë për 1 deri 2 verë. Jashtë këtij kufiri njëri nuk ka pse tregton.
+@ OBT (WTO): arsyeja e tregtisë së hapur | https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact3_e.htm
+& Kush humb nga tregtia | Vendi në tërësi fiton, por jo çdo njeri. Punëtori i fabrikës që mbyllet humb shumë, blerësit fitojnë pak secili. Prandaj duhen rikualifikimi dhe ndihma, jo vetëm hapja e tregut.
+& Dogana në një grafik | Dogana e rrit çmimin: prodhuesit vendas fitojnë, shteti mbledh para, blerësit humbin **më shumë** se fitojnë të dy bashkë. Diferenca është humbje e pastër.
+& Leku i fortë | Kur 1 euro bie nga 120 në 100 lekë, hoteli që merr 50 euro nata nxjerr 5000 lekë në vend të 6000, ndërsa rroga paguhet në lekë. Fitojnë importuesit dhe kush ka borxh në euro; humbin eksportuesit, turizmi dhe familjet me dërgesa nga emigrantët.
+~ Një fason ka të ardhura 10 000 euro dhe kosto 1 050 000 lekë. Sa fiton me 120 dhe sa me 100 lekë për euro?
++ Me 120 | 1 200 000 − 1 050 000 = 150 000 lekë.
++ Me 100 | 1 000 000 − 1 050 000 = −50 000 lekë.
+= I njëjti punim, nga fitimi te humbja
+? Avantazhi krahasues mat
+* koston oportune
+- shpejtësinë
+- madhësinë e vendit
+- pagën
+: Çfarë humbet kur prodhon.
+? Kursi shkon nga 100 në 110 lekë për euro. Leku
+* u dobësua
+- u forcua
+- nuk ndryshoi
+- u zhduk
+: Duhen më shumë lekë për të njëjtën euro.
+? Një mall kushton 80 euro, kursi 100. Sa lekë?
+$ 8000 | lekë | 80*100
+: Shumëzojmë.
+? Eksporti 300, importi 450. Sa është bilanci tregtar?
+$ −150 | | 300-450
+: Deficit tregtar.
+? Kush fiton nga forcimi i lekut?
+* Importuesi
+- Hoteli me turistë
+- Fasoni
+- Eksportuesi i perimeve
+: Paguan më pak lekë për mallin e huaj.
+?? Në një orë Ana bën 12 byrekë ose 4 torta, Beni 6 byrekë ose 3 torta. Kush duhet të bëjë torta?
+* Beni
+- Ana
+- Të dy njësoj
+- Asnjëri
+: Një tortë i kushton Anës 3 byrekë, Benit 2.
+?? Në rastin e mësipërm (Ana 12 ose 4, Beni 6 ose 3), cili çmim i një torte u leverdis të dyve?
+* 2,5 byrekë
+- 1,5 byrekë
+- 3,5 byrekë
+- 4 byrekë
+: Duhet mes 2 dhe 3.
+?? Çmimi botëror 100, dogana 20%. Prodhuesi vendas shiste me 115. Çfarë ndodh pas doganës?
+* Malli vendas bëhet më i lirë se importi
+- Importi mbetet më i lirë se malli vendas
+- Të dy çmimet barazohen në 100
+- Çmimi i importit bie në 80
+: Importi bëhet 120. Blerësi paguan më shumë se 100.
+?? Kursi bie nga 120 në 108 lekë për euro. Me sa % ulen të ardhurat në lekë të një eksportuesi?
+$ 10 | % | 12:120*100
+: {12/120}.
+
+# vlera-e-parase-ne-kohe | 12 | Financat dhe sipërmarrja | Vlera e parasë në kohë | interes i perbere vlere aktuale skontim keste norma efektive inflacion rrezik
+. 10 000 lekë sot apo 10 000 lekë pas një viti? Sot: mund t'i vësh në punë. Prandaj paraja ka **kohë**.
+> Vlera e ardhshme: FV = PV × (1 + r)ⁿ. Vlera aktuale: PV = {FV/(1 + r)ⁿ}. Skontimi është interesi mbrapsht.
+~ Sa vlejnë sot 121 000 lekë që vijnë pas 2 vjetësh, me normë 10%?
++ Faktori | 1,1² = 1,21.
++ Pjesëto | 121 000 : 1,21 = 100 000.
+= 100 000 lekë
+! Mos krahaso kurrë shuma nga vite të ndryshme pa i sjellë në të njëjtin vit.
+& Interesi i shpeshtë | 12% në vit, i llogaritur çdo muaj, është 1% në muaj: 1,01¹² ≈ 1,1268, pra 12,68% efektive. Prandaj krahaso ofertat me normën efektive (NEI), që përfshin edhe komisionet.
+& Kësti i barabartë | Çdo këst ka interes dhe pjesë të borxhit. Në fillim interesi është i madh, në fund i vogël. Zgjatja e afatit e ul këstin, por e rrit shumën gjithsej.
+& Një premtim i dyshimtë | "20% në muaj" do të thotë 1,2¹² ≈ 8,9 herë në vit. Askush nuk e mban dot: skemat piramidale i paguajnë të vjetrit me paratë e të rinjve. Shqipëria e pagoi shtrenjtë këtë mësim në vitin 1997.
+~ Merr 60 000 lekë borxh me 10% në vit dhe kthen 33 000 çdo vit. Sa mbetet pas dy vitesh?
++ Viti 1 | 60 000 × 1,1 − 33 000 = 33 000.
++ Viti 2 | 33 000 × 1,1 − 33 000 = 3300.
+= Mbeten 3300 lekë; gjithsej do të paguash rreth 69 600
+? 50 000 lekë me 4% për 1 vit. Sa bëhen?
+$ 52000 | lekë | 50000*1,04
+: Shto 4%.
+? 10 000 lekë me 10% të përbërë për 3 vjet. Sa bëhen?
+$ 13310 | lekë | 10000*1,1^3
+: 1,1³ = 1,331.
+? Sa vlejnë sot 10 500 lekë pas një viti, me normë 5%?
+$ 10000 | lekë | 10500:1,05
+: Pjesëto me 1,05.
+? Kur norma e skontimit rritet, vlera aktuale
+* bie
+- rritet
+- nuk ndryshon
+- bëhet negative
+: Pjesëtojmë me një numër më të madh.
+? Për të krahasuar dy kredi përdoret
+* norma efektive (NEI)
+- vetëm kësti
+- vetëm afati
+- ngjyra e reklamës
+: Përfshin interesin dhe komisionet.
+?? 2% në muaj, i përbërë. Norma vjetore efektive është afërsisht
+* 26,8%
+- 24%
+- 20%
+- 2,4%
+: 1,02¹² ≈ 1,268.
+?? Merr 11 000 lekë pas 1 viti dhe 12 100 pas 2 vitesh, me normë 10%. Sa vlejnë sot të dyja bashkë?
+$ 20000 | lekë | 11000:1,1+12100:1,1^2
+: Secila vlen 10 000.
+?? Çfarë pagese vjetore e përhershme vlen sot 200 000 lekë, me normë 5%?
+$ 10000 | lekë | 200000*0,05
+: Për pagesë të përhershme PV = {pagesa/r}.
+?? Një telefon: 60 000 lekë sot ose 6 këste nga 11 000. Sa lekë më shumë paguan me këste?
+$ 6000 | lekë | 6*11000-60000
+: 10% për gjysmë viti, dhe borxhi zvogëlohet gjatë kohës: norma vjetore është shumë më e lartë se 10%.
+
+#+ kerkesa-dhe-oferta
+& Teprica e konsumatorit dhe e prodhuesit | Nëse do të paguaje 300 dhe pagove 200, fitove 100. Shuma e të gjitha këtyre është sipërfaqja mbi çmimin e nën kurbën e kërkesës. Prodhuesit kanë tepricën e tyre. Ekuilibri e bën shumën e të dyjave më të madhe.
+& Lëvizje në kurbë apo e kurbës | Çmimi të lëviz **përgjatë** kurbës. Të ardhurat, moda, çmimet e mallrave të tjerë e zhvendosin **vetë** kurbën.
+~ Kërkesa Q = 120 − 2P, oferta Q = 4P. Gjej ekuilibrin dhe mungesën kur shteti e ndal çmimin në 15.
++ Ekuilibri | 120 − 2P = 4P, pra P = 20 dhe Q = 80.
++ Me P = 15 | Kërkohen 90, ofrohen 60.
+= Mungojnë 30 njësi
+?? Kërkesa Q = 200 − 5P, oferta Q = 3P. Sa është çmimi i ekuilibrit?
+$ 25 | | 200:8
+: 8P = 200.
+?? Me kërkesën Q = 120 − 2P dhe çmimin 20 (Q = 80), sa është teprica e konsumatorit?
+$ 1600 | | 80*(60-20):2
+: Trekëndësh: çmimi më i lartë është 60.
+?? Çmimi i kafesë rritet dhe në të njëjtën kohë shitet më shumë kafe. Shpjegimi i mundshëm është
+* kërkesa u rrit
+- oferta u rrit
+- kërkesa ra
+- ligji i kërkesës nuk vlen
+: Kurba e kërkesës u zhvendos djathtas, prandaj rriten të dyja.
+
+#+ pbb-papunesia
+& Tri mënyra, i njëjti numër | PBB matet si shpenzim (C + I + G + X − M), si të ardhura (paga, fitime, qira) ose si **vlerë e shtuar**. Miell 40, bukë 100: buka shton 60, dhe numërojmë 100, jo 140.
+& Çfarë nuk mat | Puna e shtëpisë, ajri i pastër, koha e lirë, ndarja e të ardhurave. Për barazinë përdoret koeficienti Gini: 0 kur të gjithë kanë njësoj, 1 kur një njeri i ka të gjitha.
+~ PBB nominale është 2200, indeksi i çmimeve 110 (viti bazë 100). Sa është PBB reale?
++ Pjesëto me çmimet | 2200 : 1,1 = 2000.
+= 2000 me çmimet e vitit bazë
+?? PBB nominale rritet 9%, çmimet 4%. Sa % rritet afërsisht PBB reale?
+$ 5 | % | 9-4
+: Përafrim për norma të vogla.
+?? Forca e punës 1250, të papunë 125. Sa % është papunësia?
+$ 10 | % | 125:1250*100
+: {125/1250}.
+?? Një fermer shet grurë 30, mullixhiu miell 50, furra bukë 90. Sa hyn në PBB?
+$ 90 | | 30+20+40
+: Vlerat e shtuara: 30, 20 dhe 40.
+?? Shumë të papunë heqin dorë nga kërkimi i punës. Norma e papunësisë
+* bie, edhe pse gjendja nuk u përmirësua
+- rritet, sepse më shumë njerëz rrinë pa punë
+- nuk preket, sepse ata ende nuk punojnë
+- bëhet e barabartë me inflacionin
+: Nuk numërohen më në forcën e punës.
+
+#+ strukturat-e-tregut
+& Teoria e lojërave | Dy firma vendosin njëkohësisht. Nëse të dyja mbajnë çmim të lartë, fitojnë 10 secila; nëse njëra ul, ajo fiton 14 dhe tjetra 2; nëse ulin të dyja, 5 secila. Ulja leverdis gjithmonë, prandaj përfundojnë te 5: ekuilibri i Nashit nuk është më i miri për të dyja.
+& Kartelet | Prandaj firmat tundohen të merren vesh fshehurazi. Kjo e dëmton blerësin dhe është e ndaluar. Edhe vetë karteli është i paqëndrueshëm: secili ka interes të mashtrojë.
+~ Monopoli ka kërkesën P = 100 − q dhe kosto 20 për njësi. Krahaso me konkurrencën.
++ Monopoli | MR = 100 − 2q = 20, q = 40, P = 60.
++ Konkurrenca | P = 20, q = 80.
+= Monopoli shet gjysmën me çmim të trefishtë
+?? Në këtë monopol (P = 100 − q, kosto 20, q = 40), sa është fitimi?
+$ 1600 | | (60-20)*40
+: 40 për njësi, 40 njësi.
+?? Në të njëjtin rast, sa është humbja e shoqërisë krahasuar me konkurrencën?
+$ 800 | | (80-40)*(60-20):2
+: Trekëndëshi i shitjeve që nuk ndodhën.
+?? Te loja e çmimeve më sipër, strategjia që leverdis pavarësisht nga tjetri quhet
+* dominante
+- e përzier
+- kartel
+- monopol
+: Këtu është ulja e çmimit: 14 > 10 dhe 5 > 2.

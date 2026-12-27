@@ -1,0 +1,294 @@
+// Niveli i lartë i qytetarisë. Informacion i përgjithshëm, jo këshillë ligjore. Faktet u kontrolluan në dhjetor 2026.
+
+# si-behet-nje-ligj | 11 | Kushtetuta | Si bëhet një ligj dhe kush e kontrollon pushtetin | nisma ligjore kuvendi presidenti rishikim kushtetues shumice e cilesuar
+. Një ligj nuk lind në një ditë. Kalon nga propozimi, te debati, te votimi, te shpallja. Çdo hap është një **filtër**.
+. Filtrat ngadalësojnë, dhe kjo është me qëllim: gabimi i një ligji prek të gjithë.
+> Propozojnë: Këshilli i Ministrave, çdo deputet, ose **20 000 zgjedhës**. Kuvendi e shqyrton dhe e voton. Presidenti e shpall ose mund ta **kthejë për rishqyrtim**. Gjykata Kushtetuese mund ta shfuqizojë kur bie ndesh me Kushtetutën.
+~ Një grup qytetarësh do një ligj për pyjet. Çfarë rruge ka?
++ Nisma | Mbledhin 20 000 firma zgjedhësish.
++ Kuvendi | Projekti shqyrtohet dhe votohet.
++ Shpallja | Presidenti e shpall ligjin.
+= Qytetarët mund ta **propozojnë** ligjin, por e voton Kuvendi.
+! Të propozosh nuk do të thotë të vendosësh. Nisma e qytetarëve nuk e detyron Kuvendin ta miratojë.
+@ Kushtetuta e Shqipërisë (teksti në Këshillin e Evropës) | https://rm.coe.int/albanian-constitution-al/16809eb537
+& Kushtetuta ndryshohet më vështirë | Nisma për rishikim do të paktën një të pestën e deputetëve, dhe miratimi të paktën **dy të tretat** e të gjithë anëtarëve. Kështu një shumicë e vogël nuk i ndryshon dot rregullat bazë të lojës. Ligjin e rishikimit Presidenti nuk ka të drejtë ta kthejë.
+& Nëntë gjyqtarë, tri burime | Gjykata Kushtetuese ka 9 anëtarë: tre i emëron Presidenti, tre i zgjedh Kuvendi, tre Gjykata e Lartë. Mandati është 9 vjet, pa riemërim. Askush nuk i zgjedh vetëm, dhe gjyqtari nuk ka pse t’i pëlqejë dikujt për t’u rizgjedhur.
+& Tri lloje shumice | E thjeshtë: më shumë se gjysma e votuesve të pranishëm. Absolute: më shumë se gjysma e **të gjithë** anëtarëve. E cilësuar: një pjesë më e madhe, si dy të tretat. Sa më i rëndësishëm vendimi, aq më i lartë pragu.
+~ Kuvendi ka 140 deputetë. Sa vota duhen për të ndryshuar Kushtetutën?
++ Dy të tretat | {2 × 140/3} ≈ 93,3.
++ “Të paktën” | Rrumbullakoset lart.
+= 94 vota
+? Sa zgjedhës mund të propozojnë një ligj?
+$ 20000 | |
+: Kjo quhet nismë ligjore e zgjedhësve.
+? Kush **nuk** ka të drejtë të propozojë ligje sipas kësaj rruge?
+* Një gazetë
+- Një deputet
+- Këshilli i Ministrave
+- 20 000 zgjedhës
+: Media mund të ndikojë, por jo të propozojë zyrtarisht.
+? Çfarë mund të bëjë Presidenti me një ligj që nuk i duket i mirë?
+* Ta kthejë për rishqyrtim
+- Ta ndryshojë vetë para shpalljes
+- Ta fshijë përgjithmonë
+- Të shkarkojë Kuvendin
+: Fjala e fundit i mbetet Kuvendit.
+? Sa anëtarë ka Gjykata Kushtetuese?
+$ 9 | |
+: Tre nga tri burime të ndryshme.
+? Sa vjet zgjat mandati i një gjyqtari kushtetues?
+$ 9 | vjet |
+: Pa riemërim, që të jetë i pavarur.
+?? Sa deputetë, nga 140, duhen të paktën për të nisur rishikimin e Kushtetutës?
+$ 28 | | 140:5
+: Një e pesta.
+?? Pse mandati pa riemërim e forcon gjyqtarin?
+* Nuk ka interes t’i pëlqejë dikujt
+- Paguhet më shumë se gjyqtarët e tjerë
+- Punon më pak vite dhe lodhet më pak
+- Mund të bëhet deputet gjatë mandatit
+: Pavarësia vjen nga fakti që vendimi nuk ia ndryshon karrierën.
+?? Në një seancë janë 100 nga 140 deputetët. Votojnë pro 60. Cili pohim është i saktë?
+* Ka shumicë të të pranishmëve, por jo të të gjithë anëtarëve
+- Ka dy të tretat e Kuvendit, pra mjafton për çdo ligj
+- Nuk ka shumicë as të të pranishmëve, as të të gjithëve
+- Ka shumicën e të gjithë anëtarëve, por jo dy të tretat e tyre
+: 60 është mbi gjysmën e 100, por nën 71, shumicën e 140.
+
+# sistemet-zgjedhore | 12 | Kushtetuta | Sistemet zgjedhore dhe metoda D’Hondt | proporcional mazhoritar prag lista qarku mandate vota
+. Të njëjtat vota, me rregulla të tjera, japin një parlament tjetër. Prandaj sistemi zgjedhor nuk është detaj teknik.
+. Dy familjet: **mazhoritar** (fiton një në zonë) dhe **proporcional** (vendet ndahen sipas votave).
+> D’Hondt: pjesëto votat e çdo partie me 1, 2, 3, 4… dhe jepi vendet herësve më të mëdhenj. Shqipëria: **140** deputetë, **12** zona (qarqet), sistem proporcional me lista.
+~ Zona ka 5 mandate. A: 100 000 vota, B: 60 000, C: 24 000. Ndaji me D’Hondt.
++ A | 100 000, 50 000, 33 333, 25 000.
++ B dhe C | B: 60 000, 30 000, 20 000. C: 24 000.
++ Pesë më të mëdhenjtë | 100 000 (A), 60 000 (B), 50 000 (A), 33 333 (A), 30 000 (B).
+= A 3, B 2, C 0
+! Mos i ndaj vendet vetëm me përqindje dhe rrumbullakim: mund të dalin më shumë ose më pak vende se ç’ka.
+@ OSBE/ODIHR: zgjedhjet parlamentare në Shqipëri, 2025 | https://www.osce.org/odihr/elections/albania/600169
+& Pse D’Hondt ndihmon pak të mëdhenjtë | Herësi tregon sa vota “kushton” çdo vend. Partia e vogël duhet të arrijë një vend të plotë përpara se të marrë diçka. Sa më pak mandate në zonë, aq më i fortë ky efekt. Me 5 mandate, C-ja me 13% të votave mbeti jashtë.
+& Lista e hapur dhe e mbyllur | Në listën e mbyllur radhën e vendos partia. Në të hapurën votuesi zgjedh edhe kandidatin. Në zgjedhjet e vitit 2025 në Shqipëri u përdorën të dyja: një e treta e vendeve nga lista e mbyllur, pjesa tjetër me votë preferenciale.
+& Pragu | Një prag përjashton partitë shumë të vogla, që parlamenti të mos copëtohet. Çmimi: disa vota nuk përfaqësohen. Çdo sistem zgjedh mes **qeverisjes së qëndrueshme** dhe **përfaqësimit të plotë**.
+~ Po me sistem mazhoritar? Në 3 zona partia A fiton 51–49, 51–49 dhe humb 10–90. Kush ka më shumë vende?
++ Vendet | A fiton 2 zona, B 1.
++ Votat gjithsej | A: 112, B: 188.
+= A ka më shumë vende, edhe pse B ka më shumë vota
+? Sa zona zgjedhore ka Shqipëria për Kuvendin?
+$ 12 | |
+: Përputhen me qarqet.
+? Në D’Hondt, votat pjesëtohen me
+* 1, 2, 3, 4…
+- 1, 3, 5, 7…
+- 10, 20, 30…
+- numrin e banorëve
+: Vargu 1, 3, 5 i përket një metode tjetër (Sainte-Laguë).
+? Në sistemin mazhoritar me një vend për zonë
+* fiton kush merr më shumë vota në zonë
+- vendet ndahen sipas përqindjes së votave
+- fiton partia më e vjetër në atë zonë
+- fituesin e zgjedh Presidenti
+: Të tjerët nuk marrin asgjë në atë zonë.
+? Pragu zgjedhor shërben që të
+* mos copëtohet shumë parlamenti
+- votojnë më shumë të rinj në zgjedhje
+- shkurtohet fushata e partive të vogla
+- rriten taksat për partitë politike
+: Por lë pa përfaqësim disa vota.
+? Kush e vendos radhën në një listë të mbyllur?
+* Partia
+- Votuesi
+- Gjykata
+- Shorti
+: Te lista e hapur ndikon votuesi.
+?? 4 mandate. A 48 000, B 30 000, C 22 000 vota. Sa merr A me D’Hondt?
+$ 2 | |
+: Herësit më të mëdhenj: 48 000, 30 000, 24 000 (A), 22 000.
+?? Në të njëjtën zonë shtohet mandati i pestë. Kush e merr (A 48 000, B 30 000, C 22 000)?
+* A, me herësin 16 000
+- B, me herësin 15 000
+- C, me herësin 11 000
+- Hidhet short
+: {48 000/3} = 16 000 është më i madhi nga të mbeturit.
+?? Votojnë 1 600 000 veta dhe pragu është 1%. Sa vota duhen të paktën?
+$ 16000 | | 1600000:100
+: Një e qindta.
+?? Dy parti të vogla bashkohen në një listë para zgjedhjeve me D’Hondt. Zakonisht
+* fitojnë po aq ose më shumë vende
+- humbin vende, sepse votat e tyre ndahen
+- nuk lejohen të marrin pjesë në votime
+- marrin gjithë vendet
+: Votat e mbledhura i arrijnë më lehtë herësit e lartë.
+
+# bashkimi-evropian | 12 | Ligji dhe ne | Bashkimi Evropian dhe rruga e Shqipërisë | be komisioni parlamenti keshilli kapituj negociata kriteret e kopenhagenit
+. Në Bashkimin Evropian **27** shtete vendosin bashkë për tregti, mjedis, udhëtim dhe shumë të tjera.
+. Shqipëria është vend kandidat që nga viti **2014**, dhe tani po negocion anëtarësimin.
+> **Komisioni** propozon ligje dhe mbikëqyr zbatimin. **Parlamenti** (720 deputetë, të zgjedhur nga qytetarët çdo 5 vjet) dhe **Këshilli i BE-së** (ministrat) i miratojnë. **Këshilli Evropian** (krerët e shteteve) jep drejtimin, por nuk bën ligje. **Gjykata e Drejtësisë** i interpreton.
+~ Si lind një ligj i BE-së për plastikën?
++ Propozimi | Komisioni.
++ Miratimi | Parlamenti dhe Këshilli, bashkë.
++ Zbatimi | Shtetet; Komisioni i mbikëqyr.
+= Askush nuk e bën vetëm
+! Tri “Këshilla” ngatërrohen: Këshilli Evropian (krerët e BE-së), Këshilli i BE-së (ministrat) dhe **Këshilli i Evropës**, që nuk është pjesë e BE-së.
+@ Bashkimi Evropian: institucionet | https://european-union.europa.eu/institutions-law-budget/institutions-and-bodies/types-institutions-and-bodies_en
+& Shumica e cilësuar | Në Këshill shumica e propozimeve kërkon dy kushte: të paktën 55% e shteteve (15 nga 27) **dhe** të paktën 65% e popullsisë. Kështu as të mëdhenjtë, as të vegjlit nuk vendosin vetëm.
+& Përpjesëtim i zvogëluar | Vendi i madh ka më shumë deputetë, por çdo deputet i tij përfaqëson më shumë banorë. Asnjë shtet nuk ka më pak se 6 dhe më shumë se 96 vende. Malta ka 6.
+& Ku ndodhet Shqipëria | Negociatat ndahen në kapituj të grupuar në gjashtë grupkapituj. I fundit u hap më 17 nëntor 2025; në vitin 2026 nisën mbylljet e përkohshme të kapitujve. Grupkapitulli i parë, **themeloret** (gjykatat, të drejtat, lufta kundër korrupsionit), është vendimtar. Gjendja ndryshon: kontrollo faqet zyrtare.
+~ 16 shtete me 60% të popullsisë votojnë pro. A kalon ligji?
++ Shtetet | 16 është mbi 15: po.
++ Popullsia | 60% është nën 65%: jo.
+= Nuk kalon: duhen të dy kushtet
+? Sa shtete anëtare ka BE-ja?
+$ 27 | |
+: Shqipëria është kandidate, ende jo anëtare.
+? Kush propozon ligjet e BE-së?
+* Komisioni
+- Gjykata e Drejtësisë
+- Këshilli Evropian
+- Banka Qendrore
+: Parlamenti dhe Këshilli i miratojnë.
+? Cilin institucion e zgjedhin drejtpërdrejt qytetarët?
+* Parlamentin Evropian
+- Komisionin Evropian
+- Gjykatën e Drejtësisë së BE-së
+- Këshillin Evropian
+: Çdo pesë vjet.
+? Këshilli i Evropës është
+* organizatë tjetër, për të drejtat e njeriut
+- takimi i kryeministrave dhe presidentëve të BE-së
+- parlamenti i BE-së, i zgjedhur çdo pesë vjet
+- banka e BE-së që vendos interesat për monedhën euro
+: Shqipëria është anëtare e tij që nga viti 1995.
+? Në cilin vit Shqipëria mori statusin e kandidatit?
+$ 2014 | |
+: Negociatat nisën më vonë.
+?? 20 shtete me 64% të popullsisë mbështesin një propozim me shumicë të cilësuar. Rezultati?
+* Nuk kalon
+- Kalon
+- Vendos Komisioni
+- Vendos Shqipëria
+: Mungon kushti i 65% të popullsisë.
+?? Shteti X ka 6 deputetë për 500 000 banorë, shteti Y 90 deputetë për 72 000 000. Sa herë më shumë banorë ka një deputet i Y, afërsisht?
+* 10 herë
+- 2 herë
+- 100 herë
+- po aq
+: {72 000 000/90} = 800 000 dhe {500 000/6} ≈ 83 000.
+?? Pse negociatat nuk janë pazare të zakonshme?
+* Vendi duhet të përvetësojë rregulla që ekzistojnë
+- Vendi zgjedh për vete vetëm ligjet e BE-së që i pëlqejnë
+- BE-ja i ndryshon ligjet e saj sipas çdo vendi kandidat
+- Nuk ka kushte, sepse pranimi vendoset me marrëveshje
+: Diskutohet kryesisht si dhe kur do të zbatohen.
+
+# gjykata-e-strasburgut | 12 | Të drejtat e njeriut | Gjykata Evropiane e të Drejtave të Njeriut | strasburg konventa kedo ankim kater muaj proporcionaliteti neni
+. Çfarë bën kur shteti yt të shkel një të drejtë dhe gjykatat e vendit nuk e ndreqin? Ka edhe një derë: **Strasburgu**.
+. Ajo zbaton Konventën Evropiane për të Drejtat e Njeriut, të Këshillit të Evropës.
+> Kushtet: ankohesh kundër një **shteti**, je vetë viktimë, i ke shteruar mjetet brenda vendit, dhe ankohesh brenda **4 muajve** nga vendimi përfundimtar i brendshëm.
+~ Dikush humbet gjyqin në shkallë të parë dhe do të shkojë menjëherë në Strasburg. A mundet?
++ Mjetet e brendshme | Ka ende apel.
++ Rregulli | Duhet t’i shterojë më parë.
+= Jo, ende jo
+! Gjykata e Strasburgut nuk është gjykatë e BE-së (ajo është në Luksemburg) dhe nuk është “shkallë e katërt” që e rigjykon gjithë çështjen.
+@ Këshilli i Evropës: afati prej 4 muajsh | https://www.coe.int/en/web/portal/-/time-limit-for-echr-applications-reduced-to-4-months
+& Të drejta absolute dhe të kufizueshme | Ndalimi i torturës (neni 3) nuk ka **asnjë** përjashtim, as në luftë. Jeta private (neni 8) dhe shprehja (neni 10) mund të kufizohen, por vetëm me ligj, për një qëllim të ligjshëm dhe kur është e nevojshme në një shoqëri demokratike.
+& Testi i proporcionalitetit | 1) A e parashikon ligji? 2) A ka qëllim të ligjshëm? 3) A ekziston një nevojë e ngutshme shoqërore? 4) A është masa në përpjesëtim me qëllimin? Një “jo” mjafton për shkelje.
+& Shqipëria | Hyri në Këshillin e Evropës më 13 korrik 1995 dhe e ratifikoi Konventën më 2 tetor 1996. Vendimet e Gjykatës janë të detyrueshme për shtetin.
+~ Një bashki i ndalon **të gjitha** protestat për një vit, për shkak të trafikut. Vlerëso masën.
++ Qëllimi | Qarkullimi: mund të jetë i ligjshëm.
++ Mjeti | Ndalim i plotë, një vit.
++ Alternativa | Rrugë tjetër, orar, njoftim.
+= Jo proporcionale: ka mjete më të buta
+? Brenda sa muajsh bëhet ankimi pas vendimit përfundimtar?
+$ 4 | muaj |
+: Dikur ishin gjashtë.
+? Ankimi në Strasburg bëhet kundër
+* një shteti
+- fqinjit
+- një gazete
+- një shoku
+: Shtetet e kanë nënshkruar Konventën.
+? Cila e drejtë është absolute?
+* Mbrojtja nga tortura
+- Liria e shprehjes
+- Jeta private
+- E drejta e tubimit
+: Neni 3 nuk njeh përjashtime.
+? Në cilin vit hyri Shqipëria në Këshillin e Evropës?
+$ 1995 | |
+: Më 13 korrik.
+? “Shterimi i mjeteve të brendshme” do të thotë
+* të kesh përdorur më parë gjykatat e vendit tënd
+- të kesh harxhuar paratë
+- të kesh ndërruar shtetësi
+- të kesh shkruar për çështjen në një gazetë kombëtare
+: Shtetit i jepet mundësia ta ndreqë vetë.
+?? Policia ndalon një artikull “sepse e bezdis ministrin”. Cili hap i testit dështon i pari me siguri?
+* Qëllimi i ligjshëm
+- Gjatësia e artikullit
+- Mosha e gazetarit
+- Afati i ankimit
+: Bezdia e një ministri nuk është qëllim i ligjshëm.
+?? Vendimi përfundimtar u mor më 10 mars. Cila datë është brenda afatit?
+* 1 korrik
+- 1 gusht
+- 10 shtator
+- 31 dhjetor
+: Katër muaj çojnë në 10 korrik.
+?? Ku ndodhen gjykata e BE-së dhe gjykata e Këshillit të Evropës, në këtë radhë?
+* Luksemburg dhe Strasburg
+- Strasburg dhe Luksemburg
+- Bruksel dhe Hagë
+- Vjenë dhe Gjenevë
+: Janë dy gjykata të ndryshme, për dy traktate të ndryshme.
+
+#+ ligji-dhe-ne
+& Piramida e normave | Lart Kushtetuta, pastaj marrëveshjet ndërkombëtare të ratifikuara, ligjet, dhe poshtë aktet e qeverisë e të bashkive. Norma e poshtme nuk mund të kundërshtojë të sipërmen.
+& Sa provë duhet | Në çështjen penale faji duhet provuar përtej dyshimit të arsyeshëm, sepse rrezikohet liria. Në atë civile mjafton zakonisht pala me prova më bindëse. Prandaj dikush mund të shpallet i pafajshëm penalisht dhe prapë të paguajë dëmin.
+~ Një rregullore bashkie bie ndesh me një ligj. Cila zbatohet?
++ Vendi në piramidë | Ligji është më lart.
+= Ligji; rregullorja mund të shfuqizohet
+?? Në dyshim për fajin e të pandehurit, gjykata penale
+* vendos në favor të tij
+- vendos në favor të akuzës
+- hedh short
+- pyet median
+: In dubio pro reo.
+?? Cila renditje është e saktë, nga lart poshtë?
+* Kushtetuta, ligji, vendimi i qeverisë
+- Ligji, Kushtetuta, vendimi i qeverisë
+- Vendimi i qeverisë, ligji, Kushtetuta
+- Kushtetuta, vendimi i qeverisë, ligji
+: Çdo normë mbështetet te ajo sipër.
+?? Pse ligji penal i ri nuk dënon dikë për një veprim që dje ishte i lejuar?
+* Njeriu duhet ta dijë rregullin para se të veprojë
+- Gjykatat janë të ngadalta dhe nuk arrijnë dot
+- Çdo ligj vlen vetëm për një vit
+- Policia vendos vetë kë do të dënojë
+: Quhet mosprapaveprim i ligjit penal.
+
+#+ te-drejtat-e-njeriut
+& Tri breza të drejtash | Civile e politike (jeta, fjala, vota): shteti të **mos** ndërhyjë. Ekonomike e sociale (shkolla, shëndeti, puna): shteti të **veprojë**. Kolektive (mjedisi, paqja): kërkojnë bashkëpunim.
+& Kur dy të drejta përplasen | Liria e fjalës e gazetarit dhe jeta private e një nxënësi janë të dyja të drejta. Nuk fiton njëra gjithmonë: peshohet interesi publik, sa e rëndë është ndërhyrja dhe sa e njohur është personi.
+~ Shkolla vendos kamera edhe në tualete “për siguri”. A lejohet?
++ Qëllimi | Siguria: i ligjshëm.
++ Ndërhyrja | Shumë e rëndë, prek dinjitetin.
++ Mjete më të buta | Kujdestar në korridor.
+= Jo, është jashtë çdo përpjesëtimi
+?? E drejta për arsim kërkon nga shteti kryesisht që të
+* veprojë: ndërtojë shkolla, paguajë mësues
+- mos ndërhyjë: arsimi është çështje familjare
+- ndalojë shkollat private dhe ato fetare
+- mbledhë taksa vetëm nga nxënësit
+: Është e drejtë sociale.
+?? Një gazetë boton diagnozën mjekësore të një nxënësi. Çfarë peshon më shumë?
+* Jeta private, se nuk ka interes publik
+- Liria e shtypit, gjithmonë
+- Shitja e gazetës, se ajo jeton nga lexuesit
+- Kureshtja e lexuesve
+: Kureshtja nuk është interes publik.
+?? Të trajtosh ndryshe një nxënës me aftësi të kufizuara, duke i dhënë më shumë kohë në provim, është
+* barazi në fakt
+- diskriminim ndaj të tjerëve
+- favor i paligjshëm
+- shkelje e provimit
+: Situata të ndryshme kërkojnë përshtatje të arsyeshme.

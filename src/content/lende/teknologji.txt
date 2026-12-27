@@ -1,0 +1,530 @@
+// Teknologji: pesë fushat e DigComp 3.0 dhe burime zyrtare (NIST, CISA, Python, MDN, Creative Commons).
+
+# si-punon-kompjuteri | 6 | Bazat e kompjuterit | Si punon kompjuteri | hardware software procesori ram disku sistemi operativ
+. Kompjuteri është si një kuzhinë. **Procesori** gatuan, **RAM** është tavolina e punës, **disku** është dollapi ku ruhet gjithçka.
+. Telefoni yt është gjithashtu kompjuter.
+> **Hardware**: pjesët që i prek. **Software**: programet. Sistemi operativ (Windows, Android, iOS, Linux) i drejton të gjitha. RAM-i zbrazet kur fiket pajisja, disku jo.
+~ Telefoni ngadalësohet kur ke 20 aplikacione të hapura. Pse?
++ Tavolina | RAM-i mbushet.
++ Pasoja | Sistemi duhet të lëvizë gjëra vazhdimisht.
+= Mbyll disa aplikacione: lirohet RAM-i.
+! Hapësira e ruajtjes dhe RAM-i nuk janë njësoj. 128 GB është zakonisht ruajtja.
+@ DigComp 3.0, Komisioni Evropian | https://joint-research-centre.ec.europa.eu/digcomp_en
+? Cila pjesë i kryen llogaritjet?
+* Procesori
+- Ekrani
+- Tastiera
+- Disku i ngurtë
+: Quhet edhe CPU.
+? Çfarë humbet kur ndërpritet rryma?
+* Ajo që ishte vetëm në RAM
+- Gjithçka e ruajtur në disk
+- Sistemi operativ i instaluar
+- Programet e instaluara më parë
+: Prandaj ruaje punën shpesh.
+? Cila është software?
+* Shfletuesi i internetit
+- Miu i kompjuterit
+- Karikuesi i telefonit
+- Kamera e jashtme e laptopit
+: Të tjerat mund t’i prekësh me dorë.
+? Një film zë 2 GB. Sa filma të tillë zënë 64 GB?
+$ 32 | | 64:2
+: 64 : 2 = 32.
+? Lidh pjesën me krahasimin.
+procesori => kuzhinieri
+RAM => tavolina e punës
+disku => dollapi
+sistemi operativ => shefi i kuzhinës
+: Kështu mbahen mend lehtë.
+
+# numrat-binare | 9 | Bazat e kompjuterit | Bitët, bajtët dhe numrat binarë | 0 dhe 1 kilobajt megabajt kodimi ascii
+. Kompjuteri njeh vetëm dy gjendje: ka rrymë ose jo. I shkruajmë **1** dhe **0**.
+. Me to shkruan gjithçka: numra, shkronja, foto, këngë.
+> 1 bajt = 8 bitë. Vendet në binar vlejnë nga e djathta: 1, 2, 4, 8, 16, 32… Me n bitë kemi 2ⁿ mundësi.
+~ Sa është 1011 në sistemin dhjetor?
++ Vendet | 8, 4, 2, 1.
++ Mblidh ku ka 1 | 8 + 2 + 1 = 11.
+= 11
+! 1 Mb (megabit) nuk është 1 MB (megabajt). Shpejtësia e internetit jepet në megabit: 8 herë më pak bajtë.
+? Sa është 101 binar në sistemin dhjetor?
+$ 5 | | 4+0+1
+: 4 + 0 + 1 = 5.
+? Sa bitë ka në 4 bajtë?
+$ 32 | | 4*8
+: 4 × 8 = 32.
+? Sa vlera të ndryshme jep 1 bajt (8 bitë)?
+$ 256 | | 2^8
+: 2⁸ = 256, nga 0 deri 255.
+? Si shkruhet 6 në binar?
+* 110
+- 101
+- 111
+- 011
+: 4 + 2 = 6.
+? Interneti është 80 megabit në sekondë. Sa megabajt në sekondë janë?
+$ 10 | | 80:8
+: 80 : 8 = 10.
+
+# si-punon-interneti | 7 | Informacioni dhe komunikimi | Si punon interneti | ip dns serveri shfletuesi wifi https
+. Kur hap një faqe, telefoni yt i kërkon një kompjuteri tjetër, **serverit**: “Ma dërgo faqen.” Përgjigjja vjen në paketa të vogla.
+. Interneti nuk është në “re”. Është në kabllo, edhe në fund të oqeanit.
+> Çdo pajisje ka adresë **IP**. **DNS** është si libri i telefonit: e kthen emrin e faqes në IP. **HTTPS** e fsheh përmbajtjen nga të tretët gjatë rrugës.
+~ Çfarë ndodh kur shkruan një adresë në shfletues?
++ DNS | Gjen IP-në e serverit.
++ Kërkesa | Shfletuesi kërkon faqen.
++ Përgjigjja | Serveri dërgon HTML, stile dhe figura.
+= Shfletuesi e vizaton faqen.
+! HTTPS do të thotë lidhje e mbrojtur, jo faqe e ndershme. Edhe mashtruesit e përdorin.
+? Çfarë bën DNS-ja?
+* E kthen emrin e faqes në adresë IP
+- Shton reklama në çdo faqe që hap
+- E kodon fjalëkalimin tënd para se të dërgohet
+- I fshin viruset nga kompjuteri
+: Njerëzit mbajnë mend emra, kompjuterët numra.
+? Çfarë mbron HTTPS?
+* Të dhënat gjatë rrugës
+- Blerësin nga çdo mashtrim
+- Kompjuterin nga viruset
+- Llogaritë me fjalëkalim të dobët
+: Të tretët nuk e lexojnë dot përmbajtjen.
+? Çfarë është Wi-Fi?
+* Lidhje pa kabllo me ruterin
+- Një emër tjetër për internetin
+- Një faqe për të parë video
+- Një shfletues për telefonin
+: Mund të kesh Wi-Fi pa pasur internet.
+? Ku ruhet një faqe interneti?
+* Në një server
+- Në ekran
+- Në antenë
+- Në tastierë
+: Server është një kompjuter që punon për të tjerët.
+? Lidh termin me krahasimin.
+IP => adresa e shtëpisë
+DNS => libri i telefonit
+paketa => zarfi
+serveri => magazina
+: Shkurt, posta me shpejtësi drite.
+
+# lajme-te-rreme | 7 | Informacioni dhe komunikimi | Kërko mirë dhe dallo lajmet e rreme | burimi fakti opinioni deepfake verifikimi
+. “Shkencëtarët nuk duan ta dini këtë!” Një titull që të nxeh gjakun shpesh do vetëm klikimin tënd.
+. Para se ta ndash, ndalu 10 sekonda.
+> Pyet: **Kush** e tha? **Kur**? **Cila është prova**? E thonë edhe burime të tjera të pavarura? Kontrollo foton me kërkim të kundërt.
+~ Sheh një video ku një politikan thotë diçka të çuditshme. Çfarë bën?
++ Burimi origjinal | A është në kanalin zyrtar?
++ Burime të tjera | A e raportojnë media serioze?
++ Dyshimi | Mund të jetë video e krijuar me AI.
+= Mos e ndaj derisa ta konfirmosh.
+! Shumë pëlqime nuk janë provë. Edhe një gënjeshtër mund të bëhet virale.
+@ DigComp 3.0, Komisioni Evropian | https://joint-research-centre.ec.europa.eu/digcomp_en
+? Cila është shenjë e një lajmi të dyshimtë?
+* Titull tronditës pa asnjë burim
+- Data e botimit dhe emri i autorit
+- Lidhje e drejtpërdrejtë me studimin
+- Korrigjim i dukshëm i një gabimi
+: Mediat serioze tregojnë burimin.
+? Cila është fakt, jo mendim?
+* Tirana është kryeqyteti i Shqipërisë
+- Tirana është qyteti më i bukur
+- Moti sot është i mërzitshëm
+- Futbolli është më i mirë se basketbolli
+: Fakti mund të kontrollohet.
+? Si e kontrollon një foto?
+* Me kërkim të kundërt të figurës
+- Duke e zmadhuar
+- Duke numëruar pëlqimet
+- Duke pyetur kush e dërgoi
+: Sheh ku dhe kur është shfaqur për herë të parë.
+? Çfarë është deepfake?
+* Video ose zë i falsifikuar me AI
+- Virus që fshihet në email
+- Foto e errët e bërë natën
+- Faqe e fshehur e internetit
+: Mund të duket krejt i vërtetë.
+? Cila faqe është burimi më i mirë për programin e Maturës?
+* Faqja zyrtare e QSHA-së
+- Një koment i pëlqyer në TikTok
+- Një mesazh i përcjellë në grup
+- Një blog mësimor pa autor
+: Shko sa më afër burimit origjinal.
+
+# fjalekalimet | 6 | Siguria | Fjalëkalime të forta dhe verifikimi në dy hapa | password mfa menaxhues kodi llogaria hakerimi
+. “Shqiperia1!” duket i fortë, por programet e gjejnë shpejt. Ajo që ndihmon më shumë është **gjatësia**.
+. Provo një frazë: disa fjalë të rastit që vetëm ti i lidh.
+> Fjalëkalim i gjatë (**15 shenja ose më shumë**), **ndryshe për çdo llogari**, në një menaxhues fjalëkalimesh. Shto **verifikimin në dy hapa**. Ndërroje kur ka rrjedhur, jo çdo muaj.
+~ Cili është më i mirë: “Pr1sht!na” apo “limon varka dimri kitara”?
++ Gjatësia | 9 shenja kundër 25.
++ Për ty | I dyti mbahet mend më lehtë.
+= I dyti (por shpik tëndin!)
+! Mos ia jep kurrë kodin e verifikimit askujt, as “bankës” në telefon. Banka nuk ta kërkon.
+@ NIST SP 800-63B-4 | https://pages.nist.gov/800-63-4/sp800-63b.html
+? Çfarë e forcon më shumë fjalëkalimin?
+* Gjatësia
+- Një pikëçuditje në fund
+- Emri i qenit
+- Viti i lindjes
+: Çdo shenjë më shumë e shumëfishon kohën e gjetjes.
+? Pse jo i njëjti fjalëkalim kudo?
+* Nëse rrjedh një herë, hapen të gjitha llogaritë
+- I njëjti fjalëkalim e ngadalëson internetin
+- Fjalëkalimi skadon më shpejt në çdo faqe
+- Shfletuesi nuk e ruan dot dy herë
+: Mashtruesit e provojnë menjëherë gjetkë.
+? Çfarë është verifikimi në dy hapa?
+* Fjalëkalim plus diçka tjetër, si një kod
+- I njëjti fjalëkalim i shkruar dy herë radhazi
+- Hyrja nga dy pajisje të ndryshme në të njëjtën kohë
+- Dy emra përdoruesi për të njëjtën llogari
+: Hajduti duhet të ketë edhe telefonin tënd.
+? Sipas NIST-it, kur duhet ndërruar fjalëkalimi?
+* Kur ka shenja se është zbuluar
+- Çdo javë
+- Çdo tre muaj, edhe pa asnjë shenjë
+- Kurrë, edhe po të vidhet
+: Ndërrimi i detyruar çon në fjalëkalime më të dobëta.
+? Ku ruhen më mirë shumë fjalëkalime?
+* Në një menaxhues fjalëkalimesh
+- Në një foto në galeri
+- Në një shënim pa kyç në telefon
+- Në një letër te ekrani
+: Atëherë duhet të mbash mend vetëm një.
+
+# mashtrimet-online | 7 | Siguria | Phishing dhe mashtrimet në internet | mesazhe false lidhje banke posta virus perditesimi
+. “Paketa juaj u ndal. Paguani 1,99 € këtu.” Por ti nuk ke porositur asgjë! Ky është **phishing**: të gjuajnë si peshk.
+. Karremi është gjithmonë i njëjtë: frikë, nxitim ose dhuratë.
+> Katër zakone: **njih dhe raporto** mesazhet false, fjalëkalime të forta, verifikim në dy hapa, **përditëso** programet.
+~ Merr SMS: “Llogaria bllokohet për 1 orë, hyni këtu”. Çfarë bën?
++ Ndalu | Nxitimi është shenja e parë.
++ Mos e hap lidhjen | Shko vetë në aplikacionin e bankës.
++ Raporto dhe fshij | Paralajmëro familjen.
+= Kontrollo gjithmonë nga rruga jote, jo nga lidhja e tyre.
+! Edhe mesazhi nga një shok mund të jetë false: ndoshta ia kanë vjedhur llogarinë. Telefonoje.
+@ Secure Our World, CISA | https://www.cisa.gov/secure-our-world
+? Cila është shenja më e zakonshme e phishing-ut?
+* Nxitimi: “vepro tani ose humb llogarinë”
+- Përshëndetja me emrin dhe mbiemrin tënd të saktë
+- Fatura e pritur për një blerje që bëre vetë
+- Mesazhi pa asnjë lidhje dhe pa asnjë kërkesë
+: Nxitimi bëhet që të mos mendosh.
+? “Banka” të kërkon kodin me telefon. Çfarë bën?
+* Mbyll dhe telefonon vetë numrin zyrtar
+- Ia jep, sepse numri në ekran duket zyrtar
+- Ia dërgon me SMS, që të mos e dëgjojë kush
+- I jep vetëm gjysmën e kodit, për siguri
+: Banka nuk i kërkon kurrë kodet.
+? Pse duhen përditësuar programet?
+* Mbyllin vrimat e sigurisë
+- Ndryshojnë vetëm ngjyrat
+- Harxhojnë internet
+- Fshijnë fotot
+: Lëri përditësimet automatike të ndezura.
+? Fitove një telefon në një lojë ku nuk more pjesë. Çfarë është?
+* Mashtrim
+- Fat
+- Gabim i mirë
+- Dhuratë nga shteti
+: Nuk fitohet një lotari pa biletë.
+? E hape lidhjen dhe shkrove fjalëkalimin. Çfarë bën e para?
+* E ndërroj fjalëkalimin dhe i them një të rrituri
+- Pres një javë të shoh nëse ndodh ndonjë gjë e dyshimtë
+- E mbaj sekret nga të gjithë, që të mos më qortojnë
+- Fshij shfletuesin dhe e instaloj përsëri nga fillimi
+: Shpejtësia ka rëndësi, turpi jo. U ndodh edhe ekspertëve.
+
+# privatesia | 7 | Siguria | Privatësia dhe gjurma digjitale | te dhenat personale vendndodhja lejet cookies foto rrjetet sociale
+. Çdo postim, pëlqim dhe kërkim lë një **gjurmë**. Edhe kur e fshin, dikush mund ta ketë ruajtur.
+. Një foto e biletës së koncertit mund të tregojë kodin. Një foto nga dritarja mund të tregojë shtëpinë.
+> Ndaj sa më pak: adresën, shkollën, vendndodhjen, dokumentet. Kontrollo **lejet** e aplikacioneve. Për foto të të tjerëve, **pyet** më parë.
+~ Një lojë me letra kërkon leje për kontaktet dhe mikrofonin. A i jep?
++ Pyet | A i duhen për të punuar?
++ Përgjigjja | Jo.
+= Refuzoji. Nëse nuk hapet pa to, gjej një lojë tjetër.
+! Shërbimet “falas” shpesh paguhen me të dhënat e tua.
+@ DigComp 3.0, Komisioni Evropian | https://joint-research-centre.ec.europa.eu/digcomp_en
+? Cila është e dhënë personale që nuk postohet?
+* Adresa e shtëpisë
+- Ngjyra e preferuar
+- Një recetë
+- Moti
+: Me të, një i panjohur mund të të gjejë.
+? Do të postosh një foto të shokut. Çfarë bën?
+* E pyes më parë
+- E postoj menjëherë
+- E shënoj pa e pyetur
+- I them pas një jave
+: Fotoja është edhe e atij që duket në të.
+? Një elektrik dore kërkon vendndodhjen. Çfarë i jep?
+* Asgjë: nuk i duhet
+- Vendndodhjen
+- Kontaktet
+- Fjalëkalimin
+: Leja duhet të ketë lidhje me funksionin.
+? Dikush të kërcënon me një foto tënden. Çfarë bën?
+* Ruaj provat dhe i them një të rrituri ose policisë
+- Paguaj shpejt, që ta fshijë foton dhe të mos më shkruajë
+- Dërgoj edhe foto të tjera, që të mos zemërohet me mua
+- I fshij menjëherë të gjitha provat dhe nuk i them askujt
+: Nuk është faji yt. Në Shqipëri ALO 116 111 ndihmon fëmijët.
+? Çfarë është gjurma digjitale?
+* Të dhënat që lëmë pas në internet
+- Shenja e gishtit që hap telefonin tonë
+- Një lloj virusi që fshin skedarët
+- Adresa e serverit
+: Edhe punëdhënësit ndonjëherë e shikojnë.
+
+# e-drejta-e-autorit | 8 | Krijimi digjital | E drejta e autorit dhe Creative Commons | licenca plagjiatura citimi foto muzike
+. E gjete një foto në Google. A mund ta vësh në projektin tënd? Jo automatikisht: dikush e ka bërë.
+. Disa autorë thonë vetë “po, me kushte”. Për këtë ekzistojnë licencat **Creative Commons**.
+> **BY**: përmend autorin. **SA**: ndaje me të njëjtën licencë. **NC**: jo për fitim. **ND**: pa e ndryshuar. **CC0**: lirisht.
+~ Një foto ka licencën CC BY-NC. A mund ta vendosësh në një prezantim shkolle?
++ NC | Shkolla nuk është shitje: po.
++ BY | Shkruaj emrin e autorit dhe licencën.
+= Po, me emrin e autorit
+! “E gjeta në internet” nuk është burim. Shkruaj autorin, titullin dhe lidhjen.
+@ Creative Commons | https://creativecommons.org/share-your-work/cclicenses/
+? Çfarë kërkon BY?
+* Të përmendet autori
+- Të paguhet
+- Të mos ndryshohet
+- Të fshihet pas një viti
+: Vlen për të gjitha licencat, përveç CC0.
+? Do të shesësh bluza me një foto CC BY-NC. A lejohet?
+* Jo
+- Po, gjithmonë
+- Po, po ta ndryshosh
+- Vetëm të dielave
+: NC do të thotë jo për qëllime tregtare.
+? Çfarë është plagjiatura?
+* Të paraqesësh punën e tjetrit si tënden
+- Të citosh dikë duke treguar burimin
+- Të lexosh shumë burime për një temë
+- Të shkruash me gabime drejtshkrimi
+: Vlen edhe për tekst të kopjuar nga AI ose interneti.
+? Lidh shkurtesën me kuptimin.
+BY => përmend autorin
+SA => e njëjta licencë
+NC => jo tregtare
+ND => pa ndryshime
+: Shpesh gjenden të kombinuara, p.sh. BY-SA.
+? Cila foto mund të përdoret pa asnjë kusht?
+* Një foto CC0
+- Çdo foto në Google
+- Një foto CC BY
+- Fotoja e një gazete
+: CC0 do të thotë se autori hoqi dorë nga të drejtat, sa lejon ligji.
+
+# algoritmet | 8 | Programimi | Algoritmet dhe të menduarit hap pas hapi | bllokskema kusht cikel scratch pseudokod
+. Receta e byrekut është **algoritëm**: hapa të qartë, në radhë, me një fund.
+. Kompjuteri bën saktësisht çfarë i thua, jo çfarë mendove.
+> Tri tulla: **radha** (njëri pas tjetrit), **kushti** (nëse… përndryshe), **cikli** (përsërit).
+~ Shkruaj algoritmin: “Gjej më të madhin nga dy numra”.
++ Lexo | a dhe b.
++ Kushti | Nëse a > b, më i madhi është a.
++ Përndryshe | Më i madhi është b.
+= Tri rreshta, punon për çdo dy numra.
+! Një cikël pa kusht ndalimi nuk mbaron kurrë. Programi “ngrin”.
+? Çfarë është algoritmi?
+* Radhë hapash të qartë për një detyrë
+- Pajisje që ruan të dhënat e kompjuterit
+- Gabim që e ndal programin
+- Gjuhë për të ndërtuar faqe
+: Edhe udhëzimet e IKEA-s janë algoritëm.
+? “Përsërit 5 herë: shto 2.” Fillojmë nga 0. Sa del?
+$ 10 | | 5*2
+: 0 + 2 + 2 + 2 + 2 + 2 = 10.
+? Cila tullë duhet për “nëse bie shi, merr çadrën”?
+* Kushti
+- Cikli
+- Radha
+- Asnjë
+: Fjala “nëse” e tregon.
+? x = 3. Pastaj x = x + 4. Pastaj x = x × 2. Sa është x?
+$ 14 | | (3+4)*2
+: 3 → 7 → 14. Shenja “=” këtu do të thotë “ruaj”.
+? Kërkon një emër në një listë alfabetike me 1000 emra duke e përgjysmuar çdo herë. Sa hapa duhen më së shumti?
+* Rreth 10
+- 1000
+- 500
+- 100
+: 2¹⁰ = 1024. Quhet kërkim binar.
+
+# python-hapat-e-pare | 9 | Programimi | Python: hapat e parë | print variabla numra tekst operatoret kodi
+. **Python** është gjuhë programimi që lexohet pothuajse si anglisht. E përdorin shkolla, shkencëtarë dhe kompani të mëdha.
+. Rreshti yt i parë: print("Tungjatjeta!")
+> Ndryshorja ruan një vlerë: mosha = 15. Veprimet: + − *, / (me presje), // (pa mbetje), % (mbetja), ** (fuqia). Teksti shkruhet në thonjëza.
+~ Çfarë jep 17 // 3 dhe 17 % 3?
++ // | 3 hyn te 17 pesë herë të plota: 5.
++ % | 17 − 15 = 2.
+= 5 dhe 2
+! "2" + "3" jep "23", jo 5. Në thonjëza është tekst, jo numër.
+@ Python Tutorial, python.org | https://docs.python.org/3/tutorial/introduction.html
+? Çfarë jep 7 % 2 në Python?
+$ 1 | | 7-3*2
+: Mbetja e 7 : 2. Kështu gjenden numrat tek.
+? Çfarë jep 2 ** 5?
+$ 32 | | 2^5
+: ** është fuqia.
+? Çfarë shfaq print("3" + "4")?
+* 34
+- 7
+- 12
+- Gabim
+: Tekstet ngjiten.
+? a = 10, pastaj a = a - 3. Sa është a?
+$ 7 | | 10-3
+: Vlera e re zëvendëson të vjetrën.
+? Lidh veprimin me rezultatin.
+20 / 8 => 2.5
+20 // 8 => 2
+20 % 8 => 4
+2 ** 3 => 8
+: Në Python shkruhet pikë, jo presje dhjetore.
+
+# python-kushte-dhe-cikle | 10 | Programimi | Python: if, for dhe funksionet | lista range def cikli while
+. Tani programi vendos vetë. **if** pyet, **for** përsërit, **def** krijon një komandë të re.
+. Kujdes hapësirat në fillim të rreshtit: në Python ato tregojnë çfarë është brenda.
+> if nota >= 5: … else: … for i in range(5): i merr vlerat 0, 1, 2, 3, 4. def dyfish(x): return x * 2
+~ Sa është shuma e numrave të range(4)?
++ Vlerat | 0, 1, 2, 3.
++ Mblidh | 0 + 1 + 2 + 3 = 6.
+= 6
+! range(5) nuk e përfshin 5-ën. Dhe lista fillon nga vendi 0.
+@ Python Tutorial, python.org | https://docs.python.org/3/tutorial/controlflow.html
+? Sa herë përsëritet for i in range(6)?
+$ 6 | | 6
+: Vlerat 0 deri 5 janë gjashtë.
+? Cila është vlera e fundit e i te range(10)?
+$ 9 | | 10-1
+: Numërimi nis nga 0.
+? def f(x): return x * 3 + 1. Sa është f(4)?
+$ 13 | | 4*3+1
+: 4 × 3 + 1 = 13.
+? lista = ["mollë", "dardhë", "fik"]. Çfarë është lista[0]?
+* mollë
+- dardhë
+- fik
+- gabim
+: Vendi i parë ka numrin 0.
+? Çfarë do të thotë == në Python?
+* A janë të barabarta?
+- Ruaj vlerën me këtë emër
+- Shto vlerën e dytë
+- Përsërit bllokun
+: Një = ruan, dy == krahasojnë.
+
+# faqja-ime-html | 9 | Programimi | Faqja ime e parë me HTML dhe CSS | web tag element lidhje ngjyra stili
+. Çdo faqe që hap është tekst me shenja. **HTML** është skeleti, **CSS** janë rrobat, **JavaScript** janë muskujt.
+. Mund ta provosh me Notepad: ruaje skedarin si faqja.html dhe hape në shfletues.
+> Elementi = shenja hapëse + përmbajtja + shenja mbyllëse: <p>Tungjatjeta</p>. Titulli: <h1>. Lidhja: <a href="…">. Figura: <img src="…" alt="…">, pa shenjë mbyllëse.
+~ Si shkruhet një titull i kuq?
++ HTML | <h1>Qyteti im</h1>
++ CSS | h1 { color: red; }
+= HTML thotë çfarë është, CSS si duket.
+! Mos harro **alt** te figurat: njerëzit që nuk shohin e dëgjojnë këtë tekst.
+@ MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax
+? Cila është shenja mbyllëse e paragrafit?
+* </p>
+- <p>
+- <p/end>
+- [p]
+: Shenja mbyllëse ka një vijë të pjerrët.
+? Çfarë përcakton CSS?
+* Pamjen: ngjyrat, madhësitë, vendosjen
+- Përmbajtjen: tekstet, titujt dhe listat
+- Shpejtësinë e lidhjes së faqes me internetin
+- Adresën IP të serverit që e mban faqen
+: Përmbajtjen e jep HTML.
+? Cili element krijon lidhje?
+* <a>
+- <img>
+- <h1>
+- <p>
+: Adresa shkruhet te href.
+? Për çfarë shërben alt te <img>?
+* Përshkruan figurën me fjalë
+- E bën figurën më të madhe në faqe
+- E fsheh figurën nga vizitorët
+- E shton figurën në një galeri
+: Përdoret nga lexuesit e ekranit dhe kur figura nuk hapet.
+? Lidh gjuhën me rolin.
+HTML => skeleti
+CSS => rrobat
+JavaScript => lëvizja
+shfletuesi => ai që e shfaq
+: Tri gjuhë, një faqe.
+
+# tabelat-llogaritese | 8 | Krijimi digjital | Tabelat llogaritëse: Excel dhe Sheets | formula sum average qeliza grafik shpenzimet
+. Çdo muaj shkruan shpenzimet në letër dhe i mbledh me dorë? Tabela i mbledh vetë, edhe kur ndryshon një numër.
+. Çdo kuti quhet **qelizë** dhe ka adresë, si te anijet: B3.
+> Formula fillon me **=**. =B1+B2, =SUM(B1:B10) shuma, =AVERAGE(B1:B10) mesatarja, =MAX(…) më i madhi. B1:B10 do të thotë nga B1 deri B10.
+~ Në B1 deri B3 janë 200, 300 dhe 100. Çfarë jep =SUM(B1:B3)?
++ Vargu | B1, B2, B3.
++ Shuma | 200 + 300 + 100 = 600.
+= 600
+! Pa shenjën = në fillim, programi e merr si tekst të thjeshtë.
+? Çfarë jep =AVERAGE(A1:A4) për 6, 8, 10 dhe 8?
+$ 8 | | (6+8+10+8):4
+: 32 : 4 = 8.
+? Me cilën shenjë fillon formula?
+* =
+- +
+- #
+- ?
+: Kështu programi e kupton se duhet të llogarisë.
+? Ku ndodhet qeliza C5?
+* Kolona C, rreshti 5
+- Kolona 5, rreshti C
+- Faqja 5
+- Tabela C
+: Shkronja është kolona, numri rreshti.
+? A1 = 20 dhe B1 = 3. Çfarë jep =A1*B1?
+$ 60 | | 20*3
+: Shumëzimi shkruhet me *.
+? Cili grafik tregon më mirë si ndryshon temperatura gjatë javës?
+* Me vijë
+- Me rreth
+- Asnjë grafik
+- Me figura të rastit
+: Vija tregon ndryshimin në kohë; rrethi tregon pjesët e së tërës.
+
+# inteligjenca-artificiale | 8 | Krijimi digjital | Inteligjenca artificiale: si ta përdorësh mirë | ai chatbot gabime prompt halucinacion
+. AI-ja ka lexuar shumë tekst dhe parashikon fjalën që vjen. Prandaj flet bukur, por ndonjëherë **shpik** me vetëbesim.
+. Përdore si trajner, jo si dikë që bën detyrat në vendin tënd.
+> **Kërkesë e mirë**: kush je, çfarë do, në çfarë forme. **Kontrollo** faktet dhe llogaritë. **Mos shkruaj** të dhëna private. **Thuaje** kur e ke përdorur.
+~ Si ta kërkosh ndihmën për thyesat?
++ Dobët | “Bëmi detyrën.”
++ Mirë | “Jam në klasën 7. Ma shpjego mbledhjen e thyesave me një shembull, pastaj më jep një ushtrim pa zgjidhje.”
+= Kështu mëson ti, jo AI-ja.
+! Edhe në këtë aplikacion, shpjegimet me foto i bën AI-ja dhe mund të gabojnë. Kontrolloji.
+@ DigComp 3.0, Komisioni Evropian | https://joint-research-centre.ec.europa.eu/digcomp_en
+? Pse duhet kontrolluar përgjigjja e AI-së?
+* Mund të shpikë gjëra që tingëllojnë të sakta
+- Shkruan gjithmonë me shkronja të vogla
+- Është gjithmonë e gabuar, në çdo temë
+- I merr përgjigjet vetëm nga librat e vjetër
+: Krahaso me librin ose me një burim zyrtar.
+? Çfarë nuk i shkruan AI-së?
+* Numrin e letërnjoftimit
+- Një pyetje historie
+- Një fjali për përkthim
+- Një temë për ese
+: Të dhënat private mos i jep askund pa nevojë.
+? Cila kërkesë të ndihmon të mësosh?
+* Më bëj tri pyetje dhe trego ku gaboj
+- Shkruaj gjithë esenë time me fjalë të bukura
+- Më jep vetëm përgjigjen, pa shpjegime
+- Zgjidhe detyrën sikur ta kem bërë unë vetë
+: Truri mëson kur përpiqet vetë.
+? AI-ja të jep një citat me emër libri. Çfarë bën?
+* Kontrolloj nëse libri dhe citati ekzistojnë
+- E kopjoj menjëherë, se AI i njeh mirë të gjithë librat
+- E ndryshoj pak, që të mos duket i kopjuar nga AI
+- E përdor në detyrë pa e shkruar emrin e librit
+: Citatet e shpikura janë gabim i njohur.
+? Pse AI mund të jetë e padrejtë me disa njerëz?
+* Mëson nga të dhëna që kanë paragjykime
+- Zemërohet kur njerëzit i bëjnë shumë pyetje
+- Lodhet pas shumë orësh pune dhe gabon më shpesh
+- Zgjedh vetë se cilët njerëz do të pëlqejë
+: Të dhënat e njëanshme japin rezultate të njëanshme.

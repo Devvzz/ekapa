@@ -1,0 +1,186 @@
+// Arte, shëndet, të mësuarit dhe përgatitja për provime: Kurrikula Bërthamë dhe zakone të dobishme për jetën.
+
+# ngjyrat | 6 | Arte | Ngjyrat dhe vizatimi | parësore dytësore plotesuese perspektiva hija rrethi i ngjyrave
+. Me vetëm tri tuba bojë mund të bësh pothuajse çdo ngjyrë. Provoje: e verdhë + blu = **e gjelbër**.
+. Artisti nuk vizaton vetëm sendin, por edhe **dritën** mbi të.
+> Parësore: e kuqe, e verdhë, blu. Dytësore: portokalli, e gjelbër, vjollcë. **Plotësuese** (përballë në rreth): e kuqe–e gjelbër, blu–portokalli, e verdhë–vjollcë. Bien në sy fort bashkë.
+~ Si vizaton një rrugë që humbet në horizont?
++ Pika | Vendos një pikë në vijën e horizontit.
++ Vijat | Të dy anët e rrugës shkojnë drejt saj.
++ Sendet | Larg vizatohen më të vogla.
+= Perspektivë me një pikë
+! Ekranet i përziejnë ngjyrat ndryshe: me dritë të kuqe, të gjelbër dhe blu.
+? Çfarë del nga e kuqja dhe e verdha?
+* Portokalli
+- E gjelbër
+- Vjollcë
+- E kaltër
+: Ngjyrë dytësore.
+? Cila është ngjyra plotësuese e së kuqes?
+* E gjelbra
+- Portokallia
+- Rozja
+- E zeza
+: Ndodhet përballë në rrethin e ngjyrave.
+? Çfarë e bën një send të duket larg në vizatim?
+* E vizatojmë më të vogël
+- E vizatojmë më të madh
+- E ngjyrosim të kuq
+- E heqim hijen e afërt
+: Kështu e sheh edhe syri.
+? Cila është ngjyrë parësore në pikturë?
+* Blu
+- E gjelbër
+- Portokalli
+- Vjollcë
+: Të tjerat bëhen me përzierje.
+? Lidh përzierjen me rezultatin.
+e verdhë + blu => e gjelbër
+e kuqe + e verdhë => portokalli
+e kuqe + blu => vjollcë
+e kuqe + e bardhë => rozë
+: E bardha e çel çdo ngjyrë.
+
+# muzika | 6 | Arte | Notat, ritmi dhe iso-polifonia | pentagrami vlera e notes masa cifteli lahuta valle
+. Do, re, mi, fa, sol, la, si. Shtatë nota, e gjithë muzika e botës.
+. **Iso-polifonia** e jugut, ku disa zëra mbajnë një ton të gjatë, është në listën e UNESCO-s (2005).
+> Vlerat: e plotë = 4 kohë, gjysma = 2, çerekshja = 1, e teta = {1/2}. Masa 4/4: katër kohë. Pentagrami ka **5 vija**.
+~ Një masë 4/4 ka një gjysmë dhe një çerekshe. Çfarë mungon?
++ Numëro | 2 + 1 = 3 kohë.
++ Mungon | 4 − 3 = 1.
+= Një çerekshe
+! Zë i lartë (i hollë) dhe zë i fortë nuk janë njësoj: njëri është lartësia, tjetri forca.
+? Sa vija ka pentagrami?
+$ 5 | | 5
+: “Penta” do të thotë pesë.
+? Sa çerekshe hyjnë në një notë të plotë?
+$ 4 | | 4:1
+: E plota zgjat 4 kohë.
+? Cila vegël ka zakonisht dy tela?
+* Çiftelia
+- Violina
+- Piano
+- Kitara
+: Emri vjen nga “çift”.
+? Me cilën vegël shoqërohen këngët e Kreshnikëve?
+* Lahuta
+- Daullja
+- Fizarmonika
+- Trumpeta
+: Ka një tel dhe luhet me hark.
+? Çfarë është iso në iso-polifoni?
+* Toni i gjatë që mbajnë disa zëra
+- Vallja që shoqëron këngën
+- Kostumi i këngëtarëve të Labërisë
+- Vjersha që recitohet në fillim
+: Mbi të këndojnë marrësi dhe kthyesi.
+
+# ushqimi-dhe-gjumi | 6 | Shëndet | Ushqimi, lëvizja dhe gjumi | vitaminat uji sheqeri sport ekrani obsh
+. Trupi yt është pajisja më e mirë që ke. Karikohet me ushqim, ujë, lëvizje dhe **gjumë**.
+. Një shishe pije me gaz 0,5 L ka rreth 50 g sheqer: mbi 12 kube.
+> Adoleshentët: **8–10 orë gjumë**, **60 minuta** lëvizje në ditë (OBSH), të paktën 5 porcione fruta e perime. Ujë në vend të pijeve me sheqer.
+~ Një kub sheqer peshon 4 g. Sa kube ka një pije me 52 g sheqer?
++ Pjesëto | 52 : 4 = 13.
+= 13 kube
+! Dietat e shpejta nga interneti janë të rrezikshme, sidomos në rritje. Për çdo shqetësim për peshën ose ushqimin, fol me mjekun.
+@ OBSH: aktiviteti fizik | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+? Sa minuta lëvizje në ditë rekomandon OBSH për moshat 5–17?
+$ 60 | minuta | 60
+: Mund të ndahen: ecje, lojë, sport.
+? Fle nga ora 23 deri në 7. Sa orë gjumë janë?
+$ 8 | orë | 24-23+7
+: 1 orë deri në mesnatë dhe 7 pas saj.
+? Cila pije e shuan më mirë etjen?
+* Uji
+- Pija energjike
+- Lëngu me sheqer
+- Kafeja
+: Pa sheqer dhe pa kafeinë.
+? Çfarë e prish gjumin para se të biesh?
+* Telefoni në shtrat
+- Një libër i qetë
+- Dhoma e errët
+- Orari i rregullt
+: Drita dhe njoftimet e mbajnë trurin zgjuar.
+? Lidh ushqimin me çfarë jep.
+portokalli => vitamina C
+qumështi => kalcium
+fasulet => proteina dhe fibra
+buka integrale => energji e ngadaltë
+: Pjata me shumë ngjyra ka më shumë lëndë.
+
+# ndihma-e-pare | 7 | Shëndet | Ndihma e parë: çfarë bën deri sa vjen ambulanca | 112 127 djegie gjakderdhje zemra cpr plage
+. Dikush rrëzohet para teje. Mos u trembu: tri fjalë mjaftojnë. **Shiko, thirr, ndihmo.**
+. Shiko nëse vendi është i sigurt për ty. Pastaj thirr **112** ose **127**.
+> Djegie: ujë i rrjedhshëm i freskët **20 minuta**, pa akull, pa vaj, pa pastë dhëmbësh. Gjakderdhje: **shtyp fort** me pëlhurë të pastër. Nuk përgjigjet dhe nuk merr frymë normalisht: shtypje në mes të gjoksit, **100–120 në minutë**.
+~ Motra derdh ujë të nxehtë në dorë. Çfarë bën?
++ Ftoh | 20 minuta nën ujë të freskët që rrjedh.
++ Hiq unazat | Para se të ënjtet.
++ Mbulo | Me diçka të pastër që nuk ngjit.
+= Për djegie të mëdha, në fytyrë ose te fëmijët e vegjël: thirr mjekun.
+! Ky mësim nuk zëvendëson një kurs. Pyet Kryqin e Kuq për kurse të ndihmës së parë.
+? Çfarë vendos mbi një djegie të freskët?
+* Ujë të freskët që rrjedh
+- Pastë dhëmbësh me mente
+- Vaj ulliri ose gjalpë
+- Akull drejtpërdrejt mbi lëkurë
+: Të tjerat e dëmtojnë lëkurën më shumë.
+? Sa minuta e ftoh djegien me ujë?
+$ 20 | minuta | 20
+: Edhe pse duket gjatë.
+? Një plagë rrjedh shumë gjak. Çfarë bën e para?
+* E shtyp fort me pëlhurë të pastër
+- E laj me alkool dhe e lë të hapur në ajër
+- Pres disa minuta që gjaku të ndalet vetë
+- I jap të pijë ujë ose kafe me sheqer
+: Presioni e ndalon gjakun. Dikush tjetër thërret ambulancën.
+? Çfarë i thua operatorit të 112-s?
+* Ku jam, çfarë ndodhi, sa veta janë
+- Vetëm “ejani shpejt” dhe e mbyll menjëherë
+- Emrin e shkollës, klasën dhe notat e mia
+- Asgjë, pres që të më gjejnë nga numri
+: Mos e mbyll i pari: mund të të japin udhëzime.
+? Dikush s’përgjigjet dhe nuk merr frymë normalisht. Çfarë bën?
+* Thërras 112 dhe filloj shtypjet në gjoks
+- I hedh ujë të ftohtë në fytyrë dhe pres pak
+- E ngre në këmbë dhe e tund
+- Pres 10 minuta dhe e shoh përsëri
+: Edhe shtypje jo të përsosura janë më mirë se asgjë.
+
+# si-te-mesosh-per-provimin | 9 | Të mësuarit | Si të përgatitesh për provimin | plani koha ankthi matura qsha strategjia testi
+. Provimi nuk mat vetëm çfarë di, por edhe si e përdor **kohën**. Dhe kjo stërvitet.
+. Provimi i matematikës në klasën e 9-të, modeli 2026: 25 pyetje, 50 pikë, 2 orë e gjysmë.
+> Para: plan javor, pak çdo ditë, teste të plota me orë. Gjatë: **të lehtat e para**, shëno të vështirat, mos lër asnjë pyetje me zgjedhje bosh, 10 minuta kontroll në fund.
+~ 150 minuta për 25 pyetje, 10 minuta për kontroll. Sa minuta për pyetje?
++ Hiq kontrollin | 150 − 10 = 140.
++ Pjesëto | 140 : 25 = 5,6.
+= Rreth 5 minuta e gjysmë
+! Mos ngec 20 minuta te një pyetje me 1 pikë. Kaloje dhe kthehu.
+@ QSHA, modeli i testit PKAB 2026 | https://qsha.gov.al/wp-content/uploads/2026/02/MODEL-TESTI-PKAB-matematike-2026-.pdf
+? Nga cilat pyetje fillon?
+* Nga ato që i di
+- Nga më e vështira
+- Nga e fundit
+- Nga ato pa pikë
+: Merr pikët e sigurta dhe vetëbesim.
+? Ke 90 minuta dhe 20 pyetje; do 10 minuta kontroll. Sa minuta për pyetje?
+$ 4 | minuta | (90-10):20
+: 80 : 20 = 4.
+? Nuk e di përgjigjen e një pyetjeje me zgjedhje. Çfarë bën?
+* Heq ato që janë qartë gabim dhe zgjedh
+- E lë bosh dhe kaloj te tjetra përgjithmonë
+- E dorëzoj testin para kohe
+- Shkruaj një pikëpyetje pranë saj
+: Kontrollo më parë rregullat e testit tënd për pikët.
+? Çfarë bën mbrëmjen para provimit?
+* Përsëris lehtë, bëj çantën dhe fle
+- Mësoj pa pushim deri në 4 të mëngjesit
+- Filloj një kapitull që s’e kam lexuar kurrë
+- Luaj deri vonë, që të mos mendoj provimin
+: Truri i pushuar kujton më mirë.
+? Bëre një test prove dhe gabove 8 pyetje. Çfarë bën më tej?
+* Shikoj temat e gabuara dhe i ushtroj
+- E hedh testin
+- Bëj menjëherë tjetrin pa e parë këtë
+- Shënoj vetëm notën
+: Gabimet të tregojnë ku janë pikët e lira.

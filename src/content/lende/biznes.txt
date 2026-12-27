@@ -1,0 +1,329 @@
+// Biznes: sipas tri fushave të EntreComp (idetë, burimet, veprimi). Informacion i përgjithshëm, jo këshillë ligjore ose financiare.
+
+# nga-problemi-te-ideja | 8 | Idetë dhe mundësitë | Nga problemi te ideja | klienti nevoja intervista prova prototipi
+. Biznesi i mirë nuk nis me “dua të hap diçka”, por me “kjo gjë më nervozon, dhe jo vetëm mua”.
+. Një nxënëse vuri re se shokët harronin drekën. Filloi të shiste sanduiçe në pushim. Problem → zgjidhje → klientë.
+> Pyet: **Cili problem? Kush e ka? Si e zgjidh sot? A do të paguante?** Pastaj provoje me pak para: një **prototip** i thjeshtë.
+~ Ide: riparim biçikletash në lagje. Si ta provosh pa hapur dyqan?
++ Fol | Pyet 10 fqinjë kur u prish e fundit herë.
++ Provo | Riparo 3 biçikleta në oborr.
++ Mëso | Sa paguan? A të rekomandojnë?
+= Tri ditë dhe pothuaj zero lekë
+! Mos pyet “A të pëlqen ideja ime?”. Të gjithë thonë po. Pyet çfarë bënë herën e fundit.
+@ EntreComp, Komisioni Evropian | https://joint-research-centre.ec.europa.eu/entrecomp-entrepreneurship-competence-framework_en
+? Nga fillon më mirë një ide biznesi?
+* Nga një problem i vërtetë i njerëzve
+- Nga një logo e bukur
+- Nga një zyrë në qendër të qytetit
+- Nga një kredi sa më e madhe
+: Logoja vjen më vonë.
+? Cila pyetje jep informacion më të mirë?
+* Si e zgjidhe këtë problem herën e fundit?
+- A të pëlqen ideja ime për këtë problem?
+- A mendon se zgjidhja ime do të ketë sukses?
+- A do ta blesh patjetër kur të dalë?
+: Sjellja e shkuar tregon më shumë se mirësjellja.
+? Çfarë është prototipi?
+* Version i thjeshtë për të provuar idenë
+- Produkt i përfunduar, gati për shitje
+- Reklamë e parë në rrjetet sociale
+- Kredi për të nisur biznesin
+: Gabon lirë dhe mëson shpejt.
+? Pyete 20 vetë dhe 5 blenë. Sa përqind blenë?
+$ 25% | | 5:20
+: 5 : 20 = 0,25.
+? Askush nuk e bleu provën. Çfarë bën?
+* Pyes pse dhe e ndryshoj
+- Marr kredi të madhe
+- Fajësoj klientët
+- Bëj sikur shkoi mirë
+: Mësove lirë. Kjo është vlera e provës.
+
+# plani-i-biznesit | 10 | Idetë dhe mundësitë | Plani i biznesit në një faqe | modeli kanavaca vlera partneret swot
+. Nuk të duhen 50 faqe. Të duhet një faqe që t’u përgjigjet pyetjeve kryesore.
+. Nëse nuk e shpjegon dot në një minutë, ende nuk e ke të qartë.
+> Nëntë kuti: klientët, vlera që u jep, kanalet, marrëdhënia, të ardhurat, burimet, veprimet, partnerët, kostot. Dhe **SWOT**: pikat e forta, të dobëta, mundësitë, rreziqet.
+~ Shkruaj planin për një bujtinë në Theth.
++ Klientët | Ecës nga jashtë, maj–tetor.
++ Vlera | Gatim shtëpie dhe udhërrëfyes vendas.
++ Të ardhurat | Natë + darkë + shëtitje.
++ Rreziku | Dimri pa klientë.
+= Një faqe, dhe rreziku duket menjëherë.
+! “Klientët e mi janë të gjithë” do të thotë se nuk e di kush janë.
+? Çfarë do të thotë “vlera” në plan?
+* Pse klienti të zgjedh ty
+- Çmimi i pajisjeve të biznesit
+- Paratë që ke në bankë
+- Numri i punëtorëve të tu
+: Çfarë problemi i zgjidh më mirë se të tjerët.
+? Cili është klient i përcaktuar mirë?
+* Prindër me fëmijë 6–10 vjeç në Durrës
+- Të gjithë banorët e Shqipërisë, pa dallim
+- Njerëzit që duan cilësi dhe çmim të mirë
+- Kushdo që ka para për të blerë
+: Kështu di ku dhe si t’u flasësh.
+? Në SWOT, një konkurrent i ri përballë është:
+* rrezik
+- pikë e fortë
+- pikë e dobët
+- mundësi
+: Vjen nga jashtë dhe është negativ.
+? Në SWOT, “gatuaj shumë mirë” është:
+* pikë e fortë
+- rrezik
+- mundësi
+- pikë e dobët
+: Vjen nga brenda dhe është pozitive.
+? Bujtina ka 6 dhoma me 4 000 lekë. Sa lekë fiton në një natë kur janë të gjitha plot?
+$ 24000 | lekë | 6*4000
+: Këto janë të ardhura, ende jo fitim.
+
+# pika-e-barazimit | 10 | Burimet dhe paratë | Çmimi, marzhi dhe pika e barazimit | break-even kosto fitimi zbritje
+. Sa kafe duhet të shesësh që të mos humbësh? Kjo është pyetja e parë që duhet të dijë çdo pronar.
+. Nga çdo kafe, pasi heq kafen dhe qumështin, mbetet diçka për të paguar qiranë.
+> Marzhi për njësi = çmimi − kostoja variabile. **Pika e barazimit = {kostot fikse/marzhi}.** Nën të humbje, mbi të fitim.
+~ Kosto fikse 90 000 lekë në muaj, kafja 100, përbërësit 40. Sa kafe duhen?
++ Marzhi | 100 − 40 = 60.
++ Pjesëto | 90 000 : 60 = 1500.
+= 1500 kafe në muaj, 50 në ditë
+! Zbritja 20% nuk e ul fitimin 20%. Këtu marzhi bie nga 60 në 40: një e treta ikën.
+? Çmimi 500, kostoja variabile 300. Sa është marzhi për copë?
+$ 200 | lekë | 500-300
+: 500 − 300.
+? Kosto fikse 40 000 dhe marzhi 200. Sa copë duhen për barazim?
+$ 200 | copë | 40000:200
+: 40 000 : 200.
+? Me marzh 200 dhe kosto fikse 40 000, sa fiton nga 250 copë?
+$ 10000 | lekë | 250*200-40000
+: 50 000 − 40 000.
+? Si ulet pika e barazimit?
+* Duke rritur marzhin ose ulur kostot fikse
+- Duke rritur qiranë dhe kostot e tjera fikse
+- Duke ulur çmimin nën koston e prodhimit
+- Duke punësuar më shumë pa nevojë
+: Shiko formulën.
+? Blen për 800 dhe shet për 1 000 lekë. Sa përqind e çmimit të shitjes është marzhi?
+$ 20% | | 200:1000
+: 200 : 1 000.
+
+# rrjedha-e-parase | 10 | Burimet dhe paratë | Fatura dhe rrjedha e parasë | cash flow arka klienti afati fiskalizimi
+. Shumë biznese mbyllen me porosi plot. Si? Klienti paguan pas 60 ditësh, qiraja duhet sot. Mungoi **paraja në arkë**.
+. Fitimi është mendim në letër. Paraja në arkë është fakt.
+> Gjendja në fund = gjendja në fillim + hyrjet − daljet. **Fatura**: data, shitësi, blerësi, malli, çmimi, TVSH-ja, shuma. Dërgoje menjëherë.
+~ Në arkë 50 000. Hyjnë 80 000, dalin 110 000. Sa mbeten?
++ Mblidh | 50 000 + 80 000 = 130 000.
++ Zbrit | 130 000 − 110 000 = 20 000.
+= 20 000 lekë. Kujdes muajin tjetër!
+! Mos i përziej paratë e biznesit me të tuat. Dy llogari të ndara.
+? Në arkë 30 000, hyjnë 45 000, dalin 60 000. Sa mbeten?
+$ 15000 | lekë | 30000+45000-60000
+: 75 000 − 60 000.
+? Pse një biznes me fitim mund të mbyllet?
+* I mungon paraja kur vijnë faturat
+- Ka shumë klientë që paguajnë menjëherë
+- Ligji ia ndalon të fitojë çdo vit
+- I paguan punëtorët në kohë
+: Fitimi në letër nuk e paguan qiranë.
+? Çfarë ndihmon rrjedhën e parasë?
+* Kërkon paradhënie dhe faturon menjëherë
+- E dërgon faturën tre muaj pasi mbaron punën
+- U paguan furnitorëve gjithçka para afatit
+- Nuk i shënon daljet dhe shet me borxh të gjatë
+: Hyrjet më shpejt, daljet në afat.
+? Çfarë nuk mungon kurrë në faturë?
+* Shuma dhe data
+- Fotoja e shitësit
+- Ngjyra e dyqanit
+- Horoskopi
+: Pa to nuk është dokument i vlefshëm.
+? Klienti blen 3 copë nga 1 500 lekë dhe paguan transport 500. Sa është fatura?
+$ 5000 | lekë | 3*1500+500
+: 4 500 + 500.
+
+# tvsh-dhe-regjistrimi | 11 | Burimet dhe paratë | Regjistrimi, TVSH-ja dhe taksat e biznesit | nipt qkb tatimet pragu faturë
+. Para se të shesësh rregullisht, biznesi duhet **regjistruar** dhe merr numrin e vet: **NIPT**. Në Shqipëri kjo bëhet te Qendra Kombëtare e Biznesit.
+. TVSH-në e paguan klienti. Ti vetëm e mban për pak kohë dhe ia jep shtetit.
+> TVSH për të paguar = TVSH e shitjeve − TVSH e blerjeve. Norma normale: 20% deri më 31.12.2026, **21% nga 1.1.2027**. Regjistrimi në TVSH bëhet i detyrueshëm nga 2027 mbi **5 000 000 lekë** qarkullim vjetor (më parë 10 000 000).
+~ Në vitin 2027 shet për 100 000 dhe blen për 60 000 lekë, të dyja pa TVSH. Sa TVSH paguan?
++ E shitjeve | 100 000 × 0,21 = 21 000.
++ E blerjeve | 60 000 × 0,21 = 12 600.
++ Zbrit | 21 000 − 12 600 = 8 400.
+= 8 400 lekë
+! Rregullat ndryshojnë. Para se të veprosh, kontrollo faqen e Tatimeve ose pyet një kontabilist.
+@ Drejtoria e Përgjithshme e Tatimeve | https://tatime.gov.al/pyetje-dhe-pergjigje-pragu-i-ri-i-regjistrimit-ne-tvsh/
+? TVSH e shitjeve 42 000, e blerjeve 30 000. Sa paguan?
+$ 12000 | lekë | 42000-30000
+: 42 000 − 30 000.
+? Kush e mban në fund barrën e TVSH-së?
+* Konsumatori i fundit
+- Shitësi
+- Banka
+- Prodhuesi i parë
+: Bizneset e zbresin TVSH-në e blerjeve.
+? Mall 10 000 lekë pa TVSH, norma 21%. Sa paguan klienti?
+$ 12100 | lekë | 10000*1,21
+: 10 000 × 1,21.
+? Çfarë është NIPT-i?
+* Numri identifikues i biznesit
+- Numri i llogarisë bankare të biznesit
+- Emri me të cilin firma njihet në treg
+- Leja e bashkisë për të hapur dyqan
+: Del në çdo faturë.
+? Qarkullimi vjetor në 2027 është 6 000 000 lekë. A është i detyrueshëm regjistrimi në TVSH?
+* Po
+- Jo
+- Vetëm për restorantet
+- Vetëm pas 10 vjetësh
+: Pragu i ri është 5 000 000 lekë.
+
+# marketingu | 9 | Kalimi në veprim | Marketingu dhe rrjetet sociale | 4p produkti cmimi vendi promocioni klienti marka instagram
+. Marketing nuk është të bërtasësh më fort. Është t’i thuash personit të duhur gjënë e duhur, aty ku ai është.
+. Një klient i kënaqur që flet për ty vlen më shumë se dhjetë postime.
+> **4P**: produkti, çmimi, vendi, promocioni. Mat: **konvertimi** = {blerës/vizitorë}. Kosto për klient = {reklama/klientë të rinj}.
+~ Reklama kushton 6 000 lekë dhe sjell 20 klientë. Marzhi për klient është 500. A ia vlen?
++ Kosto për klient | 6 000 : 20 = 300.
++ Krahaso | 500 − 300 = 200 fitim për klient.
+= Po, 4 000 lekë gjithsej
+! Pëlqimet nuk paguajnë qira. Numëro porositë.
+? 400 vizitorë, 12 blenë. Sa përqind është konvertimi?
+$ 3% | | 12:400
+: 12 : 400 = 0,03.
+? Reklama 9 000 lekë sjell 30 klientë. Sa kushton një klient?
+$ 300 | lekë | 9000:30
+: 9 000 : 30.
+? Cila nuk është nga 4P-të?
+* Pasaporta
+- Produkti
+- Çmimi
+- Promocioni
+: E katërta është vendi.
+? Një klient lë koment të keq. Çfarë bën?
+* Përgjigjem me edukatë dhe e zgjidh
+- E fshij dhe e bllokoj klientin
+- I përgjigjem me ofendime
+- Shkruaj vetë disa komente të mira false
+: Të tjerët shohin si e trajton problemin.
+? Ku do t’i reklamosh mësimet për pensionistë?
+* Aty ku janë ata, p.sh. klubi i lagjes dhe Facebook-u
+- Në lojëra video, sepse atje ka shumë njerëz në linjë
+- Në TikTok, me këngët dhe sfidat që pëlqejnë adoleshentët
+- Askund, sepse pensionistët nuk mësojnë
+: Zgjidh kanalin sipas klientit.
+
+# shitja-dhe-negocimi | 10 | Kalimi në veprim | Shitja, negocimi dhe prezantimi | pitch klienti degjimi oferta win-win
+. Shitësi i mirë flet më pak se klienti. Fillimisht **pyet**, pastaj ofron.
+. Negocimi nuk është luftë: kërkoni një zgjidhje ku të dy largoheni të kënaqur.
+> Prezantimi në një minutë: **problemi → zgjidhja → prova → kërkesa**. Para negocimit cakto: çmimin e dëshiruar, minimumin dhe planin B.
+~ Klienti thotë: “Shumë shtrenjtë.” Çfarë i përgjigjesh?
++ Pyet | “Krahasuar me çfarë?”
++ Trego vlerën | “Përfshihet montimi dhe dy vjet garanci.”
++ Ofro zgjedhje | “Pa montim është 3 000 lekë më pak.”
+= Pyetje, vlerë, zgjedhje. Jo zbritje menjëherë.
+! Mos premto çka nuk e mban dot. Besimi humbet një herë.
+? Çfarë bën e para në një shitje të mirë?
+* Pyet dhe dëgjon
+- Flet pa pushim
+- Ul çmimin
+- Kritikon konkurrentin
+: Pa e ditur nevojën, nuk di çfarë të ofrosh.
+? Çfarë është plani B në negocim?
+* Çfarë bën nëse nuk merreni vesh
+- Çmimi i parë që i thua tjetrit
+- Çmimi më i ulët i konkurrentit
+- Një gënjeshtër për të fituar kohë
+: Të jep qetësi për të thënë jo.
+? Çmimi 20 000 lekë, zbritje 15%. Sa paguan klienti?
+$ 17000 | lekë | 20000*0,85
+: 20 000 × 0,85.
+? Cila është radha e mirë e një prezantimi të shkurtër?
+* Problemi, zgjidhja, prova, kërkesa
+- Kërkesa, çmimi, problemi, falënderimi
+- Historia e familjes, çmimi, zgjidhja
+- Zgjidhja, kërkesa, falënderimi, problemi
+: Së pari duhet ta ndiejnë problemin.
+? Cila marrëveshje është win-win?
+* Klienti blen më shumë dhe merr zbritje
+- Njëri fiton gjithçka, tjetri humbet
+- Askush nuk merr atë që donte
+- Njëri nënshkruan nën presion
+: Të dy fitojnë diçka me vlerë për ta.
+
+# cv-dhe-intervista | 10 | Kalimi në veprim | CV, letra motivuese dhe intervista | pune aplikimi europass praktika
+. Punëdhënësi e shikon CV-në shpesh më pak se një minutë. Çfarë duhet të shohë patjetër?
+. Edhe pa përvojë pune ke çfarë të shkruash: projekte, vullnetarizëm, gjuhë, ndihmë në biznesin e familjes.
+> CV: 1–2 faqe, më e reja në fillim, **fakte me numra**. Letra: pse **kjo** punë dhe çfarë u sjell. Intervista: metoda **situata – detyra – veprimi – rezultati**.
+~ Përmirëso: “Kam ndihmuar në dyqan.”
++ Shto çfarë | “Shërbeva klientët dhe arkën”
++ Shto numra | “rreth 60 klientë në ditë”
++ Shto kohën | “verën 2026”
+= “Verën 2026 shërbeva rreth 60 klientë në ditë dhe mbajta arkën.”
+! Mos gënje në CV. Pyetja e parë në intervistë e zbulon.
+@ Europass, Bashkimi Evropian | https://europass.europa.eu/en
+? Sa e gjatë është zakonisht një CV e mirë për fillestarë?
+* 1 deri 2 faqe
+- 10 faqe
+- Një libër
+- Tri rreshta pa emër
+: Zgjidh çfarë ka lidhje me punën.
+? Cila fjali është më e fortë?
+* Organizova një turne me 8 skuadra
+- Jam njeri i mirë, punëtor dhe i përgjegjshëm
+- Di të bëj gjithçka që më kërkohet në punë
+- Kam shumë ide për të organizuar turne
+: Fakti dhe numri bindin.
+? Të pyesin për një dobësi. Çfarë thua?
+* Një dobësi të vërtetë dhe si po punon për të
+- “Nuk kam asnjë dobësi, jam i përsosur”
+- “Vonohem gjithmonë, kështu jam mësuar”
+- Asgjë, hesht dhe pres pyetjen tjetër
+: Tregon se e njeh veten.
+? Çfarë bën para intervistës?
+* Lexoj për firmën dhe përgatis dy pyetje
+- Shkoj pa lexuar gjë, që të jem i natyrshëm
+- Mësoj përmendsh përgjigje të gatshme nga interneti
+- Përgatis pyetje vetëm për rrogën dhe pushimet
+: Pyetjet e tua tregojnë interes.
+? Lidh pjesën e përgjigjes me shembullin.
+situata => ishte festë dhe mungonin dy veta
+detyra => duhej shërbyer salla
+veprimi => ndava tavolinat me shokët
+rezultati => askush nuk priti mbi 10 minuta
+: Kështu përgjigjja ka fillim dhe fund.
+
+# etika-dhe-ekipi | 9 | Kalimi në veprim | Etika, ekipi dhe drejtimi | pergjegjesia sociale mjedisi lideri konflikti ryshfeti
+. Biznesi mund të fitojë edhe duke gënjyer. Një herë. Pastaj klientët flasin.
+. Ekipi i mirë nuk është ai pa mosmarrëveshje, por ai që i zgjidh ato.
+> **Etika**: çmim i ndershëm, pagë në kohë, reklamë e vërtetë, pa ryshfet, kujdes për mjedisin. Ekipi: qëllim i qartë, role të ndara, kritikë për punën dhe jo për njeriun.
+~ Shoku i grupit nuk e bëri pjesën e tij. Çfarë i thua?
++ Fakti | “Pjesa jote mungon dhe afati është nesër.”
++ Pyetja | “Çfarë ndodhi? Çfarë të duhet?”
++ Marrëveshja | “Deri në ora 18 dërgo dy faqe.”
+= Fakt, pyetje, marrëveshje. Pa fyerje.
+! “Kështu bëjnë të gjithë” nuk është arsye etike.
+? Produkti ka një defekt të rrezikshëm. Çfarë bën biznesi etik?
+* E tërheq dhe njofton klientët
+- Hesht dhe pret ankesat
+- E shet me zbritje derisa të mbarojë
+- Fshin komentet e klientëve
+: Siguria vjen para fitimit.
+? Cila kritikë është e mirë?
+* “Kjo tabelë ka dy gabime, i rregullojmë bashkë?”
+- “Kjo tabelë tregon që ti je i paaftë”
+- “Gjithmonë i prish gjërat, bëje nga e para”
+- Heshtja, që tjetri ta kuptojë vetë gabimin
+: Flet për punën, jo për njeriun.
+? Çfarë është përgjegjësia sociale e biznesit?
+* Kujdesi edhe për shoqërinë dhe mjedisin
+- Kujdesi vetëm për fitimin e pronarëve
+- Një taksë e re për firmat e mëdha
+- Reklama e shpeshtë në televizion
+: P.sh. më pak plastikë, praktika për të rinj.
+? Një zyrtar kërkon “diçka” për ta shpejtuar lejen. Çfarë është?
+* Ryshfet, dhe është vepër penale
+- Tarifë normale për shërbimin
+- Bakshish i lejuar me ligj
+- Taksë vendore për lejet
+: Kërko tarifën zyrtare me faturë dhe raportoje.
+? 5 veta ndajnë barabar 40 orë punë. Sa orë ka secili?
+$ 8 | orë | 40:5
+: Ndarja e qartë parandalon grindjet.

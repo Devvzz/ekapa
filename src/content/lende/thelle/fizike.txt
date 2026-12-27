@@ -1,0 +1,863 @@
+// Niveli i lartë i fizikës. Temat ndjekin programin e Maturës (QSHA) për klasat 10–12. Kudo g = 10 m/s², përveç kur thuhet ndryshe.
+
+# grafiket-dhe-hedhja | 11 | Kinematika | Grafikët e lëvizjes dhe hedhja | grafik zhvendosje shpejtesi nxitim hedhje horizontale renie ekuacione
+. Një grafik tregon gjithë historinë e lëvizjes. Duhet të dish vetëm dy gjëra: çfarë tregon **pjerrësia** dhe çfarë tregon **syprina**.
+. Lëvizja në dy drejtime ndahet: horizontalisht asgjë nuk e nxiton, vertikalisht vepron vetëm rëndesa.
+> Te x(t) pjerrësia është shpejtësia. Te v(t) pjerrësia është nxitimi dhe syprina është zhvendosja. v = v₀ + at, x = v₀t + {at²/2}, v² = v₀² + 2ax.
+~ Një top hidhet horizontalisht me 15 m/s nga një tarracë 20 m e lartë. Sa larg bie?
++ Vertikalisht | 20 = {10t²/2}, pra t² = 4 dhe t = 2 s.
++ Horizontalisht | Shpejtësia nuk ndryshon: x = 15 × 2.
+= 30 m
+! Topi i hedhur horizontalisht dhe ai i lëshuar bien **njëkohësisht**. Shpejtësia horizontale nuk e vonon rënien.
+& Nga vjen v² = v₀² + 2ax | Nga v = v₀ + at gjejmë t = {v − v₀/a}. E zëvendësojmë te x = {(v₀ + v)/2} × t dhe del x = {v² − v₀²/2a}. Është e dobishme kur koha nuk njihet.
+& Hedhja me kënd | v₀ ndahet në v₀ cos α (horizontal, konstant) dhe v₀ sin α (vertikal). Largësia është {v₀² sin 2α/g}, më e madhe te 45°. Këndet 30° dhe 60° japin të njëjtën largësi.
+~ Një tren me 20 m/s frenon me 2 m/s², pasi shoferi reagon për 0,5 s. Sa metra bën gjithsej?
++ Reagimi | 20 × 0,5 = 10 m.
++ Frenimi | x = {20²/2 × 2} = 100 m.
++ Mblidh | 10 + 100 = 110.
+= 110 m
+? Në grafikun v(t), syprina nën vijë jep
+* zhvendosjen
+- nxitimin mesatar
+- forcën
+- kohën
+: v herë t është rrugë.
+? Trupi niset nga prehja me 4 m/s². Sa rrugë bën në 5 s?
+$ 50 | m | 4*5^2:2
+: {4 × 25/2}.
+? Një gur bie nga 45 m. Sa sekonda zgjat rënia?
+$ 3 | s | √(2*45:10)
+: t² = 9.
+? Vija horizontale në grafikun x(t) do të thotë
+* trupi është në prehje
+- shpejtësi konstante jo zero
+- nxitim konstant
+- rënie e lirë
+: Pozicioni nuk ndryshon.
+? Topi hidhet lart me 30 m/s. Pas sa sekondash arrin majën?
+$ 3 | s | 30:10
+: v = 30 − 10t = 0.
+?? Një makinë me 30 m/s ndalet në 90 m. Sa është madhësia e ngadalësimit?
+$ 5 | m/s² | 30^2:(2*90)
+: {900/180}.
+?? Një gur hidhet horizontalisht me 20 m/s dhe bie pas 1,5 s. Me ç'shpejtësi godet tokën?
+$ 25 | m/s | √(20^2+15^2)
+: Vertikalisht 15 m/s, horizontalisht 20 m/s: Pitagora.
+?? Dy trena 600 m larg nisen drejt njëri-tjetrit, njëri me 20 m/s konstant, tjetri nga prehja me 2 m/s². Pas sa sekondash takohen, afërsisht?
+* 16,5 s
+- 30 s
+- 10 s
+- 24,5 s
+: 20t + t² = 600, pra t = −10 + √700 ≈ 16,5.
+?? Hidhet një top lart nga toka me 20 m/s. Sa sekonda është mbi 15 m?
+$ 2 | s | 3-1
+: 20t − 5t² = 15 jep t = 1 dhe t = 3.
+
+# levizja-rrethore | 11 | Kinematika | Lëvizja rrethore e njëtrajtshme | periode frekuence shpejtesi kendore nxitim qendersynues radian
+. Një pikë në buzë të karuselit lëviz me shpejtësi të njëjtë, por **drejtimi** ndryshon pa pushim. Ndryshim drejtimi do të thotë nxitim.
+. Ky nxitim shkon gjithmonë drejt qendrës, prandaj quhet qendërsynues.
+> T = koha e një rrotullimi, f = {1/T}. ω = {2π/T}, v = ωR = {2πR/T}. aq = {v²/R} = ω²R.
+~ Një trup bën 30 rrotullime në minutë në rreth me rreze 2 m. Gjej ω dhe v (me π ≈ 3,14).
++ Frekuenca | 30 : 60 = 0,5 Hz, pra T = 2 s.
++ Shpejtësia këndore | ω = 2 × 3,14 × 0,5 = 3,14 rad/s.
++ Shpejtësia lineare | v = 3,14 × 2 = 6,28 m/s.
+= ω = 3,14 rad/s, v = 6,28 m/s
+! Vlera e shpejtësisë mbetet e njëjtë, por nxitimi nuk është zero.
+& Pse nxitimi është v² : R | Në një kohë të shkurtër Δt trupi rrotullohet me kënd {vΔt/R}. Vektori i shpejtësisë rrotullohet me të njëjtin kënd, prandaj ndryshimi i tij është Δv ≈ v × {vΔt/R}. Pjesëtojmë me Δt: a = {v²/R}.
+& Pika të ndryshme të të njëjtit disk | Të gjitha pikat kanë të njëjtën ω, por v rritet me rrezen. Pika në buzë lëviz dy herë më shpejt se ajo në mes të rrezes. Te dy rrota të lidhura me rrip ndodh e kundërta: v e njëjtë, ω e ndryshme.
+~ Rrota A (rreze 10 cm) është e lidhur me rrip me rrotën B (rreze 25 cm). A bën 5 rrotullime në sekondë. Sa bën B?
++ Rripi | v është e njëjtë: f₁R₁ = f₂R₂.
++ Zëvendëso | 5 × 10 = f₂ × 25.
+= 2 rrotullime në sekondë
+? Një rrotë bën një rrotullim në 0,25 s. Sa është frekuenca?
+$ 4 | Hz | 1:0,25
+: f = {1/T}.
+? v = 6 m/s dhe R = 3 m. Sa është nxitimi qendërsynues?
+$ 12 | m/s² | 6^2:3
+: {36/3}.
+? Drejtimi i nxitimit qendërsynues është
+* drejt qendrës
+- përgjatë tangjentes
+- larg qendrës
+- vertikal
+: Ai e kthen trupin nga brenda.
+? ω = 4 rad/s, R = 0,5 m. Sa është v?
+$ 2 | m/s | 4*0,5
+: v = ωR.
+? Sekondari i orës ka periodë
+$ 60 | s | 60
+: Një rrotullim në një minutë.
+?? Shpejtësia dyfishohet dhe rrezja përgjysmohet. Sa herë rritet nxitimi qendërsynues?
+$ 8 | herë | 2^2:0,5
+: v² jep 4, rrezja jep edhe 2.
+?? Një satelit bën një rrotullim në 100 minuta. Sa rrotullime bën në 15 ditë?
+$ 216 | | 15*24*60:100
+: 21 600 minuta pjesëtuar me 100.
+?? Centrifuga me ω = 100 rad/s dhe R = 0,1 m jep nxitim sa herë më të madh se g?
+$ 100 | herë | 100^2*0,1:10
+: ω²R = 1000 m/s².
+
+# rrafshi-i-pjerret | 11 | Dinamika | Fërkimi dhe rrafshi i pjerrët | koeficient ferkimi normale komponente pesha rrafsh i pjerret trupa te lidhur
+. Çdo problem dinamike zgjidhet njësoj: vizato forcat, zgjidh boshtet, shkruaj F = ma për secilin bosht.
+. Në rrafshin e pjerrët boshtin e vendosim **përgjatë** rrafshit, dhe peshën e ndajmë në dy pjesë.
+> Përgjatë rrafshit: mg sin α. Pingul: N = mg cos α. Fërkimi: F = μN. Pa fërkim: a = g sin α. Me fërkim: a = g(sin α − μ cos α).
+~ Një arkë 10 kg tërhiqet horizontalisht me 50 N. μ = 0,3. Sa është nxitimi?
++ Normalja | N = 10 × 10 = 100 N.
++ Fërkimi | 0,3 × 100 = 30 N.
++ Rezultantja | 50 − 30 = 20 N.
+= a = 2 m/s²
+! N nuk është gjithmonë mg. Në rrafshin e pjerrët është mg cos α, dhe kur forca tërheq lart me kënd, N zvogëlohet.
+& Fërkimi i prehjes dhe i rrëshqitjes | Fërkimi i prehjes përshtatet me forcën deri te një kufi μ₀N, zakonisht më i madh se μN. Prandaj arka është më e vështirë për t'u nisur sesa për t'u mbajtur në lëvizje. Edhe ABS-ja e makinës e shfrytëzon këtë: rrota që nuk bllokohet frenon më mirë.
+& Këndi kritik | Trupi fillon të rrëshqasë kur mg sin α = μ₀mg cos α, pra tg α = μ₀. Masa thjeshtohet: një libër bosh dhe një i rëndë rrëshqasin te i njëjti kënd.
+~ Mbi tavolinë pa fërkim është trupi 3 kg, i lidhur me fill përmes një rrotulle me trupin 2 kg që varet. Gjej nxitimin dhe tensionin.
++ I gjithë sistemi | Vetëm pesha e varur e lëviz: 2 × 10 = 20 N, masa gjithsej 5 kg.
++ Nxitimi | a = {20/5} = 4 m/s².
++ Tensioni | Për trupin 3 kg: T = 3 × 4 = 12 N.
+= a = 4 m/s², T = 12 N
+? μ = 0,2 dhe N = 80 N. Sa është fërkimi?
+$ 16 | N | 0,2*80
+: F = μN.
+? Rrafsh pa fërkim me α = 30°. Sa është nxitimi?
+$ 5 | m/s² | 10*0,5
+: g sin 30°.
+? Trupi lëviz me shpejtësi konstante nën forcën 25 N. Sa është fërkimi?
+$ 25 | N | 25
+: Pa nxitim forcat barazohen.
+? Nxitimi në rrafshin pa fërkim varet nga
+* këndi, jo nga masa
+- masa e trupit, jo nga këndi
+- syprina që prek rrafshin
+- shpejtësia fillestare
+: Masa thjeshtohet.
+? Cila forcë është gjithmonë pingul me sipërfaqen?
+* Forca normale
+- Pesha e trupit
+- Forca e fërkimit
+- Forca e tensionit
+: Prandaj quhet normale.
+?? Në rrafshin me sin α = 0,6, cos α = 0,8 dhe μ = 0,5, sa është nxitimi?
+$ 2 | m/s² | 10*(0,6-0,5*0,8)
+: 10 × (0,6 − 0,4).
+?? Në një rrotull varen 6 kg dhe 4 kg. Sa është nxitimi?
+$ 2 | m/s² | (6-4)*10:(6+4)
+: {20/10}.
+?? Njeriu 60 kg është në ashensorin që nxiton lart me 2 m/s². Sa tregon peshorja, në njuton?
+$ 720 | N | 60*(10+2)
+: N − mg = ma.
+?? Arka 20 kg shtyhet 200 N në rrafshin me sin α = 0,6 dhe cos α = 0,8, përpjetë, me μ = 0,25. Sa është nxitimi?
+$ 2 | m/s² | (200-120-40):20
+: Pesha përgjatë 120 N, fërkimi 0,25 × 160 = 40 N.
+
+# graviteti | 11 | Dinamika | Tërheqja e gjithësishme dhe satelitët | gravitacion njuton orbite satelit planet keplerit fusha
+. E njëjta forcë që e ul mollën, e mban Hënën në orbitë. Kjo ishte ideja e madhe e Njutonit.
+. Hëna **bie** vazhdimisht drejt Tokës, por lëviz anash aq shpejt sa nuk e arrin kurrë.
+> F = G × {m₁m₂/r²}. Fusha: g = {GM/r²}. Për orbitën: {GMm/r²} = {mv²/r}, pra v = √(GM : r).
+~ Sa bëhet forca kur largësia mes trupave trefishohet?
++ Varësia | F është në përpjesëtim të zhdrejtë me r².
++ Zëvendëso | 3² = 9.
+= 9 herë më e vogël
+! r matet nga **qendra** e Tokës, jo nga sipërfaqja. Në lartësi h: r = R + h.
+& Pse astronautët pluskojnë | Në 400 km lartësi g është ende rreth 8,7 m/s². Ata nuk peshojnë, sepse bien bashkë me stacionin. Mungesa e peshës nuk është mungesë graviteti.
+& Ligji i tretë i Keplerit | Nga v = {2πr/T} dhe v² = {GM/r} del T² = {4π²/GM} × r³. Raporti {T²/r³} është i njëjtë për të gjithë planetët rreth të njëjtit yll.
+~ Në ç'lartësi g bëhet një e katërta e vlerës në sipërfaqe?
++ Raporti | {R²/(R + h)²} = {1/4}.
++ Rrënja | R + h = 2R.
+= h = R, rreth 6400 km
+? Masa e njërit trup dyfishohet. Forca bëhet sa herë më e madhe?
+$ 2 | herë | 2
+: Përpjesëtim i drejtë me masën.
+? Pesha e një trupi 12 kg ku g = 1,6 N/kg (Hëna) është
+$ 19,2 | N | 12*1,6
+: P = mg.
+? Masa e trupit në Hënë, krahasuar me Tokën, është
+* e njëjtë
+- 6 herë më e vogël
+- 6 herë më e madhe
+- zero
+: Ndryshon pesha, jo masa.
+? Kush është më i shpejtë në orbitë?
+* Sateliti më afër Tokës
+- Sateliti më larg
+- Janë njësoj
+- Sateliti më i rëndë
+: v = √(GM : r), pa masën e satelitit.
+? Largësia bëhet 5 herë më e madhe. Forca zvogëlohet
+$ 25 | herë | 5^2
+: 5².
+?? Një planet ka masë 8 herë dhe rreze 2 herë sa Toka. Sa është g në të, në m/s²?
+$ 20 | m/s² | 10*8:2^2
+: {8/4} = 2 herë sa në Tokë.
+?? Rrezja e orbitës së një planeti është 4 herë ajo e Tokës. Sa vjet zgjat viti i tij?
+$ 8 | vjet | √(4^3)
+: T² = 4³ = 64.
+?? Sateliti kalon nga orbita r te 4r. Shpejtësia bëhet
+* 2 herë më e vogël
+- 4 herë më e vogël
+- 2 herë më e madhe
+- 16 herë më e vogël
+: v është në përpjesëtim të zhdrejtë me √r.
+
+# momenti-i-forces | 11 | Dinamika | Momenti i forcës dhe ekuilibri | leve krah cift forcash ekuiliber rrotullim peshore
+. Dera hapet lehtë nga doreza dhe vështirë afër menteshave. Forca është e njëjtë, por **krahu** jo.
+. Që një trup të rrijë në vend duhen dy kushte: as të mos zhvendoset, as të mos rrotullohet.
+> M = F × d, ku d është largësia **pingule** nga boshti te vija e forcës. Ekuilibri: shuma e forcave është zero dhe momentet orare janë sa ato kundërorare.
+~ Në një kolovajzë një fëmijë 30 kg rri 2 m nga boshti. Ku duhet të ulet një fëmijë 40 kg?
++ Momentet | 300 × 2 = 400 × d.
++ Zgjidh | d = {600/400}.
+= 1,5 m nga boshti
+! Kur forca nuk është pingule, krahu nuk është gjatësia e shufrës. Përdor d = L sin α.
+& Çifti i forcave | Dy forca të barabarta dhe të kundërta në vija të ndryshme nuk e zhvendosin trupin, por e rrotullojnë. Momenti është F × largësia mes tyre, njësoj për çdo bosht. Kështu punojnë timoni dhe rubineti.
+& Truku i zgjedhjes së boshtit | Në ekuilibër momentet barazohen rreth **çdo** pike. Zgjidh pikën ku vepron forca e panjohur që nuk të intereson: momenti i saj bëhet zero dhe zhduket nga ekuacioni.
+~ Një urë 10 m, me peshë 2000 N në mes, mbështetet në dy skajet A dhe B. Një njeri 800 N rri 2,5 m nga A. Sa mban B?
++ Boshti te A | Forca e A-së zhduket.
++ Momentet | B × 10 = 2000 × 5 + 800 × 2,5.
++ Njehso | 12 000 : 10.
+= B mban 1200 N, dhe A mban 1600 N
+? Forca 20 N vepron pingul 0,4 m nga boshti. Sa është momenti?
+$ 8 | N·m | 20*0,4
+: F × d.
+? Një bullon kërkon 60 N·m. Çelësi është 0,3 m. Sa forcë duhet?
+$ 200 | N | 60:0,3
+: {60/0,3}.
+? Forca që kalon nëpër bosht ka moment
+$ 0 | N·m | 0
+: Krahu është zero.
+? Leva: 100 N në 1,5 m nga boshti ngre sa njuton në 0,3 m?
+$ 500 | N | 100*1,5:0,3
+: 150 = F × 0,3.
+? Çifti i forcave
+* vetëm e rrotullon trupin
+- vetëm e zhvendos trupin
+- e ndal trupin
+- nuk ka efekt
+: Rezultantja është zero, momenti jo.
+?? Shufra e njëtrajtshme 4 m, 60 N, mbështetet 1 m nga skaji i majtë. Sa njuton duhen varur në skajin e majtë për ekuilibër?
+$ 60 | N | 60*1:1
+: Pesha vepron në mes, 1 m djathtas mbështetjes.
+?? Forca 50 N vepron në fund të shufrës 2 m me kënd 30° ndaj saj. Sa është momenti?
+$ 50 | N·m | 50*2*0,5
+: Krahu është 2 × sin 30° = 1 m.
+?? Dy hamenj mbajnë një tra 3 m me peshë 600 N: njëri në skaj, tjetri 1 m nga skaji tjetër. Sa mban i dyti?
+$ 450 | N | 600*1,5:2
+: Rreth të parit: 600 × 1,5 = F × 2.
+
+# ruajtja-e-energjise | 11 | Puna dhe energjia | Ruajtja e energjisë dhe laku i vdekjes | energji kinetike potenciale elastike suste ferkim pune rendiment
+. Energjia nuk humbet, vetëm ndërron formë. Prandaj shpesh mjafton të krahasosh **fillimin** me **fundin**, pa e ndjekur rrugën.
+. Kur ka fërkim, pjesa që "mungon" është kthyer në nxehtësi.
+> Ek = {mv²/2}, Ep = mgh, Es = {kx²/2}. Pa fërkim: Ek + Ep + Es nuk ndryshon. Me fërkim: E₁ − E₂ = F × s.
+~ Një karrocë zbret pa fërkim nga 20 m. Sa është shpejtësia poshtë?
++ Ruajtja | mgh = {mv²/2}.
++ Masa thjeshtohet | v² = 2 × 10 × 20 = 400.
+= 20 m/s
+! Energjia kinetike rritet me **katrorin** e shpejtësisë: me shpejtësi të dyfishtë makina ka 4 herë më shumë energji dhe rruga e frenimit bëhet 4 herë më e gjatë.
+& Teorema e energjisë kinetike | Puna e të gjitha forcave është sa ndryshimi i Ek. Vërtetimi: A = F × s = ma × {v² − v₀²/2a} = {mv²/2} − {mv₀²/2}.
+& Laku i vdekjes | Në majë të lakut me rreze R duhet të paktën v² = gR, që pesha vetë të japë forcën qendërsynuese. Energjia nga lartësia H: gH = {gR/2} + 2gR, pra H = 2,5R.
+~ Trupi 2 kg rrëshqet nga lartësia 5 m dhe arrin poshtë me 8 m/s. Sa energji mori fërkimi?
++ Në fillim | 2 × 10 × 5 = 100 J.
++ Në fund | {2 × 64/2} = 64 J.
++ Ndryshimi | 100 − 64 = 36.
+= 36 J u bënë nxehtësi
+? Një sustë me k = 200 N/m ngjishet 0,1 m. Sa energji ruan?
+$ 1 | J | 200*0,1^2:2
+: {200 × 0,01/2}.
+? Trupi 4 kg me 5 m/s ka Ek =
+$ 50 | J | 4*5^2:2
+: {4 × 25/2}.
+? Topi hidhet lart me 10 m/s. Sa metra ngjitet?
+$ 5 | m | 10^2:20
+: h = {v²/2g}.
+? Motori 2000 W punon 30 s. Sa punë bën?
+$ 60000 | J | 2000*30
+: A = P × t.
+? Shpejtësia trefishohet. Energjia kinetike bëhet
+$ 9 | herë | 3^2
+: 3².
+?? Laku i vdekjes ka rreze 4 m. Nga ç'lartësi më e vogël duhet nisur, pa fërkim?
+$ 10 | m | 2,5*4
+: H = 2,5R.
+?? Një top 0,5 kg shtyhet nga susta me k = 400 N/m, e ngjeshur 0,2 m, vertikalisht lart. Sa metra ngjitet nga pozicioni i ngjeshur?
+$ 1,6 | m | 400*0,2^2:2:(0,5*10)
+: 8 J = 0,5 × 10 × h.
+?? Pompa ngre 300 kg ujë në 12 m për 60 s me rendiment 75%. Sa fuqi merr nga rrjeti?
+$ 800 | W | 300*10*12:60:0,75
+: Fuqia e dobishme 600 W, {600/0,75}.
+?? Makina me 20 m/s ndalet në 25 m. Sa metra i duhen me 40 m/s, me të njëjtin frenim?
+$ 100 | m | 25*2^2
+: Energjia bëhet 4 herë.
+
+# gazi-ideal | 11 | Termodinamika | Gazi ideal dhe ligjet e gazeve | presion vellim temperature kelvin bojl sharl izoterme izobare izohore mol
+. Një gaz është miliarda molekula që përplasen me muret. Shpejtësia e tyre është temperatura, goditjet janë presioni.
+. Në të gjitha formulat temperatura matet në **kelvin**: T = t + 273.
+> pV = nRT, me R ≈ 8,31 J/(mol·K). Për të njëjtin gaz: {p₁V₁/T₁} = {p₂V₂/T₂}. Izotermë: pV konstant. Izobarë: {V/T} konstant. Izohorë: {p/T} konstant.
+~ Goma e makinës ka presion 200 kPa në 27 °C. Pas udhëtimit është 57 °C. Sa është presioni (vëllimi i njëjtë)?
++ Në kelvin | T₁ = 300 K dhe T₂ = 330 K.
++ Izohorë | p₂ = 200 × {330/300}.
+= 220 kPa
+! Nga 20 °C te 40 °C temperatura **nuk** dyfishohet. Në kelvin shkon nga 293 te 313.
+& Teoria kinetike | Energjia mesatare e një molekule është {3/2}kT, ku k është konstantja e Bolcmanit. Në të njëjtën temperaturë molekulat e lehta lëvizin më shpejt, prandaj hidrogjeni i largohet atmosferës së Tokës.
+& Kufijtë e modelit | Gazi ideal supozon molekula pa vëllim dhe pa tërheqje mes tyre. Në presione të larta dhe pranë lëngëzimit modeli gabon.
+~ 2 litra gaz në 100 kPa dhe 300 K ngjishen në 0,5 litra dhe nxehen në 450 K. Sa është presioni?
++ Ligji i bashkuar | p₂ = p₁ × {V₁/V₂} × {T₂/T₁}.
++ Zëvendëso | 100 × 4 × 1,5.
+= 600 kPa
+? Një gaz është në 127 °C. Sa është temperatura absolute?
+$ 400 | K | 127+273
+: Shto 273.
+? Në temperaturë konstante vëllimi përgjysmohet. Presioni bëhet
+$ 2 | herë | 2
+: pV është konstant.
+? Procesi me vëllim konstant quhet
+* izohor
+- izoterm
+- izobar
+- adiabatik
+: Vëllimi nuk ndryshon, prandaj gazi nuk kryen punë.
+? 3 litra gaz në 300 K nxehen në 400 K me presion konstant. Sa litra bëhen?
+$ 4 | litra | 3*400:300
+: {V/T} konstant.
+? Presioni i gazit në enë shkaktohet nga
+* goditjet e molekulave me muret
+- pesha e molekulave mbi fundin e enës
+- goditjet e molekulave me njëra-tjetrën
+- tërheqja mes molekulave të gazit
+: Më shumë goditje, më shumë presion.
+?? Në një bombol me vëllim të pandryshuar, në të njëjtën temperaturë, del një e katërta e gazit. Presioni ishte 12 MPa. Sa bëhet, në MPa?
+$ 9 | | 12*0,75
+: p është në përpjesëtim me numrin e moleve.
+?? Një flluskë në fund të liqenit (presion 300 kPa) ka 2 cm³. Sa cm³ ka në sipërfaqe (100 kPa), me të njëjtën temperaturë?
+$ 6 | cm³ | 300*2:100
+: p₁V₁ = p₂V₂.
+?? Gazi kalon nga (p, V, 300 K) te (2p, 3V). Sa është temperatura e re?
+$ 1800 | K | 300*2*3
+: pV u bë 6 herë.
+
+# ligji-i-pare-i-termodinamikes | 11 | Termodinamika | Ligjet e termodinamikës dhe makinat termike | energji e brendshme pune nxehtesi rendiment karno entropi adiabatik
+. Nxehtësia dhe puna janë dy mënyra për të ndryshuar energjinë e një gazi. Ligji i parë është vetëm llogaria e tyre.
+. Ligji i dytë thotë diçka më të thellë: nxehtësia nuk shkon vetë nga i ftohti te i nxehti.
+> ΔU = Q − A, ku Q është nxehtësia e marrë dhe A puna që **bën** gazi. Me presion konstant A = pΔV. Rendimenti: η = {A/Q₁} = 1 − {Q₂/Q₁}. Kufiri i Karnosë: 1 − {T₂/T₁}.
+~ Gazi merr 500 J nxehtësi dhe kryen 200 J punë. Sa ndryshon energjia e brendshme?
++ Ligji i parë | ΔU = 500 − 200.
+= Rritet me 300 J
+! Kujdes me shenjën: kur gazi ngjishet, puna që **bën** gazi është negative dhe energjia e brendshme rritet.
+& Katër proceset | Izohor: A = 0, pra ΔU = Q. Izoterm: ΔU = 0, pra Q = A. Izobar: A = pΔV. Adiabatik: Q = 0, pra ΔU = −A, prandaj gazi që zgjerohet shpejt ftohet, si te bombola e spërkatësit.
+& Pse nuk ka makinë me 100% | Edhe makina ideale duhet të lëshojë nxehtësi te burimi i ftohtë. Rendimenti 1 − {T₂/T₁} do të bëhej 100% vetëm me T₂ = 0 K, temperaturë që nuk arrihet.
+~ Një makinë termike punon mes 600 K dhe 300 K, merr 1000 J dhe kryen 400 J punë. Krahasoje me kufirin.
++ Rendimenti real | {400/1000} = 0,4.
++ Kufiri i Karnosë | 1 − {300/600} = 0,5.
+= 40% nga 50% të mundshme
+? Q = 80 J, A = 80 J. Sa është ΔU?
+$ 0 | J | 80-80
+: Është proces izoterm.
+? Gazi zgjerohet me 0,02 m³ në presionin 100 000 Pa. Sa punë kryen?
+$ 2000 | J | 100000*0,02
+: pΔV.
+? Në procesin adiabatik
+* nuk ka shkëmbim nxehtësie
+- nuk ka punë
+- temperatura nuk ndryshon
+- vëllimi nuk ndryshon
+: Q = 0.
+? Makina merr 800 J dhe lëshon 600 J. Sa % është rendimenti?
+$ 25 | % | 200:800*100
+: Puna është 200 J.
+? Frigoriferi e çon nxehtësinë nga i ftohti te i nxehti. A e shkel ligjin e dytë?
+* Jo, sepse i jepet punë nga jashtë
+- Po, sepse nxehtësia shkon drejt të nxehtit
+- Vetëm kur jashtë është vapë
+- Jo, sepse nuk ka nxehtësi
+: "Vetë" është fjala kyçe e ligjit.
+?? Karno mes 127 °C dhe 27 °C ka rendiment, në %,
+$ 25 | % | (1-300:400)*100
+: 400 K dhe 300 K.
+?? Mbi gazin kryhen 150 J punë dhe ai lëshon 40 J nxehtësi. Sa ndryshon U?
+$ 110 | J | -40+150
+: Q = −40, A = −150.
+?? 0,5 kg ujë (c = 4200 J/(kg·K)) në 20 °C përzihen me 0,3 kg në 60 °C. Sa është temperatura përfundimtare?
+$ 35 | °C | (0,5*20+0,3*60):0,8
+: Mesatare me peshë: {10 + 18/0,8}.
+
+# fusha-dhe-potenciali | 11 | Elektrostatika | Fusha elektrike dhe potenciali | intensitet potencial tension volt vija fushe pune ngarkese
+. Si "e di" një ngarkesë që afër ka një tjetër? Përreth çdo ngarkese ka një **fushë**, që vepron mbi çdo ngarkesë që hyn aty.
+. Potenciali është si lartësia në një mal: ngarkesa pozitive "rrokulliset" nga potenciali i lartë te i ulëti.
+> E = {F/q} = {k|Q|/r²}. V = {kQ/r}. Puna: A = q(V₁ − V₂) = qU. Në fushë të njëtrajtshme: U = E × d.
+~ Mes dy pllakave 2 cm larg ka tension 400 V. Sa është fusha dhe sa punë bën ajo mbi q = 3 × 10⁻⁶ C nga njëra pllakë te tjetra?
++ Fusha | E = {400/0,02} = 20 000 V/m.
++ Puna | A = 3 × 10⁻⁶ × 400.
+= E = 20 000 V/m, A = 0,0012 J
+! Fusha është vektor (mblidhet me drejtim), potenciali është numër (mblidhet thjesht, me shenjë).
+& Kur fusha është zero, potenciali mund të mos jetë | Në mes të dy ngarkesave të barabarta pozitive fushat fshihen, por potencialet mblidhen. Me +Q dhe −Q ndodh e kundërta në mes: V = 0, por E jo.
+& Kafazi i Faradeit | Brenda një përçuesi në ekuilibër fusha është zero: elektronet zhvendosen derisa ta fshijnë. Prandaj në makinë je i mbrojtur nga rrufeja, dhe sinjali i telefonit dobësohet në ashensor.
+~ Q₁ = 4 × 10⁻⁹ C dhe Q₂ = 9 × 10⁻⁹ C janë 5 m larg. Në ç'pikë mes tyre fusha është zero?
++ Kushti | {4/x²} = {9/(5 − x)²}.
++ Rrënja | {2/x} = {3/5 − x}, pra 10 − 2x = 3x.
+= 2 m nga Q₁
+? Forca 0,06 N vepron mbi 2 × 10⁻⁶ C. Sa është E, në N/C?
+$ 30000 | N/C | 0,06:(2*10^-6)
+: E = {F/q}.
+? Largësia nga ngarkesa dyfishohet. Fusha bëhet sa herë më e vogël?
+$ 4 | herë | 2^2
+: Me r².
+? Largësia dyfishohet. Potenciali bëhet sa herë më i vogël?
+$ 2 | herë | 2
+: Me r, jo me r².
+? Vijat e fushës dalin nga
+* ngarkesa pozitive
+- ngarkesa negative
+- pllaka më e madhe
+- toka
+: Dhe hyjnë te negativja.
+? U = 12 V, q = 5 C. Sa është puna?
+$ 60 | J | 12*5
+: A = qU.
+?? Elektroni nxitohet nga prehja me 200 V. Sa është energjia e tij në eV?
+$ 200 | eV | 200
+: 1 eV është energjia e elektronit pas 1 V.
+?? Në dy kulme të një katrori ka +q, në dy të tjerat −q. Potenciali në qendër është
+$ 0 | V | 0
+: Largësitë janë të njëjta dhe ngarkesat fshihen.
+?? Një pikë vaji me masë 3,2 × 10⁻¹⁵ kg rri pezull në fushën 10⁵ N/C (g = 10). Sa elektrone të tepërt ka (e = 1,6 × 10⁻¹⁹ C)?
+$ 2 | | 3,2*10^-14:10^5:(1,6*10^-19)
+: q = {mg/E} = 3,2 × 10⁻¹⁹ C. Kështu e mati Millikani ngarkesën e elektronit.
+
+# kondensatoret | 12 | Elektrostatika | Kondensatorët | kapacitet farad pllaka dielektrik seri paralel energji
+. Blici i telefonit mbledh energji për pak sekonda dhe e lëshon në një çast. Këtë e bën kondensatori: dy pllaka me ngarkesa të kundërta.
+. **Kapaciteti** tregon sa ngarkesë mban për çdo volt.
+> C = {q/U}. Për pllakat: C = ε₀ε × {S/d}. Energjia: W = {CU²/2}. Paralel: C = C₁ + C₂. Seri: {1/C} = {1/C₁} + {1/C₂}.
+~ C₁ = 3 μF dhe C₂ = 6 μF lidhen në seri. Sa është kapaciteti i përbashkët?
++ Formula | {1/C} = {1/3} + {1/6} = {1/2}.
+= 2 μF
+! Rregullat janë **të kundërta** me rezistorët: në paralel mblidhen, në seri zvogëlohen.
+& Pse në seri zvogëlohet | Në seri çdo kondensator ka të njëjtën ngarkesë q, dhe tensionet mblidhen: U = {q/C₁} + {q/C₂}. Pjesëtojmë me q. Në paralel tensioni është i njëjtë dhe mblidhen ngarkesat.
+& Dielektriku | Materiali izolues mes pllakave polarizohet dhe e dobëson fushën, prandaj me të njëjtën ngarkesë tensioni bie dhe kapaciteti rritet ε herë.
+~ Kondensatori 4 μF ngarkohet me 100 V, shkëputet nga burimi dhe lidhet me një tjetër bosh 6 μF. Sa është tensioni i përbashkët?
++ Ngarkesa ruhet | q = 4 × 100 = 400 μC.
++ Kapaciteti i ri | 4 + 6 = 10 μF.
+= 40 V
+? C = 5 μF, U = 20 V. Sa μC mban?
+$ 100 | | 5*20
+: q = CU.
+? 4 μF dhe 7 μF në paralel japin, në μF,
+$ 11 | | 4+7
+: Mblidhen.
+? Largësia mes pllakave përgjysmohet. Kapaciteti bëhet
+$ 2 | herë | 2
+: C është në përpjesëtim të zhdrejtë me d.
+? Tensioni dyfishohet. Energjia bëhet
+$ 4 | herë | 2^2
+: U².
+? Njësia e kapacitetit është
+* farad
+- volt
+- amper
+- xhaul
+: Sipas Majkëll Faradeit.
+?? Në shembullin e mësipërm (4 μF, 100 V, pastaj me 6 μF bosh) sa mJ energji "humbën" në tela?
+$ 12 | | 4*100^2:2:1000-10*40^2:2:1000
+: Para 20 mJ, pas 8 mJ.
+?? Tre kondensatorë 6 μF: dy në paralel, dhe ky grup në seri me të tretin. Sa μF gjithsej?
+$ 4 | | 12*6:(12+6)
+: {12 × 6/18}.
+?? Kondensatori i ngarkuar shkëputet dhe pllakat largohen dy herë. Energjia
+* dyfishohet, sepse kryejmë punë
+- përgjysmohet, sepse kapaciteti bie
+- mbetet e njëjtë, sepse ngarkesa ruhet
+- bëhet 4 herë më e madhe
+: W = {q²/2C} me q konstant dhe C përgjysmë.
+
+# ligjet-e-kirkofit | 12 | Rryma elektrike | Ligjet e Kirkofit dhe rezistenca e brendshme | qark nyje kontur fem burim seri paralel fuqi
+. Kur qarku ka disa degë ose disa bateri, ligji i Omit vetëm nuk mjafton. Kirkofi shtoi dy rregulla që vijnë nga ruajtja e ngarkesës dhe e energjisë.
+. Bateria reale ka edhe vetë rezistencë, prandaj tensioni i saj bie kur i kërkon shumë rrymë.
+> Nyja: rrymat që hyjnë = rrymat që dalin. Konturi: shuma e tensioneve në një rreth të mbyllur është zero. Burimi real: I = {E/R + r}, tensioni në skaje U = E − Ir.
+~ Bateria me E = 12 V dhe r = 1 Ω ushqen R = 5 Ω. Gjej rrymën dhe tensionin në skaje.
++ Rryma | {12/5 + 1} = 2 A.
++ Tensioni | 12 − 2 × 1 = 10 V.
+= 2 A dhe 10 V
+! Kur zgjedh gabim drejtimin e rrymës nuk ka problem: del me minus. Por mos e ndërro drejtimin në mes të llogarisë.
+& Lidhja e shkurtër | Kur R shkon te zero, I = {E/r} bëhet shumë e madhe dhe gjithë energjia kthehet në nxehtësi brenda baterisë. Prandaj duhen siguresat.
+& Fuqia më e madhe | P = {E²R/(R + r)²}. Derivati sipas R bëhet zero kur R = r. Atëherë ngarkesa merr fuqinë më të madhe, por rendimenti është vetëm 50%.
+~ Dy burime E₁ = 10 V dhe E₂ = 4 V janë të kundërvendosura në një kontur me rezistencë gjithsej 3 Ω. Sa është rryma?
++ Konturi | 10 − 4 = I × 3.
+= 2 A, në drejtimin e burimit 10 V
+? Në një nyje hyjnë 5 A dhe 2 A, del një degë me 4 A. Sa del në degën tjetër?
+$ 3 | A | 5+2-4
+: Hyrjet = daljet.
+? E = 9 V, r = 0,5 Ω, R = 4 Ω. Sa është I?
+$ 2 | A | 9:4,5
+: {9/4,5}.
+? Llamba 60 W punon 5 orë. Sa kWh harxhon?
+$ 0,3 | kWh | 60*5:1000
+: 300 Wh.
+? Ligji i nyjes vjen nga ruajtja e
+* ngarkesës
+- energjisë
+- masës
+- impulsit
+: Ligji i konturit vjen nga energjia.
+? 4 rezistorë nga 12 Ω në paralel japin
+$ 3 | Ω | 12:4
+: {12/4}.
+?? Me R = 2 Ω rryma është 3 A, me R = 5 Ω është 1,5 A. Sa është rezistenca e brendshme?
+$ 1 | Ω | (1,5*5-3*2):(3-1,5)
+: 3(2 + r) = 1,5(5 + r).
+?? Një burim ka E = 20 V dhe r = 2 Ω. Sa është fuqia më e madhe që i jep një rezistori?
+$ 50 | W | 20^2:(4*2)
+: Me R = r: {E²/4r}.
+?? Dy llamba 100 Ω dhe 300 Ω lidhen në seri. Cila ndriçon më fort?
+* Ajo 300 Ω
+- Ajo 100 Ω
+- Njësoj
+- Asnjëra
+: Rryma është e njëjtë dhe P = I²R.
+?? Rezistenca e telit me gjatësi të dyfishtë dhe diametër të dyfishtë, krahasuar me telin e parë, është (si thyesë)
+$ 1/2 | | 2:4
+: Gjatësia jep 2, syprina jep 4.
+
+# forca-e-lorencit | 12 | Magnetizmi | Forca e Lorencit dhe forca e Amperit | fushe magnetike tesla grimce rreze percjelles rregulla e dores
+. Magneti nuk vepron mbi ngarkesën në prehje. Por sapo ngarkesa **lëviz**, fusha e shtyn anash.
+. Meqë forca është gjithmonë pingule me shpejtësinë, ajo nuk e shpejton grimcën, vetëm e kthen.
+> Mbi ngarkesën: F = qvB sin α. Mbi telin: F = BIL sin α. Kur v është pingule me B, trajektorja është rreth me R = {mv/qB} dhe T = {2πm/qB}.
+~ Teli 0,5 m me rrymë 4 A është pingul me fushën 0,2 T. Sa është forca?
++ Zëvendëso | 0,2 × 4 × 0,5.
+= 0,4 N
+! Kur ngarkesa lëviz **paralel** me fushën, forca është zero, sepse sin 0° = 0.
+& Nga vjen rrezja | Forca magnetike është forca qendërsynuese: qvB = {mv²/R}. Prandaj R = {mv/qB}. Perioda T = {2πR/v} = {2πm/qB} nuk varet nga shpejtësia, dhe kjo e bën të mundur ciklotronin.
+& Agimi polar | Grimcat e Diellit kapen nga fusha e Tokës, rrotullohen spirale rreth vijave të saj dhe hyjnë në atmosferë pranë poleve. Atje godasin oksigjenin dhe azotin, që ndriçojnë.
+~ Dy jone me të njëjtën ngarkesë dhe shpejtësi, me masa 20 dhe 22, hyjnë në të njëjtën fushë. I pari ka rreze 10 cm. Sa është rrezja e të dytit?
++ Përpjesëtimi | R është në përpjesëtim me m.
++ Njehso | 10 × {22/20}.
+= 11 cm. Kështu i ndan izotopet spektrometri i masës.
+? Njësia e fushës magnetike është
+* tesla
+- veber
+- henri
+- farad
+: 1 T = 1 N për 1 A dhe 1 m.
+? B dyfishohet. Rrezja e rrethit të grimcës bëhet
+* 2 herë më e vogël
+- 2 herë më e madhe
+- e njëjtë
+- 4 herë më e vogël
+: R = {mv/qB}.
+? Sa punë kryen forca e Lorencit mbi grimcën?
+$ 0 | J | 0
+: Forca është pingule me lëvizjen.
+? Teli 2 m, 3 A, B = 0,5 T, pingul. Sa është forca?
+$ 3 | N | 0,5*3*2
+: BIL.
+? Dy tela paralelë me rryma në të njëjtin drejtim
+* tërhiqen
+- shtyhen
+- nuk veprojnë
+- rrotullohen
+: E kundërta e ngarkesave me shenjë të njëjtë.
+?? Këndi mes telit dhe fushës është 30°, B = 0,4 T, I = 10 A, L = 0,5 m. Sa është F?
+$ 1 | N | 0,4*10*0,5*0,5
+: sin 30° = 0,5.
+?? Shpejtësia e grimcës dyfishohet. Perioda e rrotullimit
+* nuk ndryshon
+- dyfishohet
+- përgjysmohet
+- bëhet 4 herë
+: Rrezja dhe shpejtësia rriten bashkë.
+?? Ngarkesa kalon drejt në fushat e kryqëzuara E = 6000 V/m dhe B = 0,02 T. Sa është shpejtësia e saj, në m/s?
+$ 300000 | m/s | 6000:0,02
+: qE = qvB, pra v = {E/B}.
+
+# induksioni-faradei | 12 | Magnetizmi | Induksioni elektromagnetik dhe transformatori | faradei lenc fluks spire gjenerator tension i alternuar
+. Faradei zbuloi se magneti që **lëviz** pranë një spiraleje krijon rrymë. Mbi këtë zbulim punon çdo hidrocentral i Drinit.
+. Nuk mjafton fusha: duhet që **fluksi** të ndryshojë.
+> Fluksi: Φ = BS cos α. Faradei: E = −N × {ΔΦ/Δt}. Teli që lëviz: E = BLv. Transformatori: {U₁/U₂} = {N₁/N₂}, dhe ideal U₁I₁ = U₂I₂.
+~ Në një spirale me 200 spira fluksi ndryshon nga 0,03 në 0,01 Wb për 0,1 s. Sa është tensioni i induktuar?
++ Ndryshimi | 0,02 Wb.
++ Faradei | 200 × {0,02/0,1}.
+= 40 V
+! Një fushë shumë e fortë, por e pandryshueshme, nuk jep asnjë tension.
+& Rregulli i Lencit | Rryma e induktuar kundërshton shkakun që e krijon. Kur afrohet poli N, spiralja bëhet vetë pol N dhe e shtyn. Po të ndodhte e kundërta, magneti do të nxitohej vetë dhe do të krijohej energji nga asgjëja.
+& Pse rryma çohet me tension të lartë | Humbja në tela është I²R. Me tension 100 herë më të madh rryma është 100 herë më e vogël, dhe humbja 10 000 herë më e vogël. Prandaj ka linja 400 kV dhe transformatorë afër shtëpive.
+~ Transformatori e ul 220 V në 11 V. Primari ka 1000 spira, dhe pajisja merr 4 A. Gjej N₂ dhe I₁.
++ Spirat | 1000 × {11/220} = 50.
++ Rryma | 11 × 4 = 220 × I₁.
+= 50 spira dhe 0,2 A
+? Teli 0,5 m lëviz me 6 m/s pingul në fushën 0,4 T. Sa është tensioni?
+$ 1,2 | V | 0,4*0,5*6
+: BLv.
+? N₁ = 500, N₂ = 100, U₁ = 230 V. Sa është U₂?
+$ 46 | V | 230*100:500
+: Pesë herë më i vogël.
+? A punon transformatori me rrymë të vazhduar?
+* Jo, sepse fluksi nuk ndryshon
+- Po, më mirë
+- Po, por ngadalë
+- Vetëm me bateri të madhe
+: Pa ndryshim fluksi nuk ka induksion.
+? Fluksi i fushës 0,5 T nëpër 0,2 m², pingul, është (në Wb)
+$ 0,1 | | 0,5*0,2
+: BS.
+? Rregulli i Lencit është pasojë e ruajtjes së
+* energjisë
+- ngarkesës
+- masës
+- fluksit
+: Rryma që do ta ndihmonte shkakun do të krijonte energji falas.
+?? Tensioni i linjës rritet 20 herë për të njëjtën fuqi. Humbjet zvogëlohen
+$ 400 | herë | 20^2
+: Rryma 20 herë më e vogël, dhe I²R.
+?? Një kornizë 0,1 m² me 50 spira rrotullohet nga pozicioni pingul në atë paralel me fushën 0,6 T në 0,05 s. Sa është tensioni mesatar?
+$ 60 | V | 50*0,6*0,1:0,05
+: Fluksi shkon nga 0,06 Wb në zero.
+?? Tensioni maksimal i rrjetit me vlerë efektive 230 V është afërsisht
+* 325 V
+- 230 V
+- 460 V
+- 163 V
+: Shumëzo me √2 ≈ 1,414.
+
+# lekundjet-harmonike | 12 | Lëkundjet dhe valët | Lëkundjet harmonike: susta dhe lavjerrësi | amplitude periode lavjerres suste rezonance energji faze
+. Kolovajza, korda e kitarës, zemra e orës: të gjitha lëkunden. Lëkundja është **harmonike** kur forca kthyese është në përpjesëtim me zhvendosjen.
+. Çudia: perioda nuk varet nga sa fort e shtyn.
+> x(t) = A sin(ωt + φ), ω = {2π/T}. Susta: T = 2π√(m : k). Lavjerrësi (kënde të vogla): T = 2π√(L : g). vmaks = ωA, energjia E = {kA²/2}.
+~ Sa e gjatë është lavjerrësi me T = 2 s (g ≈ 9,87 m/s², π² ≈ 9,87)?
++ Ngri në katror | T² = 4π² × {L/g}.
++ Zgjidh | L = {T²g/4π²} = {4/4}.
+= 1 m
+! Masa e lavjerrësit **nuk** e ndryshon periodën. Te susta masa e ndryshon.
+& Ku është energjia | Në skaje gjithçka është potenciale dhe v = 0. Në mes gjithçka është kinetike dhe v është maksimale. Shuma {kA²/2} mbetet e njëjtë: amplituda dy herë më e madhe do të thotë 4 herë më shumë energji.
+& Rezonanca | Kur shtyn me frekuencën vetjake të sistemit, amplituda rritet shumë. E mirë për kolovajzën dhe radion, e rrezikshme për urat dhe ndërtesat në tërmet.
+& Lidhja me ekuacionin diferencial | Nga F = −kx del x″ = −{k/m}x. Funksionet që, kur derivohen dy herë, japin vetveten me minus janë sinusi dhe kosinusi.
+~ Trupi 0,25 kg në sustën k = 100 N/m tërhiqet 5 cm dhe lëshohet. Sa është shpejtësia më e madhe?
++ ω | √(100 : 0,25) = √400 = 20 rad/s.
++ vmaks | 20 × 0,05.
+= 1 m/s
+? Gjatësia e lavjerrësit bëhet 4 herë. Perioda bëhet
+$ 2 | herë | √4
+: √4.
+? Masa në sustë bëhet 9 herë. Perioda bëhet
+$ 3 | herë | √9
+: √9.
+? Ku është shpejtësia më e madhe?
+* Në pozicionin e ekuilibrit
+- Në skajet e lëkundjes
+- Kudo njësoj, pa ndryshim
+- Në mes të skajit dhe ekuilibrit
+: Atje gjithë energjia është kinetike.
+? Vala me f = 50 Hz dhe λ = 6 m ka shpejtësi
+$ 300 | m/s | 50*6
+: v = λf.
+? x = 3 sin(4πt). Sa është perioda?
+$ 0,5 | s | 2:4
+: ω = 4π, T = {2π/4π}.
+?? Lavjerrësi çohet në një planet ku g është 4 herë më i vogël. Perioda bëhet
+$ 2 | herë | √4
+: g është poshtë në rrënjë.
+?? k = 200 N/m, A = 0,1 m. Sa është energjia kinetike kur x = 0,06 m?
+$ 0,64 | J | 200*(0,1^2-0,06^2):2
+: {k(A² − x²)/2}.
+?? Një ambulancë afrohet. Zëri që dëgjon ka frekuencë
+* më të lartë se ajo reale
+- më të ulët se ajo reale
+- të njëjtë me atë reale
+- që bie gjersa të arrijë
+: Efekti Dopler: valët ngjishen përpara burimit.
+?? Korda 0,6 m lëkundet në tonin bazë me v = 240 m/s. Sa është frekuenca?
+$ 200 | Hz | 240:(2*0,6)
+: λ = 2L.
+
+# interferenca-dhe-difraksioni | 12 | Lëkundjet dhe valët | Interferenca dhe difraksioni i dritës | jung dy carje rrjete difraksioni gjatesi vale maksimum minimum koherent
+. Dritë plus dritë mund të japë **errësirë**. Kjo e bindi botën që drita është valë.
+. Kur dy valë takohen kreshtë me kreshtë, forcohen. Kreshtë me luginë, fshihen.
+> Maksimum: diferenca e rrugëve është kλ. Minimum: (2k + 1){λ/2}. Dy çarje (Jung): largësia mes vijave Δx = {λD/d}. Rrjeta: d sin φ = kλ.
+~ Me λ = 600 nm, d = 0,3 mm dhe ekran në D = 2 m, sa larg janë vijat e ndritshme?
++ Në metra | λ = 6 × 10⁻⁷, d = 3 × 10⁻⁴.
++ Zëvendëso | {6 × 10⁻⁷ × 2/3 × 10⁻⁴} = 4 × 10⁻³ m.
+= 4 mm
+! Dy llamba të zakonshme nuk japin interferencë. Burimet duhet të jenë **koherente**: me ndryshim faze të pandryshueshëm.
+& Pse formula ka këtë trajtë | Për kënde të vogla diferenca e rrugëve është d sin φ ≈ d × {x/D}. E barazojmë me kλ: x = {kλD/d}. Largësia mes dy vijave fqinje është {λD/d}.
+& Pse flluska e sapunit ka ngjyra | Drita pasqyrohet nga faqja e jashtme dhe e brendshme e cipës. Sipas trashësisë forcohet një ngjyrë dhe fshihet një tjetër.
+& Kufiri i mikroskopit | Nuk mund të shohim detaje shumë më të vogla se gjatësia e valës, sepse difraksioni i përzien. Prandaj për viruset duhet mikroskopi elektronik.
+~ Një rrjetë ka 500 vija në milimetër. Sa rende sheh me λ = 600 nm?
++ Konstantja | d = {1/500} mm = 2000 nm.
++ Kufiri | sin φ ≤ 1, pra k ≤ {2000/600} ≈ 3,3.
+= Deri në rendin e tretë
+? Diferenca e rrugëve është 3λ. Çfarë shihet?
+* Maksimum
+- Minimum
+- Asgjë
+- Gjysmë ndriçimi
+: Shumëfish i plotë i λ.
+? Largësia mes çarjeve përgjysmohet. Vijat në ekran
+* largohen dy herë
+- afrohen në gjysmën e largësisë
+- mbeten në të njëjtin vend
+- zhduken krejt nga ekrani
+: d është në emërues.
+? Cila ngjyrë ka gjatësi vale më të madhe?
+* E kuqja
+- Bluja
+- Vjollca
+- E gjelbra
+: Rreth 700 nm.
+? Përkulja e valëve rreth pengesave quhet
+* difraksion
+- përthyerje
+- pasqyrim
+- polarizim
+: Prandaj dëgjojmë pas qoshes.
+? Diferenca 900 nm me λ = 600 nm jep
+* minimum
+- maksimum
+- maksimum të dyfishtë
+- polarizim
+: {900/600} = 1,5, gjysmë numri tek.
+?? λ = 500 nm, D = 1,5 m, Δx = 3 mm. Sa është d, në mm?
+$ 0,25 | mm | 500*1,5:3:1000
+: d = {λD/Δx} = 2,5 × 10⁻⁴ m.
+?? Rrjeta me d = 2 μm: në ç'kënd (gradë) del rendi i dytë për λ = 500 nm?
+$ 30 | ° | 30
+: sin φ = {2 × 500/2000} = 0,5.
+?? Çfarë provon se drita është valë tërthore?
+* Polarizimi
+- Interferenca
+- Pasqyrimi
+- Hija
+: Interferojnë edhe valët gjatësore, por polarizohen vetëm tërthoret.
+
+# fotoni-dhe-atomi-i-borit | 12 | Fizika kuantike | Efekti fotoelektrik dhe atomi i Borit | foton plank ajnshtajn pune daljeje nivele energjie de brojl spekter
+. Në fund të shekullit XIX një eksperiment i vogël rrëzoi fizikën klasike: drita e kuqe, sado e fortë, nuk nxjerr elektrone nga zinku, kurse ajo ultravjollcë, sado e dobët, po.
+. Ajnshtajni e shpjegoi: drita vjen në paketa, **fotone**, dhe çdo elektron merr vetëm një.
+> E = hf = {hc/λ}, ose E(eV) ≈ {1240/λ(nm)}. Ajnshtajni: hf = A + Ek. Nivelet e hidrogjenit: Eₙ = −{13,6/n²} eV. De Brojli: λ = {h/mv}.
+~ Drita 310 nm bie mbi një metal me punë daljeje 2,5 eV. Sa është Ek më e madhe?
++ Fotoni | {1240/310} = 4 eV.
++ Ajnshtajni | 4 − 2,5.
+= 1,5 eV
+! Drita më e fortë jep **më shumë** elektrone, jo më të shpejtë. Shpejtësinë e vendos frekuenca.
+& Pse atomi ka vija e jo ylber | Elektroni mund të ketë vetëm disa energji. Kur bie nga niveli m te n, lëshon një foton me energji pikërisht Eₘ − Eₙ. Çdo element ka "gjurmën" e vet; kështu u gjet heliumi në Diell para se të gjendej në Tokë.
+& Dyzimi valë-grimcë | De Brojli tha se edhe elektroni ka gjatësi vale. Pak vjet më vonë difraksioni i elektroneve u pa në kristal. Për një top futbolli λ është aq e vogël sa nuk matet kurrë.
+& Parimi i pasigurisë | Heisenberg: Δx × Δp ≥ {h/4π}. Nuk është gabim i aparatit, por veti e natyrës.
+~ Elektroni i hidrogjenit bie nga n = 3 te n = 2. Sa është energjia e fotonit dhe çfarë ngjyre ka?
++ Nivelet | E₃ ≈ −1,51 eV dhe E₂ = −3,4 eV.
++ Diferenca | ≈ 1,89 eV.
++ Gjatësia e valës | {1240/1,89} ≈ 656 nm.
+= 656 nm, dritë e kuqe
+? Fotoni 5 eV, puna e daljes 3,2 eV. Sa është Ek?
+$ 1,8 | eV | 5-3,2
+: Diferenca.
+? Frekuenca e fotonit dyfishohet. Energjia bëhet
+$ 2 | herë | 2
+: E = hf.
+? Kush e shpjegoi efektin fotoelektrik?
+* Ajnshtajni
+- Njutoni
+- Hajzenbergu
+- Bori
+: Për këtë mori çmimin Nobel të vitit 1921.
+? Energjia e nivelit bazë të hidrogjenit është
+* −13,6 eV
+- 0 eV
+- 13,6 eV
+- −3,4 eV
+: Minusi do të thotë që elektroni është i lidhur.
+? Nën frekuencën prag, kur drita forcohet, elektronet
+* nuk dalin
+- dalin më shpejt
+- dalin më shumë
+- dalin pas pak
+: Asnjë foton nuk ka energji të mjaftueshme.
+?? Sa vija spektrale të ndryshme jep një grumbull atomesh hidrogjeni nga n = 4 deri në bazë?
+$ 6 | | 4*3:2
+: Çdo çift nivelesh: C(4; 2).
+?? Sa eV duhen për të jonizuar hidrogjenin nga n = 2?
+$ 3,4 | eV | 13,6:4
+: {13,6/2²}.
+?? Tensioni që i ndal elektronet është 2 V dhe puna e daljes 4,2 eV. Sa nm është drita?
+$ 200 | nm | 1240:6,2
+: Energjia e fotonit 6,2 eV.
+?? Elektroni nxitohet me tension 4 herë më të madh. Gjatësia e valës së De Brojlit bëhet
+* 2 herë më e vogël
+- 4 herë më e vogël
+- 2 herë më e madhe
+- e njëjtë
+: v rritet √4 herë.
+
+# radioaktiviteti-dhe-berthama | 12 | Fizika kuantike | Radioaktiviteti dhe energjia bërthamore | alfa beta gama gjysmejete defekt mase lidhje fision fuzion
+. Në bërthamë protonet shtyhen, por një forcë shumë më e fortë i mban bashkë. Kur ekuilibri nuk mjafton, bërthama **zbërthehet**.
+. Kur ndodh kjo për një atom të vetëm nuk dihet. Për miliarda atome dihet me saktësi të madhe.
+> Alfa: A − 4, Z − 2. Beta minus: Z + 1, A njësoj. Gama: vetëm energji. N = N₀ × {1/2ⁿ}, me n = {t/T}. Energjia: E = Δm × c², 1 u ≈ 931 MeV.
+~ Uraniumi ²³⁸U (Z = 92) lëshon një grimcë alfa. Çfarë mbetet?
++ Masa | 238 − 4 = 234.
++ Numri atomik | 92 − 2 = 90.
+= Torium, ²³⁴Th
+! Pas dy gjysmëjetësh nuk mbaron: mbetet një e katërta.
+& Defekti i masës | Bërthama peshon pak më pak se protonet dhe neutronet e saj veç e veç. Masa që mungon është energjia e lidhjes. Për heliumin Δm ≈ 0,0304 u, pra rreth 28 MeV.
+& Fisioni dhe fuzioni | Energjia e lidhjes për nukleon është më e madhe te hekuri. Prandaj energji fitohet duke **ndarë** bërthama të rënda (uraniumi në centrale) ose duke **bashkuar** të lehta (hidrogjeni në Diell).
+& Mbrojtja nga rrezatimi | Alfa ndalet nga letra, beta nga pak milimetra alumin, gama dobësohet nga plumbi i trashë. Tre rregullat: më pak kohë, më shumë largësi, mburojë.
+~ Një burim ka aktivitet 800 Bq dhe gjysmëjetë 8 ditë. Pas sa ditësh mbetet 50 Bq?
++ Raporti | {800/50} = 16 = 2⁴.
++ Koha | 4 × 8.
+= 32 ditë
+? T = 5 vjet. Sa pjesë mbetet pas 15 vjetësh? Shkruaje si thyesë.
+$ 1/8 | | 1:2^3
+: Tri gjysmëjetë.
+? Në zbërthimin beta minus numri atomik
+* rritet me 1
+- zvogëlohet me 1
+- zvogëlohet me 2
+- nuk ndryshon
+: Një neutron bëhet proton dhe lëshon elektron.
+? Sa neutrone ka ²³⁵U me Z = 92?
+$ 143 | | 235-92
+: A − Z.
+? Cili rrezatim depërton më shumë?
+* Gama
+- Alfa
+- Beta
+- Të gjithë njësoj
+: Është valë elektromagnetike me energji të lartë.
+? Energjia e Diellit vjen nga
+* fuzioni i hidrogjenit
+- fisioni i uraniumit
+- djegia e karbonit
+- radioaktiviteti beta
+: Hidrogjeni bëhet helium.
+?? ²³⁸U (Z = 92) bëhet ²⁰⁶Pb (Z = 82). Sa zbërthime alfa ndodhin?
+$ 8 | | (238-206):4
+: Vetëm alfa e ndryshon masën: 32 : 4.
+?? Në të njëjtin zinxhir ²³⁸U (92) → ²⁰⁶Pb (82), sa zbërthime beta minus ndodhin?
+$ 6 | | 82-(92-16)
+: 8 alfa e ulin Z në 76; duhen 6 beta për të arritur 82.
+?? Defekti i masës në një reaksion është 0,02 u. Sa MeV çlirohen (1 u ≈ 931 MeV)?
+$ 18,62 | MeV | 0,02*931
+: 0,02 × 931.
+
+#+ impulsi
+& Nga vjen ligji i ruajtjes | Sipas ligjit III forcat mes dy trupave janë të barabarta dhe të kundërta, dhe veprojnë po aq kohë. Impulset FΔt fshihen, prandaj shuma p₁ + p₂ nuk ndryshon kur nuk ka forca të jashtme.
+& Goditja elastike dhe joelastike | Impulsi ruhet gjithmonë; energjia kinetike vetëm në goditjen elastike. Për masa të barabarta në goditje elastike ballore trupat **ndërrojnë** shpejtësitë, si te bilardoja.
+~ Karroca 3 kg me 4 m/s godet një tjetër 1 kg në prehje dhe ngjiten. Sa energji humb?
++ Shpejtësia e përbashkët | {3 × 4/4} = 3 m/s.
++ Para dhe pas | {3 × 16/2} = 24 J dhe {4 × 9/2} = 18 J.
+= 6 J
+?? Plumbi 10 g me 400 m/s mbetet në bllokun 1,99 kg. Sa është shpejtësia e bllokut?
+$ 2 | m/s | 0,01*400:2
+: 4 = 2 × v.
+?? Blloku i pyetjes së mëparshme (2 m/s) varet si lavjerrës. Sa cm ngrihet?
+$ 20 | cm | 2^2:20*100
+: h = {v²/2g}. Ky është lavjerrësi balistik.
+?? Një astronaut 80 kg hedh një vegël 2 kg me 8 m/s. Me ç'shpejtësi lëviz ai prapa?
+$ 0,2 | m/s | 2*8:80
+: 16 = 80 × v.
+
+#+ optika-gjeometrike
+& Ligji i Snelit dhe pasqyrimi i plotë | n₁ sin α = n₂ sin β. Nga qelqi në ajër, mbi këndin kufi (sin α = {1/n}) drita nuk del më: pasqyrohet e gjitha. Kështu ecën interneti në fibrën optike.
+& Sistemi me dy thjerra | Fuqitë mblidhen kur thjerrat janë ngjitur: D = D₁ + D₂. Miopia korrigjohet me thjerrë shpërndarëse (minus), hipermetropia me përmbledhëse (plus).
+~ Objekti është 30 cm para thjerrës me f = 20 cm. Ku del shëmbëllimi dhe sa i zmadhuar?
++ Formula | {1/20} − {1/30} = {1/60}.
++ Zmadhimi | {60/30} = 2.
+= 60 cm, real, i përmbysur, 2 herë më i madh
+?? Për n = 2, sa gradë është këndi kufi?
+$ 30 | ° | 30
+: sin α = {1/2}.
+?? Objekti 10 cm para thjerrës me f = 15 cm. Sa herë zmadhohet shëmbëllimi virtual?
+$ 3 | herë | 15:(15-10)
+: {1/15} − {1/10} = −{1/30}, pra 30 cm në të njëjtën anë.
+?? Dy thjerra me f = 50 cm dhe f = −100 cm ngjiten. Sa dioptri kanë bashkë?
+$ 1 | dioptri | 2-1
+: 2 − 1.

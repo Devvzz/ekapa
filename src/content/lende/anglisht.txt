@@ -1,0 +1,576 @@
+// Gjuhë angleze: gramatikë, lexim dhe shkrim si në programet PKAB dhe Matura (B2) 2026-2027. Fjalitë janë tonat.
+
+# to-be-present-simple | 6 | Gramatika dhe leksiku | Present Simple: çfarë bëj zakonisht | do does always usually koha e tashme
+. “I play football.” Unë luaj futboll: zakonisht, çdo javë. Për zakone dhe fakte anglishtja përdor **Present Simple**.
+. Kujdes me he, she, it: folja merr **-s**. She play**s**.
+> Pohim: I work / she works. Mohim: I don’t work / she doesn’t work. Pyetje: Do you work? / Does she work? Pas does folja është pa -s.
+~ Thuaj në anglisht: “Ana nuk ha mish.”
++ Kush? | Ana = she, prandaj përdorim doesn’t.
++ Folja | eat, pa -s, sepse -s është te does.
+= Ana doesn’t eat meat.
+! “She doesn’t eats” është gabim. -s shkon vetëm një herë.
+? Plotëso: My brother ___ in a bank.
+* works
+- work
+- working
+- is work
+: My brother = he, prandaj -s.
+? Plotëso: ___ you like coffee?
+* Do
+- Does
+- Are
+- Is
+: Me you përdorim do.
+? Cila fjali është e saktë?
+* He doesn’t play chess
+- He don’t play chess
+- He doesn’t plays chess
+- He not play chess
+: doesn’t + folja pa -s.
+? Shkruaj foljen: Water ___ (boil) at 100 °C.
+$$ boils
+: Është fakt shkencor dhe water = it.
+? Lidh fjalën me përkthimin.
+always => gjithmonë
+often => shpesh
+sometimes => ndonjëherë
+never => kurrë
+: Këto fjalë shkojnë zakonisht para foljes: I always eat breakfast.
+
+# present-continuous | 6 | Gramatika dhe leksiku | Present Continuous: çfarë po bëj tani | am is are ing now
+. “Po lexoj” është ndryshe nga “lexoj”. Edhe në anglisht: “I **am reading**” tregon çfarë ndodh **tani**.
+. Fjalë ndihmëse: now, at the moment, look!
+> am / is / are + folja me -ing. Mohim: isn’t reading. Pyetje: Are you reading?
+~ Thuaj: “Shiko! Po bie shi.”
++ Folja jam | it → is
++ -ing | rain → raining
+= Look! It is raining.
+! Foljet know, like, want, need zakonisht nuk marrin -ing: “I want water”, jo “I am wanting”.
+? Plotëso: Be quiet! The baby ___.
+* is sleeping
+- sleeps
+- sleep
+- are sleeping
+: Ndodh tani; baby = it/he/she.
+? Plotëso: They ___ TV at the moment.
+* are watching
+- is watching
+- watch
+- watches
+: they are + -ing.
+? Cila është e saktë?
+* I know the answer
+- I am knowing the answer
+- I knows the answer
+- I am know the answer
+: Know nuk përdoret me -ing.
+? Shkruaj me -ing: run → ___
+$$ running
+: Bashkëtingëllorja dyfishohet: run, running.
+? Cila fjali tregon një zakon?
+* I go to school by bus
+- I am going to school now
+- Look, he is running
+- She is cooking at the moment
+: Present Simple tregon zakonin.
+
+# past-simple | 7 | Gramatika dhe leksiku | Past Simple: çfarë ndodhi | did went foljet e parregullta yesterday
+. Dje, para dy ditësh, në vitin 2020: kur koha ka mbaruar, përdorim **Past Simple**.
+. Shumë folje marrin **-ed** (play, played). Të tjerat ndryshojnë krejt dhe mësohen përmendsh (go, went).
+> Pohim: I played / I went. Mohim: I didn’t go. Pyetje: Did you go? Pas did folja kthehet në formën bazë.
+~ Thuaj: “Dje nuk shkova në shkollë.”
++ Mohimi | didn’t
++ Forma bazë | go, jo went
+= I didn’t go to school yesterday.
+! “Did you went?” është gabim. Did e mban të shkuarën.
+? Shkruaj të shkuarën e “buy”.
+$$ bought
+: buy, bought, bought.
+? Plotëso: We ___ a great film last night.
+* saw
+- see
+- seen
+- seed
+: see, saw, seen.
+? Plotëso: ___ you call me yesterday?
+* Did
+- Do
+- Were
+- Have
+: yesterday kërkon Past Simple.
+? Lidh foljen me të shkuarën.
+write => wrote
+take => took
+eat => ate
+have => had
+: Këto janë folje të parregullta.
+? Cila fjali është e saktë?
+* She didn’t like the soup
+- She didn’t liked the soup
+- She not liked the soup
+- She doesn’t liked the soup
+: didn’t + forma bazë.
+
+# comparatives | 7 | Gramatika dhe leksiku | Krahasimi: bigger, the most beautiful | mbiemri shkalla better best
+. Kush është më i gjatë, ti apo vëllai? Për të krahasuar dy gjëra përdorim **-er than** ose **more … than**.
+. Për të thënë “më i… nga të gjithë” përdorim **the -est** ose **the most**.
+> Mbiemra të shkurtër: tall, taller, the tallest. Të gjatë: expensive, more expensive, the most expensive. Të parregullt: good, better, the best; bad, worse, the worst.
+~ Thuaj: “Anglishtja është më e lehtë se matematika.”
++ easy | mbaron me -y: easier
++ se | than
+= English is easier than maths.
+! Mos thuaj “more bigger”. Zgjidh njërën mënyrë.
+? Plotëso: Tirana is ___ than Vlora.
+* bigger
+- more big
+- biggest
+- the bigger
+: big, bigger, the biggest.
+? Plotëso: This is ___ book I have ever read.
+* the best
+- the better
+- the most good
+- best than
+: Krahason me të gjithë librat.
+? Plotëso: Gold is more expensive ___ silver.
+$$ than
+: Pas krahasorit vjen than.
+? Lidh mbiemrin me krahasorin.
+bad => worse
+happy => happier
+interesting => more interesting
+far => further
+: Mbiemrat e gjatë marrin more, bad dhe far janë të parregullt.
+? Cila fjali është e saktë?
+* My bag is heavier than yours
+- My bag is more heavy than yours
+- My bag is heavyer than yours
+- My bag is the heavier yours
+: heavy, heavier: y bëhet i.
+
+# future-forms | 8 | Gramatika dhe leksiku | E ardhmja: will dhe going to | plan parashikim premtim
+. “Do të studioj mjekësi” (e kam vendosur) dhe “Prit, të ndihmoj unë!” (e vendosa tani) nuk thuhen njësoj në anglisht.
+. Edhe Present Continuous përdoret për takime të lëna: I’m meeting Ben at 5.
+> going to: plan i bërë, ose shenja që i sheh tani. will: vendim i çastit, premtim, parashikim me “I think”.
+~ Ka re të zeza. Thuaj: “Do të bjerë shi.”
++ A ka shenja? | Po, i shoh retë.
++ Zgjidh | going to
+= It is going to rain.
+! Pas will folja është gjithmonë në formën bazë: “She will go”, jo “will goes”.
+? Bie telefoni. Ti thua: “I ___ get it!”
+* ’ll
+- am going to
+- going
+- was
+: Vendim i marrë në çast: will.
+? Plotëso: We have the tickets. We ___ fly to Rome.
+* are going to
+- will to
+- go
+- going
+: Plani është bërë.
+? Plotëso: I promise I ___ tell anyone.
+* won’t
+- don’t
+- am not
+- didn’t
+: Premtim me will, në mohore: won’t.
+? Çfarë do të thotë “I’m seeing the dentist on Monday”?
+* Kam një takim të caktuar
+- E shoh dentistin çdo të hënë
+- E pashë dentistin të hënën
+- Dua të bëhem dentist
+: Present Continuous me kohë të ardhme tregon takim të lënë.
+? Shkruaj formën e shkurtër të “will not”.
+$$ won’t ; won't ; wont
+: will not = won’t.
+
+# present-perfect | 9 | Gramatika dhe leksiku | Present Perfect: have done | since for already yet ever
+. “I **have lost** my keys.” Nuk ka rëndësi kur. Ka rëndësi që tani nuk i kam.
+. Lidh të shkuarën me të tashmen: përvoja, ndryshime, gjëra që vazhdojnë.
+> have / has + pjesorja (done, seen, been). for + sa kohë (for two years), since + pika e fillimit (since 2020). Me yesterday, last year, in 2019 përdor Past Simple.
+~ Thuaj: “Jetoj këtu prej pesë vjetësh.”
++ Fillon dikur dhe vazhdon | Present Perfect
++ Kohëzgjatje | for five years
+= I have lived here for five years.
+! “I have seen him yesterday” është gabim. Yesterday kërkon “I saw him”.
+? Plotëso: She has worked here ___ 2019.
+* since
+- for
+- ago
+- from
+: 2019 është pika e fillimit.
+? Plotëso: Have you ever ___ to London?
+* been
+- went
+- go
+- was
+: Pjesorja e be: been.
+? Shkruaj pjesoren e “write”.
+$$ written
+: write, wrote, written.
+? Cila fjali është e saktë?
+* I finished it last night
+- I have finished it last night
+- I finish it last night
+- I has finished it last night
+: last night tregon kohë të mbaruar: Past Simple.
+? Lidh fjalën me përdorimin.
+already => tashmë
+yet => ende (në pyetje dhe mohim)
+just => sapo
+ever => ndonjëherë (në pyetje)
+: I have just eaten. Have you finished yet?
+
+# modals | 9 | Gramatika dhe leksiku | Foljet modale: must, should, can, might | detyrim keshille mundesi leje
+. “Duhet”, “mund”, “lejohet”: në anglisht këto i thonë foljet **modale**. Ato nuk marrin -s.
+. Pas tyre folja është në formën bazë, pa to: You should go.
+> must: detyrim. mustn’t: e ndaluar. don’t have to: nuk është e nevojshme. should: këshillë. might / may: ndoshta. can: di ose lejohet.
+~ Thuaj: “Nuk është e nevojshme të vish.”
++ A është e ndaluar? | Jo.
++ Atëherë | don’t have to
+= You don’t have to come.
+! mustn’t dhe don’t have to janë krejt të ndryshme: e para ndalon, e dyta të lë të lirë.
+? Tabelë në muze: “You ___ touch the paintings.”
+* mustn’t
+- don’t have to
+- should
+- might
+: Është e ndaluar.
+? Shoku ka temperaturë. Këshilloje: “You ___ see a doctor.”
+* should
+- mustn’t
+- might not
+- can’t
+: should jep këshillë.
+? Plotëso: Tomorrow is Sunday, so I ___ get up early.
+* don’t have to
+- mustn’t have to
+- am not allowed to
+- doesn’t have to
+: Nuk është e nevojshme.
+? Cila fjali është e saktë?
+* She can swim very well
+- She cans swim very well
+- She can to swim very well
+- She can swims very well
+: Modalet nuk marrin -s dhe pas tyre nuk ka to.
+? Çfarë do të thotë “It might snow”?
+* Ndoshta bie borë
+- Me siguri bie borë
+- Nuk bie borë
+- Ra borë
+: might tregon mundësi të vogël.
+
+# conditionals | 10 | Gramatika dhe leksiku | Fjalitë me kusht: if | first second third conditional kushtore
+. “Nëse bie shi, rrimë brenda.” “Po të isha i pasur, do të udhëtoja.” E para është e mundur, e dyta është ëndërr.
+. Anglishtja i ndan me kohët e foljeve.
+> Tipi 1 (i mundshëm): If + present, will + bazë. Tipi 2 (i paqenë): If + past, would + bazë. Tipi 3 (e shkuara që s’ndryshon): If + had done, would have done.
+~ Thuaj: “Po të kisha kohë, do të mësoja kitarë.”
++ A është e vërtetë tani? | Jo, nuk kam kohë: tipi 2.
++ Ndërto | If I had…, I would…
+= If I had time, I would learn the guitar.
+! Pas if nuk vëmë will: “If it rains”, jo “If it will rain”.
+? Plotëso: If you study, you ___ the exam.
+* will pass
+- would pass
+- passed
+- pass will
+: Tipi 1: e mundshme.
+? Plotëso: If I ___ you, I would apologise.
+* were
+- am
+- will be
+- had been
+: Tipi 2; me këshillën “If I were you”.
+? Plotëso: If they had left earlier, they ___ the train.
+* would have caught
+- will have caught
+- would catch
+- would have catched
+: Tipi 3: e shkuar që nuk ndodhi.
+? Çfarë do të thotë “If I had known, I would have helped”?
+* Nuk e dija, prandaj nuk ndihmova
+- E dija, prandaj të ndihmova
+- Nëse e mësoj, do të ndihmoj nesër
+- Nuk e di dhe nuk dua të ndihmoj
+: Tipi 3 flet për diçka që nuk ndodhi.
+? Shkruaj foljen: If it ___ (rain) tomorrow, we’ll stay home.
+$$ rains
+: Pas if vjen Present Simple.
+
+# passive-voice | 10 | Gramatika dhe leksiku | Forma pësore: is made, was built | passive joveprore by
+. “Kështjella u ndërtua në shekullin XV.” Nuk e dimë, ose nuk ka rëndësi, kush e ndërtoi. Kjo është forma **pësore**.
+. Përdoret shpesh në lajme, shkencë dhe udhëzime.
+> be + pjesorja. E tashme: is made. E shkuar: was built. E ardhme: will be opened. Kush e bëri: by.
+~ Ktheje në pësore: “Shakespeare wrote Hamlet.”
++ Çfarë është në qendër? | Hamlet
++ Koha | wrote është e shkuar: was + written
+= Hamlet was written by Shakespeare.
+! Koha tregohet te be, jo te pjesorja: is written, was written, will be written.
+? Plotëso: English ___ all over the world.
+* is spoken
+- speaks
+- is speaking
+- spoke
+: speak, spoke, spoken.
+? Plotëso: The bridge ___ in 1912.
+* was built
+- built
+- is built
+- was build
+: E shkuar pësore: was + built.
+? Ktheje në pësore: “They will open the museum.”
+* The museum will be opened
+- The museum will open them
+- The museum is opened
+- The museum will opened
+: will be + pjesorja.
+? Plotëso: The song was written ___ my sister.
+$$ by
+: by tregon kush e bëri.
+? Cila fjali është në formën pësore?
+* The windows were broken
+- He broke the windows
+- He is breaking the windows
+- The windows are big
+: were + pjesorja broken.
+
+# reported-speech | 11 | Gramatika dhe leksiku | Ligjërata e zhdrejtë: he said that… | reported speech backshift said told
+. Ana: “I am tired.” Ti ia tregon dikujt: “Ana said (that) she **was** tired.” Folja shkon një hap prapa në kohë.
+. Ndryshojnë edhe vetat dhe fjalët e kohës: tomorrow, the next day.
+> am/is → was, do → did, will → would, can → could, have done → had done. Pyetjet: He asked if… / He asked where I lived (pa do).
+~ Ktheje: “I will call you,” he said to me.
++ I dhe you | he dhe me
++ will | would
+= He said he would call me.
+! Pas said nuk vjen drejtpërdrejt personi: “He told me”, por “He said to me”.
+? “I can swim,” she said. She said she ___ swim.
+* could
+- can
+- will
+- cans
+: can bëhet could.
+? “Where do you live?” He asked me where I ___.
+* lived
+- live do
+- did live
+- do live
+: Në pyetjen e zhdrejtë nuk ka do dhe koha shkon prapa.
+? Plotëso: He ___ me that he was ill.
+* told
+- said
+- say
+- tell to
+: tell merr personin drejtpërdrejt.
+? “Are you hungry?” She asked me ___ I was hungry.
+$$ if ; whether
+: Për pyetjet me po/jo përdorim if ose whether.
+? Lidh fjalën me formën e zhdrejtë.
+today => that day
+tomorrow => the next day
+now => then
+here => there
+: Pamja ndryshon, sepse e tregojmë më vonë.
+
+# reading-short-text | 8 | Leximi | Reading: a short text | lexim text comprehension
+. Në provim, leximi sjell **gjysmën e pikëve**. Nuk duhet ta kuptosh çdo fjalë. Duhet të gjesh përgjigjen.
+. Lexo pyetjet para tekstit: kështu di çfarë kërkon.
+> 1) Lexo titullin dhe pyetjet. 2) Lexo shpejt për idenë. 3) Kthehu dhe gjej fjalinë që e vërteton çdo përgjigje.
+~ “Although it was cold, Sara swam.” A notoi Sara?
++ Fjala e panjohur | although = megjithëse
++ Folja | swam është e shkuara e swim
+= Po, notoi, megjithëse ishte ftohtë.
+! Mos zgjidh një përgjigje vetëm sepse ka të njëjtën fjalë si teksti. Kontrollo kuptimin.
+" Mia is fourteen and lives in a small village near the sea. Every Saturday she helps her grandfather on his boat. At first she was afraid of the waves, but now she loves them. Last summer they found a plastic bag around a turtle. They freed it, and since then Mia has collected rubbish from the beach every week. “The sea gives us food,” her grandfather says. “We should give something back.”
+? How old is Mia?
+$ 14 | | 
+: “Mia is fourteen.”
+? What does Mia do on Saturdays?
+* She helps her grandfather
+- She goes to school by boat
+- She sells fish at the market
+- She teaches children to swim
+: “Every Saturday she helps her grandfather on his boat.”
+? How did she feel about the waves at first?
+* She was scared
+- She loved them
+- She was bored
+- She was angry
+: afraid = scared.
+? Why does Mia collect rubbish?
+* Because they found a turtle caught in a plastic bag
+- Because her teacher told her to do it
+- Because she wants to earn some money
+- Because her grandfather’s boat is always dirty
+: “Since then Mia has collected rubbish…”
+? What does “We should give something back” mean?
+* We should take care of the sea
+- We should return the boat
+- We should give food to people
+- We should sell the fish
+: Ai flet për mbrojtjen e detit që i ushqen.
+
+# reading-b2-text | 11 | Leximi | Reading B2: an opinion article | lexim argument inference matura
+. Në nivelin B2, teksti ka mendime dhe jo vetëm fakte. Pyetja shpesh është: **çfarë mendon autori?**
+. Fjalët kyçe: however, although, therefore, on the other hand.
+> Pas “however” ose “but” vjen zakonisht mendimi i vërtetë i autorit. Kërko sinonime: pyetja rrallë i përsërit fjalët e tekstit.
+~ “Some say online lessons are cheaper. However, they cost us something else.” Çfarë mendon autori?
++ Para however | mendimi i të tjerëve
++ Pas however | mendimi i tij: ka një kosto tjetër
+= Autori ka dyshime për mësimet online.
+! “Some people say…” nuk është mendimi i autorit.
+" Many schools now lend tablets to every pupil. Supporters claim that screens make lessons more exciting, and in some subjects they certainly do: watching a volcano erupt is better than reading about it. However, several teachers I spoke to had noticed that pupils remembered less when they typed notes than when they wrote them by hand. Writing is slower, so we have to choose what matters. I am not suggesting we throw the tablets away. I simply doubt that a tool can replace the effort of thinking.
+? What is the writer’s main point?
+* Tablets can help, but they do not replace thinking
+- Tablets are a mistake and should be banned
+- Handwriting is outdated and should disappear
+- Every subject needs more screens than today
+: E thotë fjalia e fundit.
+? Why does the writer mention a volcano?
+* To give an example where screens are useful
+- To show that school trips are dangerous
+- To criticise science lessons
+- To change the topic
+: “…in some subjects they certainly do.”
+? Why did pupils remember more when they wrote by hand?
+* They had to choose the important points
+- They wrote faster than on a tablet
+- They copied down every word of the lesson
+- They had more time to finish
+: “Writing is slower, so we have to choose what matters.”
+? The word “claim” is closest in meaning to:
+* say
+- buy
+- forget
+- refuse
+: claim = pohoj, them se diçka është e vërtetë.
+? What is the writer’s attitude to tablets?
+* Careful, but not against them
+- Completely enthusiastic about them
+- Angry that schools lend them
+- Not interested in the subject
+: “I am not suggesting we throw the tablets away.”
+
+# writing-email-essay | 10 | Të shkruarit | Writing: formal email and essay | leter ese formal informal linking words
+. Shkrimi sjell rreth një të katërtën e pikëve të Maturës në gjuhë të huaj. Ka formula që mund t’i mësosh.
+. Pyetja e parë: kujt i shkruaj? Shokut (informal) apo një drejtori (formal)?
+> Formal: Dear Sir or Madam, … I am writing to … I look forward to hearing from you. Yours faithfully. Pa shkurtime (I am, jo I’m). Ese: hyrje, pro, kundër, përfundim.
+~ Fillo një email për të kërkuar informacion për një kurs.
++ Përshëndetja | Dear Sir or Madam,
++ Arsyeja | I am writing to ask for information about your summer course.
++ Pyetja | Could you tell me how much it costs?
+= Tri fjali, e sjellshme dhe e qartë
+! “Hi mate!” dhe “gonna” nuk i takojnë emailit formal.
+? Which is a formal ending?
+* Yours faithfully
+- See ya
+- Lots of love
+- Bye bye
+: Përdoret kur nuk ia dimë emrin lexuesit.
+? Which sentence is best in a formal email?
+* I would like to apply for the job
+- I wanna get this job, so write me back
+- Gimme the job, please, I really need it
+- The job’s cool, so count me in, guys
+: would like to është formale dhe e sjellshme.
+? Lidh fjalën lidhëse me kuptimin.
+However => megjithatë
+Therefore => prandaj
+In addition => për më tepër
+In conclusion => si përfundim
+: Këto fjalë i japin esesë strukturë.
+? What should the first paragraph of an essay do?
+* Introduce the topic
+- Give the final opinion only
+- List all examples
+- Say goodbye
+: Hyrja paraqet temën.
+? Which sentence gives a disadvantage?
+* On the other hand, phones distract us
+- Firstly, phones are useful in an emergency
+- In addition, phones help us stay in touch
+- I look forward to hearing your opinion soon
+: On the other hand sjell anën tjetër.
+
+# reading-a-school-trip | 8 | Leximi | Lexim: A school trip | leximi teksti pyetje past simple excursion
+. Në provim teksti është anglisht, por strategjia është e njëjtë: **së pari pyetjet, pastaj teksti**. Kështu di çfarë të kërkosh.
+. Nuk duhet të kuptosh çdo fjalë. Shiko fjalët përreth dhe hamendëso.
+> Hapat: lexo pyetjet, nënvizo fjalën kyçe, gjeje në tekst, krahaso. Përgjigjja shpesh përdor **sinonime**: big → large, begin → start.
+~ Teksti: “Ben was starving, so he ate two sandwiches.” Çfarë do të thotë starving?
++ Shiko përreth | Hëngri dy sanduiçe.
++ Hamendëso | Duhet të ketë qenë shumë i uritur.
+= starving do të thotë shumë i uritur
+! Një fjalë nga teksti brenda një përgjigjeje nuk e bën atë të saktë. Lexo gjithë fjalinë.
+" Last Friday our class went to Berat by bus. The journey took two hours because it was raining. First we visited the castle, where people still live today. Our guide, Mira, told us that Berat is called “the city of a thousand windows”. At noon the rain stopped and we had lunch by the river. Elira wanted to buy a postcard, but the shop was closed, so she drew the castle in her notebook instead. We got home at seven, tired but happy.
+? How did the class travel?
+* By bus
+- By train
+- By car
+- On foot
+: “…went to Berat by bus.”
+? Why did the journey take two hours?
+* Because of the rain
+- Because of the traffic lights
+- Because the bus was old
+- Because they stopped for lunch
+: “…because it was raining.”
+? What is special about the castle?
+* People still live there
+- It has a thousand windows
+- It is closed to visitors
+- It stands close to the sea
+: “…the castle, where people still live today.”
+? What did Elira do in the end?
+* She drew the castle
+- She bought a postcard
+- She took a photo
+- She waited for the shop to open
+: Dyqani ishte i mbyllur, “so she drew the castle… instead”.
+? How did the students feel when they got home?
+* Tired but happy
+- Angry
+- Bored
+- Hungry and sad
+: Fjalia e fundit e thotë.
+
+# writing-a-short-email | 9 | Të shkruarit | Të shkruash një email të shkurtër | writing email friend formal informal greeting
+. Një shok anglez të pyet: “Can you come to my birthday?” Si i përgjigjesh me 60 fjalë?
+. Emaili ka gjithmonë të njëjtin skelet. Mësoje një herë dhe përdore përgjithmonë.
+> Skeleti: **përshëndetja** (Hi Tom,) → **falënderimi** → **përgjigjja për çdo pikë** → **një pyetje** → **mbyllja** (See you soon, / Best wishes,). Për mësuesin ose një zyrë: Dear Mr Brown, … Yours sincerely,
+~ Shkruaj hapjen për një shok që të fton në festë.
++ Përshëndetja | Hi Tom,
++ Falënderimi | Thanks for your invitation!
++ Përgjigjja | I’d love to come.
+= Hi Tom, Thanks for your invitation! I’d love to come.
+! Në provim çdo pikë e kërkuar jep pikë. Nëse të kërkojnë tri gjëra, përgjigju për të trija.
+? Which opening is best for a friend?
+* Hi Tom,
+- Dear Sir or Madam,
+- To whom it may concern,
+- Yours faithfully,
+: Shokut i shkruajmë thjesht.
+? Which ending fits an email to a teacher you do not know well?
+* Yours sincerely,
+- Love from your pupil,
+- See you later, mate!
+- Big hugs and kisses,
+: Është mbyllje zyrtare.
+? Which sentence is correct?
+* I look forward to seeing you.
+- I’m looking forward to see you.
+- I’m looking forward seeing you.
+- I’m look forward to seeing you.
+: look forward to + folja me -ing.
+? Which word joins the ideas best? “I can’t come on Friday, ___ I am free on Saturday.”
+* but
+- because
+- so that
+- or
+: Dy ide të kundërta: but.
+? Put the capital letters right. Which one is correct?
+* On Monday I visited London with Anna.
+- On monday I visited London with anna.
+- On Monday i visited london with Anna.
+- on Monday I visited London with Anna.
+: Ditët, emrat, qytetet dhe I shkruhen me të madhe.

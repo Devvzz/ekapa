@@ -1,0 +1,381 @@
+// Kimi: tematikat "Diversiteti" dhe "Ndërveprimet" të programit orientues të Maturës 2026-2027 (QSHA).
+
+# atomi | 8 | Struktura e atomit | Ndërtimi i atomit | protone neutrone elektrone izotopet numri atomik masa konfigurimi
+. Merr një fletë alumini dhe preje përgjysmë, prapë e prapë. Në fund arrin te **atomi**: pjesa më e vogël që është ende alumin.
+. Në bërthamë janë **protonet** (+) dhe **neutronet** (0). Rreth saj lëvizin **elektronet** (−).
+> Numri atomik Z = numri i protoneve = numri i elektroneve te atomi neutral. Numri i masës A = protone + neutrone. **Izotopet** kanë të njëjtin Z, por neutrone të ndryshme.
+~ Natriumi ka Z = 11 dhe A = 23. Sa neutrone ka?
++ Protonet | 11.
++ Neutronet | 23 − 11 = 12.
+= 12 neutrone, 11 protone, 11 elektrone
+! Joni Na⁺ ka ende 11 protone. Ka humbur një elektron, jo një proton.
+? Oksigjeni ka Z = 8 dhe A = 16. Sa neutrone ka?
+$ 8 | | 16-8
+: 16 − 8 = 8.
+? Sa elektrone ka joni Mg²⁺ (Z = 12)?
+$ 10 | | 12-2
+: Ka humbur 2 elektrone.
+? Karboni-12 dhe karboni-14 janë:
+* izotope
+- jone
+- molekula
+- elemente të ndryshme
+: Të dy kanë 6 protone, por 6 dhe 8 neutrone.
+? Si shpërndahen elektronet e klorit (Z = 17) në shtresa?
+* 2, 8, 7
+- 8, 8, 1
+- 2, 7, 8
+- 2, 15
+: Mbushim shtresën e parë me 2, të dytën me 8, mbeten 7.
+? Lidh grimcën me ngarkesën.
+proton => +1
+elektron => −1
+neutron => 0
+joni Cl⁻ => −1, me 17 protone
+: Joni i klorit ka fituar një elektron.
+
+# sistemi-periodik | 9 | Sistemi periodik | Sistemi periodik i elementeve | grupet periodat metalet halogjenet gazet e plogeta elektronegativiteti
+. Mendelejevi i renditi elementet dhe la vende bosh për ato që ende nuk ishin zbuluar. Dhe pati të drejtë!
+. Rreshtat quhen **perioda**, kolonat quhen **grupe**. Elementet e një grupi sillen ngjashëm.
+> Numri i grupit A tregon elektronet e shtresës së jashtme. Perioda tregon numrin e shtresave. Djathtas: elektronegativiteti rritet, rrezja zvogëlohet. Poshtë: rrezja rritet.
+~ Ku ndodhet elementi me shpërndarje 2, 8, 1?
++ Shtresat | 3 shtresa: perioda 3.
++ E jashtme | 1 elektron: grupi I A.
+= Natriumi, metal shumë aktiv
+! Hidrogjeni rri mbi grupin I A, por nuk është metal.
+? Një element ka 7 elektrone në shtresën e jashtme. Në cilin grup është?
+* VII A (halogjenet)
+- I A
+- VIII A
+- II A
+: Fluori, klori, bromi, jodi.
+? Pse gazet e plogëta pothuajse nuk reagojnë?
+* E kanë të plotë shtresën e jashtme
+- Janë shumë të lehta për t’u përplasur
+- Nuk kanë elektrone rreth bërthamës
+- Janë metale të forta
+: Heliumi ka 2, të tjerët 8 elektrone.
+? Cili element është më elektronegativ?
+* Fluori
+- Natriumi
+- Karboni
+- Cezi
+: Është lart djathtas në tabelë.
+? Sa shtresa elektronike ka një element i periodës 4?
+$ 4 | | 4
+: Perioda tregon numrin e shtresave.
+? Lidh elementin me familjen.
+natriumi => metalet alkaline
+kalciumi => metalet alkalino-tokësore
+klori => halogjenet
+neoni => gazet e plogëta
+: I A, II A, VII A dhe VIII A.
+
+# lidhjet-kimike | 9 | Lidhjet kimike | Lidhjet kimike: jonike, kovalente, metalike | polariteti hidrogjenore molekula
+. Atomet lidhen për t’u bërë më të qëndrueshme. Disa **japin** elektrone, disa i **ndajnë** bashkë.
+. Kripa e kuzhinës thyhet dhe tretet në ujë; diamanti nuk tretet dhe është shumë i fortë. Arsyeja është lloji i lidhjes.
+> **Jonike**: metal + jometal, elektronet kalojnë (NaCl). **Kovalente**: jometal + jometal, elektronet ndahen (H₂O). **Metalike**: elektronet lëvizin të lira (Cu). Mes molekulave të ujit ka **lidhje hidrogjenore**.
+~ Çfarë lidhjeje ka te MgO?
++ Elementet | Mg është metal, O është jometal.
++ Çfarë ndodh | Mg jep 2 elektrone, O i merr.
+= Lidhje jonike, Mg²⁺ dhe O²⁻
+! Kripa e ngurtë nuk e përcjell rrymën. E përcjell kur tretet ose shkrihet, sepse jonet lëvizin.
+? Çfarë lidhjeje ka te Cl₂?
+* Kovalente jopolare
+- Jonike
+- Kovalente koordinative
+- Kovalente polare
+: Dy atome të njëjta i ndajnë elektronet barabar.
+? Pse uji vlon në temperaturë të lartë për madhësinë e tij?
+* Molekulat mbahen me lidhje hidrogjenore
+- Molekulat e tij janë më të rënda se të tjerat
+- Uji përbëhet nga jone metalike të lidhura fort
+- Mes molekulave të tij nuk vepron asnjë forcë
+: Duhet energji për t’i ndarë molekulat.
+? Cila përbërje është jonike?
+* KBr
+- CO₂
+- CH₄
+- NH₃
+: K është metal, Br jometal.
+? Sa çifte elektronesh të përbashkëta ka te N₂?
+$ 3 | | 3
+: Lidhje e trefishtë: çdo azot ka nevojë për 3 elektrone.
+? Pse metalet e përcjellin rrymën?
+* Kanë elektrone të lira
+- Kanë bërthama shumë të rënda
+- Kanë sipërfaqe që shkëlqen
+- Kanë protone që lëvizin lirshëm
+: Elektronet lëvizin nëpër gjithë metalin.
+
+# barazimet-kimike | 8 | Barazimet dhe stekiometria | Barazimi i reaksioneve kimike | koeficientet ruajtja e mases reaktante produkte
+. Kur digjet druri, duket sikur humbet. Por atomet nuk zhduken: shkojnë në ajër si CO₂ dhe avull uji.
+. Prandaj në të dy anët e reaksionit duhet të ketë **të njëjtin numër atomesh**.
+> Ndryshojmë vetëm **koeficientët** para formulave, kurrë numrat e vegjël brenda tyre.
+~ Barazo: H₂ + O₂ → H₂O
++ Oksigjeni | Majtas 2, djathtas 1: vëmë 2 para H₂O.
++ Hidrogjeni | Tani djathtas janë 4 H: vëmë 2 para H₂.
+= 2H₂ + O₂ → 2H₂O
+! H₂O₂ nuk është “dy ujë”. Është tjetër lëndë: uji i oksigjenuar.
+? Te N₂ + 3H₂ → __NH₃, cili koeficient mungon?
+$ 2 | | 2
+: 2 azot dhe 6 hidrogjen në të dy anët.
+? Te CH₄ + __O₂ → CO₂ + 2H₂O, cili koeficient mungon?
+$ 2 | | (2+2):2
+: Djathtas janë 2 + 2 = 4 atome O, pra 2 molekula O₂.
+? 4 g hidrogjen reagojnë plotësisht me 32 g oksigjen. Sa gram ujë formohen?
+$ 36 | g | 4+32
+: Masa ruhet: 4 + 32 = 36.
+? Cila është e barazuar saktë?
+* 2Mg + O₂ → 2MgO
+- Mg + O₂ → MgO
+- Mg + O₂ → MgO₂
+- 2Mg + 2O₂ → 2MgO
+: 2 Mg dhe 2 O në secilën anë.
+? Cila shenjë tregon reaksion kimik, jo ndryshim fizik?
+* Hekuri ndryshket
+- Akulli shkrihet në diell
+- Sheqeri bluhet në pluhur
+- Uji avullon në tenxhere
+: Ndryshku është lëndë e re.
+
+# moli | 10 | Barazimet dhe stekiometria | Moli dhe masa molare | avogadro sasia e lendes perqendrimi stekiometri
+. Vezët i numërojmë me dyzina. Atomet janë aq të vogla, sa i numërojmë me **mol**: 6,02 × 10²³ grimca.
+. Masa e një moli në gram është sa masa atomike relative: 1 mol ujë = 18 g.
+> n = {m/M}. Përqendrimi molar: C = {n/V}, me V në litra. Në kushte normale (0 °C, 1 atm) 1 mol gaz zë rreth 22,4 L.
+~ Sa mol janë 36 g ujë? (H = 1, O = 16)
++ Masa molare | 2 × 1 + 16 = 18 g/mol.
++ Pjesëto | 36 : 18 = 2.
+= 2 mol
+! Moli nuk është masë. Është numër grimcash: 1 mol hekur dhe 1 mol ujë kanë masa të ndryshme.
+? Sa është masa molare e CO₂ (C = 12, O = 16)?
+$ 44 | g/mol | 12+2*16
+: 12 + 32 = 44.
+? Sa gram janë 0,5 mol NaOH (M = 40 g/mol)?
+$ 20 | g | 0,5*40
+: m = n × M.
+? 2 mol kripë treten në 4 L tretësirë. Sa është përqendrimi?
+$ 0,5 | mol/L | 2:4
+: C = 2 : 4.
+? 2H₂ + O₂ → 2H₂O. Sa mol O₂ duhen për 6 mol H₂?
+$ 3 | mol | 6:2
+: Raporti H₂ : O₂ është 2 : 1.
+? Sa litra zë 2 mol gaz në kushte normale?
+$ 44,8 | L | 2*22,4
+: 2 × 22,4 = 44,8.
+
+# acidet-bazat-ph | 9 | Acidet, bazat dhe kripërat | Acidet, bazat, kripërat dhe pH | neutralizimi treguesit oksidet limon sapun
+. Limoni është i thartë: ka **acid**. Sapuni është i rrëshqitshëm: është **bazik**. Shkalla pH i mat nga 0 në 14.
+. Kur stomaku ka tepër acid, tableta kundër tharjes e **neutralizon** me një bazë të dobët.
+> pH < 7 acid, pH = 7 neutral, pH > 7 bazik. Neutralizimi: acid + bazë → kripë + ujë. Çdo shkallë pH do të thotë 10 herë ndryshim.
+~ Çfarë formohet nga HCl + NaOH?
++ Joni H⁺ dhe OH⁻ | Bëjnë ujë, H₂O.
++ Na⁺ dhe Cl⁻ | Bëjnë kripë, NaCl.
+= HCl + NaOH → NaCl + H₂O
+! Mos i përziej kurrë produktet e pastrimit: zbardhuesi me acid çliron klor, gaz helmues.
+? Një tretësirë ka pH = 3. Çfarë është?
+* Acide
+- Bazike
+- Neutrale
+- Kripë e ngurtë
+: pH është më i vogël se 7.
+? pH ulet nga 5 në 3. Sa herë më acide bëhet tretësira?
+$ 100 | herë | 10^2
+: Dy shkallë: 10 × 10 = 100.
+? Cila është bazë?
+* Ca(OH)₂
+- H₂SO₄
+- NaCl
+- CO₂
+: Bazat e metaleve kanë grupin OH.
+? Çfarë ngjyre merr letra e lakmusit në acid?
+* Të kuqe
+- Të kaltër
+- Të gjelbër
+- Të zezë
+: Në bazë merr ngjyrë të kaltër.
+? Lidh lëndën me pH e përafërt.
+lëngu i limonit => 2
+uji i pastër => 7
+tretësira e sapunit => 9 deri 10
+soda kaustike => 14
+: Nga acidi te baza e fortë.
+
+# termokimia-dhe-shpejtesia | 11 | Termokimia dhe kinetika | Nxehtësia dhe shpejtësia e reaksioneve | ekzotermik endotermik katalizatori aktivizimi entalpia
+. Shkrepësja ndizet dhe ngroh: reaksion **ekzotermik**. Akulli i shpejtë i sportistëve ftohet: **endotermik**.
+. Ushqimi prishet më ngadalë në frigorifer. Temperatura e ulët e ngadalëson reaksionin.
+> Ekzotermik: ΔH < 0, çliron nxehtësi. Endotermik: ΔH > 0, merr nxehtësi. Shpejtësia rritet me temperaturën, përqendrimin, sipërfaqen dhe **katalizatorin**, që ul energjinë e aktivizimit.
+~ Pse sheqeri pluhur tretet më shpejt se kubi?
++ Sipërfaqja | Pluhuri ka shumë më tepër sipërfaqe.
++ Takimet | Uji prek më shumë grimca njëherësh.
+= Sipërfaqja e madhe e rrit shpejtësinë.
+! Katalizatori nuk harxhohet dhe nuk e ndryshon ΔH. Vetëm e bën rrugën më të lehtë.
+? Një reaksion ka ΔH = −890 kJ. Çfarë është?
+* Ekzotermik
+- Endotermik
+- I pamundur
+- Pa energji
+: Shenja minus: sistemi humb energji, pra e çliron.
+? Përqendrimi bie nga 0,8 në 0,2 mol/L për 3 minuta. Sa është shpejtësia mesatare, në mol/L në minutë?
+$ 0,2 | | (0,8-0,2):3
+: 0,6 : 3 = 0,2.
+? Cila NUK e rrit shpejtësinë e reaksionit?
+* Ftohja
+- Ngrohja
+- Bluarja e lëndës së ngurtë
+- Katalizatori
+: Në të ftohtë ka më pak goditje me energji të mjaftueshme.
+? Si quhen katalizatorët e trupit tonë?
+* Enzima
+- Hormone
+- Vitamina
+- Acide
+: P.sh. amilaza në pështymë zbërthen niseshtenë.
+? Çfarë është energjia e aktivizimit?
+* Energjia më e vogël që duhet që reaksioni të fillojë
+- Energjia që mbetet te produktet në fund të reaksionit
+- Nxehtësia që çlirohet kur reaksioni mbaron
+- Energjia që humbet kur ftohet ena
+: Prandaj shkrepësja duhet fërkuar.
+
+# ekuilibri-kimik | 11 | Ekuilibrat | Ekuilibri kimik dhe parimi i Lë Shatëljesë | i kthyeshem konstantja jonike presioni
+. Në një shishe të mbyllur me ujë të gazuar, CO₂ del dhe hyn përsëri në lëng me të njëjtën shpejtësi. Duket sikur asgjë nuk ndodh: është **ekuilibër dinamik**.
+. Kur e hap shishen, ekuilibri prishet dhe dalin flluskat.
+> Parimi i Lë Shatëljesë: kur ndryshojmë kushtet, ekuilibri zhvendoset për ta **kundërshtuar** ndryshimin. Kc = {prodhimi i produkteve/prodhimi i reaktantëve}, me koeficientët si fuqi.
+~ N₂ + 3H₂ ⇌ 2NH₃. Çfarë bën rritja e presionit?
++ Numëro molet e gazit | Majtas 4, djathtas 2.
++ Zbato parimin | Sistemi shkon nga ana me më pak gaz.
+= Zhvendoset djathtas: më shumë amoniak
+! Në ekuilibër përqendrimet nuk janë detyrimisht të barabarta. Të barabarta janë shpejtësitë.
+? Çfarë është e barabartë në ekuilibër?
+* Shpejtësia e dy reaksioneve
+- Masa e reaktantëve dhe e produkteve
+- Përqendrimi i të gjitha lëndëve
+- Ngjyra e reaktantëve dhe e produkteve
+: Të dy reaksionet vazhdojnë me të njëjtin ritëm.
+? Reaksioni i drejtë është ekzotermik. Çfarë bën ngrohja?
+* E zhvendos majtas
+- E zhvendos djathtas
+- E ndal reaksionin
+- Nuk ndikon
+: Sistemi e harxhon nxehtësinë me reaksionin endotermik, atë të kundërt.
+? A ⇌ B dhe në ekuilibër [A] = 0,5 dhe [B] = 2 mol/L. Sa është Kc?
+$ 4 | | 2:0,5
+: Kc = 2 : 0,5.
+? Çfarë bën katalizatori me ekuilibrin?
+* E arrin më shpejt, pa e zhvendosur
+- E zhvendos djathtas, duke shtuar produktet
+- E zhvendos majtas, duke shtuar reaktantët
+- E prish, sepse ndal reaksionin e kundërt
+: I shpejton njësoj të dy reaksionet.
+? Shtojmë më shumë reaktant. Ku zhvendoset ekuilibri?
+* Nga produktet
+- Nga reaktantët
+- Askund
+- Ndalet
+: Sistemi e harxhon lëndën e shtuar.
+
+# elektrokimia | 12 | Elektrokimia | Oksidimi, reduktimi dhe bateritë | anoda katoda elektroliza elementi galvanik
+. Bateria e telefonit është një reaksion kimik nën kontroll: elektronet dalin nga njëra anë dhe kthehen nga tjetra.
+. Njëra lëndë **humb** elektrone, tjetra i **merr**. Gjithmonë bashkë.
+> Oksidim = humbje elektronesh. Reduktim = marrje elektronesh. Te anoda ndodh oksidimi, te katoda reduktimi. Elementi galvanik prodhon rrymë; elektroliza e harxhon.
+~ Zn + Cu²⁺ → Zn²⁺ + Cu. Kush oksidohet?
++ Zinku | Nga 0 në +2: humb 2 elektrone.
++ Bakri | Nga +2 në 0: merr 2 elektrone.
+= Zinku oksidohet, bakri reduktohet.
+! Oksiduesi vetë **reduktohet**: ai ia merr elektronet tjetrit.
+? Çfarë do të thotë oksidim?
+* Humbje elektronesh
+- Marrje elektronesh
+- Humbje protonesh
+- Marrje neutronesh
+: Kujto: oksidim = largohen elektronet.
+? Ku ndodh reduktimi?
+* Te katoda
+- Te anoda
+- Në tel
+- Te ura e kripës
+: Vlen për çdo qelizë elektrokimike.
+? Sa është numri i oksidimit i squfurit te H₂SO₄?
+$ 6 | | 4*2-2*1
+: 2 × (+1) + S + 4 × (−2) = 0, prandaj S = +6.
+? E(katodë) = +0,34 V dhe E(anodë) = −0,76 V. Sa është tensioni i elementit?
+$ 1,1 | V | 0,34-(-0,76)
+: 0,34 − (−0,76) = 1,10.
+? Pse hekuri i zinkuar nuk ndryshket?
+* Zinku oksidohet në vend të hekurit
+- Zinku e ngroh hekurin dhe e mban të thatë
+- Hekuri shndërrohet i gjithi në zink
+- Zinku nuk reagon fare me ajrin dhe ujin
+: Zinku është më aktiv dhe “sakrifikohet”.
+
+# kimia-organike-hidrokarburet | 10 | Kimia organike | Kimia organike: hidrokarburet | alkanet alkenet alkinet metani izomeret
+. Karboni është si një tullë Lego me 4 lidhje. Prandaj ka miliona përbërje: benzina, plastika, sheqeri, ti vetë.
+. **Hidrokarburet** kanë vetëm karbon dhe hidrogjen.
+> Alkanet: vetëm lidhje njëfishe, CₙH₂ₙ₊₂ (metan, etan, propan, butan). Alkenet: një lidhje dyfishe, CₙH₂ₙ. Alkinet: një lidhje trefishe, CₙH₂ₙ₋₂. **Izomeret**: e njëjta formulë, ndërtim tjetër.
+~ Sa hidrogjene ka alkani me 5 karbone?
++ Formula | 2n + 2.
++ Zëvendëso | 2 × 5 + 2 = 12.
+= C₅H₁₂, pentani
+! Metani dhe gazi i bombolës (propan-butan) nuk kanë erë të fortë vetë. Erën ia shtojnë që të vërehet rrjedhja.
+? Sa atome hidrogjeni ka propani (3 karbone)?
+$ 8 | | 2*3+2
+: C₃H₈.
+? Cili është alken?
+* C₂H₄
+- C₂H₆
+- CH₄
+- C₃H₈
+: Ndjek formulën CₙH₂ₙ.
+? Sa lidhje formon karboni?
+$ 4 | | 4
+: Ka 4 elektrone në shtresën e jashtme.
+? Butani dhe izobutani, të dy C₄H₁₀, janë:
+* izomere
+- izotope
+- jone
+- polimere
+: E njëjta formulë, vargje të ndryshme.
+? Çfarë formohet kur metani digjet plotësisht?
+* CO₂ dhe H₂O
+- CO, C dhe H₂O
+- C, H₂ dhe O₂
+- CH₃OH dhe O₂
+: CH₄ + 2O₂ → CO₂ + 2H₂O. Djegia jo e plotë jep CO, gaz helmues.
+
+# kimia-organike-grupet | 12 | Kimia organike | Alkoolet, acidet organike, esteret dhe polimerët | grupi funksional esterifikimi adicioni polietileni
+. Uthulla, parfumi dhe qesja plastike vijnë nga e njëjta familje: karboni me **grupe funksionale** të ndryshme.
+. Grupi funksional vendos si sillet molekula.
+> Alkoolet: −OH. Aldehidet: −CHO. Ketonet: C=O në mes. Acidet karboksilike: −COOH. Esteri: acid + alkool ⇌ ester + ujë. Alkenet bëjnë **adicion** dhe **polimerizim**.
+~ Çfarë formohet nga etanoli dhe acidi etanoik?
++ Lloji | Alkool + acid: esterifikim.
++ Produktet | Etil etanoati (erë frutash) dhe ujë.
+= CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
+! Etanoli i pijeve dhe metanoli nuk janë njësoj: metanoli është helmues dhe verbon.
+? Cili grup i takon acideve karboksilike?
+* −COOH
+- −OH
+- −CHO
+- −NH₂
+: P.sh. CH₃COOH në uthull.
+? Lidh përbërjen me klasën.
+CH₃OH => alkool
+HCOOH => acid karboksilik
+HCHO => aldehid
+CH₃COOCH₃ => ester
+: Shiko grupin funksional.
+? C₂H₄ + H₂ → C₂H₆. Çfarë reaksioni është?
+* Adicion
+- Zëvendësim
+- Neutralizim
+- Djegie
+: Hidrogjeni shtohet te lidhja dyfishe.
+? Nga cili monomer bëhet polietileni?
+* Eteni
+- Etani
+- Metani
+- Etanoli
+: Lidhjet dyfishe hapen dhe molekulat lidhen në varg.
+? Sa është masa molare e etanolit C₂H₅OH (C = 12, H = 1, O = 16)?
+$ 46 | g/mol | 2*12+6*1+16
+: 24 + 6 + 16 = 46.

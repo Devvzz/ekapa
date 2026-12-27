@@ -1,0 +1,7 @@
+{
+  "appId": "xyz.ekapa.meso",
+  "appName": "Ekapa",
+  "webDir": "dist-app",
+  "backgroundColor": "#ffffff",
+  "plugins": { "LocalNotifications": { "iconColor": "#d6321d" } }
+}

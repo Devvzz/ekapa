@@ -1,0 +1,228 @@
+// Niveli i lartë: arte dhe të mësuarit.
+
+# historia-e-artit | 10 | Arte | Periudhat e artit dhe perspektiva | rilindja barok impresionizem kubizem onufri idromeno brunelleschi
+. Çdo epokë e ka parë botën me sy të tjerë. Artisti mesjetar vizatonte më të madh **më të rëndësishmin**, jo më të afërtin.
+. Rilindja e ktheu pikturën në dritare: bota siç e sheh syri nga një pikë.
+> Mesjeta (simbolet) → Rilindja (perspektiva, njeriu) → Baroku (drita, drama) → Romantizmi (ndjenja) → Impresionizmi (drita e çastit) → Kubizmi (disa pamje njëherësh) → Abstrakti (forma vetë).
+~ Në një pikturë shihen njolla të shpejta ngjyre, ujë që shkëlqen dhe hije blu. Cila periudhë është?
++ Teknika | Penelata të dukshme.
++ Tema | Drita e çastit, natyra.
+= Impresionizmi
+! “Edhe unë e bëj dot” nuk është gjykim. Pyet: çfarë donte të zgjidhte artisti, dhe kush e kishte bërë më parë?
+& Perspektiva si matematikë | Rreth fillimit të shekullit XV, Bruneleski në Firence tregoi me eksperiment se vijat paralele që largohen takohen në një pikë. Madhësia në pamje është në përpjesëtim të zhdrejtë me largësinë: dy herë më larg, dy herë më i vogël.
+& Mjeshtrit tanë | Onufri (shekulli XVI) njihet për të kuqen e zjarrtë të ikonave. Kolë Idromeno me “Motra Tone” (1883) solli portretin realist: një grua shkodrane që të shikon drejt.
+& Pse lindi arti abstrakt | Kur aparati fotografik mori punën e kopjimit, piktorët pyetën çfarë mund të bëjë vetëm piktura. Përgjigjet ishin ngjyra, ritmi, forma dhe disa këndvështrime njëherësh.
+~ Një shtyllë 4 m lart, 10 m larg, duket 8 cm në vizatim. Sa duket një tjetër po aq e lartë, 40 m larg?
++ Largësia | 4 herë më e madhe.
++ Madhësia | 4 herë më e vogël: 8 : 4 = 2.
+= 2 cm
+? Cila lëvizje tregon një send nga disa anë njëherësh?
+* Kubizmi
+- Impresionizmi
+- Baroku
+- Romantizmi
+: E lidhim me Pikason dhe Brakun.
+? Onufri njihet sidomos për
+* të kuqen e ikonave
+- statujat prej bronzi
+- fotografitë
+- urat
+: Ikonat e tij ruhen edhe në Berat.
+? Në artin mesjetar, figura më e madhe ishte zakonisht
+* më e rëndësishmja
+- më e afërta me shikuesin
+- më e reja në moshë
+- ajo pa ngjyrë
+: Madhësia kishte kuptim simbolik.
+? Kush e pikturoi “Motra Tone”?
+* Kolë Idromeno
+- Onufri
+- Vangjush Mio
+- Ibrahim Kodra
+: Në vitin 1883.
+? Kontrasti i fortë dritë-hije dhe drama janë tipike për
+* Barokun
+- artin abstrakt
+- ikonat
+- kubizmin
+: Mendo për Karavaxhon.
+?? Një njeri 1,8 m duket 6 cm kur është 5 m larg. Sa cm duket në 15 m?
+$ 2 | cm | 6:3
+: Tri herë më larg, tri herë më i vogël.
+?? Sa pika zhdukjeje përdoren zakonisht për një ndërtesë të parë nga qoshja?
+$ 2 | |
+: Çdo faqe shkon drejt pikës së saj.
+?? Pse impresionistët pikturonin të njëjtin vend disa herë?
+* Drita e ndryshonte pamjen
+- Harronin ku kishin qenë
+- Donin ta mësonin përmendsh
+- Nuk kishin tema të tjera
+: Tema e vërtetë ishte drita, jo vendi.
+
+# epokat-e-muzikes | 10 | Arte | Epokat e muzikës, ritmi dhe matematika e tingullit | barok klasicizem romantizem oktave frekuence mrika masa 7/8
+. Muzika është kohë e organizuar. Dhe tingulli është **matematikë që dëgjohet**.
+. Kur një kordë ndahet në gjysmë, jep të njëjtën notë, por një **oktavë** më lart.
+> Baroku (rreth 1600–1750): Bah, Vivaldi. Klasicizmi: Moxart, Hajdn. Beethoveni është ura. Romantizmi: Shopen, Verdi. Shekulli XX: eksperiment, xhaz, film. Oktava = frekuenca **dyfishohet**.
+~ La e pianos ka 440 Hz. Sa ka la dy oktava më lart?
++ Një oktavë | 440 × 2 = 880.
++ Edhe një | 880 × 2 = 1760.
+= 1760 Hz
+! “Muzikë klasike” në bisedë quhet çdo muzikë e vjetër orkestrale; në histori klasicizmi është vetëm një epokë.
+& Pse disa nota shkojnë bashkë | Kur frekuencat kanë raport të thjeshtë, veshi i dëgjon si harmoni: oktava 2 : 1, kuinta 3 : 2. Raporte të ndërlikuara krijojnë tension, dhe kompozitori e përdor për ta zgjidhur më pas.
+& Ritmet tona | Shumë valle shqiptare kanë masa jo të barabarta, si 7/8, që numërohet 3 + 2 + 2: një hap i gjatë, dy të shkurtër. Për një vesh mësuar me 4/4 duket sikur “çalon”, por pikërisht aty është bukuria.
+& Opera shqiptare | “Mrika” e Prenkë Jakovës (1958) njihet si opera e parë shqiptare. Çesk Zadeja dhe Tish Daija e lidhën muzikën orkestrale me motive popullore.
+~ Një valle në 7/8 zgjat 60 masa. Sa të teta numërohen?
++ Për një masë | 3 + 2 + 2 = 7.
++ Gjithsej | 60 × 7.
+= 420
+? Kur frekuenca dyfishohet, nota ngjitet një
+* oktavë
+- gjysmëton
+- kuintë
+- pauzë
+: Raporti 2 : 1.
+? Bahu i përket
+* Barokut
+- Romantizmit
+- shekullit XX
+- Mesjetës
+: Vdiq më 1750, viti që merret si kufi.
+? Cili kompozitor është ura mes klasicizmit dhe romantizmit?
+* Beethoveni
+- Vivaldi
+- Verdi
+- Bahu
+: Nisi klasik dhe hapi derën e romantizmit.
+? Masa 7/8 numërohet shpesh
+* 3 + 2 + 2
+- 4 + 4
+- 1 + 1 + 1
+- 3 + 3
+: Shuma duhet të jetë 7.
+? Opera e parë shqiptare njihet
+* Mrika
+- Aida
+- Toska
+- Karmen
+: E Prenkë Jakovës.
+?? Një notë ka 330 Hz. Sa Hz ka kuinta mbi të (raporti 3 : 2)?
+$ 495 | Hz | 330*3:2
+: 330 × 1,5.
+?? Një këngë ka 120 kohë në minutë, me masë 4/4. Sa masa ka në 3 minuta?
+$ 90 | | 120*3:4
+: 360 kohë.
+?? Pianoja ndan oktavën në 12 gjysmëtone të barabarta. Çdo gjysmëton e shumëzon frekuencën me afërsisht
+* 1,06
+- 2
+- 1,5
+- 0,5
+: Rrënja e 12-të e 2 është rreth 1,0595.
+
+# plan-mesimi-me-prova | 11 | Të mësuarit | Plani i mësimit sipas provave shkencore | testimi me hapesire perzierje ushtrim vetetestim feynman vemendja
+. Shumica mësojnë duke rilexuar dhe nënvizuar. Kërkuesit i krahasuan metodat, dhe pikërisht këto dy dolën **ndër më të dobëtat**.
+. Lajm i mirë: metodat e forta nuk kërkojnë më shumë orë, por orë të ndara ndryshe.
+> Dy më të fortat: **vetëtestimi** dhe **përsëritja me hapësirë**. Më të dobëta: rileximi, nënvizimi. Ndihmon edhe përzierja e llojeve të ushtrimeve dhe shpjegimi me fjalët e tua.
+~ Ke 4 orë për historinë para testit të së premtes. Si i ndan?
++ Jo | 4 orë të enjten natën.
++ Po | 1 orë të hënën, të martën, të mërkurën, të enjten.
++ Në çdo orë | Nis me 10 minuta pyetje për çfarë mban mend.
+= Të njëjtat 4 orë, por katër herë e nxjerr nga koka
+! Kur rilexon, teksti duket i njohur dhe mendon “e di”. Njohja nuk është kujtesë. Provën e bën vetëm libri i mbyllur.
+@ Kent State University: krahasimi i 10 metodave të të mësuarit | https://www.kent.edu/kent/news/success/all-study-strategies-not-created-equal-according-kent-state-researchers
+& Pse vështirësia ndihmon | Kur mundohesh ta kujtosh diçka, rruga drejt saj forcohet. Psikologët e quajnë “vështirësi të dëshirueshme”. Nëse mësimi duket krejt i lehtë, ndoshta nuk po mëson shumë.
+& Përzierja (interleaving) | 20 ushtrime të njëjta të mësojnë të përsëritësh; 20 të përziera të mësojnë të **zgjedhësh** metodën. Në provim askush nuk të thotë cilën formulë të përdorësh.
+& Shpjegoja një fëmije | Shkruaj temën me fjalë të thjeshta. Ku ngec, aty nuk e kupton ende. Kthehu te libri vetëm për atë pikë, pastaj provo përsëri.
+~ Bëre një test: matematika 5 gabime te trigonometria, 1 te përqindjet. Ke 6 ditë. Si i ndan?
++ Dobësia | Trigonometria: ditët 1, 2 dhe 4.
++ Mirëmbajtja | Përqindjet: dita 3, shkurt.
++ Kontrolli | Dita 5: test i përzier. Dita 6: vetëm gabimet, pastaj gjumë.
+= Koha shkon aty ku ka gabime
+? Cila metodë doli ndër më të fortat?
+* Vetëtestimi
+- Nënvizimi
+- Rileximi
+- Kopjimi i tekstit
+: E nxjerr nga koka, jo nga faqja.
+? “Përsëritje me hapësirë” do të thotë
+* seanca të shkurtra në ditë të ndryshme
+- një seancë shumë e gjatë një ditë para testit
+- të mësosh në një dhomë të madhe
+- të lësh hapësira mes rreshtave në fletore
+: Harresa e pjesshme mes seancave ndihmon.
+? Pse mashtron rileximi?
+* Teksti duket i njohur
+- Është shumë i vështirë
+- Lodh sytë
+- Kushton shumë
+: Njohja nuk është kujtesë.
+? Ushtrimet e përziera të mësojnë kryesisht
+* të zgjedhësh metodën e duhur
+- t’i shkruash zgjidhjet më shpejt
+- t’i mësosh formulat përmendsh
+- të përsëritësh një metodë të vetme
+: Si në provimin e vërtetë.
+? Pas një testi me gabime, hapi më i mirë është
+* t’i kuptosh dhe t’i riprovosh pas disa ditësh
+- ta hedhësh testin dhe të fillosh një temë të re
+- ta lexosh gjithë librin nga fillimi, pa ushtrime
+- të përsëritësh vetëm pyetjet që i ke gjetur saktë
+: Gabimi të tregon ku fitohet më shumë.
+?? 6 orë mësim ndahen në seanca 45-minutëshe. Sa seanca dalin?
+$ 8 | | 6*60:45
+: 360 : 45.
+?? Një nxënës mëson 3 ditë rresht “shkëlqyeshëm”, por pas 3 javësh nuk mban mend gjë. Çfarë mungoi?
+* Përsëritja pas një jave dhe më vonë
+- Ngjyrat, skemat dhe vizatimet në fletore
+- Një libër më i trashë për të njëjtën temë
+- Muzika e qetë në sfond gjatë mësimit
+: Hapësira duhet të zgjatet gradualisht.
+?? Cila provë do ta tregonte më mirë që një metodë funksionon?
+* Dy grupe të ngjashme, metoda të ndryshme, i njëjti test pas disa javësh
+- Një video me shumë pëlqime
+- Një nxënës i shkëlqyer që e përdor prej vitesh dhe merr gjithmonë dhjeta
+- Mendimi i shpikësit të saj
+: Duhet krahasim i drejtë dhe test i vonuar.
+
+#+ ngjyrat
+& Dy lloje përzierjeje | Me **bojë** (zbritëse) çdo ngjyrë e shtuar thith më shumë dritë dhe del më e errët. Me **dritë** (mbledhëse), si te ekrani, e kuqe + e gjelbër + blu japin të bardhë. Prandaj telefoni punon me RGB dhe printeri me CMYK.
+& Vlera, ngopja, toni | Toni është emri i ngjyrës, ngopja sa e pastër është, vlera sa e çelët. Shumë vizatime dështojnë jo nga toni, por nga vlera: bëje foton bardhezi dhe shih nëse lexohet ende.
+~ Në ekran vendos e kuqe 255, e gjelbër 255, blu 0. Çfarë del?
++ Drita | Përzierje mbledhëse.
+= E verdhë
+?? Në ekran, e kuqe + e gjelbër + blu me fuqi të plotë japin
+* të bardhë
+- të zezë
+- kafe
+- vjollcë
+: Dritat mblidhen.
+?? Cila ngjyrë e theksuar bie më shumë në sy mbi një sfond blu?
+* Portokallia
+- Vjollca
+- E gjelbra
+- Bluja e çelët
+: Është plotësuesja e blusë.
+?? Çdo kanal RGB ka 256 vlera. Me dy kanale, sa kombinime ka?
+$ 65536 | | 256*256
+: Me të tre dalin mbi 16 milionë.
+
+#+ si-te-mesosh-per-provimin
+& Gjykimi i pikëve | Llogarit pikë për minutë. Një pyetje me 4 pikë që të merr 5 minuta vlen më shumë se një me 2 pikë që të merr 10. Prandaj kalimi i parë është për pikët e shpejta.
+& Kur të bllokohet mendja | Frymë e ngadaltë, dalja më e gjatë se hyrja, disa herë. Pastaj shkruaj çfarë jepet dhe çfarë kërkohet: dora e nis mendimin. Nëse ankthi para provimeve të pengon shpesh, fol me një të rritur, psikologun e shkollës ose mjekun.
+~ Me 4 alternativa, dy i përjashton me siguri. Sa është shansi kur zgjedh rastësisht mes të tjerave?
++ Mbeten | 2.
+= 50%, në vend të 25%
+?? Pyetja A: 3 pikë për 4 minuta. B: 5 pikë për 10 minuta. Cilën bën të parën?
+* A
+- B
+- Asnjërën
+- Janë njësoj
+: 0,75 pikë në minutë kundrejt 0,5.
+?? Lë bosh 6 pyetje me 4 alternativa dhe pa ulje për gabimin. Sa pikë mesatarisht humbet, me 1 pikë për pyetje?
+$ 1,5 | | 6:4
+: Çdo zgjedhje e rastit jep mesatarisht {1/4} pikë.
+?? Pse bëhet testi provë me orë dhe pa ndihmë?
+* Që kushtet t’i ngjajnë provimit
+- Që të lodhesh dhe të flesh më mirë natën
+- Që ta mbarosh librin më shpejt se klasa
+- Që të mos bësh gabime gjatë provës
+: Stërvitet edhe koha, jo vetëm njohuria.

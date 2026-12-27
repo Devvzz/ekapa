@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-*
+android
+data
+.env
+eval
+e2e
+tests
+*.log

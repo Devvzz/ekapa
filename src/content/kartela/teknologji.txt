@@ -1,0 +1,41 @@
+# Bazat e kompjuterit
+Hardware => pjesët që i prek
+Software => programet
+RAM-i => zbrazet kur fiket pajisja
+1 bajt => 8 bitë
+1010 në binar => 10
+Me n bitë kemi => 2ⁿ mundësi
+# Informacioni dhe komunikimi
+Adresa IP => adresa e pajisjes në rrjet
+DNS => e kthen emrin e faqes në IP
+HTTPS => e fsheh përmbajtjen gjatë rrugës
+TCP => garanton radhën dhe mbërritjen
+UDP => më i shpejtë, pa garanci
+404 => faqja nuk u gjet
+500 => gabim i serverit
+# Siguria
+Fjalëkalimi i mirë => i gjatë dhe ndryshe për çdo llogari
+Verifikimi në dy hapa => një provë e dytë përveç fjalëkalimit
+Phishing => mesazh i rremë që kërkon të dhënat e tua
+Hash => gjurmë që nuk kthehet mbrapsht
+Kriptim simetrik => i njëjti çelës mbyll e hap
+Kriptim asimetrik => çelësi publik mbyll, privati hap
+# Krijimi digjital
+Licenca CC BY => përmend autorin
+Licenca CC NC => jo për fitim
+<h1> => titulli kryesor
+<a href> => lidhja
+=SUM(B1:B10) => shuma e kutive
+=AVERAGE(B1:B10) => mesatarja e kutive
+# Programimi
+Cikli => përsërit
+Kushti => zgjedh: nëse… përndryshe
+% në Python => mbetja e pjesëtimit
+range(5) => 0, 1, 2, 3, 4
+l[0] => elementi i parë i listës
+return => e kthen vlerën nga funksioni
+Baza e rekursionit => rasti që zgjidhet pa thirrje të re
+Kërkimi binar => O(log n), vetëm në listë të renditur
+SELECT … WHERE => merr rreshtat që plotësojnë kushtin
+JOIN => bashkon dy tabela
+git commit => ruan një fotografi të projektit

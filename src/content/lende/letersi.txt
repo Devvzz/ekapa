@@ -1,0 +1,678 @@
+// Letërsi: veprat e programit orientues të Maturës Shtetërore 2026-2027 (gjimnaz). Përmbledhjet janë tonat; lexo vetë veprat.
+
+# figurat-letrare | 8 | Analiza e teksteve | Figurat letrare | metafora krahasimi epiteti hiperbola personifikimi antiteza simboli
+. “Hëna na buzëqeshi.” Hëna nuk ka buzë, por ne e kuptojmë. Shkrimtarët përdorin **figura** për të na bërë të ndiejmë.
+. Në provim nuk mjafton emri i figurës. Duhet të thuash edhe **çfarë efekti** krijon.
+> Krahasimi: me “si”, “sikur”. Metafora: krahasim pa “si”. Personifikimi: sendit i jepen veti njeriu. Hiperbola: zmadhim. Epiteti: mbiemër me ngjyrë poetike. Antiteza: dy të kundërta përballë.
+~ Çfarë figure është “Deti gjëmonte si një luan i plagosur”?
++ Kërko lidhësen | Ka “si”.
++ Çfarë krahasohet? | Deti me një luan.
++ Efekti | Deti duket i egër dhe i dhimbur.
+= Krahasim
+! “Zemër guri” është metaforë; “zemër si guri” është krahasim.
+? “Era pëshpëriste mes degëve.” Çfarë figure është?
+* Personifikim
+- Hiperbolë
+- Antitezë
+- Krahasim
+: Pëshpëritja është veprim i njeriut.
+? “Të kam thirrur një mijë herë!” Çfarë figure është?
+* Hiperbolë
+- Personifikim
+- Epitet
+- Antitezë
+: Është zmadhim për të treguar padurim.
+? “Jeta është një lumë.” Çfarë figure është?
+* Metaforë
+- Krahasim
+- Hiperbolë
+- Anaforë
+: Krahason pa përdorur “si”.
+? Lidh figurën me shembullin.
+antitezë => qesh me lot në sy
+epitet => heshtje e artë
+krahasim => i bardhë si bora
+anaforë => Eja, dritë! Eja, pranverë!
+: Anafora është përsëritja e së njëjtës fjalë në fillim të vargjeve.
+? Pse poeti përsërit një fjalë në fillim të çdo vargu?
+* Për theks dhe ritëm
+- Sepse nuk ka fjalë të tjera
+- Për ta shkurtuar poezinë
+- Për të fshehur temën
+: Anafora i jep forcë idesë dhe muzikë vargut.
+
+# si-analizohet-nje-veper | 9 | Analiza e teksteve | Si analizohet një vepër | tema motivi ideja rrefyesi personazhi konflikti gjinia
+. Të analizosh nuk do të thotë të tregosh përmbajtjen. Do të thotë të shpjegosh **si** dhe **pse** funksionon teksti.
+. Letërsia ka tri gjini: **epika** (rrëfen), **lirika** (shpreh ndjenja), **dramatika** (shkruhet për skenën).
+> Pyet me radhë: Kush flet? Për çfarë (tema)? Çfarë thotë për të (ideja)? Si e thotë (figurat, struktura)? Vërtetoje me një citim të shkurtër.
+~ Si ta shkruaj një përgjigje analize?
++ Pohimi | Poeti e sheh vendlindjen me mall.
++ Prova | Përdor epitete të ngrohta për kodrat dhe burimet.
++ Shpjegimi | Kështu lexuesi e ndien largësinë si dhimbje.
+= Pohim, provë, shpjegim
+! Rrëfyesi nuk është autori. Është zëri që tregon brenda veprës.
+? Cila gjini shkruhet për t’u luajtur në skenë?
+* Dramatika
+- Lirika
+- Epika
+- Kronika
+: Tragjedia dhe komedia janë dramatikë.
+? “Hyra në dhomë dhe m’u ndal fryma.” Çfarë rrëfyesi ka?
+* Në vetën e parë
+- Në vetën e tretë, i gjithëdijshëm
+- Pa rrëfyes
+- Në vetën e dytë
+: Foljet “hyra”, “m’u ndal” janë në vetën e parë.
+? Çfarë është konflikti në një vepër?
+* Përplasja që e shtyn ngjarjen përpara
+- Fundi i lumtur i personazheve
+- Përshkrimi i natyrës dhe i motit
+- Biseda e autorit me lexuesin
+: Mund të jetë mes njerëzve ose brenda vetë personazhit.
+? Lidh termin me kuptimin.
+tema => për çfarë flet vepra
+ideja => çfarë thotë vepra për temën
+motivi => element që përsëritet
+fabula => ngjarjet me radhë kohore
+: Tema është p.sh. “lufta”, ideja “lufta i shkatërron të gjithë”.
+? Cila përgjigje është analizë, jo ritregim?
+* Heshtja e personazhit tregon frikën e tij nga e vërteta
+- Personazhi hyri, u ul dhe heshti deri në mbrëmje
+- Pastaj erdhi vëllai dhe i solli një letër nga qyteti
+- Libri ka 200 faqe dhe ndahet në dhjetë kapituj
+: Shpjegon çfarë do të thotë heshtja.
+
+# cikli-i-kreshnikeve | 10 | Letërsia shqipe | Cikli i Kreshnikëve | muji halili zanat lahuta epika legjendare omeri ajkuna
+. Shekuj me radhë, në malet e veriut, këngët e Mujit dhe Halilit u kënduan me **lahutë** dhe kaluan gojë më gojë.
+. Janë pjesa më e rëndësishme e epikës legjendare shqiptare: krijim i popullit, jo i një autori të vetëm.
+> Vlerat kryesore: besa, trimëria, nderi, mbrojtja e tokës. Mjetet: hiperbola (forca e jashtëzakonshme), figura mitologjike si **zanat** dhe **orët**, gegërishtja e vjetër.
+~ Pse natyra merr pjesë në këto këngë?
++ Vëzhgo | Zanat i japin fuqi Mujit; bjeshkët dridhen; dielli dhe hëna dëgjojnë.
++ Shpjego | Njeriu dhe natyra janë një botë e vetme.
+= Natyra i jep heroit përmasë legjendare.
+! “Kreshnikët” nuk janë figura historike si Skënderbeu. Janë heronj legjendarë.
+? Kush janë dy heronjtë kryesorë të ciklit?
+* Muji dhe Halili
+- Milosao dhe Rina
+- Kostandini dhe Doruntina
+- Akili dhe Hektori
+: Janë dy vëllezër, kreshnikët e Jutbinës.
+? Kush i jep Mujit fuqinë?
+* Zanat
+- Mbreti
+- Lahuta
+- Shoku i tij
+: Muji i ndihmon zanat dhe ato e shpërblejnë me fuqi.
+? Me cilin instrument këndohen këto këngë?
+* Lahutë
+- Çifteli
+- Klarinetë
+- Def
+: Lahuta ka zakonisht një tel dhe luhet me hark.
+? Cila figurë është më tipike për forcën e heronjve?
+* Hiperbola
+- Ironia
+- Antiteza
+- Pyetja retorike
+: Heronjtë bëjnë gjëra që asnjë njeri nuk mund t’i bëjë.
+? Pse cikli është i rëndësishëm për identitetin kombëtar?
+* Ruajti gjuhën, zakonet dhe vlerat shqiptare pa libra
+- U shkrua nga Naim Frashëri gjatë Rilindjes
+- Tregon shpalljen e pavarësisë në Vlorë më 1912
+- U botua i pari në një shtypshkronjë të Tiranës
+: Kujtesa gojore mbajti gjallë trashëgiminë.
+
+# de-rada-milosao | 10 | Letërsia shqipe | De Rada: “Këngët e Milosaos” | arbereshet romantizmi rina
+. Jeronim De Rada ishte arbëresh nga Kalabria. Më 1836 botoi **“Këngët e Milosaos”**, një vepër themelore e romantizmit shqiptar.
+. Milosao, bir i sundimtarit të Shkodrës, dashurohet me Rinën, një vajzë të thjeshtë. Shoqëria i ndan, pastaj i bashkon fatkeqësia.
+> Tipare romantike: dashuria mbi pasurinë, natyra si pasqyrë e shpirtit, malli për atdheun e të parëve, ndikimi i këngës popullore arbëreshe.
+~ Si lidhen dashuria dhe atdheu te vepra?
++ Dashuria | Milosao e do Rinën, por thirrja e luftës e largon.
++ Atdheu | Ai plagoset për vendin e tij.
+= Heroi romantik jeton mes ndjenjës dhe detyrës.
+! De Rada nuk shkroi në Shkodër. Shkroi në Itali, për një Shqipëri që e njihte nga këngët dhe kujtimet.
+? Në cilin vit u botua “Këngët e Milosaos”?
+$ 1836 | | 
+: U botua në Napoli më 1836.
+? Cilit drejtim letrar i takon?
+* Romantizmit
+- Realizmit
+- Absurdit
+- Klasicizmit antik
+: Ndjenja, natyra dhe atdheu janë në qendër.
+? Cila pengesë i ndan të dashuruarit?
+* Dallimi shoqëror mes tyre
+- Gjuha e ndryshme që flasin
+- Një mallkim i zanave
+- Mosha e re e vajzës
+: Ai është nga shtresa e lartë, ajo nga një familje e thjeshtë.
+? Kush ishin arbëreshët?
+* Shqiptarë që u vendosën në Itali
+- Italianë që jetuan e tregtuan në Shkodër
+- Ushtarë osmanë me origjinë shqiptare
+- Një fis ilir i jugut
+: Shumë prej tyre u larguan pas vdekjes së Skënderbeut.
+? Çfarë roli ka natyra te vepra?
+* Pasqyron ndjenjat e Milosaos
+- Është sfond pa lidhje me ngjarjet
+- Tregon rrugën e tregtarëve arbëreshë
+- Mungon, sepse ngjarja ndodh në qytet
+: Stinët dhe peizazhet ndjekin dashurinë e tij.
+
+# naim-lulet-e-veres | 10 | Letërsia shqipe | Naim Frashëri: “Lulet e verës” | rilindja kombetare bageti e bujqesi
+. Naim Frashëri (1846–1900) besonte se një komb zgjohet me gjuhën dhe shkollën e vet. Shkroi poezi, tekste shkollore dhe përralla.
+. **“Lulet e verës”** (1890) është një vëllim me poezi për dashurinë, natyrën, Zotin, jetën dhe gjuhën shqipe.
+> Naimi është figura më përfaqësuese e **Rilindjes Kombëtare**. Tema: atdheu, gjuha, drita e dijes, vëllazërimi. Vargu i tij është i ëmbël dhe i kuptueshëm për të gjithë.
+~ Çfarë simbolizon qiriri te “Fjalët e qiririt”?
++ Çfarë bën qiriri | Digjet që të tjerët të kenë dritë.
++ Lidhe me poetin | Poeti sakrifikohet për popullin e vet.
+= Simbol i sakrificës për të tjerët
+! “Bagëti e bujqësi” (1886) është vepër tjetër e Naimit, jo pjesë e “Luleve të verës”.
+? Cilës periudhë i takon Naim Frashëri?
+* Rilindjes Kombëtare
+- Mesjetës
+- Periudhës mes dy luftërave botërore
+- Letërsisë bashkëkohore
+: Vepra e tij shërbeu për zgjimin kombëtar në shekullin XIX.
+? Çfarë simbolizon drita te Naimi?
+* Dijen dhe shpresën
+- Zjarrin dhe shkatërrimin
+- Pasurinë dhe famën
+- Natën dhe gjumin
+: Drita e largon errësirën e padijes.
+? Cila vepër e Naimit i këndon natyrës dhe punës së fshatit?
+* Bagëti e bujqësi
+- Lulet e verës
+- Istori e Skënderbeut
+- Vargjet e lira
+: E thotë edhe titulli. “Vargjet e lira” është e Migjenit.
+? Pse shkroi Naimi edhe libra shkollorë?
+* Që fëmijët të mësonin në shqip
+- Për t’u pasuruar nga shitja e tyre
+- Sepse e kërkoi sulltani
+- Sepse nuk i pëlqente poezia
+: Shkolla shqipe ishte pjesë e programit të Rilindjes.
+? Cila figurë është “Fjalët e qiririt”, ku qiriri flet?
+* Personifikim
+- Epitet i përhershëm
+- Krahasim me “si”
+- Pyetje retorike
+: Një send flet si njeri.
+
+# migjeni | 11 | Letërsia shqipe | Migjeni: “Vargjet e lira” dhe “Novelat e qytetit të veriut” | mjerimi vargu i lire shkoder
+. Millosh Gjergj Nikolla, i njohur si **Migjeni** (1911–1938), ishte mësues. Pa nxënës të uritur dhe shkroi për ta.
+. Ndërsa të tjerët i këndonin lavdisë, ai shkroi për **mjerimin**: urinë, padrejtësinë, njeriun e harruar.
+> Risitë: vargu i lirë, tema “të ndaluara”, shembja e idhujve, tone tronditëse. Njeriu i tij vuan, por edhe revoltohet.
+~ Pse i zgjodhi Migjeni vargjet e lira?
++ Forma e vjetër | Rima e rregullt i shkon një bote të rregullt.
++ Bota e tij | Ai shkruan për një botë të thyer.
+= Forma e lirë e shpreh më mirë kundërshtimin.
+! Migjeni nuk e përshkruan mjerimin për keqardhje. Ai akuzon.
+? Cila temë është në qendër të veprës së Migjenit?
+* Mjerimi dhe padrejtësia shoqërore
+- Bukuria e jetës në fshat
+- Heronjtë e luftërave mesjetare
+- Udhëtimet dhe aventurat detare
+: Vetë titulli “Poema e mjerimit” e tregon.
+? Çfarë është vargu i lirë?
+* Varg pa rimë dhe numër të caktuar rrokjesh
+- Varg me rimë të rregullt në çdo strofë
+- Varg me tetë rrokje dhe rimë të puthur
+- Prozë e shkurtër pa shenja pikësimi
+: Ritmin e krijon mendimi, jo skema.
+? Me çfarë zanati jetoi Migjeni?
+* Mësues
+- Ushtar
+- Avokat
+- Peshkatar
+: Punoi si mësues dhe pa nga afër varfërinë e nxënësve.
+? Cili është qyteti i veriut te “Novelat e qytetit të veriut”?
+* Shkodra
+- Korça
+- Vlora
+- Berati
+: Migjeni lindi në Shkodër.
+? Si ndryshon Migjeni nga poetët e Rilindjes?
+* Kritikon realitetin në vend që ta idealizojë
+- Shkruan vetëm për Skënderbeun dhe kohën e tij
+- Shkruan në turqisht, jo në shqip
+- Përdor vetëm tetërrokëshin me rimë
+: Rilindësit ngrinin lart atdheun; Migjeni tregon plagët e shoqërisë.
+
+# lasgush-poradeci | 11 | Letërsia shqipe | Lasgush Poradeci: “Ylli i zemrës” | poezia moderne liqeni pogradeci dashuria
+. Lasgush Poradeci lindi në Pogradec, buzë liqenit të Ohrit. Liqeni hyri në vargjet e tij dhe nuk doli më.
+. **“Ylli i zemrës”** (1937) është vëllimi i tij i dytë, pas “Vallja e yjve” (1933).
+> Motivet: dashuria, vendlindja, krijimi poetik. Risia: muzikalitet i rrallë, fjalë të reja, mendim filozofik. Mbështetet te Naimi dhe te poezia moderne evropiane.
+~ Si e bën poeti liqenin pjesë të shpirtit?
++ Pamja | Liqeni në perëndim, i qetë, me ngjyra që shuhen.
++ Ndjenja | Qetësia e ujit bëhet qetësia e njeriut.
+= Peizazhi kthehet në gjendje shpirtërore.
+! Muzikaliteti nuk është zbukurim. Te Lasgushi tingulli e mban vetë kuptimin.
+? Cili peizazh mbizotëron te Lasgush Poradeci?
+* Liqeni i Pogradecit
+- Bjeshkët e Nemuna
+- Deti Jon
+- Fusha e Myzeqesë
+: Ai lindi dhe jetoi pranë liqenit.
+? Cila poet shqiptar ndikoi te Lasgushi?
+* Naim Frashëri
+- Azem Shkreli
+- Dritëro Agolli
+- Migjeni
+: Lasgushi u mbështet në trashëgiminë e Naimit. Agolli dhe Shkreli shkruan më vonë.
+? Cilat janë motivet kryesore të tij?
+* Dashuria dhe vendlindja
+- Lufta dhe politika
+- Fabrikat dhe qyteti
+- Udhëtimi në hapësirë
+: Këto dy motive ndërthuren vazhdimisht.
+? Pse quhet poet modern?
+* Solli formë, fjalor dhe muzikalitet të ri
+- Shkroi vetëm për makinat dhe teknologjinë
+- Ndoqi me përpikëri vargun e Rilindjes
+- I përktheu poezitë e veta nga frëngjishtja
+: Moderniteti është te mënyra e shprehjes.
+? Lidh veprën me autorin.
+Ylli i zemrës => Lasgush Poradeci
+Lulet e verës => Naim Frashëri
+Vargjet e lira => Migjeni
+Lirikë me shi => Azem Shkreli
+: Të katra janë vëllime poetike të programit.
+
+# agolli-shoku-zylo | 12 | Letërsia shqipe | Dritëro Agolli: “Shkëlqimi dhe rënia e shokut Zylo” | satira burokracia demka
+. Një zyrtar që mban fjalime të gjata e bosh dhe e merr veten jashtëzakonisht seriozisht: ky është **shoku Zylo**.
+. Romanin e tregon **Demka**, vartësi që ia shkruan fjalimet. Kështu e shohim zyrën nga brenda.
+> Vepra është **satirë** e burokracisë. Mjetet: ironia, groteska, gjuha boshe e zyrës. Risia: qesh me pushtetin në një kohë kur kjo ishte e rrezikshme.
+~ Pse qeshim me Zylon?
++ Si e sheh veten | Si njeri të rëndësishëm dhe të pazëvendësueshëm.
++ Si është | I varur nga fjalët e të tjerëve.
+= Humori lind nga hendeku mes pamjes dhe së vërtetës.
+! Zylo nuk është një njeri i vetëm. Është tip: njeriu që zyra e ka zbrazur.
+? Çfarë lloj vepre është?
+* Roman satirik
+- Tragjedi antike
+- Poemë epike
+- Ditar udhëtimi
+: Tallet me burokracinë.
+? Kush është rrëfyesi?
+* Demka
+- Zylo
+- Një gazetar
+- Mark-Alemi
+: Demka i shkruan fjalimet Zylos.
+? Çfarë kritikon romani?
+* Burokracinë dhe fjalët boshe
+- Jetën e qetë në fshat
+- Udhëtimet jashtë vendit
+- Artin modern dhe muzikën e huaj
+: Zyra prodhon letra dhe fjalime, jo dobi.
+? Çfarë është ironia?
+* Të thuash një gjë duke nënkuptuar të kundërtën
+- Të zmadhosh një gjë shumë përtej së vërtetës së saj
+- Të krahasosh dy gjëra të ndryshme me fjalën “si”
+- Të përsëritësh të njëjtin tingull në fillim të fjalëve
+: Lexuesi e kap dallimin mes fjalës dhe kuptimit.
+? Çfarë tregon titulli “Shkëlqimi dhe rënia”?
+* Rrugën e karrierës së Zylos
+- Një tërmet që shkatërron qytetin
+- Ditën dhe natën në ministri
+- Një lojë sportive
+: Ngrihet dhe pastaj bie bashkë me postin.
+
+# kadare-pallati-i-endrrave | 12 | Letërsia shqipe | Ismail Kadare: “Pallati i ëndrrave” | tabir saraj mark-alemi totalitarizmi alegori
+. Imagjino një shtet që mbledh **ëndrrat** e njerëzve për të gjetur kush mund të jetë i rrezikshëm. Këtë bën Tabir Saraji.
+. **Mark-Alemi**, nga familja e fuqishme Qyprilli, punësohet aty dhe ngjitet gjithnjë e më lart, me gjithnjë e më shumë frikë.
+> Romani (1981) është **alegori**: Perandoria Osmane është maska, tema e vërtetë është shteti totalitar që kontrollon edhe mendimin.
+~ Pse Kadare e vendos ngjarjen në Perandorinë Osmane?
++ Koha | E shkroi nën diktaturë; nuk mund të fliste hapur.
++ Mjeti | E zhvendosi ngjarjen në kohë dhe vend.
+= Largësia historike e fsheh dhe njëkohësisht e zbulon kritikën.
+! Mos e lexo si roman historik. Pallati është i shpikur.
+? Çfarë bëhet në Pallatin e Ëndrrave?
+* Mblidhen, përzgjidhen dhe interpretohen ëndrrat
+- Ndërtohen dhe riparohen anije për flotën perandorake
+- Shkruhen këngë dhe poezi për sulltanin
+- Mësohen gjuhë të huaja për diplomatët
+: Kërkohet “kryeëndrra” që paralajmëron fatin e shtetit.
+? Kush është protagonisti?
+* Mark-Alemi
+- Gregor Samsa
+- Milosao
+- Demka
+: Ai vjen nga familja Qyprilli.
+? Çfarë është alegoria?
+* Një rrëfim që fsheh një kuptim tjetër
+- Një varg pa rimë dhe pa ritëm të rregullt
+- Një dialog i shkurtër në skenë
+- Një fjalë e vjetër që s’përdoret më
+: Lexuesi sheh përtej historisë së parë.
+? Çfarë simbolizon kontrolli i ëndrrave?
+* Kontrollin e plotë mbi njeriun
+- Lirinë e njeriut për të ëndërruar
+- Shkencën moderne që studion gjumin
+- Dashurinë e shtetit për artistët
+: Kur edhe ëndrra është e shtetit, nuk mbetet asgjë private.
+? Kush e shkroi romanin?
+* Ismail Kadare
+- Dritëro Agolli
+- Migjeni
+- Franc Kafka
+: Kadare (1936–2024) lindi në Gjirokastër.
+
+# azem-shkreli | 12 | Letërsia shqipe | Azem Shkreli: “Lirikë me shi” | poezia kosova uni lirik
+. Azem Shkreli (1938–1997), nga Rugova e Kosovës, shkruante shkurt. Një varg i tij peshon sa një paragraf.
+. **“Lirikë me shi”** është një nga vëllimet e tij të fundit poetike.
+> Tiparet: mendim i dendur, varg i shkurtër e i punuar, fjalë të zakonshme me peshë të madhe, unë lirik i çliruar.
+~ Si e lexojmë një poezi të shkurtër e të dendur?
++ Lexo ngadalë | Çdo fjalë është zgjedhur.
++ Shiko boshllëqet | Pyet: çfarë nuk thuhet?
++ Lidh | Lidh pamjen (shiun) me gjendjen shpirtërore.
+= Pak fjalë, shumë kuptim
+! “Uni lirik” është zëri në poezi. Nuk është gjithmonë vetë poeti.
+? Nga vinte Azem Shkreli?
+* Nga Rugova, Kosovë
+- Nga Pogradeci
+- Nga Kalabria
+- Nga Gjirokastra
+: Lindi në zonën malore të Rugovës.
+? Cili tipar e dallon poezinë e tij?
+* Dendësia e mendimit
+- Vargjet shumë të gjata
+- Humori i zyrës
+- Rrëfimi epik i luftërave
+: Thotë shumë me pak fjalë.
+? Çfarë është uni lirik?
+* Zëri që flet në poezi
+- Autori, si person real
+- Heroi kryesor i romanit
+- Titulli i vëllimit poetik
+: Ndryshe nga autori, që është person real.
+? Cila gjini letrare është “Lirikë me shi”?
+* Lirikë
+- Epikë
+- Dramatikë
+- Publicistikë
+: E thotë edhe titulli: shpreh ndjenja dhe mendime.
+? Çfarë mund të shprehë shiu në një poezi?
+* Mall ose trishtim, sipas kontekstit
+- Motin e ditës kur poeti e shkroi poezinë
+- Gëzim, njësoj në çdo poezi të shkruar
+- Vendin e saktë ku ndodh ngjarja e poezisë
+: Simboli merr kuptim nga vargjet rreth tij.
+
+# homeri-iliada | 10 | Letërsia botërore | Homeri: “Iliada” | akili hektori troja epika antike
+. Iliada nuk tregon gjithë Luftën e Trojës. Tregon disa javë të saj dhe një ndjenjë: **zemërimin e Akilit**.
+. Kur Hektori vret Patroklin, mikun e Akilit, ky kthehet në luftë për hakmarrje.
+> Është **poemë epike** me 24 këngë. Tiparet: heronj të jashtëzakonshëm, perëndi që ndërhyjnë, epitete të përhershme (Akili këmbëshpejtë), krahasime të gjera.
+~ Pse takimi i Priamit me Akilin është kulmi njerëzor i poemës?
++ Çfarë ndodh | Priami, babai i Hektorit, i lutet Akilit për trupin e të birit.
++ Çfarë ndryshon | Akili kujton babanë e vet dhe qan.
+= Dhembshuria e mund zemërimin.
+! Kali i Trojës nuk tregohet te Iliada. Ajo mbaron me varrimin e Hektorit.
+? Cila është tema kryesore e Iliadës?
+* Zemërimi i Akilit
+- Udhëtimi i Odiseut
+- Dashuria e Rinës
+- Themelimi i Romës
+: E thotë që në vargun e parë. Udhëtimi i Odiseut është te “Odisea”.
+? Kush e vret Hektorin?
+* Akili
+- Paridi
+- Priami
+- Odiseu
+: Për t’u hakmarrë për Patroklin.
+? Çfarë është “Akili këmbëshpejtë”?
+* Epitet i përhershëm
+- Ironi ndaj heroit grek
+- Antitezë mes dy heronjve
+- Krahasim i gjatë homerik
+: Homeri e përsërit epitetin sa herë shfaqet heroi.
+? Lidh personazhin me anën ose rolin.
+Akili => heroi i akejve
+Hektori => mbrojtësi i Trojës
+Priami => mbreti i Trojës
+Patrokli => miku i Akilit
+: Akejtë janë grekët që rrethojnë Trojën.
+? Pse Homeri është i rëndësishëm për letërsinë e mëvonshme?
+* U bë model për epikën evropiane
+- Shkroi romanin e parë modern evropian
+- Shkroi tragjeditë e para të teatrit grek
+- Përktheu Biblën në greqishten e vjetër
+: Virgjili dhe shumë të tjerë u mbështetën tek ai.
+
+# eskili-prometeu | 10 | Letërsia botërore | Eskili: “Prometeu i mbërthyer” | tragjedia greke zjarri zeusi
+. Prometeu ua dha njerëzve **zjarrin**, kundër dëshirës së Zeusit. Dënimi: i mbërthyer në një shkëmb në skaj të botës.
+. Eskili shihet si babai i tragjedisë greke: shtoi aktorin e dytë dhe kështu lindi dialogu i vërtetë.
+> Prometeu është simbol i **revoltës** kundër pushtetit të padrejtë dhe i dashurisë për njeriun. Zjarri simbolizon dijen dhe qytetërimin.
+~ A pendohet Prometeu?
++ Çfarë i kërkohet | T’i nënshtrohet Zeusit dhe të zbulojë një sekret.
++ Si përgjigjet | Zgjedh vuajtjen, jo nënshtrimin.
+= Nuk pendohet: forca e tij është qëndresa.
+! Prometeu nuk është njeri. Është titan, por vuan për njerëzit.
+? Çfarë u dha Prometeu njerëzve?
+* Zjarrin
+- Detin
+- Arin
+- Pavdekësinë
+: Me zjarrin nisin zanatet dhe qytetërimi.
+? Kush e dënon?
+* Zeusi
+- Hektori
+- Mefistofeli
+- Kori
+: Zeusi përfaqëson pushtetin tiranik.
+? Çfarë risie solli Eskili në teatër?
+* Aktorin e dytë
+- Perden
+- Filmin
+- Vargun e lirë
+: Me dy aktorë u bë i mundur konflikti në dialog.
+? Çfarë simbolizon zjarri?
+* Dijen dhe përparimin
+- Shkatërrimin
+- Verën
+- Dashurinë e Zeusit
+: Zjarri i nxori njerëzit nga errësira.
+? Çfarë roli ka kori në tragjedinë greke?
+* Komenton ngjarjet dhe shpreh ndjenja
+- Ndërron skenën dhe dekorin mes akteve
+- Shpërndan maskat dhe kostumet e aktorëve
+- Luan rolin e heroit kryesor të tragjedisë
+: Kori është zëri i bashkësisë.
+
+# dante-ferri | 11 | Letërsia botërore | Dante Aligeri: “Ferri” | komedia hyjnore virgjili rrathet
+. “Në mes të rrugës së jetës” Dantja humbet në një pyll të errët. Poeti Virgjil i bëhet udhërrëfyes nëpër Ferr.
+. “Ferri” është pjesa e parë e **“Komedisë Hyjnore”**; pastaj vijnë “Purgatori” dhe “Parajsa”.
+> Ferri ka **nëntë rrathë**: sa më poshtë, aq më i rëndë mëkati. Dënimi i ngjan mëkatit (ligji i kundërpeshës). Vargu është i organizuar në **tercina**.
+~ Pse Paolo dhe Françeska fluturojnë pa pushim në erë?
++ Mëkati | U rrëmbyen nga pasioni.
++ Dënimi | Një stuhi i rrëmben përjetë.
+= Dënimi pasqyron mëkatin.
+! “Komedi” këtu nuk do të thotë humor. Do të thotë vepër që fillon keq dhe mbaron mirë.
+? Kush e udhëheq Danten nëpër Ferr?
+* Virgjili
+- Homeri
+- Beatriçja
+- Mefistofeli
+: Virgjili simbolizon arsyen. Beatriçja e pret në Parajsë.
+? Sa rrathë ka Ferri i Dantes?
+$ 9 | | 
+: Nëntë rrathë, nga mëkati më i lehtë te tradhtia.
+? Çfarë simbolizon pylli i errët?
+* Humbjen e rrugës morale
+- Një vend në Firence
+- Pushimet
+- Natyrën e bukur
+: Është alegori e krizës së njeriut.
+? Çfarë është tercina?
+* Strofë me tri vargje
+- Strofë me katër vargje
+- Një mëkat
+- Një qytet
+: Numri tre përsëritet kudo te vepra.
+? Pse vepra është e rëndësishme edhe për gjuhën?
+* U shkrua në gjuhën e popullit, jo në latinisht
+- U shkrua në greqishten e vjetër, si eposet e lashta
+- Është fjalori i parë i italishtes
+- U shkrua në latinisht, gjuhën e dijetarëve
+: Dantja ndihmoi të lindë italishtja letrare.
+
+# shekspir-hamleti | 11 | Letërsia botërore | Shekspir: “Hamleti” | tragjedia klaudi ofelia dyshimi hakmarrja
+. Fantazma e mbretit i thotë të birit, **Hamletit**: “Më vrau vëllai im.” Princi i Danimarkës duhet të hakmerret. Por a është e vërtetë?
+. Tragjedia nuk është vetëm për hakmarrjen. Është për **dyshimin** dhe për të vështirën: të veprosh.
+> Konflikti kryesor është **brenda** Hamletit. Temat: dyshimi, e vërteta dhe shtirja, vdekja, pushteti. Monologu “Të rrosh a të mos rrosh” është zemra e saj.
+~ Pse Hamleti vë në skenë një shfaqje në oborr?
++ Dyshimi | Nuk e di nëse fantazma thotë të vërtetën.
++ Prova | Aktorët luajnë një vrasje të ngjashme; Klaudi trembet.
+= Teatri zbulon fajtorin.
+! Hamleti nuk vonon nga frika e thjeshtë. Ai kërkon siguri dhe drejtësi.
+? Kush e vrau babanë e Hamletit?
+* Klaudi
+- Poloni
+- Laerti
+- Horaci
+: Klaudi e vrau të vëllanë, mori fronin dhe mbretëreshën.
+? Çfarë është monologu?
+* Fjala e gjatë e një personazhi me veten
+- Biseda e shkurtër mes dy personazheve në skenë
+- Kënga që kori këndon në fund të çdo akti
+- Shënimi i autorit për skenën dhe lëvizjet
+: Na fut në mendimet e personazhit.
+? Kush e përktheu “Hamletin” në shqip në mënyrë mjeshtërore?
+* Fan Noli
+- Naim Frashëri
+- Migjeni
+- De Rada
+: Noli përktheu disa tragjedi të Shekspirit.
+? Lidh personazhin me rolin.
+Gertruda => nëna e Hamletit
+Ofelia => e dashura e Hamletit
+Poloni => babai i Ofelisë
+Horaci => miku besnik
+: Rreth Hamletit pothuaj të gjithë luajnë një rol.
+? Cili është konflikti kryesor?
+* Lufta e Hamletit me vetveten
+- Lufta për tregti
+- Një garë vrapimi
+- Mosmarrëveshja për kufijtë
+: Ai lëkundet mes mendimit dhe veprimit.
+
+# gete-fausti-hygo | 11 | Letërsia botërore | Gëte: “Fausti” dhe Hygo: “Katedralja e Parisit” | mefistofeli kuazimodo esmeralda romantizmi
+. Dijetari **Faust** ka mësuar gjithçka dhe nuk është i lumtur. Bën marrëveshje me **Mefistofelin**: shpirtin në këmbim të përjetimit.
+. Te Hygo, kambanori **Kuazimodo** ka trup të shëmtuar dhe zemër të madhe. Ai e do vajzën rome Esmeralda.
+> Fausti: njeriu që kërkon pa u ndalur. Hygo: **kontrasti romantik**, e bukura pranë së shëmtuarës, e mira pranë së ligës; katedralja është pothuaj personazh.
+~ Krahaso Kuazimodon me priftin Klod Frolo.
++ Pamja | Kuazimodo trembet; Frolo respektohet.
++ Shpirti | Kuazimodo sakrifikohet; Frolo shkatërron.
+= Pamja të gënjen: kjo është antiteza e Hygoit.
+! Mefistofeli nuk e detyron Faustin. Fausti zgjedh vetë.
+? Çfarë i jep Fausti Mefistofelit?
+* Shpirtin
+- Librat
+- Shtëpinë
+- Zjarrin
+: Marrëveshja vlen nëse Fausti ngopet me çastin.
+? Çfarë kërkon Fausti?
+* Kuptimin dhe përvojën e plotë të jetës
+- Pasuri të madhe dhe tokë për familjen e tij
+- Rrugën e kthimit për në Trojë
+- Një punë si mësues në oborr
+: Dija e librave nuk i mjafton.
+? Kush është Kuazimodo?
+* Kambanori i katedrales
+- Arkidiakoni i katedrales
+- Një poet i rrugës
+- Kapiteni i rojave
+: Jeton në Notre-Dame.
+? Cila figurë e shpreh më mirë botën e Hygoit?
+* Antiteza
+- Anafora
+- Aliteracioni
+- Epiteti i përhershëm
+: Bukuria dhe shëmtia vihen përballë.
+? Cilit drejtim letrar i prin Hygoi?
+* Romantizmit francez
+- Realizmit rus
+- Klasicizmit grek
+- Letërsisë së absurdit
+: Ai u bë udhëheqësi i romantizmit në Francë.
+
+# balzak-xha-gorio | 12 | Letërsia botërore | Balzak: “Xha Gorio” | realizmi rastinjaku parisi paraja
+. Xha Gorio u jep vajzave gjithçka që ka. Ato vijnë vetëm kur u duhen para. Ai vdes i vetëm, në një pansion të varfër.
+. Pranë tij, studenti **Rastinjak** mëson si “ngjitesh” në Parisin e pasurisë.
+> **Realizmi**: shoqëria tregohet siç është, me hollësi të sakta. Tema: paraja që prish lidhjet njerëzore. Personazhi realist ndryshon nën trysninë e mjedisit.
+~ Çfarë mëson Rastinjaku në fund?
++ Fillimi | Student i ndershëm nga provinca.
++ Prova | Sheh si trajtohet Gorioi nga vajzat.
+= Vendos ta sfidojë Parisin me ligjet e vetë Parisit.
+! Gorioi nuk është vetëm viktimë. Dashuria e tij pa kufi i përkëdheli vajzat.
+? Cilit drejtim i takon romani?
+* Realizmit
+- Romantizmit
+- Epikës gojore
+- Letërsisë absurde
+: Përshkruan me saktësi shoqërinë e kohës.
+? Çfarë i shkatërron marrëdhëniet te romani?
+* Paraja dhe ambicia
+- Lufta dhe mërgimi
+- Magjia dhe mallkimi
+- Sëmundja e nënës
+: Vajzat e shohin të atin si burim parash.
+? Si quhet cikli i madh i romaneve të Balzakut?
+* Komedia njerëzore
+- Komedia hyjnore
+- Të mjerët
+- Odisea
+: Me dhjetëra vepra që përshkruajnë shoqërinë franceze. “Komedia hyjnore” është e Dantes.
+? Ku jeton Gorioi?
+* Në një pansion të varfër në Paris
+- Në një kështjellë jashtë qytetit
+- Në një pallat mbretëror në Danimarkë
+- Në një vilë buzë liqenit
+: Pansioni Voker mbledh njerëz nga shumë shtresa.
+? Çfarë e bën Rastinjakun personazh realist?
+* Ndryshon nga mjedisi ku jeton
+- Ka fuqi të mbinatyrshme
+- Është perëndi
+- Nuk ka të meta
+: Njeriu realist formohet nga rrethanat.
+
+# kafka-dhe-kamy | 12 | Letërsia botërore | Kafka: “Metamorfoza” dhe Kamy: “I huaji” | gregor samsa merso absurdi tjetersimi vetmia
+. Një mëngjes, **Gregor Samsa** zgjohet i kthyer në insekt. Familja shqetësohet më shumë për rrogën e tij sesa për të.
+. Te Kamy, **Mersoi** nuk qan në varrimin e nënës. Shoqëria e gjykon edhe për këtë, jo vetëm për krimin.
+> Kafka: **tjetërsimi**, njeriu që vlen vetëm sa kohë është i dobishëm. Kamy: **absurdi**, njeriu kërkon kuptim, bota hesht. Të dy shkruajnë me stil të thatë dhe të qartë.
+~ Pse Kafka e tregon mrekullinë me gjuhë të ftohtë?
++ Ngjarja | E pamundur: njeriu bëhet insekt.
++ Toni | I zakonshëm, si raport zyre.
+= Kontrasti na bën ta ndiejmë vetminë si diçka të përditshme.
+! Absurdi te Kamy nuk do të thotë “marrëzi”. Është përplasja mes nevojës për kuptim dhe heshtjes së botës.
+? Çfarë ndodh me Gregor Samsën?
+* Zgjohet i kthyer në insekt
+- Niset si ushtar për në luftë
+- Arrestohet pa e ditur arsyen
+- Humbet në pyll gjatë një udhëtimi
+: Është fjalia e parë e novelës.
+? Çfarë është tjetërsimi?
+* Humbja e lidhjes me të tjerët dhe me veten
+- Udhëtimi i gjatë jashtë vendlindjes për punë
+- Përsëritja e tingujve në fund të vargut
+- Ndryshimi i emrit para botimit
+: Gregori bëhet i huaj në shtëpinë e vet.
+? Kush është personazhi kryesor te “I huaji”?
+* Mersoi
+- Rastinjaku
+- Horaci
+- Fausti
+: Ai rrëfen në vetën e parë.
+? Pse Mersoi duket “i huaj”?
+* Nuk i shtir ndjenjat që shoqëria pret
+- Flet një gjuhë që askush në qytet s’e kupton
+- Ka ardhur në Algjeri nga një vend tjetër
+- Fsheh nga të tjerët se e kërkon policia
+: Ai nuk gënjen për ndjenjat e veta.
+? Lidh veprën me temën.
+Metamorfoza => tjetërsimi
+I huaji => absurdi
+Xha Gorio => pushteti i parasë
+Hamleti => dyshimi
+: Tema është për çfarë flet vepra në thelb.

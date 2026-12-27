@@ -1,0 +1,36 @@
+# Proceset natyrore
+Rrotullimi rreth boshtit => dita dhe nata, rreth 24 orë
+Lëvizja rreth Diellit me bosht të pjerrët => stinët
+Gjerësia gjeografike => largësia nga ekuatori, 0° deri 90°
+Gjatësia gjeografike => largësia nga Grinuiçi, 0° deri 180°
+15° gjatësi => 1 orë ndryshim
+Ajri: gazi më i shumtë => azoti, rreth 78%
+Oksigjeni në ajër => rreth 21%
+Temperatura kur ngjitemi 1000 m => ulet rreth 6 °C
+Era fryn => nga trysnia e lartë te e ulëta
+Baticat => i shkakton kryesisht Hëna
+Hipoqendra => ku nis tërmeti, në thellësi
+Epiqendra => pika mbi të, në sipërfaqe
+Kufi divergjent => pllakat largohen
+Kufi konvergjent => pllakat përplasen
+Kufi transform => pllakat rrëshqasin anash
+Izohipset => vija me lartësi të njëjtë
+Shkëmb magmatik => graniti
+Shkëmb sedimentar => gëlqerori
+Shkëmb metamorfik => mermeri
+Marrëveshja e Parisit => 2015, ngrohja shumë nën 2 °C
+# Njerëzit, vendet dhe rajonet
+Lumi më i gjatë i Shqipërisë => Drini
+Lumi park kombëtar => Vjosa
+Ndarja e Shqipërisë => 12 qarqe dhe 61 bashki
+Dy fushat e mëdha të Kosovës => Dukagjini dhe Fusha e Kosovës
+Kaskada e Drinit => Fierza, Komani, Vau i Dejës
+Dendësia e popullsisë => {banorë/km²}
+Shtimi natyror => lindje − vdekje
+Sektori parësor => bujqësi, peshkim, miniera
+Sektori dytësor => industri, ndërtim, energji
+Sektori tretësor => shërbime, turizëm, tregti
+Kontinenti më i madh => Azia
+Oqeani më i madh => Paqësori
+IZHNJ mat => jetëgjatësinë, arsimin, të ardhurat
+Zëvendësimi i brezave => rreth 2,1 fëmijë për grua

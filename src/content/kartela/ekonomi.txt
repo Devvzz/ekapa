@@ -1,0 +1,38 @@
+# Tregu dhe firma
+Pakica => burime të kufizuara, dëshira pa fund
+Kostoja oportune => alternativa më e mirë që humb
+Ekuilibri i tregut => sasia e kërkuar = sasia e ofruar
+Çmimi mbi ekuilibrin => tepricë malli
+Çmimi nën ekuilibrin => mungesë malli
+Elasticiteti i kërkesës => {ndryshimi % i sasisë/ndryshimi % i çmimit}
+Kërkesë joelastike => E < 1: blihet pothuaj njësoj
+Fitimi => të ardhurat − kostot
+Fitimi më i madh kur => MR = MC
+Kosto fikse => nuk ndryshon me sasinë: qiraja
+Kosto variabile => rritet me sasinë: mielli
+Monopoli => një firmë e vetme
+Oligopoli => pak firma të mëdha
+# Shteti dhe paraja
+Deficiti => shpenzimet kalojnë të ardhurat
+PBB => C + I + G + (X − M)
+PBB reale => pa ndikimin e çmimeve
+Norma e papunësisë => {të papunët/forca e punës} × 100%
+Recesioni => ekonomia tkurret për disa muaj
+Inflacioni => rritja e përgjithshme e çmimeve
+Objektivi i Bankës së Shqipërisë => inflacion 3%
+Interesi real => interesi nominal − inflacioni
+Kur rritet norma bazë => kredia shtrenjtohet
+Eksternaliteti negativ => dëm për të tjerët: ndotja
+Malli publik => drita e rrugës
+Multiplikatori i shpenzimeve => {1/1 − MPC}
+# Tregtia ndërkombëtare
+Bilanci tregtar => eksport − import
+Leku i fortë => importi lirohet, eksporti vështirësohet
+Avantazhi krahasues => kosto oportune më e ulët
+Dogana => taksë mbi importin
+# Financat dhe sipërmarrja
+Rregulli 50–30–20 => nevoja, dëshira, kursim
+Fondi i emergjencës => para të lëna për të papriturat
+Vlera e ardhshme FV => PV × (1 + r)ⁿ
+Vlera aktuale PV => {FV/(1 + r)ⁿ}
+NEI => norma që përfshin edhe komisionet

@@ -1,0 +1,49 @@
+# Numri
+A ∩ B => elementet që janë në të dyja bashkësitë
+A ∪ B => të gjitha elementet, secili një herë
+PMP => pjesëtuesi më i madh i përbashkët
+SHVP => shumëfishi më i vogël i përbashkët
+aᵐ × aⁿ => aᵐ⁺ⁿ
+aᵐ : aⁿ => aᵐ⁻ⁿ
+a⁰, kur a ≠ 0 => 1
+a⁻ⁿ => {1/aⁿ}
+Shuma me interes të përbërë pas n vjetësh => S₀ × (1 + p)ⁿ
+# Matja
+Perimetri i rrethit => 2πr
+Syprina e rrethit => πr²
+Vëllimi i cilindrit => πr² × h
+1 litër => 1 dm³
+sin α te trekëndëshi kënddrejtë => {përballë/hipotenuzë}
+cos α te trekëndëshi kënddrejtë => {pranë/hipotenuzë}
+sin²α + cos²α => gjithmonë 1
+# Gjeometria
+Teorema e Pitagorës (katetet a, b, hipotenuza c) => a² + b² = c²
+Shuma e këndeve të trekëndëshit => 180°
+Drejtëza paralele => k₁ = k₂
+Drejtëza pingule => k₁ × k₂ = −1
+Raporti i syprinave te figurat e ngjashme me raport k => k²
+Teorema e kosinusit => a² = b² + c² − 2bc cos A
+Këndi rrethor mbi diametër => 90°
+# Algjebra dhe funksioni
+(a + b)² => a² + 2ab + b²
+a² − b² => (a − b)(a + b)
+Dallori D i ax² + bx + c = 0 => b² − 4ac
+Rrënjët e ax² + bx + c = 0 => {−b ± √D/2a}
+Vargu aritmetik, kufiza aₙ => a₁ + (n − 1) × d
+Vargu gjeometrik, kufiza aₙ => a₁ × qⁿ⁻¹
+logₐ b = c do të thotë => aᶜ = b
+log(m × n) => log m + log n
+Derivati i xⁿ => n × xⁿ⁻¹
+Derivati i sin x => cos x
+Derivati i cos x => −sin x
+∫xⁿ dx, kur n ≠ −1 => {xⁿ⁺¹/n + 1} + C
+Integrali i caktuar nga a te b => F(b) − F(a)
+f′(x) > 0 => funksioni rritet
+# Statistika dhe probabiliteti
+Mesatarja => shuma : numri i vlerave
+Mesorja => vlera në mes, pasi i rendisim
+Moda => vlera që përsëritet më shumë
+P(A) => {rastet e favorshme/të gjitha rastet}
+P(jo A) => 1 − P(A)
+P(A dhe B), kur janë të pavarura => P(A) × P(B)
+C(n; k) => {n!/k!(n − k)!}

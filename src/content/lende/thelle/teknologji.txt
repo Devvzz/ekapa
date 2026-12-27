@@ -1,0 +1,879 @@
+// Niveli i lartë i teknologjisë. Çdo mësim ka një burim zyrtar; shembujt e kodit janë provuar me Python 3.12, SQLite dhe Node.
+
+# python-lista-dhe-funksione | 10 | Programimi | Python: listat dhe funksionet në thellësi | list append sort slice parametra return comprehension
+. Një program i mirë ndërtohet si me Lego: **funksione** të vogla, secila me një punë të vetme.
+. **Lista** mban shumë vlera me radhë, dhe mund të ndryshojë gjatë punës.
+> l[0] i pari, l[-1] i fundit, l[1:3] nga vendi 1 deri para vendit 3. l.append(x) shton në fund, len(l) numëron. return kthen vlerën; print vetëm e shfaq.
+~ l = [3, 8, 1]. Çfarë jep l[1:3] pas l.append(9)?
++ Shto | Lista bëhet [3, 8, 1, 9].
++ Prerja | Vendet 1 dhe 2; vendi 3 nuk hyn.
+= [8, 1]
+! Funksioni pa return jep None. Nëse e ruan rezultatin e tij në një ndryshore, nuk ke asgjë.
+@ Python Tutorial: Data Structures, python.org | https://docs.python.org/3/tutorial/datastructures.html
+& Dy emra, një listë | Pas x = [3, 8, 1] dhe y = x ka vetëm **një** listë me dy emra. y.append(9) ndryshon edhe x. Për kopje të vërtetë shkruaj y = x.copy().
+& Listë me një rresht | [n * n for n in range(1, 6) if n % 2 == 1] lexohet: merr n * n për çdo n nga 1 te 5, por vetëm kur n është tek. Del [1, 9, 25].
+& Parametra me vlerë të gatshme | def sip(a, b=2): return a * b. Thirrja sip(5) përdor b = 2, thirrja sip(5, 3) e ndryshon. Mos vër listë si vlerë të gatshme: krijohet një herë dhe mbetet e njëjta në çdo thirrje.
+~ Shkruaj një funksion që jep mesataren e një liste notash, pa u prishur te lista bosh.
++ Emri | def mesatarja(notat):
++ Rasti bosh | if not notat: return 0
++ Llogaria | return sum(notat) / len(notat)
+= Rasti i veçantë kontrollohet para pjesëtimit
+? l = [5, 6, 7, 8]. Çfarë është l[-1]?
+$ 8 | | 8
+: Numrat negativë numërojnë nga fundi.
+? Sa elementë ka l[2:5] kur l ka 10 elementë?
+$ 3 | | 5-2
+: Vendet 2, 3 dhe 4.
+? Çfarë bën return?
+* Kthen një vlerë te kush e thirri
+- E shfaq vlerën në ekran
+- E përsërit funksionin nga fillimi
+- Fshin parametrat
+: print shfaq, return kthen.
+? def sip(a, b=2): return a * b. Sa është sip(7)?
+$ 14 | | 7*2
+: b merr vlerën e gatshme 2.
+? Lidh komandën me punën.
+l.append(4) => shton në fund
+len(l) => numëron elementët
+l.sort() => e rendit listën
+sum(l) => mbledh vlerat
+: sort e ndryshon vetë listën.
+?? x = [1, 2]; y = x; y.append(3). Sa është len(x)?
+$ 3 | | 3
+: x dhe y janë e njëjta listë.
+?? Sa është sum([n * n for n in range(4)])?
+$ 14 | | 0+1+4+9
+: Vlerat e n janë 0, 1, 2, 3.
+?? def shto(a, l=[]): l.append(a); return l. Pas shto(1), çfarë jep shto(2)?
+* [1, 2]
+- [2]
+- [2, 1]
+- Një gabim
+: Lista e gatshme krijohet vetëm një herë dhe mbahet mend.
+?? m = 5. Funksioni def g(n): n = n + 1 thirret me g(m). Sa është m pastaj?
+$ 5 | | 5
+: n është emër i ri brenda funksionit; m nuk preket.
+
+# python-fjalore-dhe-skedare | 11 | Programimi | Python: fjalorët, gabimet dhe skedarët | dict celes vlere try except open with json csv
+. Lista gjen me numër vendi. **Fjalori** (dict) gjen me emër: notat["Ana"].
+. Që të dhënat të mos humbasin kur mbyllet programi, ruhen në **skedar**.
+> d = {"Ana": 9}: çelësi "Ana", vlera 9. d.get(k, 0) jep 0 kur çelësi mungon. with open("a.txt", encoding="utf-8") as f: e hap skedarin dhe e mbyll vetë.
+~ Numëro shkronjat e fjalës "banane".
++ Fillimi | c = {}
++ Cikli | for s in "banane": c[s] = c.get(s, 0) + 1
++ Rezultati | b: 1, a: 2, n: 2, e: 1.
+= Fjalori ka katër çelësa, një për çdo shkronjë të ndryshme
+! d["Zana"] për një çelës që mungon e ndal programin me KeyError. Përdor get ose pyet: "Zana" in d.
+@ Python Tutorial: Input and Output, python.org | https://docs.python.org/3/tutorial/inputoutput.html
+& Pse fjalori është i shpejtë | Python llogarit nga çelësi një numër (hash) dhe shkon drejt te vendi i tij. Prandaj kërkimi zgjat pothuajse njësoj me 10 ose me 10 milionë çelësa, kurse te lista duhet parë një nga një.
+& Gabimet pritet të ndodhin | try: provo; except ValueError: çfarë bëj nëse nuk shkon. Kap vetëm gabimin që pret. Një except bosh i fsheh edhe gabimet e tua dhe programi gënjen në heshtje.
+& Mënyrat e hapjes | "r" lexon, "w" shkruan nga e para dhe **fshin** çfarë kishte, "a" shton në fund. Shkruaj gjithmonë encoding="utf-8", që ë dhe ç të mos prishen.
+~ Lexo një numër nga përdoruesi pa u rrëzuar programi.
++ Provo | try: n = int(input("Mosha: "))
++ Kap | except ValueError: print("Shkruaj një numër")
++ Pse | int("abc") jep pikërisht ValueError.
+= Programi përgjigjet në vend që të rrëzohet
+? d = {"Ana": 9, "Ben": 7}; d["Ana"] = 10. Sa çelësa ka d?
+$ 2 | | 2
+: Çelësi ekzistues vetëm ndërron vlerën.
+? Me të njëjtin d, çfarë jep d.get("Zana", 0)?
+$ 0 | | 0
+: Është vlera rezervë.
+? Cila mënyrë e fshin përmbajtjen e vjetër të skedarit?
+* "w"
+- "r"
+- "a"
+- Asnjëra
+: w do të thotë shkruaj nga fillimi.
+? int("abc") jep
+* ValueError
+- 0, pa asnjë gabim
+- SyntaxError
+- AttributeError
+: Teksti nuk është numër.
+? Pse përdoret with te skedarët?
+* Skedari mbyllet vetë, edhe kur ka gabim
+- Skedari lexohet shumë herë më shpejt
+- Skedari mbrohet me fjalëkalim
+- Pa të, open nuk punon fare
+: Kështu nuk humbet asgjë e pashkruar.
+?? d = {"Ana": 9, "Ben": 7}. Çfarë jep 7 in d?
+* False
+- True
+- "Ben"
+- Një gabim
+: in kërkon te çelësat, jo te vlerat.
+?? Sa është len(set("banane"))?
+$ 4 | | 4
+: set mban çdo shkronjë vetëm një herë: b, a, n, e.
+?? Një listë me 1 000 000 emra dhe një fjalor me po aq çelësa. Ku ndihet dallimi më shumë?
+* Te kërkimi i një emri
+- Te shtimi i një emri në fund
+- Te numërimi me len
+- Nuk ka dallim
+: Lista shikon një nga një, fjalori shkon drejt.
+?? Programi hap "ditari.txt" me "w" çdo ditë dhe shkruan një rresht. Pas 30 ditësh sa rreshta ka skedari?
+$ 1 | | 1
+: Çdo hapje me w e zbraz. Duhej "a".
+
+# python-objektet | 12 | Programimi | Programimi i orientuar nga objektet | klase objekt metode trashegimi kapsulim self
+. Një llogari bankare ka të dhëna (gjendjen) dhe veprime (depozito, tërhiq). **Klasa** i mban bashkë në një vend.
+. Klasa është vizatimi i shtëpisë; **objekti** është shtëpia e ndërtuar.
+> class Llogari: def __init__(self, g): self.gjendja = g. __init__ thirret kur krijohet objekti. self është vetë objekti. Trashëgimia: class Kursim(Llogari).
+~ Llogaria ka 1000 lekë. depozito(500), pastaj terhiq(2000), që kthen False kur nuk ka para. Sa mbetet?
++ Depozita | 1000 + 500 = 1500.
++ Tërheqja | 2000 > 1500, prandaj refuzohet.
+= 1500 lekë: klasa e mbrojti rregullin
+! Çdo metodë e do self si parametër të parë. Pa të, Python ankohet për numrin e parametrave.
+@ Python Tutorial: Classes, python.org | https://docs.python.org/3/tutorial/classes.html
+& Katër idetë | **Kapsulimi**: të dhënat ndryshohen vetëm me metoda. **Abstraksioni**: përdoruesi sheh çfarë bën, jo si. **Trashëgimia**: klasa e re merr gjithçka nga e vjetra. **Polimorfizmi**: e njëjta thirrje, sjellje sipas objektit.
+& Trashëgimi apo përbërje | Pyet: "**është** një" apo "**ka** një"? Kursimi është një llogari: trashëgimi. Makina ka një motor: motori ruhet brenda saj. Trashëgimia e tepërt e bën kodin të vështirë për t'u ndryshuar.
+~ class Kafshe: def ze(self): return "...". class Qen(Kafshe): def ze(self): return "ham". Çfarë jep Qen().ze()?
++ Kërkimi | Python shikon së pari te klasa Qen.
++ Gjetja | Atje ka ze, prandaj e Kafshe-s nuk përdoret.
+= "ham": metoda u rishkrua
+? Çfarë është objekti?
+* Një shembull i krijuar nga klasa
+- Një skedar me kod që e importojmë
+- Një emër tjetër për funksionin e klasës
+- Një lloj cikli që përsërit metodat
+: Nga një klasë dalin shumë objekte.
+? Kur thirret __init__?
+* Kur krijohet objekti
+- Kur mbyllet programi
+- Kur ndodh një gabim
+- Në çdo print
+: Ai përgatit të dhënat e para.
+? class Kursim(Llogari) do të thotë që Kursim
+* trashëgon nga Llogari
+- krijon një Llogari
+- fshin Llogari
+- është kopje e pavarur
+: Merr të dhënat dhe metodat e saj.
+? Lidh idenë me kuptimin.
+Kapsulimi => të dhënat ruhen pas metodave
+Trashëgimia => klasa e re merr nga e vjetra
+Polimorfizmi => e njëjta thirrje, sjellje tjetër
+: Janë shtyllat e kësaj mënyre programimi.
+? Kursimi ka 1500 lekë. interes(10) shton 10%. Sa bëhet?
+$ 1650 | lekë | 1500*1,1
+: 1500 plus 150.
+?? a = Llogari(100); b = a; b.depozito(50). Sa është a.gjendja?
+$ 150 | | 100+50
+: a dhe b janë dy emra për të njëjtin objekt.
+?? Cila lidhje është më e mirë me përbërje se me trashëgimi?
+* Shkollë dhe Klasë
+- Kafshë dhe Qen
+- Figurë dhe Trekëndësh
+- Automjet dhe Autobus
+: Shkolla ka klasa; klasa nuk është një lloj shkolle.
+?? isinstance(Qen(), Kafshe) jep
+* True
+- False
+- "Qen"
+- Një gabim
+: Objekti i klasës së trashëguar i përket edhe klasës së parë.
+
+# kerkimi-dhe-kompleksiteti | 12 | Programimi | Kërkimi, renditja dhe kompleksiteti | algoritem kerkim binar big o n log n flluska merge
+. Dy programe japin të njëjtën përgjigje: njëri në një sekondë, tjetri në një vit. **Kompleksiteti** tregon si rritet puna kur rriten të dhënat.
+. Shkruhet me O: O(n) do të thotë "dy herë më shumë të dhëna, dy herë më shumë punë".
+> O(1): fjalori. O(log n): kërkimi binar. O(n): kërkimi një nga një. O(n log n): renditja e mirë. O(n²): dy cikle njëri brenda tjetrit.
+~ Kërko 31 në listën e renditur [3, 7, 12, 18, 25, 31, 40] me kërkim binar.
++ Mesi | 18 < 31, prandaj hidhet gjysma e majtë.
++ Mesi i ri | Mbeten 25, 31, 40; mesi është 31.
+= Gjetur me 2 krahasime, në vend të 6
+! Kërkimi binar punon **vetëm** kur lista është e renditur.
+@ Moduli bisect, python.org | https://docs.python.org/3/library/bisect.html
+& Pse logaritëm | Çdo krahasim e përgjysmon listën: 1000, 500, 250… Pas k hapash mbeten rreth n : 2ᵏ elementë. Meqë 2¹⁰ = 1024, për 1000 elementë mjaftojnë 10 hapa. Për një milion mjaftojnë 20.
+& Renditja me bashkim | Ndaj listën përgjysmë, rendit secilën gjysmë, bashkoji. Ka rreth log₂n nivele dhe në çdo nivel preken n elementë: O(n log n). Renditja me flluskë krahason çdo çift: rreth {n²/2}. Për 1 000 000 elementë, 20 milionë hapa kundër 500 miliardë.
+& Çfarë nuk thotë O | Konstantet dhe memorien. Për 10 elementë algoritmi "i keq" mund të jetë më i shpejtë. O tregon rritjen, jo sekondat.
+~ Një program O(n²) punon 1 sekondë për n = 1000. Sa zgjat për n = 10 000?
++ Rritja | n u bë 10 herë.
++ Puna | 10² = 100 herë.
+= Rreth 100 sekonda
+? Sa krahasime më së shumti do kërkimi një nga një në 500 elementë?
+$ 500 | | 500
+: Rasti më i keq: është i fundit ose mungon.
+? Cili kusht duhet për kërkimin binar?
+* Lista e renditur
+- Lista e shkurtër
+- Vetëm numra çift
+- Pa përsëritje
+: Përndryshe nuk dimë cilën gjysmë të hedhim.
+? Programi O(n) zgjat 3 s për 1000 rreshta. Sa sekonda afërsisht për 4000?
+$ 12 | s | 3*4
+: Rritet njësoj si të dhënat.
+? Cili rritet më ngadalë?
+* O(log n)
+- O(n)
+- O(n²)
+- O(n log n)
+: Kur n dyfishohet, shtohet vetëm një hap.
+? Dy cikle for me n hapa, njëri brenda tjetrit, japin
+* O(n²)
+- O(2n)
+- O(n)
+- O(log n)
+: Për çdo hap të jashtëm ka n të brendshëm.
+?? Sa krahasime më së shumti do kërkimi binar në 1 000 000 elementë?
+$ 20 | | 20
+: 2²⁰ është pak mbi një milion, 2¹⁹ është më pak.
+?? Do të kërkosh vetëm **një herë** në një listë të parenditur. Çfarë është më mirë?
+* Kërko një nga një
+- Renditi, pastaj kërkim binar
+- Renditi dy herë
+- Përdor dy cikle
+: Renditja O(n log n) kushton më shumë se një kërkim O(n).
+?? Një program O(n²) zgjat 2 s për n = 500. Sa sekonda për n = 2000?
+$ 32 | s | 2*(2000:500)^2
+: n u bë 4 herë, puna 16 herë.
+?? Kërko çifte me shumë 100 në listë. Me një set mund të bëhet me
+* O(n)
+- O(n²)
+- O(log n)
+- O(1)
+: Për çdo x pyet a është 100 − x te set-i, që kushton O(1).
+
+# rekursioni | 12 | Programimi | Rekursioni: funksioni që thërret veten | faktorial fibonaci hanoi baza memorizim cache
+. Si numëron njerëzit para teje në radhë? Pyet atë që ke përpara: "sa ke ti?" dhe shto një. Ai bën të njëjtën gjë. Ky është **rekursioni**.
+> Dy pjesë: **baza** (rasti që zgjidhet menjëherë) dhe **hapi** (i njëjti problem, por më i vogël). def fakt(n): return 1 if n == 0 else n * fakt(n - 1).
+~ Ndiq fakt(4).
++ Zbritja | 4 × fakt(3), 3 × fakt(2), 2 × fakt(1), 1 × fakt(0).
++ Baza | fakt(0) jep 1.
++ Ngjitja | 1, 2, 6, 24.
+= 24
+! Pa bazë, funksioni thërret veten pa fund dhe Python e ndal me RecursionError.
+@ Moduli functools (cache dhe lru_cache), python.org | https://docs.python.org/3/library/functools.html
+& Lidhja me induksionin | Baza është n = 0, hapi është kalimi nga n − 1 te n. Për të vërtetuar që një funksion rekursiv është i saktë, bën pikërisht një vërtetim me induksion.
+& Fibonaçi dhe punët e përsëritura | fib(n) = fib(n − 1) + fib(n − 2) e llogarit fib(2) shumë herë. Numri i thirrjeve rritet pothuajse si 1,6ⁿ. Me @lru_cache përgjigjet mbahen mend: fib(50) del menjëherë, me vetëm 51 llogaritje.
+~ Kullat e Hanoit: sa lëvizje duhen për 3 disqe?
++ Ideja | Zhvendos 2 disqet sipër, zhvendos të madhin, kthe 2 disqet mbi të.
++ Formula | L(n) = 2 × L(n − 1) + 1, me L(0) zero.
++ Vlerat | 1, 3, 7.
+= 7, dhe në përgjithësi 2ⁿ − 1
+? Çfarë është baza e rekursionit?
+* Rasti që zgjidhet pa thirrje të re
+- Thirrja e parë e funksionit
+- Numri më i madh i thirrjeve
+- Rreshti ku funksioni thërret veten
+: Ajo e ndal zinxhirin.
+? Sa jep fakt(5)?
+$ 120 | | 5*4*3*2
+: 5 × fakt(4).
+? Çfarë ndodh pa bazë?
+* RecursionError
+- Kthehet 0
+- Programi shpejtohet
+- Asgjë
+: Python ka kufi për thirrjet e hapura.
+? Sa lëvizje duhen për 6 disqe të Hanoit?
+$ 63 | | 2^6-1
+: 2⁶ − 1.
+? def h(n): return 0 if n == 0 else n % 10 + h(n // 10). Sa jep h(2741)?
+$ 14 | | 2+7+4+1
+: Mbledh shifrat.
+?? def r(t): return t if len(t) < 2 else r(t[1:]) + t[0]. Çfarë jep r("libri")?
+$$ irbil
+: E kthen fjalën mbrapsht.
+?? Sa thirrje gjithsej bën fib(5) pa cache, kur baza është n < 2?
+$ 15 | | 15
+: T(n) = 1 + T(n − 1) + T(n − 2): 1, 1, 3, 5, 9, 15.
+?? Një lojë ka 64 disqe Hanoi dhe një lëvizje në sekondë. Koha është
+* miliarda shekuj
+- rreth një vit
+- rreth 64 orë
+- rreth një shekull
+: 2⁶⁴ sekonda janë rreth 585 miliardë vjet.
+?? Çfarë ruan lru_cache?
+* Përgjigjet e llogaritura më parë
+- Kodin burimor të funksionit
+- Gabimet e fundit të funksionit rekursiv
+- Ndryshoret globale të programit
+: Për të njëjtin n nuk punon përsëri.
+
+# bazat-e-te-dhenave-sql | 11 | Programimi | Bazat e të dhënave dhe SQL | tabele rresht kolone select where group by avg count
+. Shkolla ka mijëra nxënës, banka miliona llogari. Skedarët nuk mjaftojnë: duhet një **bazë të dhënash**.
+. Me **SQL** nuk thua si të kërkohet, por **çfarë** do. Baza e gjen vetë rrugën.
+> SELECT kolonat FROM tabela WHERE kushti ORDER BY kolona. Përmbledhjet: COUNT, SUM, AVG, MIN, MAX, me GROUP BY për çdo grup.
+~ Tabela nxenesi: Ana 10, Ben 10, Eri 11 (emri, klasa). Gjej emrat e klasës 10 sipas alfabetit.
++ Çfarë | SELECT emri FROM nxenesi
++ Kushti | WHERE klasa = 10
++ Radha | ORDER BY emri
+= Ana, Ben
+! WHERE filtron rreshtat **para** grupimit, HAVING filtron grupet **pas** tij.
+@ PostgreSQL: The SQL Language | https://www.postgresql.org/docs/current/tutorial-sql.html
+& Radha e vërtetë e punës | Shkruhet SELECT i pari, por baza punon kështu: FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY. Prandaj në WHERE nuk mund të përdorësh AVG: grupet ende nuk ekzistojnë.
+& Transaksioni | Transferta heq nga një llogari dhe shton te tjetra. Nëse rryma ikën në mes, duhet të ndodhin të dyja ose asnjëra: BEGIN … COMMIT. Vetitë quhen ACID: e pandashme, e qëndrueshme me rregullat, e izoluar, e ruajtur përgjithmonë.
+& Indeksi | Pa indeks baza lexon çdo rresht; me indeks kërkon si në fund të librit, O(log n). Çmimi: çdo shkrim e përditëson edhe indeksin.
+~ Tabela nota: (Ana, mat, 9), (Ana, fiz, 7), (Ben, mat, 6), (Eri, mat, 10). Cilët nxënës kanë mesatare 8 ose më shumë?
++ Grupimi | GROUP BY nxënësin: Ana 8, Ben 6, Eri 10.
++ Kushti mbi grupin | HAVING AVG(vlera) >= 8
+= Ana dhe Eri
+? Cila pjesë zgjedh rreshtat?
+* WHERE
+- SELECT
+- ORDER BY
+- FROM
+: SELECT zgjedh kolonat.
+? Notat janë 9, 7, 6, 10. Çfarë jep SELECT COUNT(*) FROM nota WHERE vlera >= 7?
+$ 3 | | 3
+: 9, 7 dhe 10.
+? Lidh funksionin me kuptimin.
+COUNT => numëron rreshtat
+AVG => mesatarja
+SUM => shuma
+MAX => më e madhja
+: Të gjitha japin një vlerë për grup.
+? Notat në matematikë janë 9, 6, 9. Sa jep AVG?
+$ 8 | | 24:3
+: 24 pjesëtuar me 3.
+? ORDER BY emri
+* rendit rezultatin
+- fshin përsëritjet
+- krijon një tabelë
+- numëron emrat
+: DESC në fund e kthen mbrapsht.
+?? Cila komandë është e gabuar?
+* SELECT klasa FROM nxenesi WHERE COUNT(*) > 5
+- SELECT COUNT(*) FROM nxenesi
+- SELECT klasa FROM nxenesi GROUP BY klasa
+- SELECT emri FROM nxenesi WHERE klasa > 9
+: Përmbledhja nuk lejohet në WHERE; duhet GROUP BY me HAVING.
+?? Transferta ndërpritet pasi u hoqën paratë, por para se të shtoheshin. Çfarë bën transaksioni?
+* E kthen gjithçka si në fillim
+- I fshin të dyja llogaritë nga tabela
+- E përfundon vetë shtesën më vonë
+- E dyfishon shumën e transferuar
+: Quhet ROLLBACK.
+?? UPDATE nota SET vlera = 10 pa WHERE ndryshon
+* të gjithë rreshtat
+- vetëm të parin
+- asnjë rresht
+- vetëm notat bosh
+: Prandaj WHERE provohet së pari me SELECT.
+
+# sql-lidhjet-dhe-injeksioni | 12 | Siguria | SQL: lidhja e tabelave dhe sulmi me injeksion | join celes primar i huaj normalizim owasp parametra
+. Emrin e nxënësit nuk e shkruajmë te çdo notë. E ruajmë një herë, me një numër, dhe notat mbajnë vetëm **numrin**.
+. Por një bazë e mirë e lidhur keq me faqen mund të vidhet me një rresht të vetëm teksti.
+> **Çelësi primar** e bën rreshtin të vetëm. **Çelësi i huaj** tregon te një tabelë tjetër. JOIN … ON i bashkon. Teksti i përdoruesit nuk ngjitet kurrë në SQL: kalon si **parametër**.
+~ nxenesi(id, emri) dhe nota(nxenesi_id, lenda, vlera). Gjej kush ka notë në fizikë.
++ Bashko | FROM nxenesi JOIN nota ON nota.nxenesi_id = nxenesi.id
++ Filtro | WHERE lenda = 'fiz'
+= SELECT emri me këto dy pjesë jep Ana
+! JOIN pa kushtin ON e lidh çdo rresht me çdo rresht: 3 nxënës dhe 4 nota japin 12 rreshta pa kuptim.
+@ OWASP: SQL Injection Prevention | https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
+& Si ndodh sulmi | Kodi i keq ngjit tekstin: "… WHERE emri = '" + emri + "'". Kush shkruan x' OR '1'='1 e bën kushtin gjithmonë të vërtetë, dhe dalin **të gjithë** përdoruesit. Në provën tonë me 3 nxënës dolën të tre.
+& Mbrojtja | Me parametër, execute("SELECT * FROM nxenesi WHERE emri = ?", (emri,)), i njëjti tekst kërkohet si emër i çuditshëm dhe nuk gjen asgjë. Shto edhe llogari baze me sa më pak të drejta. Provo vetëm në sistemet e tua: hyrja në të huaja është vepër penale.
+& Normalizimi | Çdo fakt ruhet në një vend të vetëm. Nëse adresa e nxënësit është te 50 nota, një ndryshim i harruar krijon dy të vërteta.
+~ Libra dhe autorë: një libër ka disa autorë, një autor disa libra. Si ruhet?
++ Problemi | Një kolonë "autori" mban vetëm një.
++ Zgjidhja | Tabelë e tretë: liber_autor(liber_id, autor_id).
+= Lidhja shumë-me-shumë do tabelë ndërmjetëse
+? Çelësi primar duhet të jetë
+* i vetëm për çdo rresht
+- gjithmonë emri
+- i njëjtë te të gjithë
+- i fshehtë
+: Prandaj përdoret një numër, jo emri.
+? nota.nxenesi_id është
+* çelës i huaj
+- çelës primar
+- indeks
+- parametër
+: Tregon te tabela nxenesi.
+? Mbrojtja kryesore ndaj injeksionit është
+* pyetja me parametra
+- fjalëkalimi i gjatë
+- fshehja e faqes
+- një logo sigurie
+: OWASP e vë në vend të parë.
+? Dy tabela me 5 dhe 6 rreshta lidhen pa kusht. Sa rreshta dalin?
+$ 30 | | 5*6
+: Çdo rresht me çdo rresht.
+? Një fakt që ruhet në shumë vende sjell rrezikun e
+* vlerave që nuk përputhen
+- injeksionit
+- humbjes së rrymës
+- renditjes së gabuar
+: Ndryshohet njëri vend dhe harrohet tjetri.
+?? Nxënësit janë 3 dhe notat 4, secila e një nxënësi ekzistues. Sa rreshta jep JOIN me kushtin e saktë?
+$ 4 | | 4
+: Çdo notë gjen saktësisht një nxënës.
+?? Një nxënës i ri pa asnjë notë: a shfaqet te JOIN i zakonshëm?
+* Jo, duhet LEFT JOIN
+- Po, me notën 0
+- Po, dy herë
+- Vetëm me ORDER BY
+: JOIN mban vetëm rreshtat që gjejnë çift.
+?? Faqja i heq thonjëzat nga teksti, por ende e ngjit në SQL. Kjo është
+* mbrojtje e pasigurt
+- mbrojtje e plotë
+- më mirë se parametrat
+- e panevojshme, sepse baza mbrohet vetë
+: Ka mënyra pa thonjëza, p.sh. te numrat. Parametri e ndan kodin nga e dhëna.
+
+# javascript-bazat | 10 | Programimi | JavaScript: faqja që përgjigjet | let const funksion shigjete dom event array map filter
+. HTML është skeleti, CSS rrobat. **JavaScript** e bën faqen të përgjigjet kur shtyp një buton.
+. Punon në çdo shfletues: shtyp F12, hap Console dhe provo.
+> const nuk rilidhet, let po. Funksioni: const f = x => x * 2 + 1. Krahasimi: gjithmonë ===. Butoni: b.addEventListener("click", veprimi).
+~ Shkruaj një numërues klikimesh.
++ Gjendja | let n = 0
++ Elementi | const b = document.querySelector("button")
++ Veprimi | b.addEventListener("click", () => { n++; b.textContent = n })
+= Çdo klik rrit numrin në buton
+! 5 + "3" jep "53", por 5 * "3" jep 15. Plusi me tekst ngjit. Ktheje vetë: Number("3").
+@ MDN: What is JavaScript? | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript
+& Pse === | "5" == 5 është e vërtetë, sepse == i kthen vlerat në të njëjtin lloj. "5" === 5 është e gabuar, sepse njëra është tekst. === krahason pa bërë shndërrime të fshehta.
+& Pret pa u ndalur | Shfletuesi ka një radhë punësh. console.log("A"); setTimeout(() => console.log("B"), 0); console.log("C") jep A, C, B: B-ja hyn në radhë dhe pret kodin e tanishëm. Kështu faqja nuk ngrin kur pret internetin.
+& Dhjetorët | 0.1 + 0.2 jep 0.30000000000000004, sepse 0,1 nuk shkruhet saktë në binar. Për para llogarit me numra të plotë, në lekë.
+~ Nga [1, 2, 3, 4] merr çiftet dhe mblidhi.
++ Filtro | .filter(n => n % 2 === 0) jep [2, 4].
++ Mblidh | .reduce((s, n) => s + n, 0)
+= 6
+? Çfarë jep 5 + "3"?
+* "53"
+- 8
+- 15
+- Gabim
+: Numri bëhet tekst dhe ngjitet.
+? const f = x => x * 2 + 1. Sa është f(4)?
+$ 9 | | 4*2+1
+: Funksion me shigjetë.
+? Cila krijon ndryshore që mund të marrë vlerë të re?
+* let
+- const
+- ===
+- return
+: const nuk rilidhet.
+? let s = 0; for (let i = 1; i <= 5; i++) { s += i }. Sa bëhet s?
+$ 15 | | 1+2+3+4+5
+: i shkon nga 1 te 5.
+? Lidh metodën me punën.
+map => ndryshon çdo element
+filter => mban disa elementë
+reduce => i kthen në një vlerë
+push => shton në fund
+: map dhe filter japin listë të re.
+?? Çfarë jep [10, 9, 1].sort() pa parametra?
+* 1, 10, 9
+- 1, 9, 10
+- 10, 9, 1
+- Gabim
+: Pa funksion krahasimi rendit si tekst: "10" para "9".
+?? const a = {mosha: 15}; const b = a; b.mosha = 16. Sa është a.mosha?
+$ 16 | | 16
+: const e lidh emrin, por objekti brenda ndryshon.
+?? Me f = x => x * 2 + 1, sa është f(f(2))?
+$ 11 | | (2*2+1)*2+1
+: f(2) është 5, f(5) është 11.
+?? Teksti i një komenti futet në faqe me innerHTML. Rreziku është që
+* të ekzekutohet kod i huaj
+- faqja të bëhet më e bukur
+- teksti të fshihet
+- të ndalet interneti
+: Quhet XSS. Për tekst përdor textContent.
+
+# http-dhe-serveri | 10 | Informacioni dhe komunikimi | HTTP: si vjen faqja te ti | kerkese pergjigje get post status 404 cookies api json server klient
+. Shkruan një adresë dhe pas një çasti faqja është aty. Në atë çast kanë folur dy kompjuterë: **klienti** dhe **serveri**.
+. Gjuha e tyre është **HTTP**: një kërkesë, një përgjigje.
+> Kërkesa: metoda (GET merr, POST dërgon, PUT ndryshon, DELETE fshin), adresa, kokat, trupi. Përgjigjja ka numër: 2xx mirë, 3xx shko diku tjetër, 4xx gabim i klientit, 5xx gabim i serverit.
+~ Çfarë ndodh kur hap https://shkolla.example/nota?klasa=10
++ DNS | Emri kthehet në adresë IP.
++ Lidhja | Hapet lidhja dhe TLS e kodon.
++ Kërkesa | GET /nota me klasa = 10.
++ Përgjigjja | 200 dhe HTML; pastaj kërkohen CSS, figurat, kodi.
+= Një faqe është shumë kërkesa
+! Mos vër fjalëkalime te adresa (GET): ajo mbetet në histori dhe në regjistrat e serverit.
+@ MDN: Overview of HTTP | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview
+& HTTP nuk mban mend | Çdo kërkesë është e pavarur (stateless). Që faqja të të njohë, serveri të jep një **cookie** dhe shfletuesi e kthen çdo herë. Kush vjedh cookie-n e hyrjes, hyn si ti. Prandaj ajo shënohet Secure dhe HttpOnly.
+& API dhe JSON | Aplikacioni i motit nuk merr faqe, por të dhëna: {"qyteti": "Vlora", "temp": 31}. Ky format quhet JSON. API është menuja e restorantit: thotë çfarë mund të porosisësh, jo si gatuhet.
+& Cache | Kokat i thonë shfletuesit sa kohë ta ruajë një figurë. Vizita e dytë shkon më shpejt. Prandaj ndonjëherë nuk e sheh ndryshimin dhe duhet Ctrl + F5.
+~ Faqja jep 500 te të gjithë, por 404 vetëm te një adresë. Ku është problemi në secilin rast?
++ 500 | Gabim te serveri: duhet parë regjistri i tij.
++ 404 | Serveri punon, por adresa nuk ekziston.
+= 500 e rregullon pronari, 404 ndoshta një lidhje e gabuar
+? Çfarë do të thotë 404?
+* Adresa nuk u gjet
+- Serveri u prish
+- Gjithçka në rregull
+- Duhet pagesë
+: 4xx: gabimi është te kërkesa.
+? Cila metodë vetëm merr të dhëna?
+* GET
+- POST
+- DELETE
+- PUT
+: GET nuk duhet të ndryshojë gjë.
+? Lidh numrin me kuptimin.
+200 => në rregull
+301 => u zhvendos
+403 => e ndaluar
+500 => gabim i serverit
+: Shifra e parë tregon llojin.
+? Pse duhen cookies?
+* HTTP nuk mban mend kërkesat e mëparshme
+- HTTP është i ngadaltë me skedarë të mëdhenj
+- HTTP nuk i kodon dot të dhënat
+- HTTP nuk e di adresën IP të serverit
+: Cookie sjell kujtesën.
+? Në HTTPS shkronja S do të thotë që
+* përmbajtja kodohet gjatë rrugës
+- faqja nuk ka reklama
+- faqja është gjithmonë e ndershme
+- serveri është në Shqipëri
+: Edhe një faqe mashtruese mund të ketë HTTPS.
+?? Faqja ka 1 HTML, 2 CSS, 12 figura dhe 3 skedarë kodi. Sa kërkesa bëhen herën e parë?
+$ 18 | | 1+2+12+3
+: Çdo skedar është kërkesë më vete.
+?? Shtyp dy herë "Paguaj" dhe paguan dy herë. Pse ndodh me POST më lehtë se me GET?
+* POST mund të krijojë diçka të re çdo herë
+- POST është gjithmonë më i ngadaltë se GET
+- GET nuk dërgon asnjë adresë te serveri
+- POST nuk mund të kodohet me HTTPS
+: Prandaj serveri i jep çdo pagese një numër të vetëm.
+?? Serveri jep 304 për një figurë. Kjo do të thotë
+* përdor kopjen që ke
+- figura u fshi nga serveri
+- hyrja te figura u ndalua
+- serveri u rrëzua
+: Not Modified: cache ende vlen.
+
+# rrjetet-dhe-protokollet | 11 | Informacioni dhe komunikimi | Rrjetet: shtresat, TCP dhe adresat IP | tcp udp ip router porta subnet mask paketa ipv6 latence
+. Mesazhi yt nuk udhëton i tërë. Ndahet në **paketa**, secila mund të marrë rrugë tjetër, dhe te marrësi bashkohen përsëri.
+. Puna është ndarë në shtresa, si te posta: shkrimi, zarfi, kamioni.
+> Shtresat e internetit: aplikimi (HTTP, DNS), transporti (TCP, UDP), interneti (IP), lidhja (Wi-Fi, kabllo). TCP garanton radhën dhe mbërritjen; UDP është më i shpejtë, por pa garanci.
+~ Cili protokoll për shkarkimin e një skedari dhe cili për një telefonatë video?
++ Skedari | Çdo bajt duhet: TCP.
++ Video | Një kuadër i humbur harrohet, vonesa jo: zakonisht UDP.
+= Zgjedhja varet nga ajo që nuk mund të humbasësh
+! IP-ja gjen **pajisjen**, porta gjen **programin** në të: 443 për HTTPS, 53 për DNS.
+@ RFC 1122, Requirements for Internet Hosts (IETF) | https://www.rfc-editor.org/rfc/rfc1122.html
+& Lidhja në tre hapa | TCP nis me SYN, SYN-ACK, ACK: "më dëgjon?", "po, po ti?", "po". Çdo pjesë ka numër radhe. Kur konfirmimi nuk vjen, pjesa dërgohet përsëri.
+& Adresat dhe rrjetet | IPv4 ka 32 bitë. Në 192.168.1.0/24 numri 24 tregon bitët e rrjetit; mbeten 8 bitë, pra 2⁸ − 2 = 254 pajisje (adresa e rrjetit dhe ajo e transmetimit nuk jepen). IPv6 ka 128 bitë, sepse IPv4 mbaroi.
+& NAT | Në shtëpi të gjitha pajisjet kanë adresa private (192.168…) dhe dalin në internet me një adresë të vetme. Routeri mban mend kush pyeti çfarë.
+~ Sa pajisje lejon rrjeti /26?
++ Bitët e lirë | 32 − 26 = 6.
++ Adresat | 2⁶ = 64.
++ Dy të rezervuara | 64 − 2 = 62.
+= 62 pajisje
+? Sa bitë ka një adresë IPv4?
+$ 32 | bitë | 4*8
+: Katër numra nga 8 bitë.
+? Kush e siguron mbërritjen dhe radhën?
+* TCP
+- UDP
+- IP
+- Wi-Fi
+: IP bën vetëm më të mirën që mundet.
+? Lidh protokollin me shtresën.
+HTTP => aplikimi
+TCP => transporti
+IP => interneti
+Wi-Fi => lidhja
+: Secila përdor atë poshtë saj.
+? Numri më i madh në një pjesë të IPv4 është
+$ 255 | | 2^8-1
+: 8 bitë: 0 deri 255.
+? Porta 443 përdoret nga
+* HTTPS
+- DNS
+- posta e vjetër
+- printeri
+: HTTP pa kodim përdor 80.
+?? Sa pajisje lejon rrjeti /28?
+$ 14 | | 2^4-2
+: Mbeten 4 bitë.
+?? Një skedar 600 MB shkarkohet me 48 Mb/s. Sa sekonda duhen të paktën?
+$ 100 | s | 600*8:48
+: 1 bajt ka 8 bitë. MB dhe Mb janë të ndryshme.
+?? Lidhja është 1000 Mb/s, por loja ka vonesë 200 ms. Çfarë mungon?
+* Latencë e ulët
+- Më shumë Mb/s
+- Një adresë IPv6
+- Disk më i madh
+: Gjerësia tregon sa kalon, latenca sa vonon.
+?? 192.168.1.70 dhe 192.168.1.130 janë në rrjete /26. A janë në të njëjtin rrjet?
+* Jo
+- Po
+- Vetëm me Wi-Fi
+- Vetëm me IPv6
+: Blloqet janë nga 64: 64–127 dhe 128–191.
+
+# kriptografia | 12 | Siguria | Kriptografia: çelësat, hash-i dhe nënshkrimi | aes rsa diffie hellman sha256 cezar tls certifikate kuantike
+. Cezari i zhvendoste shkronjat me tri vende: SHKOLLA bëhet VKNROOD. Sot një telefon e thyen në çast. Matematika e re nuk thyhet aq lehtë.
+. Tri pyetje të ndryshme: a e lexon dikush (**fshehtësia**), a u ndryshua (**tërësia**), kush e dërgoi (**vërtetësia**)?
+> **Simetrike** (AES): i njëjti çelës mbyll e hap, e shpejtë. **Asimetrike** (RSA, kurbat eliptike): çelësi publik mbyll, privati hap. **Hash** (SHA-256): gjurmë me 256 bitë, nuk kthehet mbrapsht.
+~ RSA me numra të vegjël: n = 33, publik e = 3, privat d = 7. Kodo mesazhin 7 dhe hape.
++ Kodimi | 7³ = 343, dhe mbetja e 343 : 33 është 13.
++ Hapja | Mbetja e 13⁷ : 33 është 7.
+= Dërgohet 13, lexohet 7
+! Mos shpik algoritmin tënd dhe mos i ruaj fjalëkalimet me kodim që hapet. Përdor biblioteka të provuara.
+@ NIST FIPS 197, Advanced Encryption Standard | https://csrc.nist.gov/pubs/fips/197/final
+& Pse RSA është i vështirë për t'u thyer | n është prodhim i dy numrave të thjeshtë. Për 33 i gjen menjëherë: 3 dhe 11. Për një n me mbi 600 shifra askush nuk di mënyrë të shpejtë. Kush i gjen faktorët, gjen çelësin privat.
+& Si merren vesh dy të panjohur | Diffie-Hellman me p = 23 dhe g = 5: Ana zgjedh 6 dhe dërgon 8, Beni zgjedh 15 dhe dërgon 19. Secili e ngre numrin e tjetrit në fuqinë e vet dhe të dy marrin 2. Kush dëgjon sheh 8 dhe 19, por jo çelësin.
+& Hash-i dhe ndryshimi i vogël | SHA-256 i "Shqiperi" nis me f47dceea, i "shqiperi" me d9013bb5. Një shkronjë ndryshon gjithçka. Prandaj me hash kontrollohet nëse një skedar u prek.
+& Kompjuterët kuantikë | Një kompjuter kuantik i madh do ta thyente RSA-në. Prandaj NIST miratoi në vitin 2024 standardet e para post-kuantike, si ML-KEM (FIPS 203).
+~ Si i përdor HTTPS të dyja llojet?
++ Fillimi | Certifikata vërteton serverin; me metodë asimetrike krijohet një çelës i përbashkët.
++ Vazhdimi | Të dhënat kodohen me AES, që është shumë më i shpejtë.
+= Asimetrikja jep çelësin, simetrikja bën punën
+? Në kriptografinë simetrike ka
+* një çelës të përbashkët
+- dy çelësa publikë të ndryshëm
+- një çelës publik dhe një privat
+- vetëm funksion hash, pa çelës
+: Problemi është si t'ia japësh tjetrit.
+? Ana i dërgon Benit një mesazh sekret. Me cilin çelës e mbyll?
+* Publikun e Benit
+- Privatin e Benit
+- Publikun e Anës
+- Privatin e Anës
+: Vetëm Beni ka privatin që e hap.
+? Për nënshkrim digjital Ana përdor
+* privatin e saj
+- publikun e saj
+- publikun e Benit
+- fjalëkalimin e Benit
+: Të gjithë e kontrollojnë me publikun e saj.
+? Zhvendosja e Cezarit me 3 e kthen A në
+$$ D
+: A, B, C, D.
+? Hash-i i një skedari ndryshoi. Kjo do të thotë që
+* skedari ndryshoi
+- skedari u kodua
+- çelësi u vodh
+- skedari u bë më i madh
+: Mjafton një bit.
+?? RSA me n = 33 dhe e = 3. Si kodohet mesazhi 4?
+$ 31 | | 64-33
+: 4³ = 64 dhe mbetja me 33 është 31.
+?? Çelësi me 128 bitë bëhet 129. Sa herë më shumë prova duhen?
+$ 2 | herë | 2
+: Çdo bit dyfishon mundësitë.
+?? n = 77 është prodhim i dy numrave të thjeshtë. Sa është shuma e tyre?
+$ 18 | | 7+11
+: 7 × 11. Me numra të vegjël RSA thyhet me dorë.
+?? Dikush të jep hash-in e një fjalëkalimi të dobët. Si mund ta gjejë sulmuesi fjalëkalimin?
+* Provon fjalë dhe krahason hash-et
+- E kthen hash-in mbrapsht me formulë
+- E hap me çelësin publik
+- Nuk mundet kurrë
+: Prandaj duhen fjalëkalime të gjata, kripë dhe hash i ngadaltë.
+
+# si-mesojne-makinat | 11 | Krijimi digjital | Si mësojnë makinat | machine learning rrjet neuronesh trajnim te dhena mbipershtatje modele gjuhesore paragjykim saktesi
+. Askush nuk i shkroi rregullat si dallohet macja nga qeni. Programi pa mijëra foto me përgjigje dhe i gjeti vetë: ky është **mësimi i makinës**.
+. Nuk është magji: është gjetja e numrave që e bëjnë gabimin sa më të vogël.
+> Tri rrugë: me përgjigje të dhëna (i mbikëqyrur), pa përgjigje (gjen grupe), me shpërblim (provon e mëson). Të dhënat ndahen: **trajnim** dhe **provë**. Rezultati vlen vetëm te prova.
+~ Një model ka 99% te trajnimi dhe 62% te prova. Çfarë ndodhi?
++ Krahaso | Te të dhënat e reja bie shumë.
++ Shpjego | I mësoi shembujt përmendsh.
+= **Mbipërshtatje**: duhen më shumë të dhëna ose model më i thjeshtë
+! Saktësia mund të gënjejë. Kur vetëm 1% janë të sëmurë, modeli që thotë gjithmonë "i shëndetshëm" ka 99% saktësi dhe nuk gjen askënd.
+@ NIST: karakteristikat e IA-së së besueshme | https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/
+& Zbritja sipas gradientit | Mendo gabimin si një mal në mjegull. Ndjen pjerrësinë nën këmbë (derivatin) dhe bën një hap poshtë. Përsërit mijëra herë. Hap shumë i madh kërcen mbi luginë, shumë i vogël nuk arrin kurrë.
+& Neuroni artificial | Merr hyrje, i shumëzon me **pesha**, i mbledh dhe e kalon në një funksion që përkulet. Një i vetëm bën pak. Miliona, në shtresa, njohin fytyra. Trajnimi ndryshon vetëm peshat.
+& Modelet gjuhësore | Ato parashikojnë pjesën tjetër të tekstit. Prandaj shkruajnë rrjedhshëm edhe kur gabojnë: e mundshme nuk do të thotë e vërtetë. Kontrollo faktet, burimet dhe llogaritë.
+& Paragjykimi | Modeli mëson edhe padrejtësitë e të dhënave. Nëse në të kaluarën u punësuan më shumë burra, ai mund ta përsërisë. NIST kërkon që paragjykimi i dëmshëm të menaxhohet dhe vendimi të mund të shpjegohet.
+~ Nga 100 mesazhe, 20 janë mashtrim. Filtri shënon 25, prej të cilave 15 janë vërtet mashtrim. Sa i mirë është?
++ Precizioni | Nga të shënuarat, të sakta janë {15/25}, pra 60%.
++ Mbulimi | Nga mashtrimet u gjetën {15/20}, pra 75%.
+= 10 mesazhe të mira u bllokuan dhe 5 mashtrime kaluan
+? Fotot me etiketat "mace" dhe "qen" janë shembull i mësimit
+* të mbikëqyrur
+- pa mbikëqyrje
+- me shpërblim
+- pa të dhëna
+: Përgjigjet janë dhënë.
+? Pse mbahet një pjesë e të dhënave për provë?
+* Për të matur si punon me të dhëna të reja
+- Për të shpejtuar trajnimin
+- Për të kursyer vend
+- Për ta bërë modelin më të madh
+: Përndryshe matim vetëm kujtesën.
+? Mbipërshtatja do të thotë që modeli
+* mëson shembujt përmendsh
+- është shumë i ngadaltë
+- nuk ka parë të dhëna
+- jep gjithmonë zero
+: Punon mirë vetëm me ato që ka parë.
+? Çfarë ndryshon gjatë trajnimit të rrjetit?
+* Peshat
+- Fotot
+- Etiketat
+- Kompjuteri
+: Peshat rregullohen që gabimi të bjerë.
+? Neuroni ka hyrje 2 dhe 3, pesha 4 dhe −1. Sa është shuma me pesha?
+$ 5 | | 2*4+3*(-1)
+: 8 − 3.
+?? Testi gjen 45 nga 50 të sëmurë. Sa % është mbulimi?
+$ 90 | % | 45:50*100
+: 5 të sëmurë mbeten pa u gjetur.
+?? Filtri shënon 40 mesazhe, 30 janë vërtet mashtrim. Sa % është precizioni?
+$ 75 | % | 30:40*100
+: 10 u shënuan gabimisht.
+?? Për gjetjen e një sëmundjeje të rrezikshme, në kontrollin e parë çfarë vlen më shumë?
+* Mbulimi i lartë
+- Shpejtësia e lartë
+- Pak parametra
+- Precizioni 100%
+: Një alarm i rremë sqarohet me provë të dytë; një i sëmurë i humbur jo.
+?? Një model gjuhësor jep një citat me faqe dhe vit. Çfarë bën?
+* E kërkon te burimi vetë
+- I beson, sepse ka faqe
+- E pyet a është i sigurt
+- E përkthen në anglisht
+: Modeli mund të shpikë citate me pamje të saktë.
+
+# git-versionet | 10 | Krijimi digjital | Git: historia e punës sate | commit branch merge github versione konflikt repozitor
+. projekti_final, projekti_final2, projekti_FUNDIT… **Git** e zgjidh: një dosje e vetme që mban mend çdo version.
+. E përdorin programuesit, por shërben për çdo tekst: ese, faqe, libër.
+> git add zgjedh ndryshimet, git commit -m "pse" i ruan si fotografi. git branch hap një degë për prova, git merge e bashkon. git push e dërgon te një server, si GitHub.
+~ Do të provosh një dizajn të ri pa prishur faqen.
++ Hap degë | git switch -c dizajn
++ Puno | git add . dhe git commit -m "Dizajn i ri"
++ Kthehu | git switch main
++ Bashko | git merge dizajn
+= Nëse nuk të pëlqen, thjesht nuk e bashkon
+! Mos ruaj kurrë fjalëkalime ose çelësa në Git. Edhe kur i fshin, mbeten në histori.
+@ Pro Git: What is Git? | https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
+& Fotografi, jo dallime | Çdo commit është pamja e plotë e projektit në atë çast; skedarët që nuk ndryshuan nuk kopjohen, vetëm lidhen. Çdo commit ka një hash nga përmbajtja, prandaj historia nuk ndryshohet fshehurazi.
+& Tri vendet | Dosja e punës, zona e përgatitjes (staging) dhe historia. Zona në mes lejon të ruash vetëm një pjesë të ndryshimeve: një commit, një ide.
+& Konflikti | Kur dy veta ndryshojnë të njëjtin rresht, Git nuk hamendëson. Shënon të dyja versionet dhe ti vendos. Konflikti nuk është gabim, është pyetje.
+~ Faqja u prish pas commit-it të fundit. Si kthehesh?
++ Shiko historinë | git log --oneline
++ Zhbëj me commit të ri | git revert HEAD
+= Prishja anulohet, por historia mbetet e lexueshme
+? Çfarë bën git commit?
+* Ruan një version në histori
+- E dërgon versionin në internet
+- Fshin degën ku je duke punuar
+- Shkarkon projektin nga serveri
+: push e dërgon.
+? Për të provuar një ide pa rrezik krijohet
+* një degë
+- një konflikt
+- një server
+- një fjalëkalim
+: Dega kryesore mbetet e paprekur.
+? Lidh komandën me punën.
+git add => zgjedh ndryshimet
+git push => i dërgon te serveri
+git log => tregon historinë
+git merge => bashkon degët
+: Radha e zakonshme: add, commit, push.
+? Cili mesazh commit-i është më i dobishëm?
+* Rregullo butonin në celular
+- ndryshime të ndryshme në kod
+- asdf, po e ruaj për çdo rast
+- versioni i fundit i fundit 2
+: Tregon çfarë u bë.
+? Kur ndodh konflikti?
+* Kur dy degë ndryshojnë të njëjtin rresht
+- Kur interneti ndalet gjatë një push
+- Kur skedari është shumë i madh
+- Kur një degë ka shumë commit-e
+: Git të lë ty të vendosësh.
+?? Çelësi i një API-je u ruajt dhe u dërgua në GitHub. Hapi i parë është
+* ta anulosh çelësin dhe të krijosh një të ri
+- ta fshish çelësin nga kodi me një commit të ri
+- ta zhvendosësh çelësin në një degë tjetër
+- të ndryshosh mesazhin e commit-it
+: Duhet menduar si i vjedhur; historia e mban ende.
+?? Ndryshove tri skedarë, por bëre git add vetëm për një. Sa skedarë hyjnë në commit?
+$ 1 | | 1
+: Commit merr vetëm zonën e përgatitjes.
+?? Pse ekipi preferon git revert në vend që të fshijë historinë e dërguar?
+* Të tjerët e kanë tashmë atë histori
+- revert është më i shpejtë se fshirja
+- Historia e dërguar nuk fshihet dot kurrë
+- revert nuk krijon commit
+: Rishkrimi i historisë së përbashkët prish punën e të tjerëve.
+
+#+ numrat-binare
+& Sistemi heksadecimal | Baza 16 me shifrat 0–9 dhe A–F. Një shifër heksa është saktësisht 4 bitë, prandaj 11111010 ndahet 1111 1010 dhe shkruhet FA. Ngjyrat në faqe janë tri çifte: #FF0000 është e kuqe.
+& Numrat negativë | Në komplementin e dyshit, me 8 bitë kemi nga −128 deri 127. Për −5: shkruaj 5 (00000101), ndërro çdo bit (11111010), shto 1: 11111011. Kështu i njëjti qark mbledh dhe zbret.
+~ Ktheje 2F nga heksa në dhjetore.
++ Vendet | 2 është te 16-at, F vlen 15.
++ Llogarit | 2 × 16 + 15 = 47.
+= 47
+?? Sa është heksa FF në dhjetore?
+$ 255 | | 15*16+15
+: Numri më i madh me 8 bitë.
+?? Sa ngjyra jep kodi me 24 bitë?
+$ 16777216 | | 2^24
+: 256 për çdo ngjyrë bazë, në kub.
+?? Me 8 bitë në komplementin e dyshit, sa jep 127 + 1?
+* −128
+- 128
+- 0
+- Gabim gjithmonë
+: Quhet tejmbushje: 01111111 bëhet 10000000.
+?? Sa bitë duhen të paktën për 1000 vlera të ndryshme?
+$ 10 | bitë | 10
+: 2⁹ janë 512, 2¹⁰ janë 1024.
+
+#+ algoritmet
+& Logjika Bul | Kushtet lidhen me DHE, OSE, JO. Rregulli i De Morganit: JO (A DHE B) është njësoj si (JO A) OSE (JO B). "Nuk jam i lagur dhe i ftohtë njëherësh" do të thotë: së paku njëra nuk vlen.
+& Algoritmi i Euklidit | Për pjesëtuesin më të madh të përbashkët: zëvendëso (a, b) me (b, mbetja e a : b), derisa mbetja të bëhet 0. Ka mbi 2000 vjet dhe përdoret ende në kriptografi.
+~ Gjej pjesëtuesin më të madh të përbashkët të 252 dhe 105.
++ 252 : 105 | mbetja 42
++ 105 : 42 | mbetja 21
++ 42 : 21 | mbetja 0
+= 21
+?? Sa është pjesëtuesi më i madh i përbashkët i 1071 dhe 462?
+$ 21 | | 21
+: Mbetjet: 147, 21, 0.
+?? JO (mosha > 18 DHE ka biletë) është njësoj si
+* mosha ≤ 18 OSE nuk ka biletë
+- mosha ≤ 18 DHE nuk ka biletë
+- mosha < 18 OSE ka biletë
+- mosha > 18 OSE ka biletë
+: DHE bëhet OSE, dhe çdo pjesë mohohet.
+?? n = 13. Përsërit: nëse n është çift, n bëhet n : 2, përndryshe 3n + 1. Pas sa hapash arrin 1?
+$ 9 | | 9
+: 40, 20, 10, 5, 16, 8, 4, 2, 1. Askush nuk ka vërtetuar që kjo ndodh për çdo n.
+
+#+ python-kushte-dhe-cikle
+& while dhe invarianti | while përsërit derisa kushti të bëhet i gabuar. Pyet gjithmonë: çfarë e afron fundin? Nëse asgjë, cikli është i pafund. Invarianti është një fakt që mbetet i vërtetë në çdo hap; me të provohet që cikli është i saktë.
+& break dhe continue | break del nga cikli, continue kalon te hapi tjetër. Shpesh një funksion me return në mes është më i lexueshëm se dy ndryshore ndihmëse.
+~ Kontrollo nëse n është i thjeshtë, shpejt.
++ Ideja | Nëse n = a × b, njëri faktor është më i vogël ose i barabartë me √n.
++ Kodi | i = 2; while i * i <= n: if n % i == 0: return False; i += 1
++ Fundi | return True
+= Për n ≈ 1 000 000 mjaftojnë rreth 1000 prova
+?? x = 100, n = 0. while x > 1: x = x // 2; n = n + 1. Sa bëhet n?
+$ 6 | | 6
+: 50, 25, 12, 6, 3, 1.
+?? for i in range(2, 20, 5): sa vlera merr i?
+$ 4 | | 4
+: 2, 7, 12, 17.
+?? Për n = 97, deri te cili numër duhet provuar pjesëtimi?
+$ 9 | | 9
+: 10 × 10 = 100 është më e madhe se 97.
+?? for i in range(3): for j in range(i): print("*"). Sa yje dalin?
+$ 3 | | 0+1+2
+: Cikli i brendshëm bën 0, pastaj 1, pastaj 2 hapa.
+
+#+ fjalekalimet
+& Sa i fortë është | Numri i mundësive është (shenjat e lejuara) në fuqinë (gjatësia). 8 shkronja të vogla: 26⁸, rreth 209 miliardë, pak minuta për një kompjuter të fortë. 16 shkronja të vogla: 26¹⁶, rreth 200 miliardë herë më shumë. Gjatësia fiton.
+& Si i ruan faqja | Jo fjalëkalimin, por një hash të ngadaltë me **kripë**: një tekst i rastit, i ndryshëm për çdo përdorues. Kështu dy veta me të njëjtin fjalëkalim kanë hash të ndryshëm dhe tabelat e gatshme nuk vlejnë. Nëse një faqe ta dërgon fjalëkalimin me email, e ruan gabim.
+~ Fjalëkalimi me 4 fjalë të rastit nga një listë me 2000 fjalë. Sa mundësi ka?
++ Një fjalë | 2000
++ Katër fjalë | 2000⁴, pra 16 000 miliardë.
+= Mirë dhe lehtë për t'u mbajtur mend; me 5 fjalë edhe 2000 herë më mirë
+?? Një PIN ka 4 shifra. Bëhet me 6. Sa herë më shumë mundësi?
+$ 100 | herë | 10^6:10^4
+: Çdo shifër shumëzon me 10.
+?? Pse çdo përdorues ka kripë të ndryshme?
+* Që i njëjti fjalëkalim të japë hash tjetër
+- Që hash-i të kthehet mbrapsht
+- Që faqja të shpejtohet
+- Që të mos duhet verifikim
+: Sulmuesi duhet t'i provojë një nga një.
+?? Cili hap i dytë mbron më mirë nga faqet mashtruese?
+* Çelësi i sigurisë ose passkey
+- Kodi që vjen me SMS në celular
+- Kodi që vjen me email
+- Pyetja sekrete e vendosur te llogaria
+: Passkey punon vetëm te adresa e vërtetë, kodi mund të shkruhet në faqe të rreme.

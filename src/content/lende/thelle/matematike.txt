@@ -1,0 +1,1339 @@
+// Niveli i lartë. Temat ndjekin programin e Maturës dhe kapitujt e teksteve të klasës 12; shpjegimet dhe ushtrimet janë tonat.
+
+# vertetimi | 10 | Numri | Si vërtetohet në matematikë | vertetim induksion absurd argumentim kundershembull
+. Një mijë shembuj nuk e vërtetojnë një pohim, por **një** kundërshembull e rrëzon.
+. Ka tri rrugë kryesore: vërtetimi i drejtpërdrejtë, vërtetimi nga e kundërta (absurdi) dhe induksioni matematik.
+> Induksioni ka dy hapa: baza (pohimi vlen për n = 1) dhe kalimi (nëse vlen për n = k, atëherë vlen për n = k + 1).
+~ Vërteto që shuma e dy numrave tek është çift.
++ Shkruaji me shkronja | Numrat tek janë 2a + 1 dhe 2b + 1, me a dhe b të plotë.
++ Mblidhi | (2a + 1) + (2b + 1) = 2a + 2b + 2.
++ Faktorizo | 2(a + b + 1) është shumëfish i 2.
+= Shuma është gjithmonë çift.
+! Të provosh n = 1, 2, 3 nuk është vërtetim. Për n² + n + 41 dalin numra të thjeshtë deri te n = 39, por te n = 40 rregulli prishet.
+& Absurdi: √2 nuk është thyesë | Supozo √2 = {a/b}, thyesë e pathjeshtueshme. Atëherë a² = 2b², pra a është çift: a = 2c. Zëvendësojmë: 4c² = 2b², pra b² = 2c² dhe edhe b është çift. Por atëherë thyesa thjeshtohej me 2. Kjo është kontradiktë, prandaj √2 është irracional.
+& Kundërpozita | Pohimi "nëse A, atëherë B" është i njëvlershëm me "nëse jo B, atëherë jo A". Për "nëse n² është çift, n është çift" vërtetojmë më lehtë: nëse n është tek, n² është tek.
+~ Vërteto me induksion që 1 + 2 + … + n = {n(n + 1)/2}.
++ Baza | Për n = 1: majtas 1, djathtas {1 × 2/2}, që bën 1. Vlen.
++ Supozimi | Le të vlejë për k: shuma deri te k është {k(k + 1)/2}.
++ Kalimi | Shtojmë k + 1: {k(k + 1)/2} + (k + 1) = (k + 1)({k/2} + 1) = {(k + 1)(k + 2)/2}. Kjo është formula për k + 1.
+= Formula vlen për çdo numër natyror n.
+? Cili numër e rrëzon pohimin "çdo numër i thjeshtë është tek"?
+* 2
+- 9
+- 1
+- 7
+: 2 është i thjeshtë dhe çift. Një kundërshembull mjafton.
+? Në vërtetimin nga e kundërta, çfarë supozojmë në fillim?
+* Që pohimi është i gabuar
+- Që pohimi është i saktë
+- Që pohimi është i saktë për n = 1
+- Asgjë, llogarisim drejt
+: Pastaj arrijmë te një kontradiktë, prandaj supozimi s'mund të qëndrojë.
+? Sa bën 1 + 2 + 3 + … + 100?
+$ 5050 | | 100*101:2
+: {100 × 101/2} = 5050.
+? Cila është kundërpozita e "nëse bie shi, rruga laget"?
+* Nëse rruga nuk është lagur, nuk ka rënë shi
+- Nëse rruga laget, bie shi
+- Nëse nuk bie shi, rruga nuk laget
+- Bie shi dhe rruga nuk laget
+: Mohojmë të dyja pjesët dhe ndërrojmë radhën.
+? Prodhimi i dy numrave tek është
+* gjithmonë tek
+- gjithmonë çift
+- herë tek, herë çift
+- gjithmonë i thjeshtë
+: (2a + 1)(2b + 1) = 2(2ab + a + b) + 1, pra tek.
+?? Shuma e n numrave të parë tek është n². Sa bën 1 + 3 + 5 + … + 49?
+$ 625 | | 25^2
+: 49 = 2 × 25 − 1, prandaj janë 25 numra dhe shuma është 25².
+?? Vlera n² + n + 41 nuk është numër i thjeshtë për n = 40, sepse
+* është 41²
+- është çift
+- pjesëtohet me 3
+- është negative
+: 40² + 40 + 41 = 40 × 41 + 41 = 41 × 41.
+?? Cili numër e pjesëton gjithmonë n³ − n, për çdo n natyror (merr më të madhin)?
+* 6
+- 3
+- 12
+- 4
+: n³ − n = (n − 1)n(n + 1) është prodhim i tre numrave të njëpasnjëshëm: njëri është çift, njëri shumëfish i 3. Për n = 2 vlera është 6, prandaj më shumë nuk garantohet.
+?? Shuma 1² + 2² + … + n² është {n(n + 1)(2n + 1)/6}. Sa bën deri te n = 20?
+$ 2870 | | 20*21*41:6
+: {20 × 21 × 41/6} = 2870.
+
+# racionalizimi | 10 | Numri | Rrënjët dhe racionalizimi i emëruesit | rrenje irracional emerues i konjuguar fuqi thyesore
+. Rrënja mund të shkruhet si fuqi: √a = a në fuqinë {1/2}. Rrënja kubike është fuqia {1/3}.
+. Një thyesë me rrënjë në emërues është e saktë, por e vështirë për t'u përdorur. E **racionalizojmë**: e heqim rrënjën nga poshtë.
+> √(ab) = √a × √b. {a/√b} = {a√b/b}. Për emërues √a − √b shumëzo lart e poshtë me të konjuguarin √a + √b.
+~ Racionalizo {6/√3}.
++ Shumëzo me √3 | Lart 6√3, poshtë √3 × √3 = 3.
++ Thjeshto | {6√3/3} = 2√3.
+= 2√3
+! √(9 + 16) nuk është 3 + 4. Është √25 = 5. Rrënja nuk ndahet mbi mbledhjen.
+& Pse punon i konjuguari | (√a − √b)(√a + √b) = a − b, sepse është diferencë katrorësh. Rrënjët zhduken gjithmonë.
+& Fuqia me eksponent thyesor | a në fuqinë {m/n} do të thotë rrënja e n-të e a-së, e ngritur në m. Për shembull 8 në fuqinë {2/3}: rrënja kubike e 8 është 2, dhe 2² = 4. Eksponenti negativ jep të anasjelltën: 8 në fuqinë −{2/3} është {1/4}.
+~ Racionalizo {4/√7 − √3}, ku emëruesi është √7 − √3.
++ I konjuguari | Shumëzo lart e poshtë me √7 + √3.
++ Emëruesi | 7 − 3 = 4.
++ Numëruesi | 4(√7 + √3).
+= √7 + √3
+? Thjeshto √72.
+* 6√2
+- 2√6
+- 36√2
+- 8√3
+: 72 = 36 × 2 dhe √36 = 6.
+? Sa bën 27 në fuqinë {2/3}?
+$ 9 | | 3^2
+: Rrënja kubike e 27 është 3, dhe 3² = 9.
+? {10/√5} është e barabartë me
+* 2√5
+- 5√2
+- √2
+- 50
+: {10√5/5} = 2√5.
+? Sa bën √12 × √3?
+$ 6 | | √(12*3)
+: √36 = 6.
+? Cili është i konjuguari i 5 − √2?
+* 5 + √2
+- −5 + √2
+- 5 − √2
+- √2 − 5
+: Ndërrohet vetëm shenja në mes.
+?? Sa bën (√5 + √3)(√5 − √3) + (√2)⁴?
+$ 6 | | 5-3+4
+: Kllapat japin 5 − 3 = 2, dhe (√2)⁴ = 4.
+?? Thjeshto √50 + √18 − √8.
+* 6√2
+- √60
+- 8√2
+- 10√2
+: 5√2 + 3√2 − 2√2 = 6√2.
+?? {1/2 − √3}, me emërues 2 − √3, është e barabartë me
+* 2 + √3
+- 2 − √3
+- √3 − 2
+- {2 + √3/7}
+: Emëruesi bëhet 4 − 3 = 1.
+?? Sa bën 16 në fuqinë −{3/4}? Shkruaje si thyesë.
+$ 1/8 | | 1:8
+: Rrënja e katërt e 16 është 2, 2³ = 8, dhe minusi jep {1/8}.
+
+# ekuacionet-eksponenciale | 11 | Numri | Ekuacionet eksponenciale dhe logaritmike | logaritem eksponent zgjidhje bashkesi percaktimi baze
+. Kur e panjohura është lart, në eksponent, përdorim dy mjete: ose i bëjmë bazat njësoj, ose marrim logaritmin.
+. Logaritmi ekziston vetëm për numra **pozitivë**, prandaj çdo zgjidhje duhet kontrolluar.
+> Nëse aˣ = aʸ (a > 0, a ≠ 1), atëherë x = y. logₐx + logₐy = logₐ(xy). logₐxᵏ = k × logₐx. Ndërrimi i bazës: logₐb = {log b/log a}.
+~ Zgjidh 4ˣ = 32.
++ E njëjta bazë | 4 = 2² dhe 32 = 2⁵.
++ Barazo eksponentët | 2x = 5.
+= x = 2,5
+! logₐ(x + y) nuk është logₐx + logₐy. Shuma e logaritmeve jep logaritmin e **prodhimit**.
+& Pse logaritmi i prodhimit është shumë | Le të jetë logₐx = m dhe logₐy = n. Atëherë x = aᵐ dhe y = aⁿ, prandaj xy = aᵐ⁺ⁿ. Pra logₐ(xy) = m + n.
+& Zëvendësimi | Ekuacioni 4ˣ − 5 × 2ˣ + 4 = 0 duket i vështirë, por me t = 2ˣ bëhet t² − 5t + 4 = 0. Rrënjët t = 1 dhe t = 4 japin x = 0 dhe x = 2. Rrënjët t ≤ 0 do të hidheshin poshtë, sepse 2ˣ është gjithmonë pozitive.
+~ Zgjidh log₂x + log₂(x − 2) = 3.
++ Kushti | x > 0 dhe x − 2 > 0, pra x > 2.
++ Një logaritëm | log₂(x(x − 2)) = 3, prandaj x² − 2x = 8.
++ Zgjidh | x² − 2x − 8 = 0 jep x = 4 ose x = −2.
++ Kontrollo | −2 nuk e plotëson kushtin.
+= x = 4
+? Zgjidh 3ˣ = 81.
+$ 4 | | 4
+: 3⁴ = 81.
+? Sa bën log₂8 + log₂4?
+$ 5 | | 3+2
+: log₂32 = 5.
+? Zgjidh log₅x = 2.
+$ 25 | | 5^2
+: x = 5².
+? log₃54 − log₃2 është
+$ 3 | | 3
+: log₃27 = 3.
+? Cili kusht duhet për log₂(x − 7)?
+* x > 7
+- x ≥ 7
+- x > 0
+- x ≠ 7
+: Argumenti duhet të jetë rreptësisht pozitiv.
+?? Zgjidh 9ˣ − 4 × 3ˣ + 3 = 0. Sa është zgjidhja më e madhe?
+$ 1 | | 1
+: Me t = 3ˣ: t² − 4t + 3 = 0, t = 1 ose 3, pra x = 0 ose x = 1.
+?? Zgjidh log₃(x + 6) + log₃x = 3.
+$ 3 | | 3
+: x² + 6x = 27, pra (x − 3)(x + 9) = 0. Vetëm x = 3 është pozitiv.
+?? Nëse log 2 = a dhe log 3 = b, sa është log 72?
+* 3a + 2b
+- 2a + 3b
+- 6ab
+- a³ + b²
+: 72 = 2³ × 3².
+?? Sa bën log₈32? Shkruaje si thyesë.
+$ 5/3 | | 5:3
+: Me bazën 2: {log₂32/log₂8} = {5/3}.
+
+# funksioni-i-perbere | 11 | Algjebra dhe funksioni | Funksioni i përbërë dhe i anasjelltë | perberje inverse bashkesi vlerash injektiv
+. Funksioni është një makinë. Kur e fut rezultatin e njërës makinë te tjetra, ke një funksion **të përbërë**.
+. Funksioni i **anasjelltë** e kthen punën mbrapsht: nga dalja te hyrja.
+> (f ∘ g)(x) = f(g(x)): së pari punon g. Për f⁻¹: shkruaj y = f(x), gjej x, ndërro shkronjat. f(f⁻¹(x)) = x.
+~ f(x) = 2x + 1 dhe g(x) = x². Gjej f(g(3)) dhe g(f(3)).
++ Së pari g | g(3) = 9, pastaj f(9) = 19.
++ Së pari f | f(3) = 7, pastaj g(7) = 49.
+= 19 dhe 49: radha ka rëndësi.
+! f⁻¹(x) nuk është {1/f(x)}. Minus njëshi këtu do të thotë "i anasjelltë", jo fuqi.
+& Kur ekziston i anasjellti | Vetëm kur çdo vlerë merret një herë të vetme (funksioni është injektiv). x² në gjithë boshtin nuk ka të anasjelltë, sepse 9 vjen edhe nga 3, edhe nga −3. Nëse pranojmë vetëm x ≥ 0, i anasjellti është √x.
+& Pamja në grafik | Grafikët e f dhe f⁻¹ janë simetrikë ndaj drejtëzës y = x, sepse pika (a; b) bëhet (b; a). Kështu lidhen edhe eˣ dhe ln x.
+~ Gjej të anasjelltin e f(x) = {3x − 1/x + 2}.
++ Shkruaj y | y(x + 2) = 3x − 1.
++ Mblidh x-et | yx − 3x = −1 − 2y, pra x(y − 3) = −(2y + 1).
++ Zgjidh | x = {2y + 1/3 − y}.
+= f⁻¹(x) = {2x + 1/3 − x}, me x ≠ 3
+? f(x) = 3x − 2, g(x) = x + 4. Sa është f(g(1))?
+$ 13 | | 3*(1+4)-2
+: g(1) = 5, f(5) = 13.
+? I anasjellti i f(x) = 5x − 10 është
+* {x + 10/5}
+- 10 − 5x
+- {x/5} − 10
+- {1/5x − 10}
+: y + 10 = 5x, pastaj pjesëto me 5.
+? f(x) = x + 3. Sa është f⁻¹(10)?
+$ 7 | | 10-3
+: Kërkojmë x me x + 3 = 10.
+? Grafikët e f dhe f⁻¹ janë simetrikë ndaj
+* drejtëzës y = x
+- boshtit të abshisave Ox
+- drejtëzës y = −x
+- origjinës së koordinatave
+: Koordinatat ndërrojnë vend.
+? Cili funksion ka të anasjelltë në gjithë numrat realë?
+* x³
+- x²
+- |x|
+- 5
+: x³ merr çdo vlerë saktësisht një herë.
+?? f(x) = 2x + 3 dhe f(g(x)) = 4x − 1. Sa është g(5)?
+$ 8 | | (4*5-1-3):2
+: 2g(x) + 3 = 4x − 1, pra g(x) = 2x − 2 dhe g(5) = 8.
+?? f(x) = {x/x − 1}. Çfarë është f(f(x))?
+* x
+- {1/x}
+- x²
+- {x/x − 2}
+: {x/x − 1} pjesëtuar me {1/x − 1} jep x. Funksioni është i anasjellti i vetvetes.
+?? Bashkësia e përcaktimit e √(4 − x²) është
+* [−2; 2]
+- [0; 2]
+- (−∞; 2]
+- x ≠ 2
+: Duhet x² ≤ 4.
+?? f(x) = x² − 4x + 7 për x ≥ 2. Sa është f⁻¹(12)?
+$ 5 | | 2+√(12-3)
+: (x − 2)² + 3 = 12, pra x − 2 = 3, sepse x ≥ 2.
+
+# polinomet | 11 | Algjebra dhe funksioni | Polinomet: pjesëtimi dhe faktorizimi | polinom mbetja bezu faktor rrenje pjesetim
+. Polinomet pjesëtohen si numrat: herësi dhe mbetja. 17 = 5 × 3 + 2, dhe njësoj P(x) = (x − a) × Q(x) + r.
+. Truku i bukur: mbetja gjendet pa bërë pjesëtimin.
+> Teorema e mbetjes: mbetja e P(x) : (x − a) është P(a). Teorema e faktorit: x − a është faktor vetëm kur P(a) = 0.
+~ Faktorizo P(x) = x³ − 6x² + 11x − 6.
++ Gjej një rrënjë | P(1) = 1 − 6 + 11 − 6 = 0, pra x − 1 është faktor.
++ Pjesëto | P(x) = (x − 1)(x² − 5x + 6).
++ Vazhdo | x² − 5x + 6 = (x − 2)(x − 3).
+= (x − 1)(x − 2)(x − 3)
+! Për pjesëtimin me x + 3 llogarit P(−3), jo P(3).
+& Vërtetimi i teoremës së mbetjes | P(x) = (x − a)Q(x) + r vlen për çdo x. Vendosim x = a: termi i parë bëhet zero dhe mbetet P(a) = r.
+& Ku t'i kërkosh rrënjët | Nëse koeficientët janë të plotë dhe kryesori është 1, çdo rrënjë e plotë është pjesëtues i kufizës së lirë. Për x³ − 6x² + 11x − 6 mjafton të provosh ±1, ±2, ±3, ±6.
+~ Për cilat a dhe b polinomi x³ + ax² + bx + 6 pjesëtohet me x − 1 dhe me x + 2?
++ Kushti i parë | P(1) = 0: 1 + a + b + 6 = 0, pra a + b = −7.
++ Kushti i dytë | P(−2) = 0: −8 + 4a − 2b + 6 = 0, pra 2a − b = 1.
++ Mblidhi | 3a = −6, pra a = −2 dhe b = −5.
+= a = −2, b = −5
+? Sa është mbetja e x³ + 2x − 5 pjesëtuar me x − 2?
+$ 7 | | 2^3+2*2-5
+: P(2) = 8 + 4 − 5 = 7.
+? Cili është faktor i x³ − 8?
+* x − 2
+- x + 2
+- x − 8
+- x + 4
+: 2³ − 8 = 0.
+? Sa është mbetja e x² + 3x + 1 pjesëtuar me x + 1?
+$ −1 | | (-1)^2+3*(-1)+1
+: P(−1) = 1 − 3 + 1 = −1.
+? Faktorizimi i a³ + b³ është
+* (a + b)(a² − ab + b²)
+- (a + b)³
+- (a + b)(a² + ab + b²)
+- (a + b)(a² − b²)
+: Kontrolloje duke hapur kllapat: termat e mesit fshihen.
+? Një polinom i fuqisë 3 ka të shumtën sa rrënjë?
+$ 3 | | 3
+: Çdo rrënjë jep një faktor të fuqisë së parë.
+?? Sa është k që x³ − kx + 6 të pjesëtohet me x − 2?
+$ 7 | | (2^3+6):2
+: 8 − 2k + 6 = 0.
+?? Mbetja e P(x) me x − 1 është 5, me x + 1 është 1. Sa është mbetja me x² − 1?
+* 2x + 3
+- 6
+- 3x + 2
+- 5x + 1
+: Mbetja është ax + b: a + b = 5 dhe −a + b = 1, pra a = 2, b = 3.
+?? Sa është shuma e rrënjëve të x³ − 6x² + 11x − 6 = 0?
+$ 6 | | 1+2+3
+: Sipas Vietës shuma është e kundërta e koeficientit të x².
+?? Zgjidh x⁴ − 5x² + 4 = 0. Sa rrënjë reale ka?
+$ 4 | | 4
+: Me t = x²: t = 1 ose t = 4, pra x = ±1, ±2.
+
+# teorema-binomiale | 12 | Algjebra dhe funksioni | Trekëndëshi i Paskalit dhe teorema binomiale | paskal binom njuton koeficient zberthim kombinime
+. (a + b)² = a² + 2ab + b². Po (a + b)⁷? Koeficientët i jep trekëndëshi i Paskalit, ku çdo numër është shuma e dy numrave sipër tij.
+. Rreshtat: 1 · 1 1 · 1 2 1 · 1 3 3 1 · 1 4 6 4 1 · 1 5 10 10 5 1.
+> Kufiza me bᵏ në (a + b)ⁿ është C(n; k) × aⁿ⁻ᵏ × bᵏ, ku C(n; k) = {n!/k!(n − k)!}.
+~ Zbërthe (x + 2)⁴.
++ Koeficientët | 1, 4, 6, 4, 1.
++ Fuqitë e 2 | 1, 2, 4, 8, 16.
++ Shumëzo | x⁴ + 4 × 2x³ + 6 × 4x² + 4 × 8x + 16.
+= x⁴ + 8x³ + 24x² + 32x + 16
+! Në (x − 2)⁴ shenjat ndërrojnë radhazi. Mos harro as fuqinë e numrit: kufiza e dytë është 4 × x³ × (−2), jo vetëm 4x³.
+& Pse dalin kombinimet | (a + b)ⁿ është prodhim i n kllapave. Për të marrë aⁿ⁻ᵏbᵏ zgjedhim në cilat k kllapa merret b. Mënyrat për këtë zgjedhje janë C(n; k).
+& Shuma e një rreshti | Vendos a = b = 1: shuma e koeficientëve është 2ⁿ. Kjo tregon edhe që një bashkësi me n elementë ka 2ⁿ nënbashkësi.
+~ Gjej kufizën pa x në (x + {1/x})⁶.
++ Kufiza e përgjithshme | C(6; k) × x⁶⁻ᵏ × x⁻ᵏ = C(6; k) × x⁶⁻²ᵏ.
++ Eksponenti zero | 6 − 2k = 0, pra k = 3.
++ Vlera | C(6; 3) = {6 × 5 × 4/6}.
+= 20
+? Sa është C(5; 2)?
+$ 10 | | 5*4:2
+: {5 × 4/2} = 10.
+? Sa kufiza ka zbërthimi i (a + b)⁹?
+$ 10 | | 9+1
+: k shkon nga 0 te 9.
+? Koeficienti i x² në (1 + x)⁶ është
+$ 15 | | 6*5:2
+: C(6; 2) = 15.
+? Shuma e koeficientëve të (a + b)⁵ është
+$ 32 | | 2^5
+: Vendos a = b = 1.
+? (x − 1)³ është e barabartë me
+* x³ − 3x² + 3x − 1
+- x³ − 1
+- x³ + 3x² − 3x − 1
+- x³ − 3x² − 3x − 1
+: Koeficientët 1, 3, 3, 1 me shenja që ndërrojnë.
+?? Sa është koeficienti i x³ në (2 + x)⁵?
+$ 40 | | 10*4
+: C(5; 3) × 2² = 10 × 4.
+?? Sa është koeficienti i x² në (1 − 3x)⁴?
+$ 54 | | 6*9
+: C(4; 2) × (−3)² = 6 × 9.
+?? Kufiza pa x në (x² + {1/x})⁶ është
+$ 15 | | 15
+: Eksponenti 12 − 3k = 0 jep k = 4, dhe C(6; 4) = 15.
+?? Me (1 + 0,01)¹⁰ ≈ 1 + 10 × 0,01 + 45 × 0,0001, sa del afërsisht?
+* 1,1045
+- 1,1
+- 1,0145
+- 1,45
+: 1 + 0,1 + 0,0045 = 1,1045. Kufizat e tjera janë shumë të vogla.
+
+# limiti-ne-pafundesi | 12 | Algjebra dhe funksioni | Limiti në pafundësi dhe asimptotat | limit asimptote horizontale vertikale funksion racional pafundesi
+. Çfarë ndodh me {1/x} kur x bëhet 10, 1000, 1 000 000? Vlera i afrohet zeros sa të duam, por nuk bëhet kurrë zero. Themi: **limiti** është 0.
+. Një drejtëz së cilës grafiku i afrohet pafundësisht quhet **asimptotë**.
+> Për thyesat e polinomeve kur x → ∞: pjesëto me fuqinë më të madhe të emëruesit. Fuqi të barabarta: limiti është raporti i koeficientëve kryesorë. Emëruesi më i fortë: 0. Numëruesi më i fortë: ±∞.
+~ Gjej limitin e {3x² + 5x/2x² − 7} kur x → +∞.
++ Pjesëto me x² | {3 + 5 : x/2 − 7 : x²}.
++ Kufizat e vogla | 5 : x dhe 7 : x² shkojnë te 0.
+= {3/2}, prandaj y = 1,5 është asimptotë horizontale.
+! "∞ − ∞" nuk është 0 dhe "∞ : ∞" nuk është 1. Janë forma të pacaktuara: duhet shndërruar shprehja.
+& Përkufizimi i saktë | f(x) ka limit L kur x → +∞ nëse për çdo ε > 0, sado të vogël, gjendet një numër M i tillë që për çdo x > M vlen |f(x) − L| < ε. Për {1/x} dhe ε = 0,001 mjafton M = 1000.
+& Asimptota vertikale | Te zerot e emëruesit (kur numëruesi nuk bëhet zero) funksioni shkon te ±∞. Për {1/x − 2} drejtëza x = 2 është asimptotë vertikale: nga e djathta +∞, nga e majta −∞.
+& Asimptota e pjerrët | Kur fuqia lart është një më e madhe, bëj pjesëtimin: {x² + 1/x} = x + {1/x}. Grafiku i afrohet drejtëzës y = x.
+~ Gjej limitin e √(x² + 6x) − x kur x → +∞.
++ I konjuguari | Shumëzo e pjesëto me √(x² + 6x) + x. Lart mbetet 6x.
++ Pjesëto me x | {6/√(1 + 6 : x) + 1}.
++ Kalo në limit | Emëruesi shkon te 1 + 1 = 2.
+= 3
+? Limiti i {5/x} kur x → +∞ është
+$ 0 | | 0
+: Një numër i pjesëtuar me diçka gjithnjë e më të madhe.
+? Limiti i {4x + 1/2x − 3} kur x → +∞ është
+$ 2 | | 4:2
+: Raporti i koeficientëve kryesorë.
+? Limiti i {x + 9/x² + 1} kur x → +∞ është
+$ 0 | | 0
+: Emëruesi rritet më shpejt.
+? Asimptota vertikale e {x + 1/x − 5} është
+* x = 5
+- x = −1
+- y = 5
+- y = 1
+: Emëruesi bëhet zero te 5, numëruesi jo.
+? Asimptota horizontale e {6x² − 1/3x² + x} është
+* y = 2
+- y = 0
+- y = 6
+- x = 2
+: 6 : 3 = 2.
+?? Limiti i √(x² + 10x) − x kur x → +∞ është
+$ 5 | | 10:2
+: Me të konjuguarin: {10x/√(x² + 10x) + x} shkon te {10/2}.
+?? Limiti i {2x³ − x/x³ + 4} + {7x/x²} kur x → −∞ është
+$ 2 | | 2
+: Thyesa e parë shkon te 2, e dyta te 0. Drejtimi −∞ nuk ndryshon gjë këtu.
+?? Për cilin a limiti i {ax² + 3/5x² − 1} kur x → +∞ është 4?
+$ 20 | | 4*5
+: {a/5} = 4.
+?? Asimptota e pjerrët e {x² + 3x + 5/x} është
+* y = x + 3
+- y = x
+- y = 3x
+- y = x + 5
+: Pjesëto: x + 3 + {5/x}, dhe {5/x} shkon te 0.
+
+# limiti-ne-pike | 12 | Algjebra dhe funksioni | Limiti në një pikë dhe forma 0/0 | limit forma e pacaktuar faktorizim sinus lopital
+. Ndonjëherë funksioni nuk ka vlerë te një pikë, por **afër** saj sillet shumë mirë. Limiti pyet: te cila vlerë po shkon?
+. Kur zëvendësimi jep {0/0}, përgjigjja fshihet dhe duhet nxjerrë.
+> Hapi 1: zëvendëso. Nëse del {0/0}: faktorizo, përdor të konjuguarin ose limitin e njohur {sin x/x} → 1 kur x → 0.
+~ Gjej limitin e {x² − 9/x − 3} kur x → 3.
++ Zëvendëso | Del {0/0}, formë e pacaktuar.
++ Faktorizo | {(x − 3)(x + 3)/x − 3} = x + 3, për x ≠ 3.
++ Zëvendëso sërish | 3 + 3 = 6.
+= 6
+! {0/0} nuk do të thotë "nuk ka limit" dhe as "zero". Do të thotë "vazhdo punën".
+& Limitet e njëanshme | Limiti ekziston vetëm kur nga e majta dhe nga e djathta del e njëjta vlerë. Për {|x|/x} te 0: nga e djathta 1, nga e majta −1, prandaj limiti nuk ekziston.
+& Pse {sin x/x} shkon te 1 | Në rrethin me rreze 1, për kënd x në radianë, sin x < x < tg x. Pjesëtojmë me sin x dhe kthejmë: cos x < {sin x/x} < 1. Kur x → 0, cos x → 1, dhe thyesa mbetet e shtrënguar mes dy vlerave që shkojnë te 1.
+& Rregulli i Lopitalit | Për {0/0} ose {∞/∞}: limiti i {f/g} është i barabartë me limitin e {f′/g′}, nëse ky i fundit ekziston. Derivohen veç e veç lart dhe poshtë, jo si thyesë.
+~ Gjej limitin e {√(x + 4) − 2/x} kur x → 0.
++ I konjuguari | Shumëzo lart e poshtë me √(x + 4) + 2.
++ Numëruesi | (x + 4) − 4 = x.
++ Thjeshto | {1/√(x + 4) + 2}, te 0: {1/2 + 2}.
+= {1/4}
+? Limiti i x² + 1 kur x → 2 është
+$ 5 | | 2^2+1
+: Polinomi është i rregullt: mjafton zëvendësimi.
+? Limiti i {x² − 25/x − 5} kur x → 5 është
+$ 10 | | 5+5
+: Mbetet x + 5.
+? Limiti i {sin 3x/x} kur x → 0 është
+$ 3 | | 3
+: {sin 3x/x} = 3 × {sin 3x/3x} dhe thyesa shkon te 1.
+? Limiti i {|x|/x} kur x → 0
+* nuk ekziston
+- është 0
+- është 1
+- është ∞
+: Nga e majta −1, nga e djathta 1.
+? Limiti i {x² − 3x + 2/x − 1} kur x → 1 është
+$ −1 | | 1-2
+: (x − 1)(x − 2) lart, mbetet x − 2.
+?? Limiti i {√(x + 9) − 3/x} kur x → 0 është (shkruaje si thyesë)
+$ 1/6 | | 1:(3+3)
+: Me të konjuguarin mbetet {1/√(x + 9) + 3}.
+?? Limiti i {x³ − 8/x − 2} kur x → 2 është
+$ 12 | | 2^2+2*2+4
+: x³ − 8 = (x − 2)(x² + 2x + 4).
+?? Limiti i {1 − cos x/x²} kur x → 0 është (shkruaje si thyesë)
+$ 1/2 | | 1:2
+: Me Lopitalin: {sin x/2x} shkon te {1/2}.
+?? Limiti i {sin 5x/sin 2x} kur x → 0 është
+$ 2,5 | | 5:2
+: Pjesëto lart e poshtë me x: {5/2}.
+
+# vazhdueshmeria | 12 | Algjebra dhe funksioni | Vazhdueshmëria e funksionit | vazhdueshem kepje bolcano teorema vlera e ndermjetme
+. Funksioni është i vazhdueshëm kur grafikun mund ta vizatosh **pa e ngritur lapsin**.
+. Matematikisht: vlera te pika përputhet me atë që presin fqinjët.
+> f është i vazhdueshëm te a kur: f(a) ekziston, limiti te a ekziston, dhe të dy janë të barabartë.
+~ Për cilin k është i vazhdueshëm te 2 funksioni f(x) = x + k për x < 2 dhe f(x) = x² për x ≥ 2?
++ Nga e majta | 2 + k.
++ Nga e djathta dhe vlera | 2² = 4.
++ Barazo | 2 + k = 4.
+= k = 2
+! I vazhdueshëm nuk do të thotë i derivueshëm: |x| është i vazhdueshëm te 0, por ka majë dhe nuk ka tangjente atje.
+& Llojet e këputjes | E eliminueshme: limiti ekziston, por vlera mungon ose është tjetër (një "vrimë"). Me kërcim: limitet e njëanshme janë të ndryshme. E pafundme: funksioni shkon te ±∞, si {1/x} te 0.
+& Teorema e Bolcanos | Nëse f është i vazhdueshëm në [a; b] dhe f(a), f(b) kanë shenja të kundërta, atëherë ka të paktën një zero mes tyre. Kjo është baza e metodës së përgjysmimit, me të cilën kompjuterët gjejnë rrënjë.
+& I derivueshëm, atëherë i vazhdueshëm | f(x) − f(a) = {f(x) − f(a)/x − a} × (x − a). Kur x → a, faktori i parë shkon te f′(a) dhe i dyti te 0, prandaj f(x) → f(a).
+~ Trego që x³ + x − 1 = 0 ka një zgjidhje në (0; 1).
++ Vazhdueshmëria | Polinomi është i vazhdueshëm kudo.
++ Skajet | f(0) = −1 dhe f(1) = 1.
++ Përfundimi | Shenjat janë të kundërta. Meqë f′(x) = 3x² + 1 > 0, funksioni rritet dhe zeroja është vetëm një.
+= Ka saktësisht një zgjidhje në (0; 1).
+? Cili funksion nuk është i vazhdueshëm te 0?
+* {1/x}
+- x²
+- |x|
+- sin x
+: Te 0 nuk ka as vlerë.
+? f(x) = 3x për x < 1 dhe f(x) = k për x ≥ 1. Për cilin k është i vazhdueshëm?
+$ 3 | | 3*1
+: Limiti nga e majta është 3.
+? f(1) = −2 dhe f(4) = 5, me f të vazhdueshëm. Çfarë dimë me siguri?
+* f ka të paktën një zero mes 1 dhe 4
+- f ka vetëm një zero mes 1 dhe 4
+- f rritet në çdo pikë mes 1 dhe 4
+- f(2,5) është patjetër zero
+: Këtë thotë teorema e Bolcanos. Nuk thotë sa zero ka dhe ku.
+? Këputja e {x² − 1/x − 1} te x = 1 është
+* e eliminueshme
+- me kërcim
+- e pafundme
+- nuk ka këputje
+: Limiti ekziston (2), por vlera mungon.
+? A është çdo funksion i derivueshëm edhe i vazhdueshëm?
+* Po
+- Jo
+- Vetëm polinomet
+- Vetëm kur f′ = 0
+: E anasjellta nuk vlen: shembulli |x|.
+?? f(x) = {x² − 16/x − 4} për x ≠ 4. Çfarë vlere duhet t'i japim f(4)?
+$ 8 | | 4+4
+: Limiti i x + 4 te 4.
+?? f(x) = ax + 1 për x ≤ 2 dhe f(x) = x² + a për x > 2. Për cilin a është i vazhdueshëm?
+$ 3 | | 4-1
+: 2a + 1 = 4 + a, pra a = 3.
+?? Me metodën e përgjysmimit nisim nga një interval me gjatësi 1. Pas sa hapash gjatësia është 1 : 1024?
+$ 10 | | 10
+: 2¹⁰ = 1024.
+?? Sa pika këputjeje ka f(x) = {x − 1/x² − 5x + 6}?
+$ 2 | | 2
+: Emëruesi (x − 2)(x − 3) bëhet zero te 2 dhe te 3.
+
+# rregullat-e-derivimit | 12 | Algjebra dhe funksioni | Prodhimi, herësi dhe rregulli zinxhir | derivat prodhim heres funksion i perbere zinxhir eksponencial logaritem trigonometri
+. Derivatin e xⁿ e di. Po kur funksionet shumëzohen, pjesëtohen ose futen njëri brenda tjetrit? Për secilin rast ka një rregull.
+. Mendo rregullin zinxhir si qepë: derivo shtresën e jashtme, pastaj shumëzo me derivatin e së brendshmes.
+> (uv)′ = u′v + uv′. ({u/v})′ = {u′v − uv′/v²}. (f(g(x)))′ = f′(g(x)) × g′(x). (eˣ)′ = eˣ, (ln x)′ = {1/x}, (sin x)′ = cos x, (cos x)′ = −sin x.
+~ Derivo f(x) = (3x + 1)⁵.
++ E jashtmja | 5 × (3x + 1)⁴.
++ E brendshmja | (3x + 1)′ = 3.
++ Shumëzo | 5 × 3 = 15.
+= f′(x) = 15(3x + 1)⁴
+! (uv)′ nuk është u′v′. Provo me x × x: derivati i x² është 2x, kurse prodhimi i derivateve do të ishte 1.
+& Nga vjen rregulli i prodhimit | Mendo një drejtkëndësh me brinjë u dhe v. Kur brinjët rriten pak, me Δu dhe Δv, syprina rritet me vΔu + uΔv + ΔuΔv. Cepi i fundit është aq i vogël sa zhduket në limit.
+& Pse eˣ është i veçantë | Derivati i aˣ është aˣ × ln a. Vetëm për a = e ≈ 2,718 faktori ln a bëhet 1. Prandaj eˣ rritet në çdo çast me shpejtësi të barabartë me vetveten.
+& Derivati i të anasjelltit | Nga eˡⁿ ˣ = x derivojmë: eˡⁿ ˣ × (ln x)′ = 1, pra (ln x)′ = {1/x}.
+~ Gjej tangjenten e y = x × eˣ te x = 0.
++ Derivati | y′ = 1 × eˣ + x × eˣ = eˣ(1 + x).
++ Pjerrësia | y′(0) = 1.
++ Pika | y(0) = 0.
+= y = x
+? Derivati i x² × sin x është
+* 2x sin x + x² cos x
+- 2x cos x
+- 2x sin x − x² cos x
+- x² cos x
+: u′v + uv′.
+? Derivati i e⁴ˣ është
+* 4e⁴ˣ
+- e⁴ˣ
+- 4xe⁴ˣ
+- e⁴
+: E brendshmja 4x ka derivat 4.
+? f(x) = (2x − 1)³. Sa është f′(1)?
+$ 6 | | 3*2*(2*1-1)^2
+: 3(2x − 1)² × 2, te 1 është 6.
+? Derivati i ln(5x) është
+* {1/x}
+- {5/x}
+- {1/5x}
+- 5 ln x
+: {1/5x} × 5 = {1/x}.
+? Derivati i cos x është
+* −sin x
+- sin x
+- −cos x
+- {1/cos x}
+: Te 0 kosinusi është në majë dhe pastaj zbret, prandaj shenja është minus.
+?? f(x) = {x/x² + 1}. Sa është f′(0)?
+$ 1 | | (1*1-0):1
+: f′(x) = {1 − x²/(x² + 1)²}.
+?? f(x) = √(x² + 9). Sa është f′(4)?
+$ 0,8 | | 4:√(4^2+9)
+: f′(x) = {x/√(x² + 9)}, te 4 është {4/5}.
+?? f(x) = x² ln x. Sa është f′(1)?
+$ 1 | | 1
+: f′(x) = 2x ln x + x, dhe ln 1 = 0.
+?? Derivati i sin²x është
+* sin 2x
+- 2 sin x
+- cos²x
+- 2 cos x
+: 2 sin x cos x = sin 2x.
+
+# studimi-i-funksionit | 12 | Algjebra dhe funksioni | Studimi i plotë i një funksioni | monotoni ekstremum infleksion derivati i dyte grafik luget myset
+. Me dy derivate mund ta vizatosh një grafik pa llogaritur qindra pika.
+. Derivati i parë tregon ku ngjitet dhe ku zbret. Derivati i dytë tregon nga përkulet.
+> f′ > 0: rritet. f′ < 0: zbret. f″ > 0: i përkulur si gotë (minimum). f″ < 0: si ombrellë (maksimum). Ku f″ ndërron shenjë ka pikë infleksioni.
+~ Studio f(x) = x³ − 3x.
++ Derivati i parë | f′(x) = 3x² − 3 = 0, pra x = −1 dhe x = 1.
++ Derivati i dytë | f″(x) = 6x: te −1 negativ (maksimum), te 1 pozitiv (minimum).
++ Vlerat | f(−1) = 2 dhe f(1) = −2.
++ Infleksioni | f″ ndërron shenjë te x = 0.
+= Maksimum (−1; 2), minimum (1; −2), infleksion (0; 0).
+! f′(a) = 0 nuk mjafton për ekstremum. Për x³ derivati te 0 është 0, por funksioni vazhdon të rritet.
+& Lista e plotë | 1) Bashkësia e përcaktimit. 2) Simetria: çift, tek, periodik. 3) Prerjet me boshtet. 4) Asimptotat. 5) f′: monotonia dhe ekstremumet. 6) f″: përkulja dhe infleksionet. 7) Grafiku.
+& Pse f′ > 0 jep rritje | Teorema e Lagranzhit: në çdo interval [a; b] ka një pikë c ku pjerrësia e tangjentes është e barabartë me pjerrësinë mesatare, f′(c) = {f(b) − f(a)/b − a}. Nëse f′ është kudo pozitiv, atëherë f(b) > f(a).
+~ Studio f(x) = {x² + 4/x} për x > 0.
++ Thjeshto | f(x) = x + {4/x}.
++ Derivati | f′(x) = 1 − {4/x²} = 0, pra x = 2.
++ Shenja | Për x < 2 negativ, për x > 2 pozitiv: minimum.
++ Asimptotat | x = 0 vertikale dhe y = x e pjerrët.
+= Minimumi është 4, te x = 2.
+? f(x) = x² − 10x + 3. Te cili x është minimumi?
+$ 5 | | 10:2
+: 2x − 10 = 0.
+? f″(a) < 0 dhe f′(a) = 0. Te a ka
+* maksimum
+- minimum
+- infleksion
+- asimptotë
+: Përkulja është si ombrellë.
+? Infleksioni i f(x) = x³ − 6x² është te x =
+$ 2 | | 12:6
+: f″(x) = 6x − 12 = 0.
+? Në cilin interval zbret f(x) = x³ − 12x?
+* (−2; 2)
+- (2; +∞)
+- (−∞; −2)
+- kudo
+: 3x² − 12 < 0 kur x² < 4.
+? Funksioni x⁴ te x = 0 ka
+* minimum
+- maksimum
+- infleksion
+- asgjë
+: f″(0) = 0 nuk vendos, por x⁴ ≥ 0 kudo.
+?? Sa është maksimumi lokal i f(x) = x³ − 6x² + 9x + 1?
+$ 5 | | 1-6+9+1
+: f′ = 3(x − 1)(x − 3). Te x = 1 ka maksimum dhe f(1) = 5.
+?? Për cilin a ka f(x) = x³ + ax² + 5 infleksion te x = 1?
+$ −3 | | -6:2
+: 6x + 2a = 0 te x = 1.
+?? Sa është vlera më e madhe e f(x) = x³ − 3x në [0; 3]?
+$ 18 | | 3^3-3*3
+: Krahaso skajet dhe pikat kritike: f(0) = 0, f(1) = −2, f(3) = 18.
+?? Funksioni x × e⁻ˣ ka maksimum te x =
+$ 1 | | 1
+: f′(x) = e⁻ˣ(1 − x).
+
+# optimizimi | 12 | Algjebra dhe funksioni | Problema me vlerën më të madhe dhe më të vogël | optimizim ekstremum maksimum minimum fitim siperfaqe
+. Sa duhet të jetë gardhi, kutia ose çmimi që rezultati të jetë më i miri? Këtu derivati bëhet mjet pune.
+. Vështirësia nuk është te derivimi, por te kthimi i fjalive në një funksion me **një** ndryshore.
+> 1) Emërto ndryshoret. 2) Shkruaj madhësinë që optimizohet. 3) Me kushtin e dhënë hiq një ndryshore. 4) f′ = 0. 5) Kontrollo që është maksimum ose minimum, edhe në skaje.
+~ Me 40 m gardh rrethohet një kopsht drejtkëndor. Sa është syprina më e madhe?
++ Ndryshoret | Brinjët x dhe y, me 2x + 2y = 40, pra y = 20 − x.
++ Funksioni | S(x) = x(20 − x) = 20x − x².
++ Derivati | 20 − 2x = 0, pra x = 10 dhe y = 10.
+= 100 m²: katrori është më i miri.
+! Mos e derivo formulën me dy ndryshore. Së pari përdor kushtin për të hequr njërën.
+& Kontrolli i skajeve | Në një interval të mbyllur vlera më e madhe mund të jetë edhe në skaj, ku derivati nuk është zero. Krahaso gjithmonë: pikat kritike dhe dy skajet.
+& Kuptimi në ekonomi | Fitimi F(q) = T(q) − K(q). Kushti F′ = 0 jep T′(q) = K′(q): prodho derisa e ardhura e njësisë së fundit të jetë sa kostoja e saj. Kjo është e njëjta matematikë me kopshtin.
+~ Nga një fletë katrore 12 cm priten katër katrorë x në cepa dhe paloset një kuti e hapur. Cili x jep vëllimin më të madh?
++ Funksioni | V(x) = x(12 − 2x)², për 0 < x < 6.
++ Derivati | V′(x) = (12 − 2x)² − 4x(12 − 2x) = (12 − 2x)(12 − 6x).
++ Zerot | x = 6 (vëllimi zero) ose x = 2.
++ Vlera | V(2) = 2 × 8² = 128.
+= x = 2 cm, vëllimi 128 cm³
+? Shuma e dy numrave është 30. Sa është prodhimi më i madh?
+$ 225 | | 15*15
+: x(30 − x) ka maksimum te 15.
+? Fitimi është F(q) = −q² + 80q − 700. Për cilin q është më i madh?
+$ 40 | | 80:2
+: −2q + 80 = 0.
+? Lartësia e topit është h(t) = 20t − 5t². Sa është lartësia më e madhe, në metra?
+$ 20 | m | 20*2-5*2^2
+: 20 − 10t = 0 jep t = 2, h(2) = 20.
+? Pas gjetjes së f′(x) = 0, çfarë mbetet për të bërë?
+* Të kontrollohet lloji i ekstremumit dhe skajet
+- Asgjë, sepse pika e gjetur është gjithmonë maksimum
+- Të derivohet përsëri kushti fillestar
+- Të vendoset x = 0 te funksioni
+: Pika kritike mund të jetë edhe minimum, edhe asgjë.
+? Drejtkëndëshi me syprinë 36 cm² dhe perimetër më të vogël ka perimetër
+$ 24 | cm | 4*6
+: Përsëri katrori, me brinjë 6 cm.
+?? Pranë lumit rrethohet një fushë drejtkëndore; ana e lumit nuk ka nevojë për gardh. Me 100 m gardh, sa është syprina më e madhe?
+$ 1250 | m² | 25*50
+: S = x(100 − 2x), maksimum te x = 25, ana tjetër 50 m.
+?? Nga një fletë katrore 30 cm pritet cepi x për kuti të hapur. Cili x jep vëllimin më të madh?
+$ 5 | cm | 30:6
+: Njësoj si në shembull, x është një e gjashta e brinjës.
+?? Me çmim p lekë shiten 200 − 2p copa, kostoja është 20 lekë copa. Cili çmim jep fitimin më të madh?
+$ 60 | lekë | (200+40):4
+: F = (p − 20)(200 − 2p), F′ = 240 − 4p = 0.
+?? Sa është largesa më e vogël nga origjina te drejtëza 3x + 4y = 25?
+$ 5 | | 25:√(3^2+4^2)
+: Minimizo x² + y², ose përdor formulën {25/√(3² + 4²)}.
+
+# integrimi-teknikat | 12 | Algjebra dhe funksioni | Integrali i pacaktuar dhe zëvendësimi | primitive integral zevendesim tabela konstante me pjese
+. Integrimi është derivimi mbrapsht: kërkojmë një funksion që, kur derivohet, jep atë që kemi.
+. Meqë derivati i një konstanteje është zero, përgjigjja ka gjithmonë **+ C**.
+> ∫xⁿ dx = {xⁿ⁺¹/n + 1} + C (n ≠ −1). ∫{1/x} dx = ln|x| + C. ∫eˣ dx = eˣ + C. ∫cos x dx = sin x + C. ∫sin x dx = −cos x + C.
+~ Gjej ∫(6x² − 4x + 3) dx.
++ Kufiza e parë | 6 × {x³/3} = 2x³.
++ Kufiza e dytë | 4 × {x²/2} = 2x².
++ Kufiza e tretë | 3x.
+= 2x³ − 2x² + 3x + C
+! ∫{1/x} dx nuk del nga formula e fuqisë, sepse do të pjesëtoje me zero. Është ln|x| + C.
+& Zëvendësimi | Është rregulli zinxhir mbrapsht. Kur në integral sheh një funksion dhe derivatin e tij, shëno të brendshmen u. Për ∫2x(x² + 1)⁴ dx: u = x² + 1, du = 2x dx, mbetet ∫u⁴ du = {u⁵/5} + C.
+& Integrimi me pjesë | Është rregulli i prodhimit mbrapsht: ∫u dv = uv − ∫v du. Për ∫x eˣ dx merr u = x, dv = eˣ dx: del x eˣ − eˣ + C.
+& Nga nxitimi te rruga | v(t) = ∫a dt dhe s(t) = ∫v dt. Konstantet C janë shpejtësia fillestare dhe pozicioni fillestar. Kështu del s = s₀ + v₀t + {at²/2}.
+~ Trupi niset nga prehja me nxitim a(t) = 6t. Sa rrugë bën në 4 sekonda?
++ Shpejtësia | v(t) = 3t² + C, v(0) = 0, pra C = 0.
++ Rruga | s(t) = t³, me s(0) = 0.
++ Zëvendëso | s(4) = 64.
+= 64 m
+? ∫5x⁴ dx është
+* x⁵ + C
+- 20x³ + C
+- 5x⁵ + C
+- {x⁵/5} + C
+: Derivati i x⁵ është 5x⁴.
+? ∫cos x dx është
+* sin x + C
+- −sin x + C
+- cos x + C
+- −cos x + C
+: (sin x)′ = cos x.
+? F′(x) = 2x + 1 dhe F(0) = 4. Sa është F(3)?
+$ 16 | | 3^2+3+4
+: F(x) = x² + x + 4.
+? ∫e³ˣ dx është
+* {e³ˣ/3} + C
+- 3e³ˣ + C
+- e³ˣ + C
+- {e⁴ˣ/4} + C
+: Derivimi do të sillte faktorin 3, prandaj pjesëtojmë me 3.
+? Pse shkruajmë + C?
+* Sepse funksionet që ndryshojnë me një konstante derivohen njësoj
+- Sepse sipërfaqja nën grafik nuk mund të jetë kurrë më e vogël se zero
+- Sepse C është gjithmonë 1 dhe nuk e ndryshon rezultatin
+- Për të shënuar kufirin e sipërm të integralit të pacaktuar
+: x² dhe x² + 7 derivohen njësoj.
+?? ∫2x(x² + 3)² dx nga 0 te 1, me zëvendësim, sa del? Shkruaje si thyesë.
+$ 37/3 | | (4^3-3^3):3
+: Me u = x² + 3 kufijtë bëhen 3 dhe 4: {64 − 27/3}.
+?? ∫x cos x dx është
+* x sin x + cos x + C
+- x sin x − cos x + C
+- {x²/2} sin x + C
+- −x sin x + C
+: Me pjesë: x sin x − ∫sin x dx.
+?? Shpejtësia është v(t) = 12 − 3t (m/s). Sa metra bën trupi deri sa ndalet?
+$ 24 | m | 12*4-3*4^2:2
+: Ndalet te t = 4. s = 12t − 1,5t², pra 48 − 24.
+?? ∫{2x/x² + 5} dx është
+* ln(x² + 5) + C
+- {x²/x² + 5} + C
+- 2 ln x + C
+- {1/x² + 5} + C
+: Lart është derivati i emëruesit.
+
+# syprina-mes-vijave | 12 | Algjebra dhe funksioni | Syprina mes dy vijave | integral i caktuar syprine nen vije parabole vellim rrotullim
+. Integrali i caktuar mbledh rripa pafundësisht të hollë. Syprina **mes** dy vijave është integrali i "sipërmes minus të poshtmes".
+. Kufijtë e integrimit i japin pikat ku vijat priten.
+> S = ∫(sipër − poshtë) dx, nga prerja e parë te e dyta. Formula e Njuton-Lajbnicit: ∫f dx nga a te b = F(b) − F(a).
+~ Gjej syprinën mes y = x dhe y = x².
++ Prerjet | x² = x, pra x = 0 dhe x = 1.
++ Kush është sipër | Te 0,5: 0,5 > 0,25, pra drejtëza.
++ Integro | {x²/2} − {x³/3} nga 0 te 1: {1/2} − {1/3} = {1/6}.
+= {1/6} njësi katrore
+! Kur grafiku kalon nën bosht, integrali del negativ. Për syprinë ndaje intervalin te zerot dhe merr vlerat absolute.
+& Pse F(b) − F(a) | Le të jetë S(x) syprina nga a te x. Kur x rritet pak me h, syprina rritet me një rrip afërsisht f(x) × h. Pra S′(x) = f(x): syprina është një primitivë. Meqë S(a) = 0, del S(b) = F(b) − F(a).
+& Vëllimi i trupit të rrotullimit | Kur grafiku rrotullohet rreth boshtit Ox, çdo rrip bëhet disk me vëllim πf(x)² dx. Pra V = π∫f(x)² dx. Për y = x nga 0 te 3 del koni me vëllim 9π.
+~ Gjej syprinën mes y = 4 − x² dhe boshtit Ox.
++ Kufijtë | 4 − x² = 0, pra x = ±2.
++ Simetria | Dyfishi i integralit nga 0 te 2.
++ Njehso | 2 × (8 − {8/3}) = 2 × {16/3}.
+= {32/3} njësi katrore
+? Sa është ∫3x² dx nga 0 te 2?
+$ 8 | | 2^3
+: F(x) = x³.
+? Sa është syprina nën y = 2x + 1 nga 0 te 3?
+$ 12 | | 3^2+3
+: F(x) = x² + x.
+? Vijat y = x² dhe y = 9 priten te x =
+* −3 dhe 3
+- 0 dhe 9
+- 0 dhe 3
+- −9 dhe 9
+: x² = 9.
+? ∫sin x dx nga 0 te π është
+$ 2 | | 1+1
+: −cos π + cos 0 = 1 + 1.
+? Për x në (1; 2), cila vijë është sipër: y = x² apo y = x?
+* y = x²
+- y = x
+- janë njësoj
+- varet nga C
+: Te 1,5: 2,25 > 1,5.
+?? Sa është syprina mes y = x² dhe y = 2x? Shkruaje si thyesë.
+$ 4/3 | | 4-8:3
+: Nga 0 te 2: x² − {x³/3} = 4 − {8/3}.
+?? Sa është syprina mes y = x² dhe y = 9?
+$ 36 | | 2*(27-9)
+: 2 × (27 − 9).
+?? Sa është syprina gjithsej mes y = x³ dhe boshtit Ox nga −2 te 2?
+$ 8 | | 2*2^4:4
+: Dy pjesë të barabarta, secila {16/4}. Integrali i thjeshtë do të jepte 0.
+?? y = √x rrotullohet rreth Ox nga 0 te 4. Vëllimi është kπ. Sa është k?
+$ 8 | | 4^2:2
+: π∫x dx = π × {16/2}.
+
+# teorema-e-sinusit-dhe-kosinusit | 11 | Matja | Teorema e sinusit dhe e kosinusit | trekendesh cfaredoshem brinje kend syprine largesi
+. Pitagora punon vetëm me kënd të drejtë. Për **çdo** trekëndësh ka dy vegla më të forta.
+. Brinja a është përballë këndit A, b përballë B, c përballë C.
+> Sinusi: {a/sin A} = {b/sin B} = {c/sin C} = 2R. Kosinusi: a² = b² + c² − 2bc cos A. Syprina: S = {1/2}ab sin C.
+~ Dy brinjë janë 5 cm dhe 8 cm, këndi mes tyre 60°. Sa është brinja e tretë?
++ Zgjidh teoremën | Dy brinjë dhe këndi mes tyre: kosinusi.
++ Zëvendëso | a² = 25 + 64 − 2 × 5 × 8 × 0,5.
++ Njehso | 89 − 40 = 49.
+= 7 cm
+! Me teoremën e sinusit mund të dalin dy kënde: sin 30° = sin 150°. Kontrollo cili i përshtatet trekëndëshit.
+& Pitagora si rast i veçantë | Kur A = 90°, cos A = 0 dhe mbetet a² = b² + c². Kur A është i gjerë, cos A < 0, prandaj a² > b² + c². Kështu lloji i trekëndëshit dallohet vetëm nga brinjët.
+& Vërtetimi me koordinata | Vendos kulmin A në origjinë, B te (c; 0) dhe C te (b cos A; b sin A). Largesa BC në katror është (b cos A − c)² + (b sin A)² = b² + c² − 2bc cos A.
+& Kur përdoret secila | Brinjë-kënd-brinjë ose tri brinjë: kosinusi. Dy kënde dhe një brinjë: sinusi.
+~ Brinjët janë 7, 8 dhe 13. Sa është këndi më i madh?
++ Përballë brinjës më të madhe | 169 = 49 + 64 − 112 cos A.
++ Zgjidh | 112 cos A = 113 − 169 = −56.
++ Këndi | cos A = −0,5.
+= 120°
+? a = 10, A = 30°, B = 90°. Sa është b?
+$ 20 | | 10:0,5
+: {10/0,5} = 20.
+? Brinjët 6 dhe 10 me kënd 30° mes tyre. Sa është syprina?
+$ 15 | | 6*10*0,5:2
+: {1/2} × 6 × 10 × 0,5.
+? Njihen tri brinjët. Cila teoremë jep këndet?
+* E kosinusit
+- E sinusit
+- E Pitagorës
+- E Talesit
+: Me sinusin mungon një kënd për të nisur.
+? Brinjët 3 dhe 8, këndi mes tyre 60°. Sa është brinja e tretë?
+$ 7 | | √(9+64-24)
+: 9 + 64 − 24 = 49.
+? Trekëndëshi me brinjë 4, 5, 8 është
+* këndgjerë
+- kënddrejtë
+- këndngushtë
+- i pamundur
+: 64 > 16 + 25.
+?? Rrezja e rrethit të jashtëshkruar kur a = 12 dhe A = 30° është
+$ 12 | | 12:0,5:2
+: 2R = {12/0,5} = 24.
+?? Dy anije nisen nga e njëjta pikë me kënd 120° mes tyre. Pas një ore janë 6 km dhe 10 km larg pikës. Sa km janë larg njëra-tjetrës?
+$ 14 | km | √(36+100+60)
+: 36 + 100 − 2 × 6 × 10 × (−0,5) = 196.
+?? Në një paralelogram brinjët janë 5 dhe 8, njëra diagonale 7. Sa është katrori i diagonales tjetër?
+$ 129 | | 2*(25+64)-49
+: Shuma e katrorëve të diagonaleve është 2(a² + b²) = 178.
+?? Brinjët e trekëndëshit janë 13, 14, 15. Sa është syprina?
+$ 84 | | √(21*8*7*6)
+: Heroni: p = 21, S = √(21 × 8 × 7 × 6).
+
+# ekuacionet-trigonometrike | 12 | Matja | Identitetet dhe ekuacionet trigonometrike | radian identitet sinus kosinus kend i dyfishte periode grafik
+. Në rrethin me rreze 1, pika e këndit x ka koordinata (cos x; sin x). Prandaj sin²x + cos²x = 1: është Pitagora.
+. **Radiani** mat këndin me gjatësinë e harkut: 180° = π.
+> tg x = {sin x/cos x}. sin 2x = 2 sin x cos x. cos 2x = 1 − 2sin²x. sin x = a ka zgjidhjet x dhe 180° − x, plus shumëfisha të 360°. cos x = a ka ±x.
+~ Zgjidh 2 sin x = 1 për 0° ≤ x < 360°.
++ Veço sinusin | sin x = 0,5.
++ Zgjidhja e parë | x = 30°.
++ Zgjidhja e dytë | 180° − 30° = 150°.
+= x = 30° ose x = 150°
+! Mos pjesëto me sin x ose cos x: mund të humbësh zgjidhje. Sill gjithçka në një anë dhe faktorizo.
+& Amplituda, perioda, zhvendosja | Në y = A sin(kx + c) + d: A është lartësia e valës, perioda është {360°/k}, d është zhvendosja lart. Kështu përshkruhen baticat, zëri dhe rryma alternative.
+& Formula e shumës | sin(x + y) = sin x cos y + cos x sin y dhe cos(x + y) = cos x cos y − sin x sin y. Me y = x dalin formulat e këndit të dyfishtë.
+~ Zgjidh 2cos²x − cos x − 1 = 0 për 0° ≤ x < 360°.
++ Zëvendëso t = cos x | 2t² − t − 1 = 0.
++ Rrënjët | (2t + 1)(t − 1) = 0, t = 1 ose t = −0,5.
++ Këndet | cos x = 1 jep 0°. cos x = −0,5 jep 120° dhe 240°.
+= 0°, 120°, 240°
+? Sa gradë është {π/3}?
+$ 60 | ° | 180:3
+: 180 : 3.
+? Sa bën sin²20° + cos²20°?
+$ 1 | | 1
+: Vlen për çdo kënd.
+? Perioda e y = sin 2x është
+$ 180 | ° | 360:2
+: Vala shkon dy herë më shpejt.
+? Sa zgjidhje ka cos x = 0 në [0°; 360°)?
+$ 2 | | 2
+: 90° dhe 270°.
+? sin x = 0,6 dhe x është i ngushtë. Sa është cos x?
+$ 0,8 | | √(1-0,6^2)
+: √(1 − 0,36) = 0,8.
+?? Sa zgjidhje ka sin 2x = sin x në [0°; 360°)?
+$ 4 | | 4
+: sin x(2cos x − 1) = 0: 0°, 180°, 60°, 300°.
+?? sin x = {3/5}, x i ngushtë. Sa është sin 2x?
+$ 0,96 | | 2*0,6*0,8
+: 2 × 0,6 × 0,8.
+?? Vlera më e madhe e 3 sin x + 4 cos x është
+$ 5 | | √(3^2+4^2)
+: Mund të shkruhet 5 sin(x + φ), me 5 = √(9 + 16).
+?? Shprehja {1 − cos²x/sin x cos x} thjeshtohet në
+* tg x
+- sin x
+- cotg x
+- 1
+: Lart është sin²x; thjeshto me sin x.
+
+# prodhimi-numerik | 12 | Matja | Prodhimi numerik i vektorëve | skalar vektor kend pingul projeksion pune
+. Dy vektorë mund të shumëzohen që të dalë një **numër**. Ky numër tregon sa shumë shkojnë në të njëjtin drejtim.
+. Në fizikë kjo është puna: forca herë zhvendosja, por vetëm pjesa në drejtim të lëvizjes.
+> a · b = a₁b₁ + a₂b₂ = |a| × |b| × cos φ. Vektorët janë pingulë vetëm kur a · b = 0.
+~ Gjej këndin mes a = (1; 0) dhe b = (1; 1).
++ Prodhimi | 1 × 1 + 0 × 1 = 1.
++ Gjatësitë | |a| = 1 dhe |b| = √2.
++ Kosinusi | cos φ = {1/√2}.
+= φ = 45°
+! Rezultati është numër, jo vektor. Dhe shenja minus nuk është gabim: do të thotë kënd i gjerë.
+& Lidhja me teoremën e kosinusit | |a − b|² = (a − b) · (a − b) = |a|² + |b|² − 2 a · b. Kur a · b = |a||b| cos φ, kjo është pikërisht teorema e kosinusit.
+& Projeksioni | Pjesa e a-së në drejtim të b-së ka gjatësi {a · b/|b|}. Kështu ndahet pesha në rrafshin e pjerrët: një pjesë përgjatë rrafshit, një pingul me të.
+~ Për cilin k janë pingulë a = (2; k) dhe b = (6; −3)?
++ Kushti | 2 × 6 + k × (−3) = 0.
++ Zgjidh | 12 = 3k.
+= k = 4
+? (3; 4) · (2; 1) =
+$ 10 | | 3*2+4*1
+: 6 + 4.
+? Gjatësia e vektorit (5; 12) është
+$ 13 | | √(25+144)
+: √169.
+? Cilët vektorë janë pingulë?
+* (2; 3) dhe (−3; 2)
+- (2; 3) dhe (3; 2)
+- (1; 1) dhe (2; 2)
+- (1; 0) dhe (1; 1)
+: −6 + 6 = 0.
+? a · b < 0 do të thotë që këndi mes tyre është
+* i gjerë
+- i ngushtë
+- i drejtë
+- zero
+: Kosinusi është negativ mes 90° dhe 180°.
+? Forca (10; 0) N zhvendos trupin me (3; 4) m. Sa është puna?
+$ 30 | J | 10*3+0*4
+: Vetëm pjesa horizontale punon.
+?? |a| = 4, |b| = 5, këndi 60°. Sa është |a + b|²?
+$ 61 | | 16+25+2*4*5*0,5
+: 16 + 25 + 2 × 10.
+?? Këndi mes (1; 2) dhe (3; 1) është
+$ 45 | ° | 45
+: Prodhimi 5, gjatësitë √5 dhe √10: cos φ = {5/√50} = {1/√2}.
+?? Kulmet janë A(1; 1), B(4; 5), C(5; 3). Sa është AB · AC?
+$ 20 | | 3*4+4*2
+: AB = (3; 4), AC = (4; 2).
+?? Syprina e trekëndëshit me brinjë vektorët (4; 1) dhe (2; 5) është
+$ 9 | | (4*5-1*2):2
+: Gjysma e |4 × 5 − 1 × 2|.
+
+# gjeometria-analitike | 12 | Gjeometria | Gjeometria analitike: largesa dhe këndi | drejtez largese pingule permesore mesore koordinata kend
+. Koordinatat i kthejnë figurat në ekuacione. Një problem gjeometrie bëhet problem algjebre, dhe anasjelltas.
+. Ekuacioni i përgjithshëm i drejtëzës: Ax + By + C = 0. Vektori (A; B) është pingul me drejtëzën.
+> Largesa e pikës (x₀; y₀) nga drejtëza: d = {|Ax₀ + By₀ + C|/√(A² + B²)}. Paralele: k₁ = k₂. Pingule: k₁ × k₂ = −1.
+~ Sa larg është pika (3; 5) nga drejtëza 3x + 4y − 4 = 0?
++ Numëruesi | |9 + 20 − 4| = 25.
++ Emëruesi | √(9 + 16) = 5.
+= 5
+! Para se të përdorësh formulën, sill gjithçka në një anë: y = 2x + 1 shkruhet 2x − y + 1 = 0.
+& Përmesorja e segmentit | Është bashkësia e pikave me largesë të barabartë nga skajet. Kalon nga mesi dhe është pingule: për A(1; 2) dhe B(5; 4) mesi është (3; 3), pjerrësia e AB është 0,5, prandaj përmesorja ka pjerrësi −2.
+& Pika e prerjes së mesoreve | Qendra e rëndesës ka koordinata mesataret e kulmeve: ({x₁ + x₂ + x₃/3}; {y₁ + y₂ + y₃/3}). Ajo e ndan çdo mesore në raportin 2 : 1 nga kulmi.
+& Këndi mes dy drejtëzave | tg φ = |{k₂ − k₁/1 + k₁k₂}|. Kur emëruesi bëhet zero, drejtëzat janë pingule.
+~ Gjej ekuacionin e përmesores së segmentit A(0; 1), B(4; 3).
++ Mesi | (2; 2).
++ Pjerrësia e AB | {3 − 1/4 − 0} = 0,5.
++ Pjerrësia pingule | −2.
++ Ekuacioni | y − 2 = −2(x − 2).
+= y = −2x + 6
+? Largesa e origjinës nga 6x + 8y − 30 = 0 është
+$ 3 | | 30:√(36+64)
+: {30/10} = 3.
+? Drejtëza pingule me y = 4x − 1 ka pjerrësi
+* −{1/4}
+- 4
+- −4
+- {1/4}
+: Prodhimi duhet të jetë −1.
+? Mesi i segmentit (2; −1), (6; 7) ka y =
+$ 3 | | (-1+7):2
+: {−1 + 7/2}.
+? Qendra e rëndesës së (0; 0), (6; 0), (0; 9) ka y =
+$ 3 | | 9:3
+: Mesatarja e tri y-ve.
+? Drejtëzat 2x − y = 0 dhe 4x − 2y + 7 = 0 janë
+* paralele
+- pingule
+- e njëjta drejtëz
+- të prera në origjinë
+: Të dyja kanë pjerrësi 2, por prerje të ndryshme.
+?? Sa është largesa mes drejtëzave paralele 3x + 4y = 5 dhe 3x + 4y = 20?
+$ 3 | | 15:5
+: {|20 − 5|/5}.
+?? Këndi mes y = 2x dhe y = −3x është
+$ 45 | ° | 45
+: tg φ = |{−5/1 − 6}| = 1.
+?? Pika B është simetrike e A(1; 4) ndaj drejtëzës y = x. Sa është AB²?
+$ 18 | | 9+9
+: B(4; 1), pra 3² + 3².
+?? Rrethi me qendër (2; 1) prek drejtëzën 4x + 3y + 9 = 0. Sa është rrezja?
+$ 4 | | (8+3+9):5
+: Rrezja është largesa e qendrës nga tangjentja: {20/5}.
+
+# teoremat-e-rrethit | 10 | Gjeometria | Teoremat e rrethit | kend rrethor kend qendror tangjente korde katerkendesh i brendashkruar tales
+. Në rreth këndet fshehin rregulla të bukura që lejojnë të gjesh kënde pa matur asgjë.
+. Këndi **qendror** e ka kulmin në qendër; këndi **rrethor** e ka në vijën e rrethit.
+> Këndi rrethor është gjysma e këndit qendror mbi të njëjtin hark. Këndi mbi diametër është 90°. Tangjentja është pingule me rrezen. Në katërkëndëshin e brendashkruar këndet e përballta bëjnë 180°.
+~ Këndi qendror AOB është 110°. Sa është këndi rrethor ACB mbi të njëjtin hark?
++ Rregulli | Rrethori është gjysma.
++ Njehso | 110° : 2.
+= 55°
+! Gjysma vlen vetëm kur të dy këndet shohin **të njëjtin** hark. Nga ana tjetër e kordës këndi është 180° minus atë.
+& Vërtetimi | Vizato rrezen OC. Trekëndëshat AOC dhe BOC janë dybrinjënjëshëm, sepse OA = OB = OC. Këndi i jashtëm i secilit te O është dyfishi i këndit te C. Duke i mbledhur, AOB = 2 × ACB.
+& Fuqia e pikës | Nga një pikë P jashtë rrethit: katrori i tangjentes është i barabartë me prodhimin e segmenteve të çdo prerëseje, PT² = PA × PB. Brenda rrethit, për dy korda që priten: PA × PB = PC × PD.
+~ Nga pika P hiqet tangjentja PT dhe prerësja që e pret rrethin te A dhe B, me PA = 4 dhe AB = 5. Sa është PT?
++ PB | 4 + 5 = 9.
++ Fuqia e pikës | PT² = 4 × 9 = 36.
+= PT = 6
+? Këndi rrethor është 35°. Sa është këndi qendror mbi të njëjtin hark?
+$ 70 | ° | 2*35
+: Dyfishi.
+? AB është diametër, C në rreth, këndi A = 28°. Sa është këndi B?
+$ 62 | ° | 90-28
+: Këndi C është 90°.
+? Në katërkëndëshin e brendashkruar një kënd është 75°. Sa është këndi përballë?
+$ 105 | ° | 180-75
+: Shuma është 180°.
+? Rrezja është 5, pika është 13 larg qendrës. Sa është gjatësia e tangjentes?
+$ 12 | | √(169-25)
+: Tangjentja, rrezja dhe largesa bëjnë trekëndësh kënddrejtë.
+? Dy tangjente nga e njëjta pikë janë
+* të barabarta
+- pingule
+- paralele
+- gjithmonë 90°
+: Dalin dy trekëndësha kënddrejtë të barabartë.
+?? Dy korda priten brenda rrethit. Segmentet e së parës janë 3 dhe 8, njëri i së dytës 4. Sa është tjetri?
+$ 6 | | 3*8:4
+: 3 × 8 = 4 × 6.
+?? Korda 24 cm është 5 cm larg qendrës. Sa është rrezja?
+$ 13 | cm | √(12^2+5^2)
+: Pingulja nga qendra e përgjysmon kordën.
+?? Tangjentet nga P bëjnë kënd 50° mes tyre. Sa është këndi qendror mes pikave të prekjes?
+$ 130 | ° | 180-50
+: Në katërkëndëshin me dy kënde 90° mbetet 180°.
+?? Trekëndëshi me brinjë 6, 8, 10 ka rreth të brendashkruar me rreze
+$ 2 | | (6+8-10):2
+: S = p × r: 24 = 12 × r.
+
+# kombinatorika | 11 | Statistika dhe probabiliteti | Kombinatorika: numërimi pa numëruar | permutacion dispozicion kombinim faktorial parimi i shumezimit
+. Sa fjalëkalime ka me 4 shifra? Sa ekipe me 5 nxënës nga 20? Kombinatorika numëron pa i shkruar të gjitha.
+. Dy pyetje vendosin formulën: a ka rëndësi **radha**? A lejohet **përsëritja**?
+> n! = n × (n − 1) × … × 1 (radhitje e të gjithëve). Me radhë, pa përsëritje: {n!/(n − k)!}. Pa radhë: C(n; k) = {n!/k!(n − k)!}. Me radhë dhe përsëritje: nᵏ.
+~ Nga 6 nxënës zgjidhen kryetari dhe sekretari. Në sa mënyra?
++ Radha | Ka rëndësi: rolet janë të ndryshme.
++ Numëro | 6 mundësi për të parin, 5 për të dytin.
+= 6 × 5 = 30
+! "Ekip" ose "grup" do të thotë pa radhë. "Podium", "fjalëkalim" ose "role" do të thotë me radhë.
+& Pse pjesëtojmë me k! | Kur numërojmë me radhë, çdo grup me k veta del k! herë, një herë për çdo radhitje. Duke pjesëtuar me k! e numërojmë vetëm një herë.
+& Radhitjet me elemente të njëjta | Fjala me n shkronja ku njëra përsëritet a herë dhe një tjetër b herë ka {n!/a! × b!} radhitje, sepse ndërrimi i shkronjave të njëjta nuk jep fjalë të re.
+~ Nga 5 vajza dhe 4 djem zgjidhet një ekip me 2 vajza dhe 2 djem. Në sa mënyra?
++ Vajzat | C(5; 2) = 10.
++ Djemtë | C(4; 2) = 6.
++ Bashkë | Zgjedhjet janë të pavarura, prandaj shumëzohen.
+= 60
+? Në sa mënyra radhiten 5 libra në raft?
+$ 120 | | 5*4*3*2
+: 5! = 120.
+? Sa kode me 3 shifra ka, kur shifrat mund të përsëriten?
+$ 1000 | | 10^3
+: 10 × 10 × 10.
+? 8 veta përshëndeten të gjithë me njëri-tjetrin. Sa shtrëngime duarsh bëhen?
+$ 28 | | 8*7:2
+: C(8; 2).
+? Në sa mënyra ndahen medaljet ar, argjend, bronz mes 7 garuesve?
+$ 210 | | 7*6*5
+: Radha ka rëndësi.
+? C(10; 8) është e barabartë me
+* C(10; 2)
+- C(8; 2)
+- 10 × 8
+- C(10; 3)
+: Të zgjedhësh 8 është njësoj si të lësh jashtë 2.
+?? Sa radhitje të ndryshme ka fjala NENE?
+$ 6 | | 24:(2*2)
+: {4!/2! × 2!}.
+?? Sa numra katërshifrorë me shifra të ndryshme mund të formohen nga 0, 1, 2, 3, 4?
+$ 96 | | 4*4*3*2
+: E para nuk mund të jetë 0: 4 × 4 × 3 × 2.
+?? Sa diagonale ka shumëkëndëshi me 12 brinjë?
+$ 54 | | 12*11:2-12
+: C(12; 2) segmente minus 12 brinjët.
+?? Nga 6 veta zgjidhen 3, por Ana dhe Beni nuk pranojnë të jenë bashkë. Në sa mënyra?
+$ 16 | | 20-4
+: C(6; 3) = 20, minus 4 ekipe ku janë të dy.
+
+# probabiliteti-me-kusht | 12 | Statistika dhe probabiliteti | Probabiliteti me kusht dhe formula e Bejesit | kusht i pavarur bejes diagram peme test mjekesor
+. Informacioni i ri ndryshon probabilitetin. Shansi i shiut është ndryshe kur sheh re të zeza.
+. P(A | B) lexohet: probabiliteti i A-së, **duke ditur** që B ndodhi.
+> P(A | B) = {P(A dhe B)/P(B)}. Të pavarura: P(A dhe B) = P(A) × P(B). Bejesi: P(A | B) = {P(B | A) × P(A)/P(B)}.
+~ Në klasë 40% luajnë futboll, 10% luajnë futboll dhe basketboll. Zgjidhet një futbollist. Sa është shansi të luajë basketboll?
++ Kushti | Dimë që luan futboll: P(F) = 0,4.
++ Prerja | P(F dhe B) = 0,1.
++ Pjesëto | {0,1/0,4} = 0,25.
+= 25%
+! P(A | B) dhe P(B | A) janë të ndryshme. Shumica e atyre që kanë grip kanë temperaturë, por jo kushdo me temperaturë ka grip.
+& Diagrami pemë | Në çdo degë shkruaj probabilitetin me kusht. Përgjatë degëve **shumëzo**, mes degëve **mblidh**. Kështu del edhe formula e probabilitetit të plotë.
+& Paradoksi i testit | Një sëmundje e ka 1% e njerëzve. Testi gjen 99% të të sëmurëve dhe gabon te 5% e të shëndetshmëve. Nga 10 000 veta: 99 të sëmurë pozitivë dhe 495 të shëndetshëm pozitivë. Një pozitiv ka vetëm rreth {99/594}, pra afër 17%, shans të jetë i sëmurë. Prandaj mjekët e përsërisin testin.
+~ Kutia I ka 3 topa të kuq dhe 1 të bardhë, kutia II ka 1 të kuq dhe 3 të bardhë. Zgjidhet një kuti rastësisht dhe del top i kuq. Sa është shansi që ishte kutia I?
++ Degët | Kutia I dhe kuq: 0,5 × 0,75 = 0,375. Kutia II dhe kuq: 0,5 × 0,25 = 0,125.
++ Gjithsej kuq | 0,375 + 0,125 = 0,5.
++ Bejesi | {0,375/0,5} = 0,75.
+= 75%
+? P(A dhe B) = 0,2 dhe P(B) = 0,5. Sa është P(A | B)?
+$ 0,4 | | 0,2:0,5
+: {0,2/0,5}.
+? Dy ngjarje të pavarura kanë probabilitete 0,3 dhe 0,6. Sa është shansi të ndodhin të dyja?
+$ 0,18 | | 0,3*0,6
+: Të pavarurat shumëzohen.
+? Nga një kuti me 4 topa të kuq dhe 6 blu nxirren dy pa kthim. Shansi që të dy janë të kuq (si thyesë) është
+$ 2/15 | | 4:10*3:9
+: {4/10} × {3/9} = {12/90}.
+? Hedh një zar. Duke ditur që doli çift, sa është shansi për 6? Shkruaje si thyesë.
+$ 1/3 | | 1:3
+: Mbeten vetëm 2, 4, 6.
+? A dhe B janë të pavarura. P(A | B) është
+* P(A)
+- P(B)
+- 0
+- 1
+: B nuk jep asnjë informacion për A.
+?? Një fabrikë: makina X bën 60% të pjesëve me 2% defekt, Y bën 40% me 5% defekt. Sa përqind e pjesëve janë me defekt?
+$ 3,2 | % | 0,6*2+0,4*5
+: 1,2% + 2%.
+?? Në rastin e mësipërm (X: 60% me 2% defekt, Y: 40% me 5%), një pjesë është me defekt. Sa është shansi, në %, që e bëri Y?
+$ 62,5 | % | 2:3,2*100
+: {2/3,2} = 0,625.
+?? Shansi të qëllosh në shenjë është 0,5. Sa të shtëna duhen të paktën që shansi për një goditje të jetë mbi 0,99?
+$ 7 | | 7
+: 1 − 0,5ⁿ > 0,99 kërkon 2ⁿ > 100, dhe 2⁷ = 128.
+?? P(A) = 0,5, P(B) = 0,4 dhe P(A ose B) = 0,7. A janë A dhe B të pavarura?
+* Po, sepse prerja është 0,2
+- Jo, sepse prerja është 0,1
+- Jo, sepse shuma është 0,9
+- Nuk mund ta dimë
+: Prerja: 0,5 + 0,4 − 0,7 = 0,2, dhe 0,5 × 0,4 = 0,2.
+
+# shperndarja-binomiale | 12 | Statistika dhe probabiliteti | Ndryshorja e rastit dhe shpërndarja binomiale | pritja matematike vlera e pritur variance bernuli shperndarje
+. Një **ndryshore e rastit** i jep një numër çdo rezultati: sa kokë bien, sa fitohet në lojë.
+. **Pritja matematike** është mesatarja që do të dilte po ta përsërisnim lojën pafund.
+> E(X) = shuma e vlerave herë probabilitetet. Binomialja: P(X = k) = C(n; k) × pᵏ × (1 − p)ⁿ⁻ᵏ, me E(X) = np dhe variancë np(1 − p).
+~ Një lojë kushton 100 lekë. Me shans {1/6} fiton 500 lekë. A ia vlen?
++ E ardhura mesatare | {500/6} ≈ 83.
++ Minus kostoja | 83 − 100 = −17.
+= Mesatarisht humbet rreth 17 lekë çdo lojë. Nuk ia vlen.
+! Pritja nuk është rezultati që "duhet" të dalë. Zari ka pritje 3,5, por kurrë nuk bie 3,5.
+& Kur përdoret binomialja | Katër kushte: numër i caktuar provash n, vetëm dy rezultate, probabilitet p i pandryshuar, prova të pavarura.
+& Ligji i numrave të mëdhenj | Kur provat shtohen, shpeshtësia relative i afrohet probabilitetit. Kjo nuk do të thotë që pas pesë kokave "duhet" të bjerë pil: monedha nuk ka kujtesë.
+~ Një nxënës i përgjigjet rastësisht 5 pyetjeve me 4 alternativa. Sa është shansi të gjejë saktësisht 2?
++ Parametrat | n = 5, k = 2, p = 0,25.
++ Formula | C(5; 2) × 0,25² × 0,75³.
++ Njehso | 10 × 0,0625 × 0,421875 ≈ 0,264.
+= Rreth 26%
+? Sa është pritja e një zari?
+$ 3,5 | | (1+2+3+4+5+6):6
+: 21 : 6.
+? Hidhet monedha 3 herë. Sa është shansi për saktësisht 2 koka? Shkruaje si thyesë.
+$ 3/8 | | 3:8
+: C(3; 2) × {1/8}.
+? n = 50, p = 0,2. Sa është E(X)?
+$ 10 | | 50*0,2
+: np.
+? X merr 0 me p = 0,7 dhe 100 me p = 0,3. Sa është E(X)?
+$ 30 | | 100*0,3
+: 0 + 30.
+? Shuma e të gjitha probabiliteteve të një ndryshoreje është
+$ 1 | | 1
+: Diçka patjetër ndodh.
+?? n = 100, p = 0,5. Sa është devijimi standard?
+$ 5 | | √(100*0,5*0,5)
+: √25.
+?? Shansi i një defekti është 0,1. Sa është shansi që nga 3 copa asnjë të mos ketë defekt?
+$ 0,729 | | 0,9^3
+: 0,9³.
+?? X merr 1, 2, 3 me probabilitete 0,2, 0,5 dhe p. Sa është E(X)?
+$ 2,1 | | 0,2+1+0,9
+: p = 0,3: 0,2 + 1 + 0,9.
+?? Hidhen dy zare. Fiton 36 lekë kur shuma është 12, përndryshe asgjë. Sa duhet të kushtojë loja që të jetë e drejtë?
+$ 1 | lekë | 36:36
+: {1/36} × 36.
+
+# devijimi-standard | 11 | Statistika dhe probabiliteti | Shpërhapja: varianca dhe devijimi standard | variance devijim standard kuartile kuti shperndarje normale mesatare
+. Dy klasa kanë të dyja mesataren 7. Në njërën të gjithë kanë 7, në tjetrën gjysma 4 dhe gjysma 10. Mesatarja nuk e tregon dallimin, **shpërhapja** po.
+. Devijimi standard mat sa larg mesatares janë zakonisht të dhënat.
+> Varianca: mesatarja e katrorëve të largesave nga mesatarja. Devijimi standard s = √varianca. Amplituda e kuartileve: Q₃ − Q₁.
+~ Gjej devijimin standard të 2, 4, 6, 8, 10.
++ Mesatarja | 30 : 5 = 6.
++ Katrorët e largesave | 16, 4, 0, 4, 16.
++ Varianca | 40 : 5 = 8.
+= s = √8 ≈ 2,83
+! Mos i mblidh largesat pa i ngritur në katror: pozitivet dhe negativet fshihen dhe del gjithmonë zero.
+& Formula e shpejtë | Varianca = mesatarja e katrorëve − katrori i mesatares. Për 2, 4, 6, 8, 10: mesatarja e katrorëve 220 : 5 = 44, minus 36, del 8.
+& Shpërndarja normale | Shumë madhësi (gjatësia, gabimet e matjes) formojnë lakoren si kambanë. Rreth 68% e të dhënave janë brenda 1 devijimi standard nga mesatarja, 95% brenda 2 dhe 99,7% brenda 3.
+& Korrelacioni nuk është shkak | Kur dy madhësi rriten bashkë, mund të ketë një shkak të tretë. Shitja e akullores dhe mbytjet në det rriten bashkë për shkak të verës, jo njëra nga tjetra.
+~ Çdo të dhënë i shtojmë 5. Çfarë ndodh me mesataren dhe devijimin standard? Po kur i shumëzojmë me 3?
++ Zhvendosja | Mesatarja rritet me 5; largesat mes tyre nuk ndryshojnë.
++ Shumëzimi | Mesatarja dhe largesat trefishohen.
+= +5: devijimi i njëjtë. ×3: devijimi trefishohet, varianca bëhet 9 herë.
+? Varianca e 1, 3, 5 është (si thyesë)
+$ 8/3 | | (4+0+4):3
+: Mesatarja 3, katrorët 4, 0, 4.
+? Varianca është 49. Sa është devijimi standard?
+$ 7 | | √49
+: Rrënja katrore.
+? Të gjitha të dhënat janë 12. Devijimi standard është
+$ 0 | | 0
+: Nuk ka shpërhapje.
+? Q₁ = 14 dhe Q₃ = 23. Sa është amplituda e kuartileve?
+$ 9 | | 23-14
+: Gjysma e mesit e të dhënave shtrihet në këtë gjerësi.
+? Cila masë ndikohet më pak nga një vlerë e jashtëzakonshme?
+* Mesorja
+- Mesatarja
+- Amplituda
+- Varianca
+: Mesorja shikon vetëm vendin në mes.
+?? Mesatarja e 10 numrave është 6 dhe shuma e katrorëve është 400. Sa është devijimi standard?
+$ 2 | | √(400:10-6^2)
+: 40 − 36 = 4.
+?? Gjatësitë janë normale me mesatare 170 cm dhe devijim 8 cm. Sa % janë afërsisht mes 154 dhe 186 cm?
+* 95%
+- 68%
+- 99,7%
+- 50%
+: Janë 2 devijime standarde në çdo anë.
+?? Notat kanë devijim standard 1,5. Mësuesi i shumëzon me 10. Sa është varianca e re?
+$ 225 | | (1,5*10)^2
+: Devijimi bëhet 15, varianca 15².
+?? Mesatarja e 9 numrave është 20. Shtohet një numër dhe mesatarja bëhet 22. Cili numër u shtua?
+$ 40 | | 10*22-9*20
+: 220 − 180.
+
+#+ vargjet
+& Vërtetimi i shumës aritmetike | Shkruaj shumën dy herë, një herë mbrapsht: çdo çift jep a₁ + aₙ. Dalin n çifte, prandaj S = {n(a₁ + aₙ)/2}. Tregohet se Gausi e gjeti këtë si fëmijë.
+& Shuma e pafundme | Për progresionin gjeometrik Sₙ = a₁ × {1 − qⁿ/1 − q}. Kur |q| < 1, qⁿ shkon te 0 dhe mbetet S = {a₁/1 − q}. Kështu 0,999… = {0,9/1 − 0,1} = 1.
+& Vargu që çon te numri e | (1 + {1/n})ⁿ rritet dhe nuk kalon kurrë 3. Çdo varg monoton dhe i kufizuar ka limit; ky limit është e ≈ 2,71828.
+~ Një top bie nga 10 m dhe çdo herë kërcen në 60% të lartësisë. Sa rrugë bën gjithsej?
++ Zbritjet | 10 + 6 + 3,6 + … = {10/1 − 0,6} = 25.
++ Ngjitjet | Pa të parën: 25 − 10 = 15.
+= 40 m
+?? Sa është shuma e pafundme 12 + 4 + {4/3} + …?
+$ 18 | | 12:(1-1:3)
+: {12/1 − 1 : 3} = 18.
+?? Në një progresion aritmetik a₃ = 11 dhe a₇ = 27. Sa është a₂₀?
+$ 79 | | 11+17*4
+: Diferenca {27 − 11/4} = 4, pastaj 17 hapa nga a₃.
+?? Sa kufiza të 3, 6, 12, … duhen që shuma të jetë 765?
+$ 8 | | 8
+: 3(2ⁿ − 1) = 765, pra 2ⁿ = 256.
+?? Tre numra a, 6, b formojnë progresion gjeometrik dhe a + b = 13. Sa është më i madhi?
+$ 9 | | 9
+: ab = 36 dhe a + b = 13: 4 dhe 9.
+
+#+ ekuacioni-i-fuqise-se-dyte
+& Nga vjen formula | ax² + bx + c = 0. Pjesëto me a dhe plotëso katrorin: (x + {b/2a})² = {b² − 4ac/4a²}. Rrënja katrore ekziston vetëm kur b² − 4ac ≥ 0, prandaj dallori vendos sa zgjidhje ka.
+& Formulat e Vietës | Nëse x₁ dhe x₂ janë rrënjët, atëherë x₁ + x₂ = −{b/a} dhe x₁x₂ = {c/a}. Kështu gjenden x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂ pa i njohur rrënjët.
+& Kulmi | y = a(x − m)² + n ka kulm (m; n), me m = −{b/2a}. Për a > 0 është minimumi, për a < 0 maksimumi.
+~ Për cilat m ka x² − mx + 9 = 0 dy rrënjë reale të ndryshme?
++ Dallori | D = m² − 36 > 0.
++ Inekuacioni | m² > 36.
+= m < −6 ose m > 6
+?? Rrënjët e x² − 7x + 5 = 0 janë x₁ dhe x₂. Sa është x₁² + x₂²?
+$ 39 | | 7^2-2*5
+: 49 − 10.
+?? Për cilin k ka x² + 10x + k = 0 një rrënjë të vetme?
+$ 25 | | 100:4
+: 100 − 4k = 0.
+?? Drejtëza y = 2x + c prek parabolën y = x². Sa është c?
+$ −1 | | -4:4
+: x² − 2x − c = 0 ka D = 4 + 4c = 0.
+?? Prodhimi i dy numrave të njëpasnjëshëm pozitivë është 306. Cili është më i vogli?
+$ 17 | | (√(1+4*306)-1):2
+: x² + x − 306 = 0, me D = 1225 = 35².
+
+#+ derivati
+& Përkufizimi me limit | f′(x) është limiti i {f(x + h) − f(x)/h} kur h → 0. Për x²: {(x + h)² − x²/h} = 2x + h, që shkon te 2x.
+& Tangjentja dhe pingulja | Tangjentja te a: y = f(a) + f′(a)(x − a). Pingulja (normalja) ka pjerrësi −{1/f′(a)}.
+~ Gjej tangjenten e y = x³ − 2x te x = 2.
++ Pika | y(2) = 8 − 4 = 4.
++ Pjerrësia | y′ = 3x² − 2, te 2 është 10.
++ Ekuacioni | y = 4 + 10(x − 2).
+= y = 10x − 16
+?? Te cili x pozitiv tangjentja e y = x³ − 12x është horizontale?
+$ 2 | | √(12:3)
+: 3x² − 12 = 0.
+?? Uji derdhet në një kub me brinjë 2 m me 8 m³ në orë. Me sa metra në orë ngrihet niveli?
+$ 2 | | 8:4
+: Vëllimi është 4h, pra 4h′ = 8.
+?? Tangjentja e y = x² te x = 3 e pret boshtin Oy te y =
+$ −9 | | 9-6*3
+: y = 9 + 6(x − 3).
+?? Pingulja ndaj y = x² te x = 1 ka pjerrësi
+* −{1/2}
+- 2
+- −2
+- {1/2}
+: Tangjentja ka pjerrësi 2.
+
+#+ sistemet
+& Sa zgjidhje ka | Dy drejtëza priten në një pikë, janë paralele (asnjë zgjidhje) ose përputhen (pafund zgjidhje). Për a₁x + b₁y = c₁ dhe a₂x + b₂y = c₂ vendos përcaktori D = a₁b₂ − a₂b₁: kur D ≠ 0 ka saktësisht një zgjidhje.
+& Rregulli i Kramerit | x = {Dx/D} dhe y = {Dy/D}, ku Dx del duke zëvendësuar kolonën e x-it me kufizat e lira, dhe Dy kolonën e y-it.
+~ Zgjidh sistemin y = x² − 1 dhe y = x + 5.
++ Barazo | x² − 1 = x + 5, pra x² − x − 6 = 0.
++ Rrënjët | x = 3 ose x = −2.
++ Vlerat e y | y = 8 ose y = 3.
+= (3; 8) dhe (−2; 3)
+?? Për cilin a nuk ka zgjidhje sistemi 2x + 3y = 1 dhe 4x + ay = 5?
+$ 6 | | 4*3:2
+: Duhet D = 0: 2a − 12 = 0.
+?? x + y = 10 dhe x² + y² = 58. Sa është xy?
+$ 21 | | (100-58):2
+: (x + y)² = x² + y² + 2xy.
+?? x + y + z = 6, x − y = 1, z = 2x. Sa është z? Shkruaje si thyesë.
+$ 7/2 | | 7:2
+: y = x − 1, pra 4x − 1 = 6 dhe x = {7/4}.
+
+#+ vellimi
+& Pse koni është një e treta | Prerja e konit në lartësinë x nga kulmi është rreth me rreze {rx/h}. Vëllimi është π × {r²/h²} × ∫x² dx nga 0 te h = {πr²h/3}. Njësoj për piramidën.
+& Ngjashmëria në hapësirë | Kur gjatësitë shumëzohen me k, syprinat shumëzohen me k² dhe vëllimet me k³. Prandaj një gjigant 10 herë më i gjatë do të peshonte 1000 herë më shumë, por kockat do të ishin vetëm 100 herë më të trasha.
+~ Një kon me lartësi 12 cm pritet në lartësinë 6 cm nga kulmi. Ç'pjesë e vëllimit ka koni i vogël?
++ Raporti i gjatësive | 6 : 12 = 0,5.
++ Raporti i vëllimeve | 0,5³ = 0,125.
+= Një e teta
+?? Rrezja e një topi rritet me 20%. Me sa % rritet vëllimi?
+$ 72,8 | % | (1,2^3-1)*100
+: 1,2³ = 1,728.
+?? Sfera dhe cilindri i përshkruar rreth saj (h = 2r) kanë raport vëllimesh, si thyesë,
+$ 2/3 | | 2:3
+: {4πr³/3} pjesëtuar me 2πr³. Arkimedi e donte këtë mbi varrin e tij.
+?? Kuboidi ka brinjë 3, 4 dhe 12. Sa është diagonalja e hapësirës?
+$ 13 | | √(9+16+144)
+: √169.
+
+#+ eksponenti-dhe-logaritmi
+& Proceset eksponenciale | Kur diçka ndryshon me shpejtësi proporcionale me sasinë e vet, N(t) = N₀ × eᵏᵗ. Koha e dyfishimit është {ln 2/k}, gjysmëjeta është {ln 2/|k|}: gjithmonë e njëjtë, pavarësisht nga sasia.
+& Shkallët logaritmike | pH, decibelët dhe magnituda e tërmeteve janë logaritme. Një njësi më shumë do të thotë 10 herë më shumë: pH 4 është 10 herë më acid se pH 5.
+~ Një bar përgjysmohet në gjak çdo 6 orë. Doza është 80 mg. Kur mbeten 10 mg?
++ Sa përgjysmime | 80 → 40 → 20 → 10: tri.
++ Koha | 3 × 6 orë.
+= 18 orë
+?? Një popullsi dyfishohet çdo 20 vjet. Me sa herë rritet në 100 vjet?
+$ 32 | | 2^5
+: Pesë dyfishime.
+?? Karboni-14 ka gjysmëjetë rreth 5700 vjet. Ka mbetur {1/8}. Sa vjet kanë kaluar?
+$ 17100 | vjet | 3*5700
+: Tri gjysmëjetë.
+?? 2 000 lekë rriten me 10% në vit. Sa bëhen pas 3 vjetësh?
+$ 2662 | lekë | 2000*1,1^3
+: 2000 × 1,331.

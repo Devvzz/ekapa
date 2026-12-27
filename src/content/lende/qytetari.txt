@@ -1,0 +1,186 @@
+// Qytetari: sipas temave të programit të Maturës 2026-2027 (QSHA). Informacion i përgjithshëm, jo këshillë ligjore.
+
+# ligji-dhe-ne | 8 | Ligji dhe ne | Pse na duhet ligji | norma morale rregulla e drejta civile penale gjykata
+. Futboll pa rregulla? Pas dy minutash askush nuk do të luante më. **Ligji** është rregullorja e shoqërisë.
+. Zakoni dhe morali nuk kanë polici. Ligji po: shteti mund ta detyrojë zbatimin e tij.
+> **E drejta penale**: krimet (vjedhja, dhuna). **E drejta civile**: marrëdhëniet mes njerëzve (kontrata, pronësia). Askush nuk është fajtor derisa ta vendosë gjykata: **prezumimi i pafajësisë**.
+~ Fqinji të prishi gardhin pa dashje dhe nuk e paguan. Çfarë lloj çështjeje është?
++ Kush është palë | Dy qytetarë.
++ Çfarë kërkohet | Dëmshpërblim, jo burg.
+= Çështje civile
+! “Nuk e dija ligjin” zakonisht nuk të shfajëson.
+? Çfarë do të thotë prezumimi i pafajësisë?
+* Je i pafajshëm derisa të provohet faji
+- Duhet ta provosh vetë pafajësinë në gjyq
+- Policia vendos kush është fajtor para gjyqit
+- Je fajtor sapo gazetat të shkruajnë emrin
+: Provat i sjell akuza.
+? Cila është çështje penale?
+* Grabitja e një dyqani
+- Mospagimi i qirasë
+- Ndarja e trashëgimisë
+- Një kontratë e prishur
+: Krimi dëmton gjithë shoqërinë, prandaj ndiqet nga shteti.
+? Si ndryshon ligji nga morali?
+* Ligjin e zbaton shteti me sanksione
+- Morali shkruhet në fletore zyrtare
+- Ligji nuk ndryshon kurrë
+- Nuk ka dallim
+: Morali mbështetet te ndërgjegjja.
+? Kush e zgjidh konfliktin kur palët nuk merren vesh?
+* Gjykata
+- Media
+- Shoku më i fortë
+- Rrjetet sociale
+: Gjykata është e pavarur dhe dëgjon të dyja palët.
+? Çfarë është ndërmjetësimi?
+* Zgjidhje me ndihmën e një personi të paanshëm
+- Dënim i shpejtë pa praninë e avokatit
+- Votim i deputetëve në parlament
+- Pagesë për ta mbyllur çështjen
+: Shpesh është më i shpejtë dhe më i lirë se gjyqi.
+
+# kushtetuta-dhe-pushtetet | 9 | Kushtetuta | Kushtetuta dhe ndarja e pushteteve | kuvendi qeveria presidenti gjykata kushtetuese zgjedhjet
+. **Kushtetuta** është ligji më i lartë. Asnjë ligj tjetër nuk mund ta kundërshtojë.
+. Kushtetuta e sotme e Shqipërisë është e vitit **1998**. Shqipëria është republikë parlamentare.
+> **Ligjvënës**: Kuvendi me 140 deputetë, bën ligjet. **Ekzekutiv**: qeveria, i zbaton. **Gjyqësor**: gjykatat, gjykojnë. Presidenti zgjidhet nga Kuvendi për 5 vjet.
+~ Pse nuk i japim gjithë pushtetin një njeriu?
++ Rreziku | Kush bën ligjin, e zbaton dhe gjykon, nuk e ndal dot askush.
++ Zgjidhja | Secili pushtet kontrollon të tjerët.
+= Ndarja dhe balancimi mbrojnë lirinë.
+! Në Shqipëri presidentin nuk e zgjedh populli drejtpërdrejt, por Kuvendi.
+? Kush i miraton ligjet?
+* Kuvendi
+- Policia
+- Gjykata
+- Bashkia
+: Është pushteti ligjvënës.
+? Sa deputetë ka Kuvendi i Shqipërisë?
+$ 140 | | 
+: Zgjidhen çdo katër vjet.
+? Kush vendos nëse një ligj bie ndesh me Kushtetutën?
+* Gjykata Kushtetuese
+- Këshilli i Ministrave
+- Gjykata e Shkallës së Parë
+- Prokuroria e Përgjithshme
+: Ajo mund ta shfuqizojë ligjin.
+? Lidh pushtetin me detyrën.
+Kuvendi => bën ligje
+Qeveria => zbaton ligjet
+Gjykatat => japin drejtësi
+Avokati i Popullit => mbron qytetarin nga administrata
+: Avokati i Popullit nuk gjykon, por rekomandon.
+? Një ligj i thjeshtë kërkon shumicën. Nëse votojnë 100 deputetë, sa vota “pro” duhen të paktën për më shumë se gjysmën?
+$ 51 | | 100:2+1
+: Gjysma është 50, shumica fillon nga 51.
+
+# te-drejtat-e-njeriut | 8 | Të drejtat e njeriut | Të drejtat e njeriut dhe të fëmijës | deklarata universale okb diskriminimi informimi bullizmi
+. Nuk i fiton me nota dhe nuk t’i jep dikush si dhuratë. Të drejtat i ke sepse je **njeri**.
+. Pas Luftës së Dytë Botërore, më **10 dhjetor 1948**, OKB-ja miratoi Deklaratën Universale të të Drejtave të Njeriut.
+> Konventa për të Drejtat e **Fëmijës** (1989): shkollë, shëndet, lojë, mbrojtje nga dhuna, mendim i dëgjuar. Të drejtat kanë kufi te të drejtat e tjetrit.
+~ A mund të shkruash çfarëdo në internet në emër të fjalës së lirë?
++ E drejta | Po, mund të kritikosh dhe të shprehësh mendim.
++ Kufiri | Jo kërcënime, urrejtje apo të dhëna private të të tjerëve.
+= Liri me përgjegjësi
+! Bullizmi nuk është “shaka”. Nëse të ndodh, fol me një të rritur. ALO 116 111 është falas për fëmijët në Shqipëri.
+? Në cilin vit u miratua Deklarata Universale?
+$ 1948 | | 
+: Prandaj 10 dhjetori është Dita e të Drejtave të Njeriut.
+? Cila është e drejtë e çdo fëmije?
+* Arsimi
+- Patenta e makinës
+- Vota
+- Puna me orar të plotë
+: Shteti duhet ta sigurojë shkollën për të gjithë.
+? Çfarë është diskriminimi?
+* Trajtim i pabarabartë për shkak të gjinisë, fesë etj.
+- Vlerësim me notë të ulët për shkak të gabimeve në test
+- Mendim ndryshe nga ai i shumicës në klasë
+- Garë sportive ku fiton vetëm ekipi më i shpejtë
+: Ligji e ndalon.
+? Kujt mund t’i ankohesh kur një zyrë shteti ta mohon të drejtën?
+* Avokatit të Popullit
+- Avokatit të reklamave
+- Trajnerit
+- Askujt
+: Shërbimi i tij është falas.
+? Klasa vendos të përjashtojë nga grupi një nxënës me aksent. Çfarë është kjo?
+* Bullizëm dhe diskriminim
+- Shaka normale mes shokësh
+- Demokraci, sepse vendosi shumica
+- E drejtë e çdo klase të shkollës
+: Shumica nuk mund t’ia heqë të drejtat askujt.
+
+# konsumatori-dhe-puna | 10 | Konsumatori dhe puna | Të drejtat e konsumatorit dhe të punës | fatura garancia kontrata orari sigurimet informimi
+. Bleve kufje që nuk punojnë. Shitësi thotë: “Mall i shitur nuk kthehet.” A ka të drejtë? Jo gjithmonë.
+. Dhe kur fillon punën e parë verore: a ke **kontratë**?
+> Konsumatori: çmim i qartë, produkt i sigurt, **faturë**, ankesë për mallin me defekt. Punonjësi: kontratë me shkrim, pagë jo nën minimalen, sigurime, pushim. Java normale e punës: deri 40 orë.
+~ Çfarë bën kur malli ka defekt?
++ Ruaj faturën | Është prova e blerjes.
++ Shko te shitësi | Kërko riparim, ndërrim ose kthim parash.
++ Nëse refuzon | Ankohu te institucioni për mbrojtjen e konsumatorit.
+= Faturë, shitës, ankesë zyrtare
+! Puna “në të zezë” duket më fitimprurëse, por mbetesh pa sigurime, pa leje dhe pa mbrojtje nga aksidentet.
+? Cila është prova më e mirë e një blerjeje?
+* Fatura
+- Qesja
+- Premtimi me gojë
+- Fotoja e dyqanit
+: Pa faturë është vështirë të ankohesh.
+? Punon 8 orë në ditë, 5 ditë. Sa orë janë në javë?
+$ 40 | orë | 8*5
+: Kjo është java normale e punës.
+? Çfarë duhet të ketë një kontratë pune?
+* Pagën, orarin dhe detyrat
+- Notat e shkollës fillore
+- Listën e miqve dhe të fqinjëve
+- Fjalëkalimin e telefonit
+: Lexoje para se ta nënshkruash.
+? Një punëdhënës kërkon para që të të japë punë. Çfarë është ndoshta?
+* Mashtrim
+- Procedurë normale
+- Taksë shtetërore
+- Bonus
+: Puna e ndershme nuk fillon me pagesë nga ti.
+? Kush ka të drejtë t’u kërkojë informacion publik institucioneve?
+* Çdo qytetar
+- Vetëm gazetarët
+- Vetëm deputetët
+- Askush
+: E garanton ligji për të drejtën e informimit.
+
+# mjedisi-shendeti-rruga | 8 | Mjedisi dhe siguria | Mjedisi, shëndeti dhe siguria rrugore | riciklimi rripi helmeta alkooli ndalimi ndotja
+. Ligji nuk të mbron vetëm nga të tjerët. Ndonjëherë të mbron edhe nga nxitimi yt: rripi, helmeta, shpejtësia.
+. Edhe ajri i pastër është e drejtë, dhe ndotja nuk njeh kufij.
+> Rruga e ndalimit = rruga e reagimit + rruga e frenimit. Shpejtësia dyfishohet → frenimi bëhet **4 herë** më i gjatë. Për mbetjet: **zvogëlo, ripërdor, riciklo**, me këtë radhë.
+~ Një makinë ecën me 20 m/s. Shoferi shikon telefonin 2 sekonda. Sa metra ecën “verbërisht”?
++ Shumëzo | 20 × 2 = 40.
+= 40 metra, sa një pishinë olimpike pothuajse
+! Emergjencat: 112 (numri evropian), në Shqipëri edhe 127 ambulanca, 128 zjarrfikësit, 129 policia.
+? Shpejtësia dyfishohet. Sa herë zgjatet rruga e frenimit?
+$ 4 | herë | 2^2
+: Energjia kinetike varet nga katrori i shpejtësisë.
+? Cila vjen e para te mbetjet?
+* Zvogëlo
+- Riciklo
+- Digj
+- Hidh
+: Mbetja më e mirë është ajo që nuk krijohet.
+? Një shishe plastike që hidhet në natyrë:
+* mbetet aty për shumë dekada
+- zhduket brenda një jave nga dielli
+- bëhet pleh natyror për bimët
+- tretet në ujë dhe ushqen peshqit
+: Copëtohet në mikroplastikë.
+? Çfarë bën kur shoferi ka pirë alkool?
+* Nuk hip dhe kërkoj mënyrë tjetër
+- Hip, por ulem në ndenjësen e pasme
+- Hip dhe vendos rripin e sigurimit
+- Hip dhe i kërkoj të ecë më ngadalë
+: Alkooli e ngadalëson reagimin.
+? Lidh numrin me shërbimin në Shqipëri.
+127 => ambulanca
+128 => zjarrfikësit
+129 => policia
+112 => numri evropian i emergjencës
+: Mësoji përmendsh: mund të shpëtojnë një jetë.

@@ -1,0 +1,1000 @@
+// Niveli i lartë i historisë. Radha e temave ndjek planet e Pegit për Historinë 10 dhe 11 dhe programin e Maturës; shpjegimet, pyetjet dhe burimet e trilluara për ushtrim janë tonat.
+
+# burimi-historik | 11 | Antikiteti | Si punon historiani: burimi, shkaku, interpretimi | burim paresor dytesor kontekst besueshmeri interpretim kronologji propagande
+. Historiani nuk ishte aty. Ai punon si hetues: mbledh gjurmë, i krahason dhe pyet **kush** e tha, **pse** dhe **për kë**.
+. Burimi **parësor** lind në kohën e ngjarjes (letër, monedhë, ligj, foto). Burimi **dytësor** shkruhet më vonë, mbi bazën e tij.
+> Për çdo burim pyet: kush, kur, për kë, me ç'qëllim, çfarë hesht. Për çdo ngjarje ndaj: **shkaqet e thella**, **shkasin** dhe **pasojat**.
+~ Një gazetë shtetërore e vitit 1975 shkruan: “Populli është i lumtur.” (Shembull i trilluar.) Sa vlen si burim?
++ Kush dhe për kë | Shteti, për qytetarët e vet.
++ Qëllimi | Të bindë, jo të informojë.
++ Çfarë mëson prej tij | Jo si jetonin njerëzit, por çfarë donte shteti të besohej.
+= Burim i dobët për jetën, i fortë për propagandën
+! Burimi i njëanshëm nuk hidhet poshtë. Edhe gënjeshtra është provë: tregon çfarë donte dikush të fshihte.
+& Shkaku nuk është radha | Se B erdhi pas A nuk do të thotë që A e shkaktoi B-në. Provoje me pyetjen: “Pa A, a do të kishte ndodhur B?” Shumica e ngjarjeve kanë disa shkaqe që veprojnë bashkë: ekonomike, politike, ideore.
+& Pse historianët nuk bien dakord | Faktet (data, vendi) kontrollohen. Interpretimi (pse ndodhi, sa rëndësi kishte) varet nga pyetja, burimet dhe koha e historianit. Interpretimi i mirë shpjegon edhe provat që nuk i pëlqejnë.
+~ Dy dëshmitarë japin numra të ndryshëm për një betejë: fituesi thotë 20 000 armiq, i munduri 6 000. Çfarë shkruan historiani?
++ Interesi | Fituesi rrit armikun, i munduri zvogëlon humbjen.
++ Burim i tretë | Kërkon regjistra ushtrie, gërmime, llogari ushqimesh.
++ Përfundimi | Pa provë tjetër jep të dy numrat dhe thotë pse dyshon.
+= Jep kufijtë, jo një numër të sigurt
+? Cili është burim parësor për shkollën shqipe të Korçës?
+* Ditari i një nxënësi të vitit 1887
+- Një tekst shkollor i sotëm për historinë
+- Një film i vitit 2012 për shkollën shqipe
+- Një ese e shkruar nga ti për Mësonjëtoren
+: Vetëm ditari lindi në kohën e ngjarjes.
+? Shkasi i një lufte është
+* ngjarja e fundit që e ndez
+- arsyeja më e thellë e konfliktit
+- pasoja e saj më e rëndësishme
+- traktati që i jep fund asaj
+: Shkaqet e thella mblidhen për vite; shkasi është shkëndija.
+? Monedha me emrin e një mbreti ilir provon më së miri që
+* ai priste monedhë me emrin e vet
+- ishte sundimtar i drejtë me popullin
+- populli e donte më shumë se të tjerët
+- i kishte fituar të gjitha betejat
+: Mos nxirr nga burimi më shumë sesa mban ai.
+? Pyetja “Çfarë hesht burimi?” na ndihmon të gjejmë
+* njëanshmërinë
+- vjetërsinë e letrës
+- gjuhën e autorit
+- numrin e kopjeve
+: Ajo që mungon shpesh thotë më shumë.
+? Cili pohim është interpretim, jo fakt?
+* Kongresi i Lushnjës ishte ngjarja më e rëndësishme e shekullit
+- Kongresi i Lushnjës u mbajt në fund të muajit janar të vitit 1920
+- Kongresi i Lushnjës e zgjodhi Tiranën si kryeqytet të Shqipërisë
+- Pas Kongresit të Lushnjës u formua qeveria e re e Sulejman Delvinës
+: “Më e rëndësishme” është gjykim që duhet argumentuar.
+?? “Pas kometës erdhi lufta, pra kometa e solli luftën.” Cili është gabimi?
+* Radha kohore merret për shkak
+- Data e kometës është e pasaktë
+- Burimi është dytësor, jo parësor
+- Mungon një hartë e vendit të luftës
+: Pas nuk do të thotë për shkak të.
+?? Një udhëtar i huaj përshkruan me hollësi një dasmë shqiptare që nuk e pa vetë. Dobësia kryesore është se
+* flet nga të dëgjuarat
+- është i huaj, jo shqiptar
+- shkruan për dasma, jo për luftëra
+- përdor hollësi
+: Edhe i huaji mund të jetë dëshmitar i mirë, por duhet të jetë dëshmitar.
+?? Dy burime të pavarura tregojnë të njëjtën gjë. Kjo e rrit besueshmërinë vetëm nëse
+* nuk e kanë marrë nga i njëjti vend
+- janë shkruar bukur nga autorë të njohur
+- janë njësoj të gjata dhe të hollësishme
+- janë shkruar në të njëjtën gjuhë dhe vit
+: Dy kopje të të njëjtit gabim nuk janë dy prova.
+
+# qyteterimet-e-lumenjve | 10 | Antikiteti | Qytetërimet e para pranë lumenjve | mesopotamia egjipti hamurabi shkrimi kuneiform faraon ujitje shtet
+. Pse shtetet e para lindën pranë Tigrit, Eufratit, Nilit, Indit dhe Lumit të Verdhë? Sepse uji jep bukë, dhe buka e tepërt jep kohë për gjithçka tjetër.
+. Kur jo të gjithë duhet të punojnë tokën, lindin zejtari, prifti, ushtari dhe **shkruesi**.
+> Zinxhiri: ujitje → tepricë ushqimi → ndarje e punës → qytet → taksa → **shkrim** → ligj. Mesopotamia: shkrimi kuneiform, kodi i **Hamurabit** (shekulli XVIII p.e.s.). Egjipti: faraoni, hieroglifet, piramidat.
+~ Pse lindi shkrimi?
++ Problemi | Tempulli mblidhte grurë nga qindra familje.
++ Kufiri | Kujtesa nuk mjaftonte më.
++ Zgjidhja | Shenja mbi pllaka balte: sa, kush, kur.
+= Shkrimi nisi si llogari, jo si poezi
+! Shkaku nuk është “lumi” vetë. Shumë lumenj nuk kanë pasur shtet të hershëm; duhej edhe punë e organizuar për kanale dhe diga.
+& Kodi i Hamurabit: drejtësi apo pabarazi? | Rregullat ishin të shkruara e të njohura, edhe pse ka kode pak më të vjetra, si ai i Ur-Namuit. Por dënimi varej nga shtresa: dëmi ndaj një të liri paguhej më rëndë se ndaj një skllavi. Ligj i shkruar nuk do të thotë ligj i barabartë.
+& Dy lumenj, dy mënyra të të menduarit | Nili përmbytej rregullisht dhe toka mbrohej nga shkretëtira: në Egjipt besohej në rend të përjetshëm. Tigri dhe Eufrati përmbyteshin pa paralajmërim dhe vendi ishte i hapur ndaj sulmeve: miti mesopotamas është më i frikësuar. Është shpjegim i pëlqyer, por mjedisi vetëm ndikon, nuk vendos gjithçka.
+~ Krahaso pushtetin e faraonit me atë të mbretit të Mesopotamisë.
++ Faraoni | Shihej vetë si hyjni.
++ Mbreti | Zakonisht përfaqësues i perëndisë së qytetit.
++ E përbashkëta | Të dy mblidhnin taksa dhe drejtonin punët e ujit.
+= Burimi i pushtetit ndryshon, detyra e shtetit ngjan
+? Mbi çfarë shkruanin në Mesopotami?
+* Pllaka balte
+- Fletë papirusi
+- Pergamen lëkure
+- Copa mëndafshi
+: Shenjat me trajtë pyke quhen kuneiforme.
+? Çfarë e bëri të mundur ndarjen e punës?
+* Teprica e ushqimit
+- Arma e zjarrit
+- Monedha prej letre
+- Demokracia
+: Kush ha pa mbjellë, mund të merret me zeje.
+? Lidh qytetërimin me lumin.
+Egjipti => Nili
+Mesopotamia => Eufrati
+Harapa => Indi
+Kina => Lumi i Verdhë
+: Të katër lindën në lugina pjellore.
+? Hamurabi njihet për
+* përmbledhjen e ligjeve
+- piramidat
+- alfabetin
+- rrugët e mëndafshit
+: Kodi u gdhend në gur që ta shihnin të gjithë.
+? Hieroglifet janë shkrimi i
+* Egjiptit
+- Babilonisë
+- Romës
+- Persisë
+: U deshifruan në shekullin XIX me gurin e Rozetës.
+?? Cili zinxhir shkak-pasojë është i saktë?
+* Ujitje, tepricë, qytet, shkrim
+- Shkrim, ujitje, qytet, tepricë
+- Qytet, shkrim, tepricë, ujitje
+- Tepricë, shkrim, ujitje, qytet
+: Çdo hap e bën të mundur tjetrin.
+?? Ligji i shkruar e kufizon gjyqtarin, sepse
+* rregulli njihet para gjykimit
+- dënimi bëhet më i butë
+- të gjithë bëhen të barabartë para tij
+- mbreti nuk ndërhyn më
+: Kodi i Hamurabit ishte publik, por jo i barabartë.
+?? Guri i Rozetës ndihmoi, sepse kishte
+* të njëjtin tekst në disa shkrime
+- një listë të plotë të faraonëve
+- një hartë të hollësishme të Nilit
+- shpjegimin e çdo shenje në latinisht
+: Greqishtja e njohur e hapi të panjohurën.
+
+# bota-arabe-dhe-osmanet | 10 | Mesjeta | Qytetërimi arab dhe ngritja e osmanëve | islami kalifat bagdad hixhret 622 sulltan 1453 jeniçere timar milet
+. Ndërsa Evropa Perëndimore ishte e copëtuar, në Bagdad përktheheshin filozofët grekë dhe zhvillohej algjebra.
+. Pastaj, në Anadoll, një principatë e vogël u bë perandori për gjashtë shekuj: **osmanët**.
+> **622**: Hixhreti, viti i parë i kalendarit islam. Kalifatet Umajad dhe Abasid. Osmanët: rreth 1299 fillimi, **1389** Fushë-Kosova, **1453** Kostandinopoja, shekulli XVI kulmi me Sulejmanin.
+~ Pse fjalët “algjebër” dhe “algoritëm” vijnë nga bota arabe?
++ Dijetari | El-Kuarizmi, në Bagdadin e shekullit IX.
++ Libri | Titulli i tij përmbante fjalën “el-xhebr”.
++ Rruga | Përkthimet në Spanjë dhe Siçili i sollën në Evropë.
+= Emri i tij dhe i librit u bënë fjalë të matematikës
+! “Arab” dhe “mysliman” nuk janë e njëjta gjë: persët dhe turqit u bënë myslimanë, por nuk janë arabë; dhe ka arabë të krishterë.
+& Pse fituan osmanët | Ushtri e përhershme (jeniçerët), tokë kundrejt shërbimit (timari), armë zjarri dhe fqinjë të përçarë. Asnjë shkak i vetëm nuk mjafton: edhe Bizanti ishte dobësuar më parë, sidomos pas plaçkitjes së Kostandinopojës nga kryqtarët më 1204.
+& Sundim dhe tolerancë: dy anët | Bashkësitë fetare kishin gjykatat dhe shkollat e tyre (sistemi i **mileteve**). Por jomyslimanët paguanin taksë të veçantë dhe nuk ishin të barabartë, dhe në disa treva merreshin djem me forcë për shërbim (devshirmja). Historiani i mirë i thotë të dyja.
+~ Ndërtoje argumentin: a ishte rënia e Kostandinopojës (1453) fundi i Mesjetës?
++ Për | Mbaroi Perandoria Bizantine, ndryshuan rrugët e tregtisë.
++ Kundër | Jeta e fshatarit nuk ndryshoi brenda natës; të tjerë zgjedhin 1492.
++ Përfundimi | Kufijtë e epokave i vendosin historianët.
+= Datë e dobishme, por marrëveshje, jo ligj natyre
+? Hixhreti është
+* shpërngulja nga Meka në Medinë
+- pushtimi i Bagdadit
+- një betejë me Bizantin
+- ndërtimi i xhamisë së parë në Spanjë
+: Nga viti 622 nis numërimi islam i viteve.
+? Kryeqyteti i Abasidëve ishte
+* Bagdadi
+- Kajro
+- Stambolli
+- Meka
+: Aty u mblodhën dijetarë e përkthyes.
+? Jeniçerët ishin
+* këmbësori e përhershme e sulltanit
+- tregtarë detarë nga Azia e Vogël
+- gjykatës fetarë të provincave
+- kalorës që mblidhnin të ardhurat e timarit
+: Ishin forca kryesore e ushtrisë osmane.
+? Sa vjet kaluan nga beteja e Fushë-Kosovës (1389) deri te rënia e Kostandinopojës (1453)?
+$ 64 | vjet | 1453-1389
+: Në këtë kohë bie edhe lufta e Skënderbeut.
+? Timari ishte
+* tokë kundrejt shërbimit ushtarak
+- anije lufte e flotës së sulltanit
+- taksë mbi tregtarët e huaj në treg
+- shkollë e lartë për nëpunësit osmanë
+: Spahiu mblidhte të ardhurat dhe shkonte në luftë.
+?? Pas vitit 1453 evropianët kërkuan rrugë të reja drejt Azisë. Kjo lidhje është
+* një shkak ndër disa
+- shkaku i vetëm
+- krejt e rastësishme
+- pasojë e Reformës
+: Edhe teknika detare, konkurrenca dhe etja për ar kishin peshë.
+?? Cili pohim i sheh të dyja anët e sundimit osman?
+* Lejonte bashkësi fetare, por jo me të drejta të barabarta
+- Të gjitha bashkësitë kishin saktësisht të njëjtat të drejta
+- Çdo fe tjetër ishte e ndaluar në gjithë perandorinë
+- Bashkësitë fetare nuk paguanin asnjë taksë
+: Autonomia fetare dhe pabarazia ekzistonin bashkë.
+?? Roli i Bagdadit për shkencën evropiane ishte kryesisht
+* ruajtja, përkthimi dhe zgjerimi i dijes antike
+- shpikja e shtypshkronjës me shkronja metalike
+- zbulimi i Amerikës
+- ndalimi i filozofisë greke
+: Aristoteli u kthye në Perëndim edhe nga arabishtja.
+
+# pashalleqet | 11 | Periudha moderne | Pashallëqet e Shkodrës dhe të Janinës | bushatllinjte kara mahmud ali pashe tepelena autonomi porta e larte napoleoni krusi
+. Në fund të shekullit XVIII sulltani ishte larg dhe i dobët. Dy familje shqiptare sunduan pothuaj si mbretër: **Bushatllinjtë** në Shkodër dhe **Ali Pashë Tepelena** në Janinë.
+> Pashallëku i Shkodrës: **1757–1831**; Kara Mahmud Bushati vdiq në Krusi më **1796**. Pashallëku i Janinës: **1787–1822**; Ali Pasha u vra në janar 1822. Të dy kishin ushtri, taksa dhe diplomaci të vetën.
+~ Pse mundën të forcoheshin kaq shumë?
++ Shkaku i thellë | Kriza e sistemit të timareve dhe humbjet e sulltanit në luftëra.
++ Mjetet | Çifligje, tregti, roje shqiptare.
++ Rasti | Fuqitë e mëdha kërkonin aleatë në Adriatik e Jon.
+= Pushteti qendror u dobësua dhe vendorët e mbushën boshllëkun
+! Nuk ishin shtete kombëtare. Bashkonin toka me popullsi të përzier dhe mbështeteshin te pushteti i familjes, jo te ideja e kombit.
+& Diplomaci mes Napoleonit dhe Anglisë | Ali Pasha fliste herë me francezët, herë me anglezët, sipas interesit. Mendimi i tij politik ishte i thjeshtë: sa më shumë rivalë përreth, aq më shumë vlen vetë. Kur rivalët u pajtuan dhe sulltani pati kohë, ai mbeti vetëm.
+& Dy interpretime | Njëri i sheh si hap drejt shtetit shqiptar: treguan se vendi mund të qeverisej nga vetë shqiptarët. Tjetri i sheh si sundimtarë feudalë, të ashpër edhe me popullsinë e tyre. Të dyja mbështeten në fakte; pyetja është cilën pasojë po mat.
+~ Krahaso fundin e dy pashallëqeve.
++ Janina | Rrethim i gjatë, vrasja e Aliut më 1822.
++ Shkodra | Mustafa Pasha dorëzohet më 1831.
++ Shkaku i përbashkët | Reformat centralizuese të sulltan Mahmudit II.
+= Shteti qendror u kthye dhe nuk la vend për pushtete rivale
+? Kryeqendra e Ali Pashë Tepelenës ishte
+* Janina
+- Berati
+- Shkodra
+- Elbasani
+: Prej saj zotëronte jugun e Shqipërisë dhe pjesë të Greqisë.
+? Sa vjet zgjati Pashallëku i Shkodrës (1757–1831)?
+$ 74 | vjet | 1831-1757
+: Pothuaj tre breza sundimi.
+? Bushatllinjtë ishin familje nga
+* Shkodra
+- Vlora
+- Korça
+- Prizreni
+: Familja mban emrin e Bushatit.
+? Çfarë e afronte pashallëkun me një shtet?
+* Ushtria dhe taksat e veta
+- Parlamenti
+- Kushtetuta
+- Shkolla e detyrueshme
+: Por sulltani mbetej formalisht sovran.
+? Kush e shtypi autonominë e pashallëqeve?
+* Porta e Lartë
+- Franca e Napoleonit
+- Republika e Venedikut
+- Perandoria Ruse
+: Porta e Lartë është qeveria osmane.
+?? Ali Pasha kaloi nga aleanca me francezët te ajo me anglezët. Kjo tregon
+* politikë sipas interesit
+- besnikëri ndaj sulltanit
+- program kombëtar
+- mungesë ushtrie
+: Ndërronte aleatë kur ndryshonte raporti i forcave.
+?? Një nxënës shkruan: “Pashallëqet ishin shteti i parë kombëtar shqiptar.” Vërejtja më e mirë është
+* mungonte ideja dhe programi kombëtar
+- nuk kishin asnjë ushtri të vetën
+- ishin tepër të vogla për t'u quajtur shtet
+- nuk mblidhnin taksa nga popullsia
+: Kishin shumë mjete shteti, por jo programin e tij.
+?? Humbja e pashallëqeve ndihmoi pa dashje Rilindjen, sepse
+* autonominë nuk e kërkonte më një familje, por një lëvizje
+- sulltani hapi shkolla shqipe menjëherë
+- u hoqën të gjitha taksat
+- u krijua Principata e Arbrit
+: Drejtimi kaloi ngadalë nga bejlerët te intelektualët dhe shoqëritë.
+
+# tanzimati | 11 | Periudha moderne | Tanzimati dhe kryengritjet shqiptare | reforma 1839 gjylhane 1847 zenel gjoleka rrapo hekali dervish cara taksa rekrutim centralizim
+. Më **1839** sulltani premtoi shtet modern: taksa të rregullta, ushtri me rekrutim, barazi para ligjit. Në letër tingëllonte mirë.
+. Në fshatrat shqiptare kjo do të thoshte: taksa të reja, djem në ushtri për vite, nëpunës të dërguar nga larg. Përgjigjja ishte **kryengritja**.
+> 1830: vrasja e bejlerëve shqiptarë në **Manastir**. 1839: shpallet **Tanzimati**. 1843–1844: kryengritja e **Dervish Carës** në verilindje. **1847**: kryengritja e jugut me **Zenel Gjolekën** dhe **Rrapo Hekalin**.
+~ Analizo kryengritjen e vitit 1847.
++ Shkaku i thellë | Centralizimi heq vetëqeverisjen dhe zakonet.
++ Shkasi | Mbledhja e taksave të reja në Kurvelesh.
++ Rrjedha | Kryengritësit marrin Delvinën, por vijnë përforcime.
++ Pasoja | Udhëheqësit burgosen, taksat mbeten; mbetet edhe përvoja e bashkimit.
+= Humbje ushtarake, por jo pa pasoja
+! Kryengritësit nuk ishin thjesht “kundër përparimit”. Ata kundërshtonin një reformë që merrte pa dhënë: taksa po, shkollë shqipe jo.
+& A ishin kryengritje kombëtare? | Kërkesat ishin kryesisht vendore: taksat, rekrutimi, nëpunësit. Por njerëz nga krahina e fe të ndryshme luftuan bashkë, dhe disa kërkesa preknin nëpunësit vendas. Shumë historianë i quajnë **pararendëse** të lëvizjes kombëtare, jo vetë atë.
+& Pse sulltani kishte nevojë për reforma | Pavarësia greke, humbjet ushtarake dhe presioni i Fuqive e detyruan. Shteti donte të shpëtonte veten duke u bërë si shtetet evropiane. Ironia: administrata e fortë i zgjoi pikërisht kombet që donte t'i mbante.
+~ Pse vrasja e Manastirit (1830) u bë para reformave?
++ Pengesa | Bejlerët kishin ushtritë e tyre.
++ Mënyra | U ftuan me premtim faljeje dhe u vranë.
++ Rezultati | Jugu mbeti pa drejtues, pastaj u godit Shkodra më 1831.
+= Pushteti vendor u thye që reforma të mos kishte rival
+? Tanzimati ishte
+* një varg reformash osmane
+- një traktat me Rusinë
+- një shoqëri rilindësish
+- një krahinë
+: Fjala lidhet me “rregullimin” e shtetit.
+? Kush e udhëhoqi kryengritjen e jugut më 1847?
+* Zenel Gjoleka
+- Isa Boletini
+- Abdyl Frashëri
+- Gjergj Fishta
+: Bashkë me Rrapo Hekalin në Mallakastër.
+? Cila masë i shqetësoi më shumë familjet fshatare?
+* Rekrutimi i djemve
+- Hapja e muzeve
+- Ndryshimi i flamurit
+- Hekurudha
+: Shërbimi zgjaste vite dhe fshati humbte krahë pune.
+? Kryengritja e Dervish Carës ndodhi në
+* trevat verilindore
+- bregdetin e Himarës
+- Peloponez
+- Mirditë
+: Përfshiu trevat rreth Tetovës e Shkupit.
+? Rendit: cila ndodhi e para?
+* Vrasja e bejlerëve në Manastir
+- Shpallja e Tanzimatit
+- Kryengritja e Gjolekës
+- Lidhja e Prizrenit
+: 1830, 1839, 1847, 1878.
+?? “Barazi para ligjit” dhe “më shumë taksa” dolën në të njëjtën reformë. Kjo shpjegon pse
+* grupe të ndryshme e pritën ndryshe
+- reforma nuk u shpall kurrë
+- askush nuk e kundërshtoi
+- shqiptarët nuk paguanin taksa më parë
+: Kush fiton dhe kush humb e vendos reagimin.
+?? Cila provë do ta forconte idenë se 1847 kishte ngjyrim kombëtar?
+* Një kërkesë e shkruar për nëpunës që flasin shqip
+- Një listë me çmimet e grurit në tregun e Delvinës
+- Një urdhër osman për mbledhjen e taksave
+- Një kujtim për numrin e kuajve të kryengritësve
+: Kërkesa për gjuhën e kalon interesin e ngushtë vendor.
+?? Centralizimi osman e ndihmoi pa dashje lëvizjen kombëtare, sepse
+* i vuri shqiptarët përballë të njëjtave probleme
+- u dha menjëherë autonomi të gjithë krahinave shqiptare
+- i shpërnguli shumicën e tyre drejt jugut të Italisë
+- ua la administratën e vendit bejlerëve të vjetër
+: Halli i përbashkët bashkon.
+
+# gjuha-dhe-shkolla-shqipe | 11 | Periudha moderne | Lufta për gjuhën dhe shkollën shqipe | veqilharxhi evetari shoqeria e stambollit pandeli sotiri qiriazi normalja elbasan manastir abetare
+. Imagjino të mësosh vetëm në gjuhën e dikujt tjetër: turqisht, greqisht ose italisht sipas fesë. Kështu ishte shkolla për shqiptarët e shekullit XIX.
+. Rilindësit kuptuan se pa **gjuhë të shkruar** nuk ka komb të bashkuar.
+> **1844**: “Evetari” i Naum Veqilharxhit. **1879**: Shoqëria e Stambollit. **7 mars 1887**: Mësonjëtorja e Korçës. **1891**: shkolla e vajzave në Korçë (Gjerasim dhe Sevasti Qiriazi). **1908**: Manastiri. **1 dhjetor 1909**: Normalja e Elbasanit.
+~ Pse alfabeti ishte çështje politike e jo vetëm teknike?
++ Tri rrugë | Shkronjat arabe, greke ose latine.
++ Kuptimi | Secila e lidhte gjuhën me një fe ose një shtet.
++ Zgjidhja | Shkronjat latine, një alfabet për të gjitha fetë.
+= Alfabeti i përbashkët tha: kombi mbi ndarjen fetare
+! Kongresi i Manastirit nuk krijoi gjuhën shqipe. Ai njësoi **shkrimin**; librat shqip ekzistonin që nga “Meshari” i Buzukut (1555).
+& Dy shkolla, dy fronte | Mësonjëtorja (1887) theu ndalimin e shkollës shqipe. Shkolla e vajzave (1891) theu edhe një tjetër: mendimin se vajza nuk ka nevojë për shkollë. Pa mësuese dhe nëna të shkolluara, abetarja nuk hynte dot në shtëpi.
+& Shoqëritë e mërgimit | Në Bukuresht, Sofje, Kajro, Boston shqiptarët botonin gazeta dhe libra që brenda perandorisë ndaloheshin. Lëvizja kombëtare u ushqye nga jashtë, si shumë lëvizje të shekullit XIX.
+~ Pse Normalja e Elbasanit (1909) ishte më vendimtare se një shkollë e zakonshme?
++ Çfarë jep një shkollë | Nxënës.
++ Çfarë jep Normalja | Mësues, dhe secili hap një shkollë.
+= Shumëzonte: një shkollë që prodhonte shkolla
+? Kush e hartoi “Evetarin”?
+* Naum Veqilharxhi
+- Pjetër Bogdani
+- Sami Frashëri
+- Luigj Gurakuqi
+: Përdorte një alfabet të vetin prej 33 shkronjash.
+? Normalja e Elbasanit përgatiste
+* mësues
+- oficerë
+- mjekë
+- priftërinj
+: Drejtori i parë ishte Luigj Gurakuqi.
+? Shkollën e vajzave në Korçë e hapën
+* Gjerasim dhe Sevasti Qiriazi
+- Zef Jubani dhe Naim Frashëri
+- Ismail Qemali dhe Luigj Gurakuqi
+- Gjergj Fishta dhe Ndre Mjeda
+: U hap më 1891.
+? Sa vjet kaluan nga “Evetari” (1844) deri te Kongresi i Manastirit (1908)?
+$ 64 | vjet | 1908-1844
+: Dy breza punë për një alfabet.
+? Alfabeti i sotëm ka
+$ 36 | shkronja | 29+7
+: 29 bashkëtingëllore dhe 7 zanore.
+?? Pse e pengonte Porta e Lartë shkollën shqipe?
+* Kishte frikë nga një komb i bashkuar përtej fesë
+- Nuk kishte ndërtesa e mësues për kaq shumë nxënës
+- Donte që të gjithë shqiptarët të mësonin greqishten
+- Mendonte se shqiptarët nuk e kërkonin një shkollë të tillë
+: Sistemi i mileteve i ndante njerëzit sipas fesë, jo sipas gjuhës.
+?? Alfabeti i Veqilharxhit nuk përdorte shkronja latine, greke apo arabe. Çfarë donte të shmangte?
+* Dyshimin se anon nga një fe
+- Koston e letrës
+- Gjuhën toske
+- Shkollën e detyrueshme
+: Alfabet i ri, pra asnjë palë e fituar.
+?? Cila renditje e shkaqeve deri te pavarësia është më bindëse?
+* Libër, shkollë, mësues, kërkesa politike
+- Kërkesa politike, shkollë, libër, mësues
+- Mësues, libër, kërkesa politike, shkollë
+- Shkollë, kërkesa politike, mësues, libër
+: Kultura përgatiti njerëzit që më vonë bënë politikë.
+
+# xhonturqit-dhe-kryengritjet | 11 | Periudha moderne | Xhonturqit dhe kryengritjet 1910–1912 | 1908 kushtetuta decic ded gjo luli isa boletini idriz seferi hasan prishtina memorandumi vilajeti
+. Më **1908** xhonturqit premtuan kushtetutë dhe liri; shumë shqiptarë i ndihmuan. Pak më vonë erdhën taksa, çarmatim dhe mbyllje shkollash.
+> 1910: kryengritja e Kosovës (Isa Boletini, Idriz Seferi). **6 prill 1911**: flamuri në **Deçiq** (Ded Gjo Luli), pastaj Memorandumi i Greçës. **1912**: kryengritja e përgjithshme; në gusht 14 kërkesat e Hasan Prishtinës, në **shtator** qeveria i pranon pothuaj të gjitha.
+~ Si u kthyen aleatët në kundërshtarë mes viteve 1908 dhe 1910?
++ Pritja | Shqiptarët prisnin shkollë dhe vetëqeverisje.
++ Synimi i xhonturqve | Shtet i centralizuar, një gjuhë, një ushtri.
++ Përplasja | Taksa, rekrutim, çarmatim.
+= Kishin luftuar kundër të njëjtit sulltan, por për qëllime të ndryshme
+! Kërkesat e vitit 1912 ishin për **autonomi**, jo ende për pavarësi të plotë. Pavarësia u bë e domosdoshme kur filloi Lufta Ballkanike.
+& Nga krahina te kombi | Kërkesat e vitit 1911 nisën nga Malësia, por u bënë program: shkollë shqipe, nëpunës shqiptarë, njohje e kombësisë. Më 1912 e njëjta gjuhë flitej nga Kosova në jug. Ky është ndryshimi i madh nga viti 1847.
+& Paradoksi i vitit 1912 | Fitorja shqiptare tregoi sa e dobët ishte perandoria dhe i trembi fqinjët: një Shqipëri autonome do t'u mbyllte rrugën. Ballkanikët sulmuan në tetor. Suksesi u bë njëri nga shkaqet e rrezikut të ri.
+~ A mund të shmangej shpallja e pavarësisë po të mos kishte Luftë Ballkanike?
++ Pa luftën | Vilajeti autonom ishte pranuar në letër.
++ Me luftën | Autonomia brenda një shteti që shembet nuk mbron askënd.
++ Kujdes | Është pyetje “po sikur”: ndihmon të matësh shkaqet, jo të vërtetosh.
+= Lufta e ktheu autonominë në pavarësi
+? Ku u ngrit flamuri më 6 prill 1911?
+* Në Deçiq
+- Në Vlorë
+- Në Prizren
+- Në Krujë
+: Gjatë kryengritjes së Malësisë.
+? Kush lidhet me kryengritjen e Kosovës më 1910?
+* Isa Boletini
+- Fan Noli
+- Zenel Gjoleka
+- Naum Veqilharxhi
+: Bashkë me Idriz Seferin.
+? Çfarë kërkonin kryesisht shqiptarët më 1912?
+* Autonomi
+- Bashkim me Austrinë
+- Kthimin e sulltanit Abdylhamid
+- Mbylljen e shkollave
+: Administratë, shkollë dhe nëpunës shqiptarë.
+? Xhonturqit erdhën në pushtet duke premtuar
+* kushtetutë
+- pavarësi për Shqipërinë
+- heqjen e ushtrisë
+- alfabet arab për të gjithë
+: Prandaj në fillim patën mbështetje të gjerë.
+? Kush ishte deputeti që paralajmëroi kryengritjen e vitit 1912?
+* Hasan Prishtina
+- Princ Vidi
+- Ali Pashë Tepelena
+- Pandeli Sotiri
+: Foli në parlamentin osman në janar 1912.
+?? Pse fitorja e shtatorit 1912 zgjati vetëm pak javë?
+* Filloi Lufta Ballkanike
+- Kryengritësit u përçanë nga feja
+- Sulltani vdiq
+- Konferenca e Londrës e ndaloi
+: Në tetor shtetet ballkanike hynë në luftë.
+?? Krahaso vitet 1847 dhe 1912. Ndryshimi themelor është
+* programi politik i përbashkët
+- numri i pushkëve të kryengritësve
+- vendi ku u zhvilluan betejat
+- ndihma ushtarake nga Austria
+: Nga ankesa për taksa te kërkesa për autonomi.
+?? Serbia, Greqia dhe Mali i Zi e panë vilajetin autonom shqiptar si
+* pengesë për planet e tyre
+- aleat të sigurt kundër sulltanit
+- çështje pa rëndësi
+- fitore të tyre
+: Synonin vetë ato toka.
+
+# qeveria-e-vlores | 11 | Periudha moderne | Qeveria e Vlorës, Londra dhe Princ Vidi | ismail qemali 1913 ambasadoret vidi esad pashe toptani kontrolli korfuzi asnjanes
+. Të shpallësh shtet është një ditë punë. Ta **mbash** është tjetër gjë: pa kufij të njohur, pa para, me ushtri të huaja përreth.
+> 28 nëntor 1912: qeveria e **Ismail Qemalit**. **29 korrik 1913**: Fuqitë e Mëdha vendosin për principatë të pavarur dhe asnjanëse. **7 mars 1914**: Princ **Vidi** mbërrin në Durrës. 17 maj 1914: Protokolli i Korfuzit. **3 shtator 1914**: Vidi largohet.
+~ Pse dështoi Princ Vidi?
++ Brenda | Kryengritja e Shqipërisë së Mesme dhe rivaliteti me Esad Pashë Toptanin.
++ Në jug | Kërkesa për autonomi, e mbështetur nga Greqia.
++ Jashtë | Fuqitë që e sollën hynë në luftë mes tyre.
+= Shteti kishte princ, por jo para, ushtri dhe mbrojtës
+! Vidi nuk u zgjodh nga shqiptarët, por nga Fuqitë e Mëdha. Megjithatë shteti që njohën ishte rezultat i lëvizjes shqiptare, jo dhuratë.
+& Pse kufijtë u vizatuan ashtu | Austro-Hungaria dhe Italia donin një Shqipëri që t'i mbyllte Serbisë daljen në det. Rusia dhe Franca mbështesnin fqinjët. Kufiri ishte pazar mes fuqive, dhe rreth gjysma e shqiptarëve mbeti jashtë.
+& Vlerësimi i Ismail Qemalit | Për: zgjodhi çastin e saktë dhe siguroi interesin e Austro-Hungarisë. Kundër: qeveria kontrollonte pak territor dhe u dorëhoq në janar 1914. Një burrë shteti gjykohet sipas mundësive që kishte, jo vetëm sipas rezultatit.
+~ Shkaqet e brendshme apo të jashtme: cilat ishin më vendimtare më 1914?
++ Provë për të brendshmet | Rebelët rrethuan Durrësin.
++ Provë për të jashtmet | Pa financim dhe pa trupa Vidi nuk mbrohej dot; lufta e gushtit e la vetëm.
++ Lidhja | Dobësia e brendshme u bë vdekjeprurëse kur mungoi mbështetja.
+= Përgjigjja e fortë i lidh të dyja, nuk zgjedh vetëm njërën
+? Në cilën datë mbërriti Princ Vidi?
+* 7 mars 1914
+- 28 nëntor 1912
+- 29 korrik 1913
+- 7 prill 1939
+: Zbarkoi në Durrës, kryeqyteti i tij.
+? Fuqitë vendosën që Shqipëria të ishte
+* principatë asnjanëse
+- republikë parlamentare
+- krahinë italiane
+- vilajet osman
+: Vendimi i 29 korrikut 1913.
+? Kush e kryesoi qeverinë e parë?
+* Ismail Qemali
+- Ahmet Zogu
+- Luigj Gurakuqi
+- Fan Noli
+: Gurakuqi ishte ministër i arsimit.
+? Cila fuqi e mbështeste Shqipërinë për t'i mbyllur Serbisë detin?
+* Austro-Hungaria
+- Rusia
+- Franca
+- Perandoria Osmane
+: Ishte rivale e Serbisë dhe e Rusisë.
+? Protokolli i Korfuzit kishte të bënte me
+* jugun e Shqipërisë
+- Kosovën
+- Shkodrën
+- ishullin e Sazanit
+: Parashikonte autonomi për jugun, por nuk u zbatua qëndrueshëm.
+?? Asnjanësia e Shqipërisë nuk e mbrojti më 1914, sepse
+* garantuesit ishin në luftë me njëri-tjetrin
+- vetë Shqipëria i shpalli luftë Austro-Hungarisë
+- nuk ishte shkruar në asnjë vendim
+- princi e hoqi me dekret të veçantë
+: Garancia vlen sa vullneti i garantuesve.
+?? Cila provë do ta dobësonte pohimin “Vidi dështoi vetëm nga faji i vet”?
+* Një telegram ku Fuqitë refuzojnë të dërgojnë trupa
+- Një letër ku princi ankohet për verën e nxehtë
+- Një listë e shpenzimeve për oborrin në Durrës
+- Një artikull i kohës që e quan princin të papërvojë dhe të dobët
+: Tregon shkaqe që nuk vareshin nga ai.
+?? Rendit nga më e hershmja: 1 Vidi largohet, 2 Fuqitë njohin principatën, 3 Qeveria e Vlorës, 4 Protokolli i Korfuzit.
+* 3, 2, 4, 1
+- 3, 4, 2, 1
+- 2, 3, 4, 1
+- 3, 2, 1, 4
+: 1912, korrik 1913, maj 1914, shtator 1914.
+
+# bashkimi-italise-gjermanise | 10 | Periudha moderne | Bashkimi i Italisë dhe i Gjermanisë | kavuri garibaldi macini bismarku prusia piemonte 1861 1871 nacionalizmi
+. Në vitin 1850 “Italia” dhe “Gjermania” ishin më shumë emra hartash sesa shtete. Njëzet vjet më vonë ishin fuqi.
+. Forca që i lëvizi ishte **nacionalizmi**: ideja se njerëzit me të njëjtën gjuhë duhet të kenë një shtet.
+> Italia: **Macini** (ideja), **Kavuri** (diplomacia), **Garibaldi** (shpata); mbretëri më **1861**, Roma më **1870**. Gjermania: **Bismarku** dhe Prusia, luftëra kundër Danimarkës 1864, Austrisë 1866, Francës 1870–71; perandori më **18 janar 1871** në Versajë.
+~ Krahaso dy bashkimet.
++ Kush e udhëhoqi | Piemonte në Itali, Prusia në Gjermani.
++ Mjetet | Diplomaci, vullnetarë dhe luftë; në Gjermani sidomos ushtri e ekonomi.
++ Rezultati | Dy shtete të reja që prishën ekuilibrin e Evropës.
+= Nga lart (shteti) më shumë sesa nga poshtë (populli)
+! Garibaldi nuk e bashkoi Italinë vetëm. Pa Kavurin dhe pa ndihmën franceze kundër Austrisë, vullnetarët nuk do të mjaftonin.
+& Bashkimi doganor para bajonetave | Që më 1834 shumë shtete gjermane kishin treg të përbashkët, Zollverein. Hekurudha dhe tregtia i lidhën para se t'i lidhte Bismarku. Ekonomia përgatiti atë që politika e përmbylli.
+& Nga bashkimi te lufta e vitit 1914 | Franca humbi Alzasën dhe Lorenën dhe donte t'i kthente. Aleancat u ndërtuan mbi këtë frikë. Një zgjidhje kombëtare krijoi një problem evropian.
+~ Pse bashkimi shqiptar nuk ndoqi të njëjtën rrugë?
++ Mungesa | Nuk kishte një shtet shqiptar si Piemontja ose Prusia për të nisur.
++ Kushtet | Fe të ndryshme, pa shkollë të përbashkët, nën perandori.
++ Zëvendësimi | Drejtuan shoqëritë, shkolla dhe kryengritjet.
+= I njëjti ideal, mjete krejt të tjera
+? Kush ishte kryeministri i Piemontes?
+* Kavuri
+- Bismarku
+- Meternihu
+- Napoleoni III
+: Mendja diplomatike e bashkimit italian.
+? Garibaldi njihet për
+* ekspeditën e Të Mijëve
+- Kodin Civil
+- bashkimin doganor
+- betejën e Sedanit
+: Më 1860 zbarkoi në Siçili me vullnetarët e tij.
+? Perandoria Gjermane u shpall në
+* Versajë
+- Berlin
+- Vjenë
+- Frankfurt
+: Në pallatin e armikut të mundur, gjest që Franca nuk e harroi.
+? Sa vjet kaluan nga lufta me Danimarkën (1864) deri te perandoria (1871)?
+$ 7 | vjet | 1871-1864
+: Tri luftëra për shtatë vjet.
+? Nacionalizmi kërkon që
+* kombi të ketë shtetin e vet
+- mbreti të sundojë pa ligj
+- të gjitha shtetet të bashkohen
+- feja të drejtojë shtetin
+: Te popujt e ndarë bashkon, te perandoritë shumëkombëshe ndan.
+?? I njëjti nacionalizëm që bashkoi Gjermaninë, Austro-Hungarinë e rrezikonte, sepse ajo
+* kishte shumë kombe brenda
+- nuk kishte ushtri
+- ishte republikë
+- nuk kishte hekurudha
+: Çeku, hungarezi, kroati mund të kërkonin të njëjtën gjë.
+?? “Zollverein-i e bashkoi Gjermaninë.” Vlerësimi më i saktë:
+* e përgatiti, por nuk mjaftonte vetëm
+- ishte shkaku i vetëm i bashkimit
+- nuk pati asnjë rol në bashkim
+- e pengoi bashkimin me dekada
+: Shkak i thellë ekonomik, plus vendime politike e ushtarake.
+?? Pse shpallja në Versajë kishte edhe qëllim simbolik?
+* Poshtëronte Francën
+- Nderonte Napoleonin
+- Afronte Rusinë
+- Kursente para
+: Prandaj edhe traktati i vitit 1919 u nënshkrua po aty.
+
+# shqiperia-1920-1939 | 11 | Periudha bashkëkohore | Shqipëria 1920–1939: demokraci, republikë, monarki | lushnja lufta e vlores noli qershor 1924 zogu republika traktati i tiranes varesia italia
+. Në njëzet vjet Shqipëria provoi pothuaj çdo formë shteti: regjencë, qeveri revolucionare, republikë dhe mbretëri.
+. Dy pyetje e ndoqën gjithë kohën: si të ndërtohet shteti **brenda** dhe si të mos bjerë nën Italinë **jashtë**?
+> Janar 1920: **Lushnja**. Verë 1920: lufta e **Vlorës**. 17 dhjetor 1920: Lidhja e Kombeve. Qershor–dhjetor 1924: **Noli**. 31 janar 1925: Zogu president. **1 shtator 1928**: mbretëria. 1926 dhe 1927: traktatet e Tiranës. **7 prill 1939**: pushtimi.
+~ Pse ra Noli pas gjashtë muajsh?
++ Programi | I gjerë: reformë agrare, shtet ligjor, arsim.
++ Mjetet | Pa hua nga jashtë dhe me koalicion të përçarë.
++ Kundërshtarët | Pronarët e mëdhenj, fqinjët, Zogu me ndihmë nga Jugosllavia.
+= Shumë kërkesa njëherësh, pak forcë për t'i zbatuar
+! Mos e bëj Nolin vetëm engjëll dhe Zogun vetëm djall. Noli nuk mbajti dot zgjedhje; Zogu ndërtoi institucione, por me pushtet autoritar.
+& Bilanci i Zogut | Rend publik, kod civil sipas modelit perëndimor, shkollë shtetërore, rrugë. Nga ana tjetër: opozitë e shtypur, reforma agrare e vitit 1930 me pak efekt, fshat i varfër dhe analfabetizëm i lartë. Vlerësimi varet nga cili kriter merret i pari.
+& Kurthi i varësisë | Shteti i varfër kishte nevojë për hua; vetëm Italia i jepte; çdo hua sillte oficerë dhe kushte. Në fillim të viteve 1930 Zogu kundërshtoi, por Shqipëria nuk kishte burim tjetër. Prilli 1939 ishte fundi i një zinxhiri, jo rrufe në qiell të kthjellët.
+~ Cili ishte kuptimi i Kongresit të Lushnjës?
++ Rreziku | Plane për ndarjen e vendit në Konferencën e Paqes.
++ Vendimi | Qeveri e re, Tirana kryeqytet, kundërshtim i ndarjes.
++ Pasoja | Vlora 1920 dhe pranimi në Lidhjen e Kombeve.
+= Shteti u rithemelua nga brenda
+? Shqipëria u pranua në Lidhjen e Kombeve më
+* 1920
+- 1912
+- 1925
+- 1939
+: Më 17 dhjetor 1920, garanci ndërkombëtare për shtetin.
+? Sa vjet zgjati republika (1925–1928)?
+$ 3 | vjet | 1928-1925
+: Pastaj u kthye në mbretëri.
+? Traktatet e Tiranës u lidhën me
+* Italinë
+- Jugosllavinë
+- Greqinë
+- Gjermaninë
+: Më 1926 dhe 1927.
+? Lufta e Vlorës u bë kundër trupave
+* italiane
+- austriake
+- osmane
+- franceze
+: Italia u tërhoq, por mbajti Sazanin.
+? Programi i Nolit kishte në qendër
+* reformën agrare
+- kthimin e Vidit
+- bashkimin me Italinë
+- ndalimin e shkollës
+: Fshatari pa tokë ishte problemi kryesor shoqëror.
+?? Pse huaja italiane ishte edhe problem politik?
+* Kreditori fitonte ndikim mbi shtetin
+- Paratë ishin të falsifikuara
+- Lidhja e Kombeve i ndalonte huatë mes shteteve
+- Nuk u përdor kurrë
+: Varësi ekonomike do të thotë më pak liri vendimi.
+?? Kritika më e fortë ndaj reformës agrare të vitit 1930 është se
+* mbeti kryesisht në letër
+- u dha tokë të gjithëve
+- e bëri Noli
+- hoqi çdo pronë private
+: Struktura e pronës së madhe ndryshoi pak.
+?? Cili pohim bashkon më mirë shkak e pasojë për vitin 1939?
+* Varësia nga Italia e bëri pushtimin më të lehtë
+- Italia sulmoi rastësisht, pa asnjë plan të hartuar më parë
+- Mbretëria e Zogut u krijua si pasojë e pushtimit italian
+- Humbja në Vlorë më 1920 e shkaktoi drejtpërdrejt pushtimin
+: Lidhja ekonomike dhe ushtarake kishte zgjatur mbi një dekadë.
+
+# mes-dy-luftrave | 10 | Periudha bashkëkohore | Bota mes dy luftërave | versaja 1929 kriza hitleri musolini stalini totalitarizem ruzvelt ataturk leni
+. Lufta e Parë mbaroi me fjalët “kurrë më”. Njëzet e një vjet më vonë nisi e dyta. Çfarë shkoi keq?
+> 1917: revolucioni rus; **1922** BRSS. 1922: **Musolini**. 1923: republika turke e **Ataturkut**. **1929**: kriza ekonomike. **Janar 1933**: Hitleri kancelar; në SHBA nis “New Deal” i Ruzveltit. Totalitarizmi: një parti, propagandë, terror, kontroll i gjithë jetës.
+~ Si e ndihmoi kriza e vitit 1929 Hitlerin?
++ Shkaku | Rënia e bursës në Nju-Jork, bankat tërheqin kreditë nga Gjermania.
++ Pasoja | Miliona të papunë.
++ Politika | Partitë e qendrës dobësohen, skajet rriten.
++ Vendimi | Elita beson se mund ta kontrollojë dhe e emëron kancelar.
+= Kriza hapi derën, njerëzit vendosën ta fusin
+! Kriza nuk çon vetvetiu në diktaturë: SHBA dhe Britania e kaluan të njëjtën krizë me demokraci.
+& A e shkaktoi Versaja luftën e dytë? | Dëmshpërblimet dhe poshtërimi u përdorën nga propaganda. Por në mesin e viteve 1920 Gjermania po rimëkëmbej. Shumica e historianëve flasin për bashkim shkaqesh: Versaja, kriza, dobësia e institucioneve, lëshimet e fuqive dhe vetë plani i Hitlerit.
+& Fashizmi, nazizmi, stalinizmi | Të përbashkëta: udhëheqësi, partia e vetme, policia sekrete. Të ndryshme: nazizmi ndërtohej mbi racën dhe çoi në Holokaust; stalinizmi mbi klasën dhe pronën shtetërore, me uri dhe kampe. Krahasimi ndihmon të kuptosh, jo të barazosh viktimat.
+~ Çfarë është reforma e Ataturkut në një fjali me shkak dhe pasojë?
++ Shkaku | Shembja e Perandorisë Osmane.
++ Masat | Republikë, shtet laik, alfabet latin më 1928.
++ Pasoja | Shtet kombëtar modern, por i drejtuar nga lart.
+= Nga perandoria te shteti laik brenda një brezi
+? Kur filloi Kriza e Madhe?
+$ 1929 | | 1929
+: Me rënien e bursës në tetor.
+? “New Deal” ishte programi i
+* Ruzveltit
+- Çërçillit
+- Uillsonit
+- Leninit
+: Punë publike dhe rregulla për bankat.
+? Totalitarizmi synon
+* të kontrollojë gjithë jetën
+- të mbajë zgjedhje të lira e të rregullta
+- t’i ndajë pushtetet mes organeve
+- ta zvogëlojë rolin e shtetit
+: Edhe shkolla, arti e familja vihen nën parti.
+? Kush e ktheu Turqinë në republikë?
+* Kemal Ataturku
+- Sulltan Mahmudi II
+- Gjenerali Enver Pasha
+- Sulltan Sulejmani I
+: Më 29 tetor 1923.
+? Lidh udhëheqësin me vendin.
+Musolini => Italia
+Stalini => BRSS
+Franko => Spanja
+Hitleri => Gjermania
+: Të katër ngritën diktatura.
+?? E njëjta krizë dha New Deal në SHBA dhe nazizëm në Gjermani. Kjo tregon që
+* institucionet dhe zgjedhjet kanë peshë
+- kriza nuk pati ndikim
+- SHBA nuk pati të papunë
+- diktatura ishte e pashmangshme në çdo vend në krizë
+: I njëjti shkak ekonomik, kushte politike të ndryshme.
+?? Politika e lëshimeve (Mynih 1938) sot kritikohet, por mbrojtësit thonë se
+* fitoi kohë për t'u armatosur
+- e ndali Hitlerin përgjithmonë
+- shpëtoi Çekosllovakinë
+- u kërkua nga Hitleri i mundur
+: Edhe kujtesa e vitit 1914 i bënte të kishin frikë nga lufta.
+?? Cili shpjegim është më i plotë për ardhjen e Hitlerit në pushtet?
+* Kriza, partitë e përçara dhe gabimi i elitave
+- Vetëm kushtet e rënda të Traktatit të Versajës
+- Talenti i tij si folës para turmave të mëdha të njerëzve
+- Një grusht shteti i ushtrisë gjermane në vitin 1933
+: U emërua kancelar me ligj, pastaj shkatërroi ligjin.
+
+# shqiperia-komuniste-ne-thellesi | 11 | Periudha bashkëkohore | Regjimi komunist: si funksiononte | sigurimi internim spac kooperativa plan izolim kushtetuta 1976 kolektivizim propagande
+. Si arrin një shtet ta kontrollojë një vend të tërë për 45 vjet? Jo vetëm me burg. Edhe me bukën, shkollën, punën dhe **frikën nga fqinji**.
+> **11 janar 1946**: Republika Popullore. Shtylla: një parti, pronë shtetërore, plan qendror, **Sigurimi**. Kolektivizimi i tokës. **1967**: ndalimi i fesë. **Kushtetuta e vitit 1976**: shteti ateist, ndalohen kreditë e huaja. 1985: vdes Hoxha, vjen Ramiz Alia.
+~ Pse prishjet me Jugosllavinë, BRSS-në dhe Kinën përfunduan në izolim?
++ Modeli | Çdo aleat jepte ndihmë dhe donte ndikim.
++ Frika | Udhëheqja e shihte çdo ndryshim te aleati si kërcënim për pushtetin e vet.
++ Fundi | Më 1978 nuk mbeti aleat, kurse krediti ishte i ndaluar.
+= Pavarësi në fjalë, varfëri dhe izolim në jetë
+! Mos i ngatërro arritjet me lirinë. Mund të thuash që u shtuan shkollat dhe që njerëzit burgoseshin për një fjalë. Të dyja janë të vërteta dhe njëra nuk e shlyen tjetrën.
+& Mekanizmi i frikës | “Biografia” ndiqte gjithë familjen: një i dënuar mbyllte dyert e universitetit për fëmijët. Internimi, kampi i punës në **Spaç** dhe rrjeti i informatorëve e bënin heshtjen zgjedhje të arsyeshme. Mijëra veta u burgosën, u internuan ose u vranë; numrat e saktë studiohen ende.
+& Si flitet për këtë kohë sot | Ka tri burime: dosjet e Sigurimit (të shkruara nga persekutuesi), kujtimet e viktimave (të drejtpërdrejta, por personale) dhe statistikat e regjimit (shpesh të zbukuruara). Asnjë nuk mjafton vetëm; historiani i vendos përballë njëra-tjetrës.
+~ Pse ra prodhimi në kooperativa në vitet 1980?
++ Nxitja | Puna paguhej pak dhe njësoj.
++ Marrja | Edhe bagëtia dhe oborri vetjak u kufizuan.
++ Izolimi | Pa kredi, pa makineri të reja.
+= Mungesa ushqimi dhe humbje besimi te sistemi
+? Republika Popullore u shpall më
+* 11 janar 1946
+- 28 nëntor 1912
+- 29 nëntor 1944
+- 12 dhjetor 1990
+: Mbretëria u hoq zyrtarisht.
+? Sigurimi ishte
+* policia politike
+- shoqata e bujqve
+- banka qendrore
+- organizata rinore
+: Ndiqte dhe dënonte kundërshtarët.
+? Spaçi njihet si
+* kamp pune për të dënuar politikë
+- vendpushim për familjet e udhëheqjes
+- qendër stërvitore e ushtrisë
+- kooperativë bujqësore model
+: Të burgosurit punonin në minierë.
+? Çfarë ndalonte kushtetuta e vitit 1976?
+* Kreditë nga jashtë
+- Punën e grave
+- Shkollën e mesme
+- Rritjen e ushtrisë
+: Kështu izolimi u bë ligj.
+? Pas vdekjes së Hoxhës vendin e drejtoi
+* Ramiz Alia
+- Mehmet Shehu
+- Sali Berisha
+- Fatos Nano
+: Nga viti 1985 deri te rënia e sistemit.
+?? Dosja e Sigurimit thotë: “I dyshuari është armik.” Si përdoret si burim?
+* Tregon si mendonte regjimi, jo fajin e njeriut
+- Provon që ishte armik
+- Nuk vlen për asgjë
+- Është më e sigurt se çdo kujtim, sepse është zyrtare
+: Autori kishte interes dhe pushtet mbi të dyshuarin.
+?? Pse “biografia” ishte mjet më i fortë se burgu?
+* Ndëshkonte edhe familjen
+- Zgjaste pak, por ishte e ashpër
+- Kushtonte më shumë se një gjyq
+- Zbatohej vetëm për ministrat
+: Njeriu hesht për të mbrojtur të vetët.
+?? Një statistikë zyrtare e vitit 1983 tregon rritje çdo vit, por njerëzit kujtojnë radhë për qumësht. Përfundimi më i mirë:
+* shifrat duhen kontrolluar me burime të tjera
+- kujtesa e njerëzve nuk vlen kurrë si burim historik
+- statistika është e saktë, sepse e ka bërë shteti
+- nuk mund të dihet asgjë për jetën në atë kohë
+: Mospërputhja është pikërisht vendi ku nis kërkimi.
+
+# dhjetori-dhe-tranzicioni | 12 | Periudha bashkëkohore | Dhjetori 1990 dhe tranzicioni | ambasadat studentet partia demokratike 1991 1992 piramidat 1997 nato be negociata
+. Në korrik 1990 rreth **5 000** veta hynë në ambasadat e Tiranës. Në dhjetor studentët dolën në rrugë. Brenda pak muajsh ra një sistem 45-vjeçar.
+> 2 korrik 1990: **ambasadat**. 8–12 dhjetor 1990: **studentët**, pluralizmi, partia e parë opozitare. 20 shkurt 1991: rrëzohet statuja e Hoxhës. 31 mars 1991 dhe **22 mars 1992**: zgjedhjet. **1997**: skemat piramidale. **2009** NATO, **2022** hapen bisedimet me BE-në.
+~ Pse ra regjimi pikërisht atëherë?
++ Shkaqet e brendshme | Mungesat ushqimore dhe të rinjtë pa të ardhme.
++ Shkaqet e jashtme | Vjeshta e vitit 1989 në Evropën Lindore.
++ Shkasi | Ndërprerjet e dritave dhe kushtet në konvikte.
+= Kriza e gjatë, shembulli i të tjerëve dhe një shkëndijë
+! Zgjedhjet e para (1991) nuk e përmbysën ende partinë në pushtet: ajo i fitoi. Kthesa në votë erdhi më 1992.
+& Tranzicioni i trefishtë | Shqipëria duhej të ndryshonte njëherësh shtetin (demokraci), ekonominë (treg) dhe shoqërinë (lëvizje e lirë). Vendet me përvojë pronësie private ose reforma të hershme e patën më lehtë; këtu fillonte pothuaj nga zeroja.
+& Pse 1997 ishte më shumë se humbje parash | Rreth dy të tretat e popullsisë kishin futur para, dhe detyrimet e skemave arritën gati gjysmën e prodhimit të brendshëm. Kur u shembën, u shemb edhe besimi te shteti: depo armësh të hapura dhe rreth 2 000 të vdekur. Mësimi: demokracia ka nevojë edhe për banka të mbikëqyrura e institucione, jo vetëm për votë.
+~ Si funksionon një skemë piramidale?
++ Premtimi | Fitim shumë i lartë, i shpejtë dhe “i sigurt”.
++ Truku | Të vjetrit paguhen me paratë e të rinjve.
++ Kufiri | Kur nuk ka më të rinj, paratë mbarojnë.
+= Shembja është e sigurt, vetëm data nuk dihet
+? Kush e nisi lëvizjen e dhjetorit 1990?
+* Studentët e Tiranës
+- Ushtria
+- Minatorët e Bulqizës
+- Deputetët
+: Partia e parë opozitare lindi brenda pak ditësh.
+? Në cilin vit opozita fitoi zgjedhjet?
+$ 1992 | | 1992
+: Më 22 mars 1992.
+? Pluralizëm politik do të thotë
+* disa parti konkurrojnë
+- një parti me shumë anëtarë
+- zgjedhje pa kandidatë
+- sundim i ushtrisë
+: Pushteti mund të ndërrohet me votë.
+? Rendit nga e para te e fundit.
+* Ambasadat, studentët, statuja, zgjedhjet e vitit 1992
+- Studentët, ambasadat, statuja, zgjedhjet e vitit 1992
+- Statuja, ambasadat, studentët, zgjedhjet e vitit 1992
+- Ambasadat, statuja, studentët, zgjedhjet e vitit 1992
+: Korrik 1990, dhjetor 1990, shkurt 1991, mars 1992.
+? Shqipëria u bë anëtare e NATO-s më
+* 2009
+- 1999
+- 2014
+- 2022
+: 2014 është statusi i vendit kandidat, 2022 hapja e bisedimeve.
+?? Një skemë premton dyfishim të parave çdo muaj. Nga 1 investitor duhen 2 në muajin tjetër, pastaj 4… Sa duhen në muajin e njëmbëdhjetë?
+$ 1024 | | 2^10
+: Dhjetë dyfishime. Shpejt nuk mjafton një qytet i tërë.
+?? Pse ndryshimet e vitit 1989 në Evropë ndikuan edhe në një vend të izoluar?
+* Lajmet hynin nga radioja dhe televizioni i huaj
+- Shqiptarët udhëtonin lirisht jashtë vendit që më 1985
+- Regjimi vetë i transmetonte protestat drejtpërdrejt
+- Shqipëria ishte ende anëtare e Traktatit të Varshavës
+: Kishte dalë nga Varshava më 1968, por antenat kapnin jashtë.
+?? Cila tezë e vlerëson më drejt tranzicionin?
+* Solli liri dhe mundësi, por me institucione të dobëta dhe kosto të lartë
+- Ishte vetëm sukses, sepse u mbajtën zgjedhje dhe u hap kufiri
+- Ishte vetëm dështim, sepse viti 1997 shkatërroi gjithçka
+- Nuk ndryshoi asgjë, sepse njerëzit mbetën të njëjtët
+: Teza e fortë pranon provat e të dyja anëve.
+
+# kosova-1974-2008 | 12 | Periudha bashkëkohore | Kosova: nga autonomia te pavarësia | 1974 1981 1989 rugova uçk rambuje nato 1244 unmik gjnd pavaresia
+. Rruga e Kosovës kaloi nga kushtetuta te demonstrata, nga shkolla në shtëpi te lufta dhe nga administrimi ndërkombëtar te **pavarësia**.
+> **1974**: autonomi e gjerë në Jugosllavi. **1981**: demonstratat, kërkesa për republikë. **1989**: hiqet autonomia. **2 korrik 1990**: deklarata e Kuvendit. Rezistenca paqësore me **Ibrahim Rugovën**, pastaj UÇK-ja. **24 mars–10 qershor 1999**: ndërhyrja e NATO-s; Rezoluta **1244**. **17 shkurt 2008**: pavarësia.
+~ Pse rezistenca paqësore e viteve 1990 u pasua nga lufta?
++ Rezistenca | Shkolla, mjekësi dhe zgjedhje paralele.
++ Pengesa | Marrëveshja e Dejtonit (1995) për Bosnjën e la Kosovën jashtë.
++ Kthesa | Shumëkush humbi besimin se bota do të vepronte; dhuna u rrit.
+= Dështimi i rrugës diplomatike i dha hapësirë rrugës së armëve
+! NATO-ja nuk e shpalli pavarësinë e Kosovës. Ndërhyrja mbaroi më 1999, kurse pavarësia u shpall nëntë vjet më vonë nga Kuvendi i Kosovës.
+& Ndërhyrje e ligjshme apo e drejtë? | Kritikët thonë se nuk kishte miratim nga Këshilli i Sigurimit. Mbrojtësit thonë se dëbimi masiv dhe vrasjet kërkonin veprim, dhe se vetoja e bllokonte Këshillin. Nga ky debat u zhvillua ideja e “përgjegjësisë për të mbrojtur”.
+& Çfarë tha gjykata | Më **22 korrik 2010** Gjykata Ndërkombëtare e Drejtësisë dha mendimin se **shpallja** e pavarësisë nuk e shkeli të drejtën ndërkombëtare. Ajo nuk vendosi kush duhet ta njohë Kosovën. Njohja mbetet vendim i çdo shteti: shumë e kanë njohur, Serbia dhe disa të tjerë jo.
+~ Pse heqja e autonomisë (1989) pati pasoja edhe jashtë Kosovës?
++ Brenda | Pushime nga puna, mbyllje e shkollave shqipe.
++ Në Jugosllavi | Republikat e tjera panë se Serbia po ndryshonte ekuilibrin.
++ Pasoja | Sllovenia dhe Kroacia u larguan më 1991.
+= Ishte ndër hapat e shpërbërjes së Jugosllavisë
+? Cili ligj i dha Kosovës autonomi të gjerë?
+* Kushtetuta e vitit 1974
+- Rezoluta 1244
+- Traktati i Versajës
+- Marrëveshja e Dejtonit
+: Kosova kishte pothuaj të drejtat e një republike, por jo emrin.
+? Kush e udhëhoqi rezistencën paqësore?
+* Ibrahim Rugova
+- Isa Boletini
+- Hasan Prishtina
+- Fan Noli
+: Me institucione paralele në vitet 1990.
+? Sa ditë zgjati ndërhyrja ajrore e NATO-s, nga 24 marsi deri më 10 qershor, sipas NATO-s?
+* 78
+- 24
+- 110
+- 365
+: NATO-ja jep gjithsej 78 ditë.
+? Çfarë bëri Rezoluta 1244?
+* Vendosi administrim ndërkombëtar
+- Shpalli pavarësinë
+- Hoqi autonominë
+- E bashkoi Kosovën me Shqipërinë
+: Lindi misioni UNMIK dhe erdhi KFOR-i.
+? Sa vjet kaluan nga heqja e autonomisë (1989) deri te pavarësia (2008)?
+$ 19 | vjet | 2008-1989
+: Rreth një brez.
+?? Gjykata Ndërkombëtare e Drejtësisë më 2010 u shpreh për
+* ligjshmërinë e shpalljes
+- detyrimin për ta njohur Kosovën
+- kufijtë me Shqipërinë
+- anëtarësimin në OKB
+: Lexo saktë çfarë u pyet: përgjigjja vlen vetëm për atë pyetje.
+?? Krahaso vitin 1974 me vitin 1981. Pse kërkohej republikë kur kishte autonomi?
+* Si republikë do të ishte e barabartë me të tjerat
+- Autonomia ishte hequr nga Beogradi që në vitin 1980
+- Kosova nuk kishte ende as kuvend, as universitet të vetin
+- Republika do ta bashkonte menjëherë Kosovën me Shqipërinë
+: Emri kishte pasojë: autonomia mund të hiqej, dhe u hoq më 1989.
+?? Cili shkak dhe cila pasojë janë lidhur drejt?
+* Dejtoni pa Kosovën, dobësim i rrugës paqësore
+- Pavarësia 2008, ndërhyrja e NATO-s
+- Rezoluta 1244, demonstratat e vitit 1981
+- UNMIK, heqja e autonomisë
+: Te tri të tjerat “pasoja” ndodhi para “shkakut”.
+
+#+ iliret-dhe-epiri
+& Si jetonin | Bujqësi e blegtori, por edhe metalpunues e tregtarë. Qytete të fortifikuara si Bylisi e Lisi kishin mure, tregje dhe monedha. Shoqëria kishte aristokraci, të lirë dhe skllevër.
+& Çështja e vazhdimësisë | Shumica e studiuesve shqiptarë dhe shumë të huaj mbështesin prejardhjen ilire të shqipes: vendi, emrat e vjetër të vendeve, fjalë të trashëguara. Kundërshtarët kujtojnë se ilirishtja njihet vetëm nga emra e pak fjalë. Prandaj flasim për tezën më të mbështetur, jo për provë matematike.
+?? Pse roli i Teutës ngacmoi Romën?
+* Anijet e saj prekën tregtinë në Adriatik
+- Ajo u lidh me Kartagjenën në luftë kundër Romës
+- Ajo pushtoi një qytet romak në jug të Italisë
+- Ajo ndaloi latinishten në të gjithë Ilirinë
+: Interes tregtar dhe siguri detare.
+?? Prova më e dobët për gjuhën ilire është
+* mungesa e teksteve të gjata
+- emrat e njerëzve
+- emrat e vendeve
+- mbishkrimet e varreve
+: Nga emrat mësojmë pak për gramatikën.
+?? Pas pushtimit romak, rruga Egnatia lidhte Durrësin e Apoloninë me
+* Selanikun e më tej Bizantin
+- Romën drejtpërdrejt
+- Danubin e më tej Dakinë në veri
+- Athinën e më tej Spartën
+: Trojet ilire u bënë urë mes Perëndimit e Lindjes.
+
+#+ skenderbeu
+& Diplomat, jo vetëm luftëtar | Traktati i Gaetës (1451) e lidhi me Napolin; mbante marrëdhënie me Papën, Venedikun e Hungarinë. Aleatët e shihnin si mburojë, ai i shihte si burim parash e armësh. Kur interesat e tyre ndryshuan, mbeti pothuaj vetëm.
+& Pse mbajti aq gjatë | Terren malor, luftë e shpejtë me goditje të befta, tokë e djegur, kështjella të forta dhe një udhëheqës që e njihte ushtrinë osmane nga brenda. Por çmimi ishte i lartë: fshatra të shkretuara dhe princa që ndërronin anë.
+~ Figura historike dhe figura kombëtare: a janë e njëjta gjë?
++ Shekulli XV | Princ feudal që bashkoi të tjerët kundër osmanëve.
++ Rilindja | Simbol i kombit në vepra si “Istori e Skënderbeut” e Naimit.
+= Njeriu jetoi një herë, simboli rilexohet nga çdo epokë
+?? Dobësia kryesore e Besëlidhjes ishte se
+* princat ruanin pushtetin e vet
+- nuk kishte asnjë kështjellë
+- nuk njihte osmanët
+- u krijua pas vdekjes së tij
+: Ishte aleancë, jo shtet i centralizuar.
+?? Marin Barleti e shkroi veprën për Skënderbeun disa dekada pas vdekjes së tij. Historiani duhet
+* ta krahasojë me dokumentet e kohës
+- ta besojë fjalë për fjalë
+- ta hedhë poshtë
+- ta përdorë vetëm për data osmane
+: Vepër humaniste me fjalime të zbukuruara, por burim i çmuar.
+?? Sa vjet pas vdekjes së Skënderbeut (1468) ra Shkodra (1479)?
+$ 11 | vjet | 1479-1468
+: Qëndresa nuk u shua menjëherë.
+
+#+ revolucionet-politike
+& Shkaqet e vitit 1789 në tri nivele | Afatgjatë: shoqëri me tri shtresa ku e treta mbante taksat. Afatmesëm: borxhet e shtetit, edhe nga lufta në Amerikë. Afatshkurtër: buka e shtrenjtë. Idetë e iluminizmit i dhanë pakënaqësisë një gjuhë.
+& Nga liria te terrori | Më 1793–1794, i kërcënuar nga lufta dhe kryengritjet, revolucioni ekzekutoi mijëra veta në emër të shpëtimit të vet. Napoleoni ruajti barazinë ligjore (Kodi Civil, 1804), por hoqi lirinë politike.
+?? Pse revolucioni amerikan ndikoi në atë francez?
+* Dha shembullin dhe rriti borxhin e mbretit
+- I dha Francës koloni të reja
+- E bëri Luigjin XVI më të fortë
+- Solli bukë më të lirë
+: Një shkak ideor dhe një financiar.
+?? Kush mbeti jashtë “të drejtave të njeriut” më 1789?
+* Gratë dhe skllevërit e kolonive
+- Tregtarët e qyteteve të mëdha
+- Avokatët dhe mjekët e Parisit
+- Pronarët e vegjël të fshatit
+: Olimp dë Guzh shkroi më 1791 një deklaratë për gratë.
+?? Kongresi i Vjenës (1815) synonte
+* kthimin e rendit dhe ekuilibrit
+- përhapjen e republikave në Evropë
+- bashkimin e Italisë në një shtet
+- lirinë e shtypit
+: Por idetë e vitit 1789 u rikthyen më 1830 dhe 1848.
+
+#+ lufta-e-pare-dhe-lushnja
+& Shkaqet e thella të vitit 1914 | Aleancat (Antanta dhe Aleanca Trepalëshe), gara e armëve, rivaliteti kolonial dhe nacionalizmi në Ballkan. Atentati i Sarajevës ishte shkasi. Pa të thellat, do të kishte mbetur krim, jo luftë botërore.
+& Traktati i fshehtë i Londrës (prill 1915) | Për ta futur Italinë në luftë, Antanta i premtoi Vlorën e Sazanin dhe la hapur ndarjen e pjesës tjetër të Shqipërisë. Kjo shpjegon pse më 1920 delegatët në Lushnjë vepronin me ngut.
+?? Një atentat vrau një njeri, por lufta miliona. Lidhjen e bënë
+* aleancat
+- gazetat
+- monedhat
+- fetë
+: Një shtet pas tjetrit hyri për të ndihmuar aleatin.
+?? Pse lufta në Perëndim ngriu në llogore?
+* Mitralozi e bënte mbrojtjen më të fortë se sulmin
+- Ushtarët nuk pranuan të sulmonin që në ditën e parë
+- Të dyja palët nuk kishin artileri të rëndë
+- Një marrëveshje e ndalonte përparimin në dimër
+: Teknika e re, taktika e vjetër.
+?? Presidenti Uillson përmendet mirë në historinë shqiptare, sepse
+* kundërshtoi copëtimin e Shqipërisë
+- dërgoi trupa amerikane në Vlorë
+- propozoi Princ Vidin për fronin
+- i dha Shqipërisë huanë e parë
+: Mbështeti parimin e vetëvendosjes.
+
+#+ lufta-e-dyte
+& Shpëtimi i hebrenjve, me prova | Yad Vashem ka njohur dhjetëra shqiptarë si “Të Drejtë mes Kombeve” dhe shënon se në fund të luftës në Shqipëri kishte më shumë hebrenj sesa para saj. Shpjegohet me besën, por studiuesit shohin edhe shkaqe të tjera: bashkësi e vogël, administratë që nuk dorëzoi lista, fshehje në male.
+& Rezistencë dhe luftë civile | Kundër pushtuesit u organizuan Lëvizja Nacional-Çlirimtare, Balli Kombëtar dhe Legaliteti. Marrëveshja e **Mukjes** (gusht 1943) për bashkim u hodh poshtë shpejt nga udhëheqja komuniste. Prandaj viti 1944 solli njëherësh çlirimin dhe fillimin e një diktature.
+?? Çfarë kundërshtoi udhëheqja komuniste te Mukja?
+* Ndarjen e pushtetit me Ballin
+- Vazhdimin e luftës kundër Gjermanisë
+- Kthimin e ushtrisë italiane në vend
+- Kërkesën e Ballit për hyrje në OKB
+: Edhe çështja e Kosovës e bënte marrëveshjen të ndjeshme për aleatët jugosllavë.
+?? Historiani nuk e shpjegon shpëtimin e hebrenjve vetëm me besën, sepse
+* një ngjarje e tillë ka disa shkaqe
+- besa u shpik pas luftës
+- askush nuk la dëshmi për të
+- hebrenjtë nuk u ndoqën në Ballkan
+: Të shtosh shkaqe nuk ua ul meritën shpëtimtarëve.
+?? Gjyqi i Nurembergut solli një ide të re:
+* udhëheqësit përgjigjen për krime kundër njerëzimit
+- fituesit e luftës marrin si dëmshpërblim kolonitë e humbësit
+- urdhri i eprorit e justifikon ushtarin në çdo rast lufte
+- lufta ndalohet vetëm kur e votojnë të gjitha shtetet
+: “Zbatova urdhrin” nuk mjafton si mbrojtje.

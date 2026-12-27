@@ -1,0 +1,36 @@
+# Idetë dhe mundësitë
+Pyetja e parë për një ide => cilin problem zgjidh dhe kush e ka?
+Prototipi => version i thjeshtë për të provuar idenë
+SWOT => pikat e forta, të dobëta, mundësitë, rreziqet
+Kërkimi parësor => e bën vetë: intervistë, anketë
+Kërkimi dytësor => të dhëna që ekzistojnë: INSTAT
+TAM => gjithë tregu
+SOM => pjesa që merr realisht
+Investitori merr => pjesë të firmës
+Granti => nuk kthehet, por ka kushte
+Kredia => kthehet me interes
+# Burimet dhe paratë
+Marzhi për njësi => çmimi − kostoja variabile
+Pika e barazimit => {kostot fikse/marzhi për njësi}
+Bilanci => aktivet = detyrimet + kapitali
+Pasqyra e fitimit => të ardhurat − shpenzimet gjatë vitit
+Rrjedha e parasë => hyrjet − daljet e arkës
+Amortizimi => kostoja e një pajisjeje e ndarë në vite
+Marzhi neto => {fitimi/shitjet}
+ROE => {fitimi/kapitali}
+Likuiditeti => {aktivet afatshkurtra/detyrimet afatshkurtra}
+VAN > 0 => projekti shton vlerë
+Skremimi => çmim i lartë në fillim, pastaj ulet
+Depërtimi => çmim i ulët për të fituar klientë
+TVSH për të paguar => TVSH e shitjeve − TVSH e blerjeve
+TVSH-ja normale nga 1.1.2027 => 21%
+# Kalimi në veprim
+4P => produkti, çmimi, vendi, promocioni
+Konvertimi => {blerës/vizitorë}
+Kosto për klient => {reklama/klientë të rinj}
+SH.P.K. => përgjegjësi e kufizuar, kapital nga 100 lekë
+SH.A. => shoqëri me aksione
+Shoqëria kolektive => ortakët përgjigjen pa kufi
+Regjistrimi i biznesit => online, te e-Albania
+Prezantimi i shkurtër => problemi, zgjidhja, prova, kërkesa
+Metoda për intervistën => situata, detyra, veprimi, rezultati

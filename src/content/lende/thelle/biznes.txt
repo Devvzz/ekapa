@@ -1,0 +1,455 @@
+// Niveli i lartë i biznesit. Firmat në shembuj janë të shpikura. Rregullat ligjore kanë burimin zyrtar te mësimi; para një vendimi të vërtetë kontrollo faqen zyrtare.
+
+# bilanci-dhe-pasqyrat | 11 | Burimet dhe paratë | Bilanci dhe pasqyra e fitimit | aktive detyrime kapital amortizim te ardhura shpenzime kontabilitet
+. Dy pyetje për çdo firmë: **çfarë ka dhe çfarë borxhi ka sot** (bilanci) dhe **sa fitoi gjatë vitit** (pasqyra e fitimit dhe humbjes).
+. Bilanci është foto, pasqyra e fitimit është film.
+> **Aktivet = Detyrimet + Kapitali**. Fitimi = të ardhurat − shpenzimet. Fitimi që nuk ndahet e rrit kapitalin.
+~ Firma ka para 200, mallra 300, furgon 500 (mijë lekë) dhe kredi 400. Sa është kapitali?
++ Aktivet | 200 + 300 + 500 = 1000.
++ Hiq detyrimet | 1000 − 400 = 600.
+= 600 mijë lekë
+! Kredia që merr nuk është e ardhur, dhe kësti i borxhit nuk është shpenzim: shpenzim është vetëm **interesi**.
+& Regjistrimi i dyfishtë | Çdo veprim prek dy vende. Blej mallra 50 me para: mallrat +50, paraja −50. Marr kredi 100: paraja +100, detyrimet +100. Prandaj të dyja anët mbeten gjithmonë të barabarta.
+& Amortizimi | Furgoni 500 që zgjat 5 vjet nuk është shpenzim 500 në vitin e parë, por 100 çdo vit. Kështu çdo vit mban koston e vet. Amortizimi e ul fitimin, por atë vit nuk del asnjë lek nga arka.
+& Fitim pa para | Shet 1000 me afat 90 ditë: fitimi duket sot, paraja vjen pas tre muajsh. Shumë firma me fitim mbyllen sepse mbarojnë paratë. Prandaj duhet edhe pasqyra e tretë: rrjedha e parasë.
+~ Shitje 1000, kosto e mallit 550, paga 200, amortizim 50, interes 40, tatim 15% mbi fitimin. Sa është fitimi neto?
++ Fitimi bruto | 1000 − 550 = 450.
++ Para interesit | 450 − 200 − 50 = 200.
++ Para tatimit | 200 − 40 = 160.
++ Tatimi | 15% e 160 është 24.
+= 136
+? Aktivet 900, detyrimet 350. Sa është kapitali?
+$ 550 | | 900-350
+: Ekuacioni i bilancit.
+? Cila është detyrim?
+* Kredia në bankë
+- Mallrat në magazinë
+- Furgoni
+- Paraja në arkë
+: Duhet kthyer.
+? Një makineri 600 mijë zgjat 6 vjet. Sa mijë është amortizimi vjetor?
+$ 100 | mijë lekë | 600:6
+: Metoda lineare, pa vlerë në fund.
+? Lidh pasqyrën me pyetjen.
+Bilanci => çfarë kemi sot
+Pasqyra e fitimit => sa fituam gjatë vitit
+Rrjedha e parasë => ku shkuan paratë
+: Duhen të trija bashkë.
+? Blen mallra 80 me para në dorë. Aktivet gjithsej
+* nuk ndryshojnë
+- rriten me 80
+- bien me 80
+- dyfishohen
+: Një aktiv bëhet aktiv tjetër.
+?? Merr kredi 200 dhe blen me të një makineri. Me sa ndryshon kapitali?
+$ 0 | | 0
+: Aktivet dhe detyrimet rriten me 200, kapitali mbetet.
+?? Fitimi neto 136, amortizimi 50, klientët u bënë borxhli 90 më shumë. Sa para hynë nga veprimtaria?
+$ 96 | | 136+50-90
+: Amortizimi nuk ishte dalje, borxhi i klientëve nuk është ende para.
+?? Kapitali në fillim 600, fitimi 136, pronari merr 36. Sa është kapitali në fund?
+$ 700 | | 600+136-36
+: Mbetet fitimi që nuk u nda.
+?? Një firmë ka fitim 500 dhe rrjedhë parash −300. Shpjegimi më i mundshëm është
+* shiti shumë me afat
+- pagoi pak taksa
+- nuk ka klientë
+- ka amortizim të madh
+: Amortizimi do ta bënte rrjedhën më të madhe se fitimin.
+
+# raportet-financiare | 12 | Burimet dhe paratë | Raportet: a është e shëndetshme firma? | likuiditet marzh roe borxh qarkullim stoku raport
+. 5 milionë fitim: shumë apo pak? Për një furrë shumë, për një bankë pak. Numrat flasin vetëm kur **krahasohen**.
+> Likuiditeti = {aktivet afatshkurtra/detyrimet afatshkurtra}. Marzhi neto = {fitimi/shitjet}. ROE = {fitimi/kapitali}. Borxhi ndaj kapitalit = {detyrimet/kapitali}.
+~ Aktive afatshkurtra 600, detyrime afatshkurtra 400, shitje 2000, fitim 100, kapital 500. Lexo firmën.
++ Likuiditeti | 600 : 400 = 1,5.
++ Marzhi neto | 100 : 2000 = 5%.
++ ROE | 100 : 500 = 20%.
+= I paguan faturat, fiton pak për shitje, por mirë mbi kapitalin
+! Një raport i vetëm nuk thotë gjë. Krahasoje me vitin e kaluar dhe me firma të së njëjtës degë.
+& Zbërthimi DuPont | ROE = marzhi × qarkullimi i aktiveve × leva. Supermarketi ka marzh të vogël, por shet shpejt; argjendaria marzh të madh, por shet ngadalë. Të dy mund të arrijnë të njëjtin ROE.
+& Leva është thikë me dy presa | Kapital 100 dhe borxh 400 me interes 5%. Nëse aktivet fitojnë 8%, mbeten 40 − 20 = 20, pra ROE 20%. Nëse fitojnë 2%, mbeten 10 − 20 = −10, pra ROE −10%.
+& Prova e thartë | Likuiditeti pa mallrat: {aktivet afatshkurtra − mallrat/detyrimet afatshkurtra}. Te një dyqan mode mallrat e stinës së kaluar vlejnë pak.
+~ Kosto e mallit të shitur 1200 në vit, mallra mesatarisht 200. Sa ditë rri malli në raft?
++ Qarkullimi | 1200 : 200 = 6 herë në vit.
++ Ditët | 360 : 6 = 60.
+= 60 ditë
+? Fitimi 80, shitjet 1000. Sa % është marzhi neto?
+$ 8 | % | 80:1000*100
+: Nga çdo 100 lekë shitje mbeten 8.
+? Aktive afatshkurtra 300, detyrime afatshkurtra 400. Firma
+* mund ta ketë vështirë të paguajë faturat
+- ka para të tepërta për investime afatgjata
+- i ka paguar në kohë të gjitha borxhet e saj
+- ka marzh fitimi më të lartë se konkurrentët
+: Raporti është 0,75, nën 1.
+? Fitimi 60, kapitali 400. Sa % është ROE?
+$ 15 | % | 60:400*100
+: Kthimi mbi kapitalin e pronarëve.
+? Detyrime 900, kapital 300. Sa është borxhi ndaj kapitalit?
+$ 3 | | 900:300
+: Për çdo lek të pronarëve ka 3 lekë borxh.
+? Cila firmë zakonisht ka marzh të vogël dhe qarkullim të shpejtë?
+* Supermarketi
+- Argjendaria
+- Agjencia e pasurive
+- Galeria e artit
+: Fiton pak për copë, por shet shumë.
+?? Marzhi 4%, qarkullimi i aktiveve 3, leva 2. Sa % është ROE?
+$ 24 | % | 4*3*2
+: Zbërthimi DuPont.
+?? Aktive 1000, kthimi mbi to 6%, borxh 600 me interes 5%. Sa % është ROE (pa tatime)?
+$ 7,5 | % | (60-30):400*100
+: Fitimi 60 − 30 = 30, kapitali 400.
+?? Klientët paguajnë pas 60 ditësh, furnitorët duan paratë pas 30, malli rri 20 ditë. Sa ditë duhet financuar?
+$ 50 | ditë | 20+60-30
+: Cikli i parasë = malli + klientët − furnitorët.
+?? Likuiditeti i një firme është 5. Kjo
+* mund të tregojë para që nuk punojnë
+- është shenjë e sigurt e fitimit të lartë
+- do të thotë falimentim i afërt
+- do të thotë që nuk ka mallra
+: Paraja e tepërt në arkë nuk sjell fitim.
+
+# vlera-aktuale-neto | 12 | Burimet dhe paratë | A ia vlen investimi? VAN dhe koha e kthimit | npv van irr skontim projekt investim periudha e kthimit
+. Një makineri kushton 100 dhe sjell 60 në vit për dy vjet. 120 është më shumë se 100, por paratë vijnë më vonë. A mjafton?
+> VAN = −investimi + {F₁/1 + r} + {F₂/(1 + r)²} + … VAN > 0: projekti shton vlerë. Norma r është ajo që mund të fitoje gjetkë me të njëjtin rrezik.
+~ Investimi 100, hyrje 60 dhe 60, r = 10%. Sa është VAN?
++ Viti 1 | 60 : 1,1 ≈ 54,5.
++ Viti 2 | 60 : 1,21 ≈ 49,6.
++ Mblidh | 54,5 + 49,6 − 100 ≈ 4,1.
+= Rreth 4,1: ia vlen, por me pak rezervë
+! Paratë e shpenzuara më parë, që nuk kthehen, **nuk** hyjnë në llogari. "Kemi hedhur kaq shumë" nuk është arsye për të vazhduar.
+& IRR | Norma që e bën VAN zero. Kur IRR është mbi r, projekti pranohet. Por për projekte me madhësi të ndryshme VAN është më i sigurt: 50% mbi 10 lekë është më pak se 20% mbi 1000.
+& Koha e kthimit | Pas sa vjetësh merren mbrapsht paratë? E lehtë, por nuk i sheh paratë pas asaj date dhe as interesin. Përdoret si masë rreziku, jo si vendim i vetëm.
+& Prova e ndjeshmërisë | Ndrysho një hyrje çdo herë: po nëse shiten 20% më pak? Nëse VAN kthehet negativ me një ndryshim të vogël, atë numër duhet ta kontrollosh më mirë se të gjithë.
+~ Panele diellore 600 000 lekë kursejnë 120 000 në vit. Sa është koha e kthimit dhe çfarë mungon?
++ Kthimi | 600 000 : 120 000 = 5 vjet.
++ Mungon | Interesi, mirëmbajtja, jeta e paneleve, ndryshimi i çmimit të energjisë.
+= 5 vjet; vendimi do VAN me këto të dhëna
+? VAN i një projekti është −20. Vendimi, vetëm nga numrat, është
+* refuzohet
+- pranohet
+- varet nga ngjyra
+- nuk mund të dihet kurrë
+: Humb vlerë krahasuar me alternativën.
+? Investimi 90, hyrja 110 pas një viti, r = 10%. Sa është VAN?
+$ 10 | | 110:1,1-90
+: 110 vlen sot 100.
+? Investimi 400, hyrje 100 në vit. Sa vjet është koha e kthimit?
+$ 4 | vjet | 400:100
+: Pa interes.
+? Kur r rritet, VAN i një investimi të zakonshëm
+* bie
+- rritet
+- nuk ndryshon
+- dyfishohet
+: Hyrjet e ardhshme vlejnë më pak.
+? Dje pagove 50 për një studim. Sot vendos për projektin. Këto 50
+* nuk llogariten
+- i shtohen investimit
+- i zbriten hyrjeve
+- dyfishohen
+: Janë shpenzuar në çdo rast.
+?? Investimi 200, hyrje 110 pas 1 viti dhe 121 pas 2 vitesh, r = 10%. Sa është VAN?
+$ 0 | | 110:1,1+121:1,1^2-200
+: Prandaj IRR është pikërisht 10%.
+?? Projekti A: VAN 50, IRR 40%. Projekti B: VAN 300, IRR 18%. Mund të bëhet vetëm njëri, r = 10%. Vlera më e madhe:
+* B
+- A
+- Njësoj
+- Asnjëri
+: VAN mat sa pasuri shtohet.
+?? Investimi 100 000, hyrja vjen pas një viti, IRR 25%. Sa është hyrja?
+$ 125000 | | 100000*1,25
+: 125 000 pjesëtuar me 1,25 është 100 000.
+?? Me shans 60% hyrja sot e skontuar është 200, me 40% është 50. Investimi 120. Sa është VAN i pritur?
+$ 20 | | 0,6*200+0,4*50-120
+: 120 + 20 − 120.
+
+# strategjia-e-cmimit | 11 | Burimet dhe paratë | Strategjia e çmimit | markup marzh cmim vlera penetrim skremim psikologjik zbritje diskriminim
+. Çmimi është i vetmi nga katër P-të që **sjell** para; të tjerët kushtojnë. Dhe ndryshohet në një minutë.
+> Nga kostoja: çmimi = kosto × (1 + shtesa). Nga konkurrenca: shiko tregun. Nga **vlera**: sa i vlen klientit. Kujdes: marzhi llogaritet mbi çmimin, shtesa mbi koston.
+~ Kostoja 800, çmimi 1000. Sa është shtesa dhe sa marzhi?
++ Shtesa | 200 : 800 = 25%.
++ Marzhi | 200 : 1000 = 20%.
+= I njëjti fitim, dy përqindje
+! Një zbritje 20% me marzh 40% nuk do 20% më shumë shitje për të njëjtin fitim, por **dyfishin**.
+& Sa duhet shitur pas zbritjes | Çmimi 100, kosto 60: marzhi 40. Me zbritje 20, marzhi bëhet 20. Për të njëjtin fitim duhen {40/20} = 2 herë më shumë copa. Prandaj zbritja duhet të ketë qëllim, jo zakon.
+& Dy hyrje në treg | **Skremimi**: çmim i lartë në fillim, pastaj ulet (telefonat e rinj). **Depërtimi**: çmim i ulët për të fituar shpejt klientë (aplikacionet). I pari do diçka të veçantë, i dyti para për të duruar.
+& Çmime të ndryshme | Bileta për nxënës, çmimi i mbrëmjes, paketat. Punon kur grupet ndahen dhe kush blen lirë nuk ua rishet të tjerëve. Çmimi i vjetër "i prerë" duhet të ketë qenë i vërtetë: përndryshe është mashtrim.
+~ Dy çmime në provë: me çmim 500 blejnë 100 veta, me 700 blejnë 80. Kostoja 300. Cili çmim fiton më shumë?
++ Me 500 | 200 × 100 = 20 000.
++ Me 700 | 400 × 80 = 32 000.
+= 700, edhe pse blejnë më pak veta
+? Kostoja 400, shtesa 50%. Sa është çmimi?
+$ 600 | lekë | 400*1,5
+: 400 plus gjysma e tij.
+? Çmimi 1000, kostoja 700. Sa % është marzhi?
+$ 30 | % | 300:1000*100
+: Mbi çmimin.
+? Telefoni i ri del shtrenjtë dhe ulet pas një viti. Strategjia është
+* skremim
+- depërtim
+- çmim nga kostoja
+- dumping
+: Së pari paguajnë ata që nuk presin dot.
+? Aplikacioni falas për tre muaj është shembull i
+* depërtimit
+- skremimit
+- monopolit
+- amortizimit
+: Fiton zakonin e përdoruesit.
+? Çmimi 1200 ulet 25%. Sa bëhet?
+$ 900 | lekë | 1200*0,75
+: Mbeten tri të katërtat.
+?? Çmimi 200, kosto variabile 120. Zbritja është 15%. Sa herë më shumë copa duhen për të njëjtin fitim?
+$ 1,6 | herë | 80:50
+: Marzhi bie nga 80 në 50.
+?? Duhet marzh 40% dhe kostoja është 300. Sa është çmimi?
+$ 500 | lekë | 300:0,6
+: Kostoja është 60% e çmimit.
+?? Çmimi rritet 25%, pastaj ulet 25%. Krahasuar me fillimin, çmimi i fundit është
+* më i ulët
+- i njëjtë
+- më i lartë
+- i dyfishtë
+: 1,25 × 0,75 = 0,9375.
+?? Pse makina e kafesë shitet lirë dhe kapsulat shtrenjtë?
+* Fitimi vjen nga blerja që përsëritet
+- Makina ka gabime
+- Kapsulat kushtojnë më shumë për t'u bërë
+- E kërkon ligji
+: Klienti lidhet me sistemin.
+
+# kerkimi-i-tregut | 11 | Idetë dhe mundësitë | Kërkimi i tregut: pyet mirë, numëro drejt | anketa mostra tam sam som segmentim gabim pyetje a/b
+. Të gjithë miqtë thonë "ide e shkëlqyer!". Asnjëri nuk blen. Kërkimi i mirë shikon **çfarë bëjnë** njerëzit, jo çfarë thonë për të të bërë qejfin.
+> Dytësor (të dhëna që ekzistojnë: INSTAT, raporte) → parësor (intervista, anketa, prova). Madhësia: **TAM** gjithë tregu, **SAM** pjesa që mund ta shërbesh, **SOM** pjesa që merr realisht.
+~ Në qytet ka 20 000 nxënës. 30% kanë nevojë për kurs, ti pranon 5% prej tyre, 24 000 lekë në vit. Sa është tregu yt?
++ Me nevojë | 20 000 × 0,3 = 6000.
++ Realisht | 6000 × 0,05 = 300.
++ Të ardhurat | 300 × 24 000 = 7 200 000.
+= 7,2 milionë lekë në vit
+! "Mjafton 1% e tregut" nuk është plan. Trego si e gjen klientin e parë, të dhjetin dhe të njëqindin.
+& Pyetja që nuk të drejton | Keq: "A të pëlqen shërbimi ynë i shpejtë?". Mirë: "Kur e bëre këtë herën e fundit? Sa pagove? Çfarë të mërziti?". E shkuara është provë, e ardhmja është premtim.
+& Mostra dhe gabimi | Me n përgjigje të rastit gabimi është rreth {1/√n}: 100 veta rreth 10%, 400 rreth 5%, 1600 rreth 2,5%. Por nëse pyet vetëm miqtë, as një milion përgjigje nuk e ndreqin **anësinë**.
+& Prova A/B | Gjysma sheh faqen A, gjysma B, të zgjedhur rastësisht. Ndrysho vetëm një gjë dhe vendos para fillimit sa zgjat prova. Ndryshimet e vogla me pak vizitorë janë shpesh rastësi.
+~ Faqja A: 1000 vizitorë, 30 blerës. Faqja B: 1000 vizitorë, 45 blerës. Çfarë thua?
++ Konvertimi | 3% dhe 4,5%.
++ Rritja | 15 : 30 = 50% më shumë.
++ Kujdes | Me numra kaq të vegjël vazhdo provën para se të vendosësh.
+= B duket më e mirë, por duhet konfirmuar
+? Të dhënat e INSTAT për një biznes janë kërkim
+* dytësor
+- parësor
+- i fshehtë
+- A/B
+: Dikush tjetër i ka mbledhur.
+? Cila pyetje është më e mira?
+* Sa pagove herën e fundit?
+- A do ta blije patjetër?
+- A nuk është ide e mirë?
+- Sa të pëlqen marka jonë e bukur?
+: Kërkon një fakt nga e shkuara.
+? Tregu 50 000 veta, 20% i përshtaten, ti merr 4% të tyre. Sa klientë?
+$ 400 | | 50000*0,2*0,04
+: 10 000 veta, pastaj 4%.
+? Anketa u bë vetëm mes shokëve. Problemi kryesor është
+* mostra e anshme
+- pyetjet e shkurtra
+- numri çift i përgjigjeve
+- koha e mbrëmjes
+: Shokët nuk janë tregu.
+? Në provën A/B duhet të ndryshosh
+* një gjë çdo herë
+- gjithçka njëherësh
+- vetëm çmimin e konkurrentit
+- asgjë
+: Përndryshe nuk e di çfarë ndihmoi.
+?? Sa përgjigje të rastit duhen afërsisht për gabim 2%?
+$ 2500 | | (1:0,02)^2
+: {1/√n} = 0,02.
+?? Nga 200 të anketuar, 120 thonë "po, do ta blija", por blejnë 6. Sa % e atyre që thanë po blenë vërtet?
+$ 5 | % | 6:120*100
+: Prandaj matet blerja, jo fjala.
+?? Klienti sjell 1500 lekë fitim në muaj dhe qëndron mesatarisht 8 muaj. Reklama për një klient kushton 4000. Sa mbetet?
+$ 8000 | lekë | 1500*8-4000
+: Vlera e klientit 12 000 minus kostoja e gjetjes.
+?? Një kafene pyet klientët e saj pse vijnë. Kë nuk e dëgjon?
+* Ata që nuk vijnë më
+- Klientët e rregullt
+- Ata që porosisin çaj
+- Ata që paguajnë me kartë
+: Është anësia e të mbijetuarve: humbësit nuk janë në mostër.
+
+# financimi-i-nisjes | 12 | Idetë dhe mundësitë | Financimi i një nisjeje | kredi kapital investitor grant crowdfunding vleresim perqindje hollim runway
+. Paratë për të nisur vijnë nga katër dyer: **vetja**, **borxhi**, **investitori** dhe **grantet**. Secila ka një çmim, edhe ajo që duket falas.
+> Borxhi: kthehet me interes, por firma mbetet e jotja. Kapitali: nuk kthehet, por jep pjesë dhe zë në vendime. Pjesa e investitorit = {investimi/vlera pas investimit}.
+~ Firma vlerësohet 8 milionë **para** investimit, investitori sjell 2 milionë. Sa % merr?
++ Vlera pas | 8 + 2 = 10 milionë.
++ Pjesa | 2 : 10 = 20%.
+= 20%, jo 25%
+! Para se të kërkosh para, provo a paguan një klient i vërtetë. Klienti është financimi më i lirë.
+& Hollimi | Themeluesi ka 100%. Pas raundit të parë shet 20%: mbeten 80%. Në të dytin hollohet edhe 25%, pra 0,8 × 0,75 = 0,6. Zotëron 60%, por mund të vlejë shumë më tepër se 100% e fillimit.
+& Sa muaj jetë ke | Koha e mbetur = {paratë/humbja mujore}. Me 3 milionë dhe humbje 250 mijë në muaj: 12 muaj. Kërkimi i parave do muaj të tërë, prandaj fillohet herët.
+& Kur nuk duhet investitor | Investitori kërkon rritje të madhe dhe një ditë të shesë pjesën. Një furrë e mirë lagjeje nuk ka nevojë për këtë. Borxhi i vogël ose rritja me fitimin e vet mund t'i shkojë më mirë.
+~ Dy rrugë për 1 milion: kredi me 9% për një vit, ose 10% e firmës. Pas një viti fitimi është 3 milionë. Çfarë kushton secila atë vit?
++ Kredia | 90 000 lekë interes, dhe borxhi kthehet.
++ Pjesa | 10% e fitimit është 300 000, çdo vit që ndahet.
+= Kur shkon mirë, pjesa është më e shtrenjtë; kur shkon keq, kredia është më e rrezikshme
+? Investitori sjell 1 milion te firma me vlerë 4 milionë para investimit. Sa % merr?
+$ 20 | % | 1:5*100
+: Vlera pas investimit është 5 milionë.
+? Paratë 1 200 000, humbja mujore 100 000. Sa muaj mbeten?
+$ 12 | muaj | 1200000:100000
+: Pa ndryshime të tjera.
+? Cili financim kthehet me interes?
+* Kredia
+- Granti
+- Kapitali
+- Kursimet e veta
+: Granti nuk kthehet, por ka kushte.
+? Hollimi do të thotë që themeluesit
+* i zvogëlohet përqindja
+- i rritet pjesa e fitimit
+- i falet borxhi
+- i mbyllet firma
+: Krijohen pjesë të reja për investitorin.
+? Lidh burimin me çmimin e tij.
+Kredia => interes dhe këste
+Investitori => pjesë e firmës
+Granti => kushte dhe raporte
+Kursimet => rreziku është i yti
+: Asnjë para nuk është vërtet falas.
+?? Themeluesi ka 100%, shet 10%, pastaj hollohet 20%. Sa % ka?
+$ 72 | % | 0,9*0,8*100
+: 0,9 × 0,8.
+?? Investitori jep 3 milionë për 15%. Sa milionë vlen firma **para** investimit?
+$ 17 | | 3:0,15-3
+: Pas investimit 20 milionë.
+?? Nga 10 investime, 6 kthejnë 0, 3 kthejnë paratë një herë, 1 kthen 27 herë. Sa herë kthehen paratë gjithsej?
+$ 3 | herë | (3+27):10
+: Prandaj investitori kërkon rritje të madhe te secila.
+?? Humbja mujore 400 000, paratë 3 200 000. Kërkimi i investitorit zgjat 5 muaj. Pas sa muajsh më së voni duhet nisur?
+$ 3 | muaj | 3200000:400000-5
+: Paratë mbarojnë pas 8 muajsh.
+
+# format-ligjore | 11 | Kalimi në veprim | Format ligjore të biznesit në Shqipëri | person fizik shpk sha ortak aksionar pergjegjesi e kufizuar kapital qkb e-albania
+. Para se të nisësh, zgjidh "veshjen" ligjore. Ajo vendos kush përgjigjet për borxhet, kush vendos dhe sa letra duhen.
+. Regjistrimi bëhet online përmes e-Albania, te regjistri i QKB-së.
+> **SH.P.K.**: kapital minimal 100 lekë, ortakët nuk përgjigjen për borxhet përtej kontributit të tyre. **SH.A.**: aksione, kapital minimal 3 500 000 lekë me ofertë private dhe 10 000 000 me ofertë publike. **Kolektive**: përgjegjësi e pakufizuar.
+~ Dy shoqe hapin studio dizajni me kompjuterë me qira dhe kontrata të mëdha. Cila formë i mbron?
++ Rreziku | Një kontratë e prishur mund të sjellë borxh.
++ Krahaso | Te kolektivja paguajnë edhe nga xhepi; te SH.P.K. rrezikojnë kontributin.
+= SH.P.K. është zgjedhja e zakonshme
+! Përgjegjësia e kufizuar nuk të mbron kur vetë jep garanci personale në bankë ose kur abuzon me firmën.
+@ Drejtoria e Përgjithshme e Tatimeve: shoqëritë tregtare | https://tatime.gov.al/shoqerite-tregtare/
+& Kapitali 100 lekë është vetëm hyrja | Ligji lejon 100 lekë, por me 100 lekë nuk paguhet qiraja. Banka dhe furnitorët shikojnë kapitalin e vërtetë. Minimumi ligjor nuk është këshillë biznesi.
+& Shoqëria është "person" | SH.P.K. ka pasurinë, borxhet dhe emrin e vet. Paraja e firmës nuk është paraja jote: merret si pagë ose si dividend. Përzierja e llogarive është gabimi më i shpeshtë.
+& Katër format e shoqërive | Kolektive: të gjithë pa kufi. Komandite: së paku një ortak i kufizuar dhe të tjerët pa kufi. SH.P.K.: kuota, jo për publikun e gjerë. SH.A.: aksione. Përveç tyre ka edhe personin fizik, që tregton në emrin e vet.
+& Tatimi | Norma e tatimit mbi të ardhurat e korporatave është 15%, dividendi tatohet 8%. Për të ardhura bruto deri 14 milionë lekë në vit norma është 0% deri më 31 dhjetor 2029. Ligjet ndryshojnë: kontrollo faqen zyrtare para se të vendosësh.
+~ Një SH.P.K. me të ardhura bruto 30 milionë ka fitim 2 000 000 lekë dhe e ndan të gjithë. Sa merr pronari?
++ Tatimi i firmës | 15% e 2 000 000 është 300 000.
++ Mbetet | 1 700 000.
++ Dividendi | 8% e 1 700 000 është 136 000.
+= 1 564 000 lekë
+? Sa lekë është kapitali minimal i një SH.P.K.?
+$ 100 | lekë | 100
+: Sipas ligjit 9901/2008.
+? Në cilën formë përgjigjen të gjithë ortakët pa kufi?
+* Kolektive
+- SH.P.K.
+- SH.A.
+- Asnjëra
+: Kreditori mund të kërkojë edhe nga pasuria e tyre.
+? Ku kryhet regjistrimi i shoqërisë?
+* Online, në e-Albania
+- Në bankë
+- Në gjykatë
+- Në polici
+: Të dhënat kalojnë vetë te tatimet.
+? Kapitali i SH.A. ndahet në
+* aksione
+- kuota
+- obligacione
+- kredi
+: Te SH.P.K. quhen kuota.
+? Cila SH.A. kërkon kapital 10 000 000 lekë?
+* Me ofertë publike
+- Me ofertë private
+- Çdo SH.A.
+- Asnjë
+: Kur u ofron aksione njerëzve në publik.
+?? Dy ortakë kanë kuota 60% dhe 40%. Fitimi për t'u ndarë është 900 000 lekë sipas kuotave. Sa merr i dyti, para tatimit të dividendit?
+$ 360000 | lekë | 900000*0,4
+: 40%.
+?? Një SH.P.K. ka të ardhura bruto 9 milionë lekë dhe fitim 1 milion në vitin 2026. Sa lekë është tatimi mbi fitimin e saj?
+$ 0 | lekë | 0
+: Nën 14 milionë të ardhura norma është 0% deri në fund të 2029, përveç rasteve të veçanta që cakton ligji.
+?? SH.P.K. falimenton me borxh 5 milionë. Ortaku ka paguar gjithë kontributin e tij prej 200 000 dhe nuk ka dhënë garanci. Çfarë humb?
+* 200 000 lekë
+- 5 milionë lekë
+- 2,5 milionë lekë
+- Shtëpinë
+: Kjo është përgjegjësia e kufizuar.
+?? Në një shoqëri komandite, ortaku i pakufizuar
+* përgjigjet me gjithë pasurinë
+- humb vetëm kontributin që ka dhënë
+- nuk ka asnjë detyrim ndaj të tretëve
+- nuk merr pjesë në drejtimin e firmës
+: Ortaku i kufizuar humb vetëm kontributin.
+
+#+ pika-e-barazimit
+& Leva operative | Me kosto fikse të larta dhe marzh të madh, çdo shitje mbi pikën e barazimit sjell shumë fitim, por çdo rënie dhemb po aq. Leva = {marzhi gjithsej/fitimi}. Me levë 4, shitjet +10% japin fitim +40%.
+& Kur ka disa produkte | Përdor marzhin mesatar sipas përzierjes së shitjeve. Ndryshimi i përzierjes e lëviz pikën e barazimit, edhe kur çmimet mbeten njësoj.
+~ Fikse 240 000, çmimi 500, variabile 300. Sa copa për fitim 60 000?
++ Marzhi | 500 − 300 = 200.
++ Copat | (240 000 + 60 000) : 200 = 1500.
+= 1500 copa
+?? Fikse 180 000, marzhi 45% i çmimit. Sa lekë shitje duhen për barazim?
+$ 400000 | lekë | 180000:0,45
+: Pjesëto me marzhin në përqindje.
+?? Shiten 2000 copa, barazimi është 1500. Sa % është kufiri i sigurisë?
+$ 25 | % | 500:2000*100
+: Aq mund të bien shitjet para humbjes.
+?? Marzhi gjithsej 600, fikse 400. Shitjet rriten 10%. Sa % rritet fitimi?
+$ 30 | % | 600:200*10
+: Fitimi nga 200 bëhet 260.
+?? Kafja: marzh 60, shiten 3 për çdo kek me marzh 120. Fikse 90 000. Sa kafe duhen për barazim?
+$ 900 | | 90000:(3*60+120)*3
+: Një paketë 3 kafe + 1 kek jep 300; duhen 300 paketa.
+
+#+ rrjedha-e-parase
+& Kapitali punues | Paratë e ngrira = mallrat + borxhi i klientëve − borxhi ndaj furnitorëve. Kur shitjet dyfishohen, dyfishohet edhe kjo shumë. Prandaj një firmë mund të mbytet pikërisht kur rritet.
+& Parashikimi 13 javë | Shkruaj çdo javë hyrjet dhe daljet e pritura. Java me gjendje negative duket përpara, kur ende mund të flasësh me bankën ose furnitorin.
+~ Shitje 300 000 në muaj, klientët paguajnë pas 2 muajsh; kostot 240 000 paguhen menjëherë. Sa para duhen para pagesës së parë?
++ Dy muaj pa hyrje | 2 × 240 000 = 480 000.
+= 480 000 lekë, edhe pse çdo muaj ka fitim 60 000
+?? Mallra 400, klientët kanë për të dhënë 500, furnitorëve u detyrohesh 350. Sa është kapitali punues i ngrirë?
+$ 550 | | 400+500-350
+: Kjo shumë duhet financuar.
+?? Fatura 100 000 lekë: 2% ulje nëse paguan 20 ditë më herët. Sa lekë kursen?
+$ 2000 | lekë | 100000*0,02
+: 2% për 20 ditë është kthim shumë i lartë në vit, nëse i ke paratë.
+?? Cili veprim e përmirëson paranë më shpejt?
+* Paradhënia nga klienti
+- Më shumë mallra në magazinë
+- Afat më i gjatë për klientët
+- Amortizim më i madh
+: Paratë vijnë para kostos.
+
+#+ marketingu
+& Vlera e klientit | LTV = fitimi mujor për klient × muajt që qëndron. Kostoja e gjetjes është CAC. Një rregull praktik kërkon LTV të paktën 3 herë CAC, që të mbeten para për pagat dhe rritjen.
+& Hinka | 10 000 shohin, 500 klikojnë, 50 provojnë, 10 blejnë. Gjej hapin ku humbasin më shumë dhe rregullo **atë**. Më shumë reklamë mbi një faqe të prishur vetëm i shpejton humbjet.
+~ Nëse 5% e klientëve ikin çdo muaj, sa qëndron mesatarisht një klient?
++ Shuma e pafundme | 1 + 0,95 + 0,95² + …
++ Formula | {1/0,05} = 20.
+= 20 muaj
+?? Fitimi mujor 800 lekë, ikin 4% në muaj. Sa është LTV?
+$ 20000 | lekë | 800:0,04
+: Klienti qëndron 25 muaj.
+?? Reklama 60 000 lekë sjell 3000 klikime, 2% blejnë. Sa lekë kushton një klient?
+$ 1000 | lekë | 60000:(3000*0,02)
+: 60 blerës.
+?? 8000 vizitorë, konvertim 2%, blerja mesatare 1500 lekë. Me sa lekë rriten shitjet nëse konvertimi bëhet 3%?
+$ 120000 | lekë | 8000*0,01*1500
+: 80 blerës më shumë.

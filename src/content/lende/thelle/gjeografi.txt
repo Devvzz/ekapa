@@ -1,0 +1,468 @@
+// Niveli i lartë i gjeografisë. Temat ndjekin programin e Maturës; shifrat vijnë nga INSTAT, OKB, WMO, USGS dhe KESH, shpjegimet dhe pyetjet janë tonat.
+
+# hartat-dhe-gis | 10 | Proceset natyrore | Projeksionet, izohipset dhe GIS | merkator projeksion deformim izohipse pjerresi gps satelit shtresa
+. Provo ta shtrish lëvoren e një portokalli në tavolinë: do të çahet. Kështu është edhe me Tokën. Çdo hartë e rrafshët **gënjen diku**; pyetja është ku.
+. Sot harta është edhe bazë të dhënash: **GIS** vendos shtresa njëra mbi tjetrën dhe kërkon lidhje.
+> Një projeksion ruan ose **këndet** (Merkator, për lundrim), ose **sipërfaqet** (Gall-Peters), ose bën kompromis (Robinson). **Izohipset** bashkojnë pika me lartësi të njëjtë; sa më afër, aq më e pjerrët. Pjerrësia = {ngritja/largësia} × 100%.
+~ Mes dy pikave ka 5 izohipse me hap 20 m. Në hartën 1 : 25 000 janë 4 cm larg. Sa është pjerrësia mesatare?
++ Ngritja | 5 hapa × 20 m, pra 100 m.
++ Largësia | 4 × 25 000 cm, pra 1000 m.
++ Pjerrësia | {100/1000} × 100%.
+= 10%
+! Në hartën e Merkatorit Groenlanda duket sa Afrika. Në të vërtetë Afrika është rreth 14 herë më e madhe.
+& Harta dhe pushteti | Çfarë vihet në mes, ç'emra përdoren, ku shkon kufiri: këto janë zgjedhje. Harta e Merkatorit u bë për detarët, por në shkollë krijoi idenë se veriu është më i madh sesa është. Lexoje hartën si çdo burim: kush e bëri dhe për çfarë?
+& Si mendon GIS | Shtresa 1: rreziku nga përmbytja. Shtresa 2: shkollat. Shtresa 3: rrugët. Kryqëzimi tregon cilat shkolla rrezikohen dhe nga kalon evakuimi. Fuqia nuk është te harta, por te pyetja që u bën shtresave.
+~ Ku do ta ndërtoje një spital të ri me GIS?
++ Kushtet | Afër rrugës kryesore, larg zonës së përmbytjes, shumë banorë brenda 15 minutash.
++ Shtresat | Rrugët, reliev e lumenj, dendësia.
++ Kryqëzimi | Mbeten vetëm vendet që i plotësojnë të tria.
+= Një listë e shkurtër që pastaj shihet në terren
+? Izohipset shumë afër njëra-tjetrës tregojnë
+* shpat të pjerrët
+- fushë të rrafshët
+- liqen të thellë
+- kufi mes shteteve
+: Lartësia ndryshon shpejt në pak largësi.
+? Projeksioni i Merkatorit ruan
+* këndet
+- sipërfaqet
+- largësitë
+- gjithçka
+: Prandaj ishte i mirë për busullën.
+? Në hartën 1 : 50 000, sa kilometra janë 6 cm?
+$ 3 | km | 6*50000:100000
+: 300 000 cm.
+? GIS është
+* sistem që lidh të dhëna me vendin
+- satelit që fotografon Tokën natën
+- busull elektronike për anijet
+- hartë e shtypur me shkallë të madhe
+: GPS-ja jep pozicionin; GIS-i e përpunon.
+? Rruga ngjitet 60 m në 1200 m largësi. Sa % është pjerrësia?
+$ 5 | % | 60:1200*100
+: {60/1200}.
+?? Një sipërfaqe në hartën 1 : 10 000 është 3 cm². Sa hektarë është në terren?
+$ 3 | ha | 3*100*100:10000
+: 1 cm është 100 m, pra 1 cm² është 1 hektar.
+?? Për të krahasuar sipërfaqen e pyjeve mes shteteve duhet projeksion që ruan
+* sipërfaqet
+- këndet
+- drejtimin e veriut
+- vetëm bregun
+: Me Merkatorin vendet veriore do të dukeshin më të pyllëzuara.
+?? Hartat “para dhe pas” nga sateliti tregojnë më pak ujë në një liqen. Para se të thuash “po thahet”, duhet
+* të krahasosh të njëjtën stinë
+- të ndryshosh ngjyrat
+- të përdorësh Merkatorin
+- ta zmadhosh figurën derisa të duket bregu
+: Gushti dhe marsi nuk krahasohen.
+
+# tektonika-ne-thellesi | 10 | Proceset natyrore | Tektonika e pllakave në thellësi | subduksion divergjent konvergjent transform pangea vegener rrymat konvektive adriatiku magnituda
+. Më 1912 Alfred **Vegener** vuri re se Afrika dhe Amerika e Jugut përshtaten si copa lojë. E përqeshën: nuk dinte të thoshte **çfarë** i lëviz.
+. Përgjigjja erdhi gjysmë shekulli më vonë, nga fundi i oqeanit.
+> Tre lloje kufijsh: **divergjent** (largohen, lind kore e re), **konvergjent** (përplasen: zhytje ose male), **transform** (rrëshqasin anash). Kurrizi i Mesit të Atlantikut hapet mesatarisht **2,5 cm në vit** (USGS).
+~ Pllakat largohen 2,5 cm në vit. Sa kilometra bëjnë në 100 milionë vjet?
++ Në cm | 2,5 × 100 000 000 = 250 000 000 cm.
++ Në km | 250 000 000 : 100 000 = 2500.
+= 2500 km: oqeane lindin nga centimetra
+! Magnituda dhe intensiteti nuk janë njësoj. Magnituda mat energjinë (një për tërmet), intensiteti mat dëmin (ndryshon nga vendi).
+& Provat që e bindën botën | 1) Fosile të njëjta në dy anët e oqeanit. 2) Shirita magnetikë simetrikë në të dy anët e kurrizit. 3) Kora oqeanike është më e re pranë kurrizit dhe më e vjetër larg tij. Një provë mund të jetë rastësi; tri në të njëjtin drejtim jo.
+& Pse dridhet Shqipëria | Blloku i Adriatikut shtyhet nën malet e Ballkanit. Shtypja ruhet në shkëmb si në një sustë dhe çlirohet papritur. Tërmeti i 26 nëntorit 2019 (magnitudë 6,4) mori **51 jetë**. Rreziku = rreziku natyror × ekspozimi × dobësia e ndërtesave: natyrën nuk e ndryshojmë, ndërtimin po.
+& Shkalla logaritmike | Një njësi më shumë në magnitudë do të thotë rreth 32 herë më shumë energji. Dy njësi: rreth 1000 herë.
+~ Pse vullkanet e Paqësorit shpërthejnë më fort se ato të Havait?
++ Paqësori | Pllaka zhytet dhe çon ujë poshtë; magma është e trashë dhe plot gaz.
++ Havai | Pikë e nxehtë në mes të pllakës; magma është e lëngët.
+= Magma e trashë mban gazin dhe plas; e holla rrjedh
+? Ku lind kore e re oqeanike?
+* Në kufirin divergjent
+- Në kufirin transform
+- Në zonën e zhytjes
+- Në mes të kontinentit
+: Magma ngjitet dhe ngurtësohet.
+? Himalajet u ngritën nga
+* përplasja e dy kontinenteve
+- largimi i pllakave nga njëra-tjetra
+- erozioni
+- një pikë e nxehtë
+: India ende shtyhet drejt Azisë.
+? Kush e propozoi zhvendosjen e kontinenteve?
+* Vegeneri
+- Darvini
+- Rihteri
+- Humbolti
+: Ideja e tij u pranua pas vdekjes.
+? Pllaka lëviz 4 cm në vit. Sa kilometra bën në 1 milion vjet?
+$ 40 | km | 4*1000000:100000
+: 4 000 000 cm.
+? Tërmeti mori shumë jetë në një qytet dhe asnjë në tjetrin, me të njëjtën fuqi. Shkaku më i mundshëm:
+* cilësia e ndërtimit
+- ora e botës
+- gjerësia gjeografike
+- emri i pllakës
+: Ndërtesat vrasin, jo dridhja vetë.
+?? Shiritat magnetikë janë simetrikë në të dy anët e kurrizit, sepse
+* kora e re formohet njëherësh në të dy krahët
+- Toka ka dy pole magnetike, një në secilën anë të kurrizit
+- rrymat detare i vizatojnë në shtrat
+- pllakat rrotullohen rreth kurrizit
+: Shkëmbi “ngrin” drejtimin e fushës kur ftohet.
+?? Fundi 100 km nga kurrizi (në një anë) është 5 milionë vjet i vjetër. Me sa cm në vit lëviz ajo pllakë?
+$ 2 | cm në vit | 100*100000:5000000
+: 10 000 000 cm për 5 000 000 vjet.
+?? Pse Toka nuk rritet, edhe pse lind kore e re?
+* Po aq kore zhytet në mantel
+- Erozioni e heq çdo vit koren e re
+- Rëndesa e Hënës e ngjesh koren
+- Oqeani e tret shkëmbin e nxehtë
+: Zonat e zhytjes e mbyllin bilancin.
+
+# ndryshimi-i-klimes | 11 | Proceset natyrore | Ndryshimi i klimës: prova, shkaqe, zgjidhje | co2 serra ngrohja globale paris wmo lidhje e kundert pershtatje zbutje
+. Klima ka ndryshuar gjithmonë. Tri gjëra janë ndryshe tani: **shpejtësia**, **shkaku** dhe fakti që jemi 8 miliardë.
+> CO₂ në vitin 2023: rreth **420 ppm**, 151% e nivelit paraindustrial (WMO). Viti **2024**: rreth **1,55 °C** mbi mesataren 1850–1900. Marrëveshja e **Parisit** (2015): shumë nën 2 °C, me përpjekje për 1,5 °C. **Zbutja** ul shkakun, **përshtatja** ul dëmin.
+~ Si e dimë që CO₂ i shtuar vjen nga djegia e lëndëve fosile?
++ Sasia | Përputhet me sa qymyr, naftë dhe gaz digjet.
++ Gjurma | Karboni fosil nuk ka karbon-14; përqindja e tij në ajër po bie.
++ Oksigjeni | Zvogëlohet pak, si në çdo djegie.
+= Tri prova të pavarura tregojnë te i njëjti burim
+! Një dimër i ftohtë nuk e rrëzon ngrohjen, dhe një ditë e nxehtë nuk e provon. Moti është një ditë, klima dekada. As viti 2024 vetëm nuk do të thotë se objektivi 1,5 °C ra: ai matet me shumë vite.
+& Lidhjet e kundërta | Akulli i bardhë pasqyron dritën. Kur shkrihet, deti i errët thith më shumë nxehtësi dhe shkrihet edhe më shumë akull: lidhje **pozitive** që e përshpejton. Më shumë nxehtësi rrezaton më shumë energji në hapësirë: lidhje **negative** që e frenon.
+& Kush e shkaktoi dhe kush e paguan | Vendet e pasura kanë emetuar më shumë gjatë historisë; vendet e varfra shpesh preken më shumë dhe kanë më pak mjete. Prandaj bisedimet nuk janë vetëm për fizikë, por edhe për drejtësi: kush ul i pari dhe kush paguan.
+& Çfarë pritet te ne | Mesdheu ngrohet më shpejt se mesatarja botërore. Për Shqipërinë rreziqet kryesore janë thatësira në verë, shirat e rrëmbyeshëm, zjarret dhe ngritja e detit në Ultësirën Perëndimore, bashkë me më pak ujë për hidrocentralet.
+~ Zbutje apo përshtatje? Rendit: panele diellore, digë kundër detit, izolim i shtëpive, bimë që durojnë thatësirën.
++ Ul emetimet | Panelet dhe izolimi.
++ Ul dëmin | Diga dhe bimët.
+= Dy dhe dy; duhen të dyja llojet
+? Cila është zbutje e ndryshimit klimatik?
+* Zëvendësimi i qymyrit me diell
+- Ngritja e një dige
+- Alarmi për zjarre
+- Sigurimi i të korrave
+: Zbutja prek shkakun.
+? Pa asnjë efekt serrë Toka do të ishte
+* e ngrirë
+- më e ngrohtë
+- njësoj
+- pa oksigjen
+: Efekti natyror është i domosdoshëm; problemi është shtesa.
+? Marrëveshja e Parisit u arrit më
+$ 2015 | | 2015
+: Shtetet paraqesin plane që i rinovojnë.
+? Kur akulli shkrihet, thithet më shumë nxehtësi. Kjo është lidhje e kundërt
+* pozitive
+- negative
+- asnjanëse
+- e rastit
+: “Pozitive” do të thotë që përforcon, jo që është e mirë.
+? Nga 280 ppm në 420 ppm CO₂ është rritur me sa përqind?
+$ 50 | % | 140:280*100
+: Shtesa 140 ppm krahasuar me fillimin.
+?? Me rritje 2,5 ppm në vit, pas sa vjetësh kalohet nga 420 në 450 ppm?
+$ 12 | vjet | 30:2,5
+: Nëse shpejtësia mbetet e njëjtë.
+?? Akulli detar që shkrihet e rrit pak nivelin e detit, ai tokësor shumë. Pse?
+* Akulli në det tashmë notonte dhe zhvendoste ujë
+- Akulli tokësor është i kripur dhe zë më shumë vend
+- Akulli në det shkrihet vetëm gjatë dimrit polar
+- Uji nga akulli detar avullon menjëherë në ajër
+: Prandaj Groenlanda dhe Antarktida janë shqetësimi i madh.
+?? Një grafik tregon vetëm 8 vjet dhe thotë “klima nuk ngrohet”. Gabimi është
+* periudha shumë e shkurtër
+- njësia e temperaturës
+- mungesa e të dhënave për CO₂
+- përdorimi i mesatares vjetore
+: Luhatjet vjetore e fshehin prirjen; klima matet zakonisht me 30 vjet.
+
+# tranzicioni-demografik | 11 | Njerëzit, vendet dhe rajonet | Tranzicioni demografik dhe piramida e moshave | lindshmeria vdekshmeria piramide mosha mesatare varesia pjelloria instat plakja
+. Në një fshat të vitit 1950 familja kishte shpesh pesë a gjashtë fëmijë. Sot ka një ose dy. Ky kalim ndodh pothuaj në çdo vend dhe quhet **tranzicion demografik**.
+> Fazat: 1) lindje dhe vdekje të larta; 2) vdekjet bien, popullsia shpërthen; 3) bien edhe lindjet; 4) të dyja të ulëta; 5) vdekjet kalojnë lindjet. Zëvendësimi i brezave: rreth **2,1** fëmijë për grua. Shqipëria: mosha mesatare **42,5** vjeç më 2023, nga **35,3** më 2011 (INSTAT).
+~ Në vitin 2024 në Shqipëri lindjet i kaluan vdekjet me 1 208, por migrimi neto ishte −28 836. Sa ndryshoi popullsia?
++ Formula | Ndryshimi = shtimi natyror + migrimi neto.
++ Zëvendëso | 1 208 − 28 836.
+= Rreth −27 600: rënien e shkakton migrimi, jo vdekjet
+! Pjelloria nën 2,1 nuk e ul popullsinë menjëherë. Nëse ka shumë të rinj, lindjet mbeten të larta edhe një brez: është **inercia** demografike.
+& Si lexohet piramida | Baza e gjerë: vend i ri, nevojë për shkolla dhe punë. Trajta “fuçi”: popullsi që plaket. Një “kafshim” te mosha 20–35 vjeç tregon emigrim. Asimetria mes burrave e grave mund të tregojë luftë ose migrim për punë.
+& Pse bien lindjet | Më pak vdekje foshnjash (nuk duhen gjashtë që të jetojnë tre), shkollimi i vajzave, qyteti ku fëmija kushton dhe nuk punon tokën, planifikimi familjar. Historia tregon se arsimi i grave është ndër faktorët më të fortë.
+& Pasojat e plakjes | Raporti i varësisë = {(0–14 vjeç) + (65 e lart)/15–64 vjeç} × 100. Kur rritet, më pak punëtorë mbajnë më shumë pensione. Zgjidhjet: punësim i grave dhe i të moshuarve, kthim i emigrantëve, imigrim, produktivitet. Asnjëra nuk është falas.
+~ Një vend ka 400 mijë fëmijë, 500 mijë mbi 65 vjeç dhe 1,5 milion në moshë pune. Sa është raporti i varësisë?
++ Të varurit | 400 + 500 = 900 mijë.
++ Pjesëto | {900/1500} × 100.
+= 60 për çdo 100 në moshë pune
+? Në cilën fazë popullsia rritet më shpejt?
+* Kur bien vdekjet, por jo ende lindjet
+- Kur lindjet dhe vdekjet janë të dyja të larta
+- Kur lindjet dhe vdekjet janë të dyja të ulëta
+- Kur vdekjet kalojnë lindjet për disa vjet
+: Hapësira mes dy vijave është rritja.
+? Niveli i zëvendësimit të brezave është afërsisht
+* 2,1
+- 1,0
+- 3,5
+- 5,0
+: Pak mbi 2, sepse jo çdo fëmijë arrin moshën e rritur.
+? Lindshmëria 12‰ dhe vdekshmëria 9‰. Sa ‰ është shtimi natyror?
+$ 3 | ‰ | 12-9
+: Për çdo 1000 banorë.
+? Piramida me bazë të ngushtë tregon
+* pak fëmijë
+- shumë fëmijë
+- pak të moshuar
+- shumë punëtorë të rinj
+: Popullsia po plaket.
+? Me sa vjet u rrit mosha mesatare në Shqipëri nga 2011 (35,3) deri më 2023 (42,5)?
+$ 7,2 | vjet | 42,5-35,3
+: Ndryshim shumë i shpejtë për 12 vjet.
+?? Popullsia rritet 2% në vit. Me rregullin 70, pas sa vjetësh dyfishohet?
+$ 35 | vjet | 70:2
+: Koha e dyfishimit është afërsisht 70 pjesëtuar me përqindjen.
+?? OKB-ja parashikon kulm botëror rreth 10,3 miliardë në mesin e viteve 2080. Çfarë do ta shtynte më larg këtë kulm?
+* Pjellori më e lartë se sa pritet
+- Më shumë emigrim mes vendeve
+- Qytetet më të mëdha
+- Më pak turizëm
+: Migrimi zhvendos njerëz, nuk ndryshon shumën botërore.
+?? Vendi ka pjellori 1,6, por lindjet ende i kalojnë vdekjet. Shpjegimi:
+* ka shumë njerëz në moshë të re
+- të dhënat janë të gabuara patjetër
+- pjelloria nuk ka lidhje me lindjet
+- nuk ka emigrim
+: Inercia demografike: shumë nëna, pak fëmijë secila.
+
+# qytetet | 11 | Njerëzit, vendet dhe rajonet | Qyteti: rritja, struktura, problemet | urbanizim hierarki metropol periferi trafik ishulli i nxehtesise planifikim tirana
+. Sipas OKB-së, më 1950 në qytete jetonte 20% e botës; më 2025 jeton **45%**, pa llogaritur qytezat.
+. Tirana është shembulli ynë: qarku i saj mban rreth **31,6%** të popullsisë së vendit (Censusi 2023).
+> Qyteti rritet nga **shtytja** (fshati pa punë) dhe **tërheqja** (punë, shkollë, shëndet). Pjesët: qendra, lagjet e banimit, zona e punës, periferia. Qytet i dendur = rrugë të shkurtra; qytet i shpërndarë = shumë makina.
+~ Pse vera në qendër të Tiranës është më e nxehtë se në fshat?
++ Materiali | Asfalti dhe betoni thithin nxehtësi dhe e lëshojnë natën.
++ Mungesa | Pak pemë, pak avullim.
++ Motorët | Makinat dhe kondicionerët shtojnë nxehtësi.
+= “Ishulli urban i nxehtësisë”; pemët janë zgjidhja më e lirë
+! Rritja e qytetit nuk është e njëjtë me **urbanizimin**. Qyteti mund të rritet, por nëse edhe fshati rritet njësoj, përqindja urbane nuk ndryshon.
+& Rrugë më e gjerë, më shumë trafik | Kur zgjerohet rruga, udhëtimi lehtësohet, prandaj më shumë veta marrin makinën, dhe pas pak trafiku kthehet. Quhet **kërkesë e nxitur**. Prandaj shumë qytete investojnë te autobusi, treni dhe biçikleta.
+& Primati urban | Kur qyteti i parë është shumë më i madh se i dyti, ai thith investimet, universitetet dhe të rinjtë. Përparësi: treg i madh. Dobësi: krahinat zbrazen dhe një krizë në kryeqytet prek gjithë vendin.
+~ Vlerëso një ndërtim informal në periferi: problem apo zgjidhje?
++ Si zgjidhje | Strehë e shpejtë për ata që erdhën pa mjete.
++ Si problem | Pa kanalizime, pa siguri nga tërmeti, pa pronë të qartë.
++ Politika | Legalizim bashkë me shërbime, jo vetëm shembje.
+= Përgjigje e një nevoje reale me rreziqe reale
+? Çfarë është faktor shtytës nga fshati?
+* Mungesa e punës
+- Universiteti në qytet
+- Spitali i madh
+- Paga më e lartë në qytet
+: Të tjerat tërheqin.
+? Ishulli i nxehtësisë zbutet me
+* pemë dhe çati të gjelbra
+- asfalt të ri dhe të errët
+- më shumë kondicionerë
+- parkime të mëdha të hapura
+: Hije dhe avullim.
+? Një qytet ka 480 000 banorë në 60 km². Sa është dendësia?
+$ 8000 | banorë/km² | 480000:60
+: {480 000/60}.
+? Kur qyteti i parë është shumë më i madh se të tjerët, flasim për
+* primat urban
+- periferi urbane
+- urbanizim të shpejtë
+- tranzicion demografik
+: Tirana ndaj Durrësit është shembull.
+? Zgjerimi i rrugës shpesh nuk e ul trafikun, sepse
+* nxit më shumë udhëtime me makinë
+- shoferët e shmangin rrugën e re
+- rruga e gjerë prishet më shpejt
+- autobusët nuk lejohen të kalojnë
+: Kërkesa e nxitur.
+?? Në një vend 1,2 nga 3 milionë jetojnë në qytet. Pas dhjetë vjetësh 1,5 nga 2,5 milionë. Me sa pikë përqindjeje u rrit urbanizimi?
+$ 20 | | (1,5:2,5-1,2:3)*100
+: Nga 40% në 60%.
+?? Shifrat e OKB-së për qytetet ndryshojnë nga ato të shteteve, sepse
+* përkufizimi i “qytetit” është i ndryshëm
+- OKB-ja nuk i numëron fëmijët nën pesë vjeç
+- shtetet i fshehin qytetet që rriten shpejt
+- satelitët gabojnë në numërimin e banorëve
+: Para se të krahasosh, kontrollo përkufizimin.
+?? Cila masë i ndihmon njëherësh trafikun, ajrin dhe buxhetin e familjes?
+* Transport publik i shpeshtë
+- Parkim falas në qendër të qytetit
+- Kulla të reja parkimi në çdo lagje
+- Benzinë më e lirë për të gjithë
+: Të tjerat e shtojnë përdorimin e makinës.
+
+# globalizimi | 12 | Njerëzit, vendet dhe rajonet | Globalizimi dhe ekonomia botërore | zinxhiri i furnizimit shumekombeshe kontejner tregti remitanca zhvendosje pabarazi
+. Një kuti metalike e ndryshoi botën: **kontejneri**. Kur transporti u bë i lirë, fabrika mund të ndodhej kudo.
+> Globalizimi = rrjedhë mallrash, parash, njerëzish dhe idesh. **Zinxhiri i vlerës**: projektim → pjesë → montim → shitje; fitimi më i madh është zakonisht në fillim dhe në fund. Kundërshtia: më shumë pasuri gjithsej, por jo e ndarë njësoj.
+~ Një fabrikë këpucësh në Shqipëri punon për një markë italiane. Kush fiton çfarë?
++ Puna | Vende pune dhe përvojë këtu.
++ Vlera | Marka, projektimi dhe shitja mbeten jashtë, ku është pjesa më e madhe e fitimit.
++ Rreziku | Marka mund të zhvendoset ku paga është më e ulët.
+= Hap i parë i mirë, por zhvillimi kërkon të ngjitesh në zinxhir
+! Globalizimi nuk nisi me internetin. Rruga e Mëndafshit, kolonitë dhe avulli ishin valë të mëparshme; ndryshoi shpejtësia.
+& Fituesit dhe humbësit | Miliona veta në Azi dolën nga varfëria e skajshme. Në të njëjtën kohë, qytete industriale në Evropë e Amerikë humbën fabrikat. Mesatarja mund të rritet ndërsa një grup varfërohet: prandaj shiko **shpërndarjen**, jo vetëm shumën.
+& Brishtësia e zinxhirit | Pandemia dhe bllokimi i kanalit të Suezit më 2021 treguan se një pengesë e vetme ndal fabrika në anën tjetër të botës. Firmat tani zgjedhin mes **efikasitetit** (një furnitor i lirë) dhe **sigurisë** (disa furnitorë).
+~ Një këmishë shitet 2 000 lekë. Punëtorja që e qep merr 60 lekë. Sa përqind është kjo?
++ Pjesëto | {60/2000}.
++ Në përqindje | 0,03 × 100.
+= 3%: shumica shkon te pëlhura, transporti, marka, dyqani dhe taksat
+? Çfarë e uli shumë koston e transportit detar?
+* Kontejneri
+- Vela trekëndëshe
+- Fari i bregdetit
+- Busulla magnetike
+: Një kuti standarde për anijen, trenin dhe kamionin.
+? Firma shumëkombëshe është ajo që
+* vepron në disa shtete
+- ka vetëm punëtorë të huaj
+- shet vetëm ushqim
+- i përket shtetit
+: Selia në një vend, prodhimi në të tjerë.
+? Paratë që emigranti i dërgon familjes quhen
+* remitanca
+- dogana
+- subvencione
+- dividendë
+: Për shumë familje shqiptare kanë qenë të ardhura jetike.
+? Në zinxhirin e vlerës, montimi zakonisht merr
+* pjesë të vogël të fitimit
+- pjesën më të madhe të fitimit
+- gjithë fitimin
+- asnjë pagë
+: Projektimi dhe marka fitojnë më shumë.
+? Lidh rrjedhën me shembullin.
+mallra => banane nga Ekuadori
+njerëz => studentë jashtë vendit
+para => blerje e një fabrike
+ide => një këngë që bëhet virale
+: Katër rrjedhat e globalizimit.
+?? Të ardhurat e 4 njerëzve ishin 10, 10, 10, 10. Tani janë 8, 8, 8, 40. Sa është mesatarja e re?
+$ 16 | | (8+8+8+40):4
+: Mesatarja u rrit nga 10 në 16, por tre nga katër janë më të varfër.
+?? Tarifa mbi importin mbron një fabrikë vendase, por
+* rrit çmimin për blerësin
+- ul taksat
+- shton eksportin menjëherë
+- e bën mallin e huaj më të lirë
+: Duhet peshuar kush fiton dhe kush paguan.
+?? Një vend eksporton vetëm bakër. Rreziku më i madh është
+* rënia e çmimit botëror
+- rritja e arsimit
+- shumë turistë
+- monedha e fortë e fqinjit
+: Quhet varësi nga një mall i vetëm.
+
+# energjia-dhe-uji | 11 | Njerëzit, vendet dhe rajonet | Energjia dhe uji në Shqipëri | drini fierza koman vau i dejes hidrocentral diell ere thatesi kesh vjosa
+. Kur bie shumë shi, Shqipëria shet energji. Kur ka thatësirë, e blen. Pak vende varen kaq shumë nga **qielli**.
+> Kaskada e Drinit (KESH): **Fierza** 500 MW, **Komani** 600 MW, **Vau i Dejës** 250 MW, gjithsej **1 350 MW**. Prodhimi vendas: 8 796 GWh më 2023, 7 837 më 2024, **7 468 më 2025** (INSTAT). Më 2025 burimet jo hidrike, kryesisht dielli, dhanë rreth **13%**.
+~ Me sa përqind ra prodhimi nga 2023 në 2024?
++ Ndryshimi | 8 796 − 7 837 = 959 GWh.
++ Pjesëto | {959/8796} ≈ 0,109.
+= Rreth 10,9%, sepse ra më pak shi
+! **MW** është fuqi (sa shpejt), **MWh** është energji (sa gjithsej). Një central 100 MW që punon 10 orë jep 1000 MWh.
+& Pse tri diga në të njëjtin lumë | Uji që kalon nga Fierza punon përsëri në Koman dhe pastaj në Vau të Dejës. Liqeni i Fierzës është “bateria”: mbahet plot në pranverë për verën. Por i njëjti ujë duhet edhe për sigurinë: në dimër duhet lënë vend bosh për përmbytjet.
+& Energji e pastër, por jo pa kosto | Digat nuk djegin asgjë, por ndalin **sedimentet**: rëra nuk arrin më në bregdet dhe plazhi gërryhet. Peshqit nuk ngjiten dot. Prandaj Vjosa u mbrojt si park kombëtar i lumit të egër. Zgjedhja nuk është “mirë ose keq”, por ku po dhe ku jo.
+& Dielli dhe uji plotësohen | Vera është e thatë, por me shumë diell; dimri ka ujë, por pak diell. Panelet lejojnë ta kursesh ujin e Fierzës. Ky quhet **diversifikim**, njësoj si të mos i vësh të gjitha vezët në një shportë.
+~ Një shtëpi harxhon 300 kWh në muaj. Sa shtëpi ushqen një park diellor që jep 18 GWh në muaj?
++ Njësia | 18 GWh = 18 000 000 kWh.
++ Pjesëto | 18 000 000 : 300.
+= 60 000 shtëpi
+? Sa MW ka e gjithë kaskada e Drinit?
+$ 1350 | | 500+600+250
+: Fierza, Komani dhe Vau i Dejës.
+? Cili hidrocentral ka fuqinë më të madhe?
+* Komani
+- Fierza
+- Vau i Dejës
+- Ulëza
+: 600 MW.
+? Një central 50 MW punon 6 orë me fuqi të plotë. Sa MWh jep?
+$ 300 | | 50*6
+: Fuqi herë kohë.
+? Pse shteti blen energji në verë të thatë?
+* Liqenet bien dhe turbinat punojnë më pak
+- Dielli i fortë i dëmton turbinat e digave
+- Fabrikat e mëdha punojnë vetëm në verë
+- Ligji e ndalon prodhimin gjatë verës
+: Varësia nga reshjet.
+? Çfarë ndalin digat përveç ujit?
+* Rërën dhe sedimentet
+- Erën
+- Dritën
+- Kripën e detit
+: Prandaj bregdeti pranë grykave gërryhet.
+?? Fierza (500 MW) prodhon rreth 1 314 GWh në vit. Sa % e kohës do të duhej të punonte me fuqi të plotë (viti 8 760 orë)?
+$ 30 | % | 1314000:(500*8760)*100
+: Faktori i kapacitetit: uji nuk mjafton për gjithë vitin.
+?? Parashikohet shi i fortë dhe Fierza është 98% plot. Çfarë duhet bërë?
+* Të lëshohet ujë me kontroll para shiut
+- Të mbyllet çdo portë
+- Të pritet deri sa të mbushet
+- Të ndalet matja
+: Më mirë pak ujë në disa ditë sesa përmbytje në një natë në Nënshkodër.
+?? Cila shtesë e ul më shumë rrezikun e thatësirës?
+* Dielli dhe era
+- Një digë tjetër në Drin
+- Më shumë ngrohje elektrike
+- Heqja e linjave me fqinjët
+: Diga tjetër varet nga i njëjti shi.
+
+#+ atmosfera-dhe-klima
+& Qarkullimi i madh | Në ekuator ajri i nxehtë ngjitet dhe jep shi; rreth 30° zbret i thatë dhe krijon shkretëtira. Rrotullimi i Tokës e përkul erën (forca e **Koriolisit**). Shqipëria është mes dy botëve: në verë vjen brezi i thatë, në dimër ciklonet perëndimore.
+& Ana me shi dhe ana e thatë | Ajri i lagësht ngjitet në mal, ftohet dhe lëshon shi. Në anën tjetër zbret i thatë. Prandaj Bjeshkët e Nemuna janë ndër vendet me më shumë shi në Evropë, kurse Korça është shumë më e thatë.
+~ Ajri 24 °C ngjitet 2000 m dhe ftohet 6 °C për 1000 m. Sa është në majë?
++ Ftohja | 2 × 6 = 12 °C.
++ Zbrit | 24 − 12.
+= 12 °C
+?? Pse shkretëtirat e mëdha janë afër 30° gjerësi?
+* Aty ajri zbret dhe thahet
+- Aty është më afër Diellit
+- Nuk ka erë fare
+- Mungon toka
+: Ajri që zbret ngrohet dhe retë zhduken.
+?? Vendi A ka amplitudë vjetore 8 °C, vendi B 32 °C. Vendi B ka gjasa të jetë
+* në brendësi të kontinentit
+- në një ishull të vogël tropikal
+- shumë pranë ekuatorit
+- në bregun e një deti të ngrohtë
+: Deti ngrohet e ftohet ngadalë dhe e zbut klimën.
+?? Janar 7 °C, korrik 25 °C. Sa është amplituda vjetore?
+$ 18 | °C | 25-7
+: Muaji më i ngrohtë minus më i ftohti.
+
+#+ popullsia-dhe-migrimi
+& Emigrimi: humbje apo fitim? | Vendi humb punëtorë dhe mjekë që i ka shkolluar (**ikja e trurit**). Fiton remitanca, lidhje dhe njohuri kur njerëzit kthehen (**qarkullimi i trurit**). Bilanci varet nga sa kthehen dhe çfarë gjejnë kur kthehen.
+& Zinxhiri i migrimit | I pari shkon me rrezik, i dyti ka ku të flejë, i treti ka punë gati. Prandaj njerëzit nga i njëjti fshat përfundojnë shpesh në të njëjtin qytet të huaj.
+?? Popullsia 2 400 000, shtimi natyror +2 000, migrimi neto −26 000. Sa % ndryshon popullsia?
+$ −1 | % | (2000-26000):2400000*100
+: −24 000 nga 2 400 000.
+?? Një fshat ka 40% banorë mbi 65 vjeç. Shkaku më i mundshëm është
+* largimi i të rinjve
+- lindjet e larta për shumë vite
+- ajri i pastër
+- shkolla e re
+: Emigrimi është zgjedhës: ikin sidomos të rinjtë.
+?? Krahaso dendësinë: A ka 90 banorë/km² në mal, B ka 90 në fushë pjellore. Presioni mbi tokën është
+* më i madh te A
+- më i madh te B
+- i njëjtë
+- zero
+: Dendësia mbi tokën **bujqësore** është tregues më i drejtë.
+
+#+ natyra-e-shqiperise
+& Pse ultësira është e re | Në perëndim lumenjtë kanë sjellë rërë dhe argjilë për mijëra vjet. Deltat e Drinit, Semanit dhe Vjosës e kanë shtyrë bregun drejt detit; Apolonia antike kishte port, sot është larg tij.
+& Karsti | Në gëlqerorin e Alpeve dhe të jugut uji i shiut tret shkëmbin: shpella, gropa dhe burime të fuqishme si Syri i Kaltër. Sipër toka është e thatë, poshtë rrjedh uji.
+?? Lumenjtë shqiptarë kanë prurje më të madhe zakonisht në
+* dimër dhe pranverë
+- korrik dhe gusht
+- gusht dhe shtator
+- verë dhe vjeshtë
+: Shi dimëror dhe shkrirje bore.
+?? Pse Apolonia sot nuk është pranë detit?
+* Sedimentet e lumit e shtynë bregun
+- Banorët e zhvendosën qytetin në mal
+- Një tërmet e ngriti gjithë fushën
+- Romakët e mbushën portin me gurë
+: Bregu i Adriatikut ndryshon vazhdimisht.
+?? Në një zonë karstike, pse është e rrezikshme hedhja e mbeturinave në një gropë?
+* Ndotja kalon shpejt në burime
+- Gropa mbyllet dhe formon një kodër
+- Shkëmbi gëlqeror merr flakë lehtë
+- Mbeturinat e ndalin erozionin
+: Uji kalon nëpër çarje pa u filtruar.

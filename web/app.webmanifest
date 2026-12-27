@@ -1,0 +1,13 @@
+{
+  "id": "/", "name": "Ekapa", "short_name": "Ekapa", "lang": "sq", "start_url": "/", "scope": "/", "display": "standalone",
+  "description": "Mësime, kuize dhe provime prove në shqip për klasat 6 deri 12.",
+  "background_color": "#ffffff", "theme_color": "#d6321d", "categories": ["education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Kuizi i ditës", "url": "/#kuizi-i-dites" }, { "name": "Foto", "url": "/#foto" }, { "name": "Provimet", "url": "/#provimet" }
+  ]
+}

@@ -1,0 +1,689 @@
+// Niveli i lartë i gjuhës shqipe. Temat ndjekin programin e Maturës (QSHA) dhe kapitujt e tekstit të klasës 12. Të gjitha tekstet, shembujt dhe pyetjet janë tonat.
+
+# stilet-dhe-regjistrat | 12 | Përdorimi i gjuhës | Stilet funksionale dhe regjistrat | stil bisedor shkencor administrativ publicistik letrar regjister zyrtar zhargon
+. Shokut i thua “Ç’kemi?”, drejtorit “Mirëdita!”. Gjuha është një, por e veshim ndryshe sipas vendit, si rrobat.
+. **Stili funksional** lidhet me fushën ku përdoret gjuha. **Regjistri** lidhet me shkallën e zyrtarësisë mes folësve.
+> Bisedor: fjali të shkurtra, pasthirrma. Shkencor: terma, përkufizime, ton asnjanës. Administrativ: formula të ngulitura, vetë e tretë. Publicistik: informon dhe ndikon, tituj tërheqës. Letrar: figura, vetja e autorit.
+~ “Nënshkruesi i kësaj kërkese vërteton se të dhënat janë të sakta.” Cili stil është?
++ Fjalët | “Nënshkruesi”, “vërteton”: formula të ngulitura.
++ Vetja | Vetë e tretë, pa ndjenja.
++ Qëllimi | Të krijojë një dokument me vlerë zyrtare.
+= Stili administrativ
+! Stil i lartë nuk do të thotë fjalë të vështira. Një tekst shkencor i mirë është i saktë dhe i qartë, jo i errët.
+& Pse shkencori përdor formën pësore | “U mat temperatura” e fsheh njeriun që mati, sepse rezultati duhet të vlejë kushdo që ta përsërisë matjen. Në ditar shkruajmë “mata”, sepse aty njeriu është vetë tema.
+& Përzierja e qëllimshme | Kur një fjalë del jashtë stilit të vet, lexuesi e vëren menjëherë. Shkrimtarët e përdorin këtë për humor: një personazh që i flet gruas me gjuhë vendimesh bëhet qesharak. Në një ese pa qëllim, e njëjta përzierje është gabim.
+& Shtresat e leksikut | Arkaizmat janë fjalë që kanë dalë nga përdorimi, neologjizmat janë fjalë të reja, dialektalizmat i takojnë një treve, zhargoni një grupi, termat një shkence. Secila shtresë i jep tekstit një ngjyrë.
+~ Ktheje në stil shkencor: “Kur e zien ujin shumë, ai ikën në ajër.”
++ Zëvendëso foljet e përditshme | “ikën në ajër” bëhet “avullon”.
++ Hiq vetën e dytë | “kur e zien” bëhet “gjatë zierjes”.
++ Shto saktësinë | Tregohet kushti: në presion normal, rreth 100 °C.
+= Gjatë zierjes, uji kalon nga gjendja e lëngët në të gaztë.
+? “Hajde, mo, se na iku autobusi!” Cili stil është?
+* Bisedor
+- Shkencor
+- Administrativ
+- Publicistik
+: Thirrje, pasthirrmë dhe fjali e shkurtër.
+? Lidh tekstin me stilin.
+Vendim i këshillit bashkiak => administrativ
+Artikull për qelizën => shkencor
+Reportazh në gazetë => publicistik
+Poezi => letrar
+: Çdo fushë ka stilin e vet.
+? Cili tipar i takon stilit shkencor?
+* Termat e përcaktuar saktë
+- Pasthirrmat
+- Fjalët me dy kuptime të qëllimshme
+- Thirrori
+: Një term duhet të ketë vetëm një kuptim.
+? Çfarë është një neologjizëm?
+* Një fjalë e re
+- Një fjalë që nuk përdoret më
+- Një fjalë e një krahine
+- Një gabim shtypi
+: Neologjizmat lindin me sendet dhe idetë e reja.
+? Regjistri ndryshon kryesisht sipas
+* marrëdhënies mes folësve
+- gjatësisë së fjalës
+- numrit të zanoreve
+- moshës së vetë gjuhës që flasin
+: Me mikun flasim ndryshe nga ç’flasim me gjykatësin.
+?? “Fëmija im, konform nenit 4 të rregullores së shtëpisë, urdhërohesh të flesh.” Cili është efekti?
+* Humor nga përplasja e stileve
+- Saktësi shkencore
+- Tragjizëm
+- Asnjë: është stil bisedor i zakonshëm
+: Gjuha e ligjit hyn në një situatë familjare.
+?? Cila fjali është shkruar në stil administrativ të saktë?
+* Kërkesa duhet të dorëzohet brenda datës 15 maj.
+- Hë, sillni kërkesën, se po mbyllim!
+- Kërkesa, si një zog i lodhur, pret e vetmuar në tryezë.
+- Mendoj se ndoshta do ishte mirë ta sillnit.
+: E qartë, pa figura dhe me afat.
+?? Një gazetar shkruan: “Qyteti mban frymën: sot vendoset për stadiumin.” Cili tipar i publicistikës duket?
+* Informon dhe njëkohësisht tërheq me figurë
+- Përdor vetëm terma teknikë
+- Shmang çdo ngjyrim
+- Ndjek formulën e ngulitur të një vendimi zyrtar
+: Titulli jep lajmin, por me personifikim.
+?? Në një roman historik autori vendos fjalë arkaike. Pse?
+* Për të krijuar atmosferën e kohës
+- Sepse nuk njeh fjalë të reja
+- Për ta bërë tekstin administrativ
+- Për të shkurtuar fjalinë
+: Shtresa e leksikut e çon lexuesin në një kohë tjetër.
+
+# gjuha-standarde-dhe-dialektet | 12 | Përdorimi i gjuhës | Gjuha standarde, dialektet dhe dy kongreset | gege toske shkumbin alfabeti manastir 1908 1972 drejtshkrim rotacizem
+. Shqipja ka dy dialekte të mëdha: **gegërishten** në veri dhe **toskërishten** në jug. Kufiri i përafërt është lumi Shkumbin.
+. Mbi dialektet qëndron **gjuha standarde**, e përbashkëta e shkollës, e librave dhe e medias.
+> Manastir, 14–22 nëntor 1908: alfabeti. Tiranë, 20–25 nëntor 1972: drejtshkrimi i njësuar. Alfabeti ka 36 shkronja: 7 zanore dhe 29 bashkëtingëllore.
+~ “Zâni” dhe “zëri”: cila formë është gege dhe si e di?
++ Tingulli hundor | â ruhet në gegërisht.
++ Bashkëtingëllorja | n ka mbetur n; në toskërisht mes zanoreve është bërë r.
+= “Zâni” është gegërisht, “zëri” toskërisht dhe standard.
+! Dialekti nuk është shqipe “e gabuar”. Është një degë e plotë e gjuhës; thjesht nuk është norma e shkrimeve zyrtare.
+& Tri dallime që i njeh kudo | 1) Rotacizmi: gegërisht venë, toskërisht verë. 2) Zanoret hundore: gegërisht âsht, toskërisht është. 3) Paskajorja: gegërisht “me punue”, kurse standardi përdor lidhoren “të punoj” ose format “për të punuar”.
+& Çfarë vendosi Manastiri | Para vitit 1908 shqipja shkruhej me disa alfabete: latin, grek, arab dhe të krijuara posaçërisht. Kongresi pranoi dy alfabete, atë të Stambollit dhe një tërësisht latin. Ky i dyti është baza e alfabetit të sotëm.
+& Si lindi standardi | Norma e vitit 1972 mbështetet kryesisht në toskërishten letrare, me elemente të gegërishtes. Edhe sot ka debat sa vend duhet të zërë gegërishtja, sidomos paskajorja. Në provim të duhet norma, por një mendim i mirë njeh edhe debatin.
+~ Ktheje në standard: “Kam me shkue nesër.”
++ E ardhmja gege | “kam me” dhe paskajorja shprehin të ardhmen.
++ E ardhmja standarde | “do të” dhe lidhorja.
+= Do të shkoj nesër.
+? Cili lum merret si kufi i përafërt mes dy dialekteve?
+* Shkumbini
+- Drini
+- Vjosa
+- Buna
+: Në veri gegërishtja, në jug toskërishtja.
+? Në cilin vit u mbajt Kongresi i Manastirit?
+$ 1908 | |
+: Prandaj 22 nëntori është Dita e Alfabetit.
+? Sa shkronja ka alfabeti i shqipes?
+$ 36 | |
+: 7 zanore dhe 29 bashkëtingëllore.
+? Për çfarë u mblodh kongresi i vitit 1972?
+* Për drejtshkrimin
+- Për alfabetin
+- Për flamurin
+- Për shkollat private
+: Alfabeti ishte caktuar 64 vjet më parë.
+? Cila formë është gege?
+* venë
+- verë
+- është
+- të punoj
+: Toskërishtja dhe standardi thonë verë.
+?? “Rotacizmi” në toskërisht quhet kalimi i
+* n-së në r mes zanoreve
+- r-së në n në fund
+- a-së në e
+- b-së në p në fund
+: Nga vena doli vera.
+?? Cila fjali është në gjuhën standarde?
+* Duhet të lexosh më shumë.
+- Ti duhet me lexue ma shumë.
+- Lyp me lexu ma tepër.
+- Do me lexue shum.
+: Standardi përdor lidhoren pas “duhet”.
+?? Migjeni dhe Fishta shkruan në gegërisht. Si duhen cituar vargjet e tyre në një ese?
+* Ashtu siç janë, me format e autorit
+- Të kthyera në standard pa e treguar
+- Vetëm me përmbledhje
+- Me ë dhe ç të hequra
+: Citimi ruan origjinalin; komenti yt shkruhet në standard.
+?? Cili argument mbron më mirë nevojën për një standard?
+* Folësit e të gjitha trevave kuptohen dhe kanë të njëjtin mjet në shkollë e ligj
+- Dialektet janë pa gramatikë
+- Gjuha nuk duhet të ndryshojë kurrë, prandaj çdo fjalë e re duhet ndaluar me ligj
+- Standardi është më i lashtë se dialektet
+: Tri të tjerat janë pohime të gabuara.
+
+# llojet-e-pjesave-te-varura | 11 | Përdorimi i gjuhës | Llojet e pjesëve të varura | nenrenditje kryefjalore kallezuesore kundrinore percaktore kohore shkakore qellimore lejore rrjedhimore
+. Një pjesë e varur bën punën e një gjymtyre: mund të jetë kryefjalë, kundrinor, përcaktor ose rrethanor, por me **folje** brenda.
+. Mjafton një truk: bëj pyetjen nga pjesa kryesore.
+> Kryefjalore: çfarë (duket, duhet)? Kallëzuesore: pas “është”. Kundrinore: çfarë (di, them)? Përcaktore: cili emër? Rrethanore: kur, ku, si, pse, për çfarë qëllimi, me ç’kusht, megjithë ç’pengesë, me ç’pasojë?
+~ “Më thanë që ndeshja u shty.” Çfarë lloji është pjesa e varur?
++ Pjesa kryesore | Më thanë.
++ Pyetja | Çfarë më thanë? Që ndeshja u shty.
++ Gjymtyra | I përgjigjet kundrinorit të drejtë.
+= Kundrinore
+! Lidhëza vetëm nuk mjafton. “Që” hap kundrinore (Di **që** erdhe), përcaktore (libri **që** lexova) dhe kryefjalore (Duket **që** u lodhe).
+& Shkakore apo qëllimore | Shkaku ndodh para veprimit: “Vrapoi, sepse ishte vonë.” Qëllimi vjen pas tij: “Vrapoi, që të mos vonohej.” Te qëllimorja folja është në lidhore, sepse veprimi ende nuk ka ndodhur.
+& Lejore: pengesa që nuk pengoi | “Megjithëse binte shi, dolëm.” Shiu do të duhej ta ndalte veprimin, por nuk e ndali. Lidhëzat: megjithëse, ndonëse, edhe pse, sado që. Është mjeti më i mirë për të pranuar një kundërargument në ese.
+& Përcaktorja me presje dhe pa presje | “Nxënësit që mësuan kaluan” dallon ata që mësuan nga të tjerët. “Nxënësit, që kishin mësuar, kaluan” thotë se të gjithë kishin mësuar. Presja ndryshon kuptimin.
+~ Zbërthe: “Kur u kthye, na tregoi se qyteti, ku kishte lindur, kishte ndryshuar.”
++ Kryesorja | na tregoi.
++ “Kur u kthye” | Kur na tregoi? Kohore.
++ “se qyteti kishte ndryshuar” | Çfarë na tregoi? Kundrinore.
++ “ku kishte lindur” | Cili qytet? Përcaktore.
+= Një kryesore dhe tri të varura: kohore, kundrinore, përcaktore
+? “Ndonëse ishte i lodhur, vazhdoi punën.” Pjesa e varur është
+* lejore
+- shkakore
+- kushtore
+- kohore
+: Lodhja nuk e pengoi.
+? “Ishte aq ftohtë, sa ngriu liqeni.” Pjesa e varur është
+* rrjedhimore
+- qëllimore
+- lejore
+- vendore
+: “aq … sa” tregon pasojën.
+? “Shtëpia që blenë është e vjetër.” Pjesa “që blenë” është
+* përcaktore
+- kundrinore
+- kryefjalore
+- shkakore
+: Cila shtëpi? Ajo që blenë.
+? “Problemi është se nuk kemi kohë.” Pjesa e varur është
+* kallëzuesore
+- kundrinore
+- qëllimore
+- përcaktore
+: Vjen pas foljes “është” dhe plotëson kallëzuesin.
+? Lidh fjalinë me llojin.
+Fola ngadalë, që të më kuptonin => qëllimore
+Nuk erdhi, sepse ishte sëmurë => shkakore
+Po të kesh kohë, eja => kushtore
+Ulu ku të duash => vendore
+: Pyet: për çfarë qëllimi, pse, me ç’kusht, ku?
+?? “Duket që do të kemi verë të nxehtë.” Pjesa e varur është
+* kryefjalore
+- kundrinore
+- përcaktore
+- lejore
+: Çfarë duket? Folja “duket” këtu nuk ka kryefjalë tjetër.
+?? Sa pjesë ka “Më tha se do të vinte, kur të mbaronte punën që kishte nisur”?
+* Katër
+- Dy
+- Tri
+- Pesë
+: Foljet: tha, do të vinte, të mbaronte, kishte nisur.
+?? Cila fjali thotë se **të gjithë** lojtarët ishin të lodhur?
+* Lojtarët, që ishin të lodhur, u zëvendësuan.
+- Lojtarët që ishin të lodhur u zëvendësuan.
+- U zëvendësuan vetëm lojtarët e lodhur.
+- Lojtarët e lodhur u zëvendësuan, të tjerët jo.
+: Mes presjeve është shpjegim për të gjithë, jo zgjedhje.
+?? Shndërro në lejore: “Kishte pak para, por udhëtoi.”
+* Edhe pse kishte pak para, udhëtoi.
+- Udhëtoi, sepse kishte pak para.
+- Po të kishte pak para, do të udhëtonte.
+- Udhëtoi, që të kishte pak para.
+: Pengesa kalon në pjesën e varur.
+
+# menyrat-dhe-kohet | 11 | Përdorimi i gjuhës | Sistemi i foljes: dhjetë kohë, gjashtë mënyra | deftore habitore lidhore kushtore deshirore urdherore e tejshkuara me se e kryera e pakryer
+. Shqipja ka një nga sistemet më të pasura të foljes. Me një ndryshim të vogël thua nëse e pe vetë, nëse habitesh, apo nëse e uron.
+. Koha thotë **kur**. Mënyra thotë **si e sheh folësi**: fakt, dëshirë, urdhër, habi.
+> Dëftorja: punoj, punoja, punova, kam punuar, kisha punuar, pata punuar, do të punoj, do të kem punuar, do të punoja, do të kisha punuar. Habitorja ka katër kohë: punuakam, punuakësha, paskam punuar, paskësha punuar.
+~ “Punoja kur ra telefoni.” Pse dy kohë të ndryshme?
++ “Punoja” | E pakryer: veprim në vazhdim, sfond.
++ “ra” | E kryer e thjeshtë: ngjarje e përfunduar që e ndërpret.
+= E pakryera mban skenën, e kryera e thjeshtë sjell ngjarjen.
+! “Do të punoja” ka dy jetë: kushtore (do të punoja, po të mundja) dhe e ardhme e së shkuarës (tha se do të punonte). Vendos sipas kuptimit.
+& Habitorja nuk është vetëm habi | “Qenke rritur!” shpreh befasi. “Ai qenka mjeshtër i madh…” mund të shprehë mosbesim ose ironi: folësi përcjell një mendim që nuk e bën të vetin. Prandaj është një mjet i fortë në satirë.
+& Si u ndërtua | Forma “punuakam” është një e kryer me radhë të kthyer: pjesorja e shkurtuar u ngjit përpara foljes “kam”. Prandaj mbaresat e saj janë ato të foljes “kam”: punuakam, punuake, punuaka.
+& Nuk, s’ dhe mos | Me dëftoren, habitoren dhe kushtoren mohojmë me “nuk” ose “s’”. Me lidhoren, urdhëroren dhe dëshiroren mohojmë me “mos”: të mos shkosh, mos shko, mos vdeksh.
+~ Përcakto foljet: “Paske harruar çelësin! Le të presim jashtë, u ktheftë shpejt nëna!”
++ Paske harruar | Habitore, e kryer.
++ Le të presim | Lidhore, me ngjyrë nxitjeje.
++ u ktheftë | Dëshirore, e tashme.
+= Tri mënyra në një çast të vetëm
+? “Kisha lexuar” është në kohën
+* më se e kryer
+- e kryer
+- e pakryer
+- e tejshkuar
+: “kisha” dhe pjesorja.
+? Cila formë është habitore?
+* qenka
+- qoftë
+- të jetë
+- do të ishte
+: qoftë është dëshirore, të jetë lidhore.
+? Cila është e saktë?
+* Të mos vonohesh!
+- Të nuk vonohesh!
+- Nuk vonohu!
+- Të s’vonohesh!
+: Lidhorja mohohet me “mos”.
+? Lidh formën me mënyrën.
+shkruaj! => urdhërore
+shkrofsha => dëshirore
+do të shkruaja, po të mundja => kushtore
+shkruakam => habitore
+: Çdo mënyrë tregon një qëndrim tjetër.
+? “Pata punuar” është
+* e tejshkuar
+- e pakryer
+- e ardhme e përparme
+- e tashme
+: “pata” dhe pjesorja; përdoret rrallë, kryesisht në rrëfim.
+?? “Do të kem mbaruar deri të hënën.” Koha është
+* e ardhme e përparme
+- e ardhme
+- e ardhme e së shkuarës
+- e kryer
+: Veprimi do të jetë i përfunduar para një çasti të ardhshëm.
+?? Në cilën fjali “do të vinte” **nuk** është kushtore?
+* Më premtoi se do të vinte të dielën.
+- Do të vinte, po të kishte biletë.
+- Sikur ta ftonim, do të vinte.
+- Do të vinte me gjithë qejf, nëse do të mundej.
+: Këtu tregon të ardhmen parë nga e shkuara.
+?? “Ti qenke eksperti! Po pse nuk punon asgjë?” Habitorja shpreh
+* ironi
+- urim
+- urdhër
+- kusht
+: Pyetja pas saj tregon se folësi nuk e beson.
+?? Cila është e pakryera e habitores për “kam”?
+* paskësha
+- paskam pasur
+- paça pasur
+- pata pasur
+: paskam e tashme, paskësha e pakryer, paça dëshirore.
+
+# sintaksa-stilistike | 12 | Përdorimi i gjuhës | Sintaksa stilistike dhe figurat e intonacionit | anafora epifora asindeti polisindeti inversioni gradacioni elipsa pyetja retorike oksimoron paralelizem
+. Të njëjtat fjalë, me radhë tjetër, tingëllojnë ndryshe. Autori luan me **vendin**, me **përsëritjen** dhe me **heshtjen**.
+. Kjo është pjesa e analizës që shumë nxënës e harrojnë, prandaj sjell pikë.
+> Anafora: përsëritje në fillim. Epifora: në fund. Asindeti: pa lidhëza. Polisindeti: shumë lidhëza. Inversioni: radhë e kthyer. Gradacioni: shkallëzim. Elipsa: fjalë e hequr. Heshtja: fjali e lënë në mes. Pyetja retorike: nuk pret përgjigje.
+~ “Erdhi, pa, heshti, iku.” Cila figurë është dhe çfarë efekti ka?
++ Vëzhgo | Katër folje, asnjë lidhëz.
++ Emërto | Asindet.
++ Efekti | Ritëm i shpejtë, si hapa që largohen.
+= Asindeti e nxiton veprimin.
+! Emri i figurës është vetëm gjysma e përgjigjes. Pikët vijnë kur shpjegon **çfarë efekti** krijon në atë varg.
+& Dy të kundërta | “Dhe pritëm, dhe heshtëm, dhe prapë pritëm”: polisindeti e ngadalëson dhe e bën pritjen të rëndë. Asindeti bën të kundërtën. E njëjta ngjarje mund të duket e gjatë ose e rrufeshme vetëm nga lidhëzat.
+& Inversioni dhe theksi | Radha e zakonshme në shqip është kryefjalë, kallëzues, kundrinor. “Dritën kërkoj, jo arin” e nxjerr kundrinorin në ballë, dhe fjala e parë merr peshën.
+& Oksimoroni dhe antiteza | Antiteza vë përballë dy ide: “Ditën qesh, natën qan.” Oksimoroni i bashkon të kundërtat në një emër të vetëm: “heshtje e zhurmshme”.
+~ Analizo: “Do të kthehem kur të piqen qershitë. Do të kthehem kur të më harrosh. Do të kthehem…”
++ Përsëritja | “Do të kthehem” në fillim: anaforë.
++ Fundi | Tri pikat: heshtje, fjalia mbetet pezull.
++ Efekti | Premtimi përsëritet derisa humb sigurinë.
+= Anafora e forcon premtimin, heshtja e vë në dyshim.
+? “Dhe era, dhe shiu, dhe nata na ndiqnin.” Cila figurë është?
+* Polisindet
+- Asindet
+- Epiforë
+- Elipsë
+: Lidhëza “dhe” përsëritet me qëllim.
+? “A nuk jemi të gjithë njerëz?” është
+* pyetje retorike
+- inversion i rendit
+- paralelizëm sintaksor
+- gradacion ngjitës
+: Përgjigjja nënkuptohet.
+? “Një fjalë, një thirrje, një stuhi zërash.” Cila figurë është?
+* Gradacion
+- Epiforë
+- Pyetje retorike
+- Elipsë
+: Forca rritet nga hapi në hap.
+? “Djali në shkollë, babai në punë.” Çfarë mungon?
+* Folja: është elipsë
+- Lidhëza: është polisindet
+- Emri: është anaforë
+- Asgjë
+: “është” nënkuptohet.
+? Lidh figurën me shembullin.
+oksimoron => e ëmbla dhimbje
+antitezë => i pasur me fjalë, i varfër me vepra
+inversion => E bardhë ishte nata
+epiforë => Mali hesht, fusha hesht, deti hesht
+: Shiko kundërtinë, radhën dhe vendin e përsëritjes.
+?? Në cilin varg inversioni e vë theksin te vendi?
+* Mbi këtë gur u ula dhe prita.
+- Pastaj u ula mbi një gur dhe prita.
+- Prita, i ulur, gjatë.
+- Isha ulur dhe po prisja.
+: Rrethanori i vendit del në krye.
+?? “Qyteti fliste, qyteti qeshte, qyteti qante.” Cilat figura janë bashkë?
+* Anaforë, personifikim dhe asindet
+- Epiforë, personifikim dhe hiperbolë
+- Oksimoron, krahasim dhe polisindet
+- Anaforë, personifikim dhe polisindet
+: Përsëritje në fillim, veti njeriu, asnjë lidhëz.
+?? Pse një autor do ta linte fjalinë në mes me tri pika?
+* Që lexuesi ta plotësojë vetë atë që nuk thuhet
+- Sepse nuk e di gramatikën
+- Që teksti të bëhet më shkencor dhe më i saktë
+- Për të treguar një numërim zyrtar
+: Heshtja shpesh thotë më shumë se fjala.
+?? Cila fjali e shpjegon efektin, jo vetëm emrin e figurës?
+* Përsëritja e “kurrë” e bën refuzimin të duket pa kthim.
+- Në varg ka anaforë.
+- Poeti ka përdorur figura shumë të bukura dhe të pasura.
+- Fjala “kurrë” është ndajfolje.
+: Analiza lidh mjetin me kuptimin.
+
+# argumenti-dhe-gabimet-logjike | 12 | Të shkruarit | Arti i bindjes: argumenti dhe gabimet logjike | retorike ethos pathos logos sofizem pergjithesim i nxituar njeri kashte shkak
+. Një argument i mirë bind sepse është i drejtë. Një **gabim logjik** bind sepse duket i drejtë.
+. Aristoteli dalloi tri rrugë të bindjes: **logos** (arsyeja), **etos** (besueshmëria e folësit), **patos** (ndjenja).
+> Argumenti i plotë: pohim, provë, lidhje mes tyre. Gabimet më të shpeshta: përgjithësimi i nxituar, sulmi ndaj personit, shkaku i rremë, dilema e rreme, njeriu prej kashte (shtrembëron mendimin e tjetrit), thirrja te shumica.
+~ “Dy turistë u ankuan, pra askujt nuk i pëlqen qyteti ynë.” Ku është gabimi?
++ Prova | Vetëm dy veta.
++ Pohimi | Flet për të gjithë.
++ Hendeku | Nga dy raste nuk del një rregull.
+= Përgjithësim i nxituar
+! Të gjesh një gabim logjik nuk do të thotë se përfundimi është i rremë. Do të thotë vetëm se **kjo rrugë** nuk e vërteton.
+& Shkaku i rremë | “Vura çorapet e kuqe dhe fituam.” Dy gjëra ndodhën njëra pas tjetrës, por pasoja në kohë nuk është shkak. Kontrolli: a do të ndodhte njësoj edhe pa të parën? A ka një shkak të tretë?
+& Kundërargumenti i fortë | Mos zgjidh versionin më të dobët të mendimit kundër. Paraqite siç do ta thoshte një kundërshtar i zgjuar, pranoji pjesën e drejtë dhe trego pse teza jote qëndron ende. Kjo ngre etosin: lexuesi të beson.
+& Patosi me masë | Një histori njerëzore e zgjon lexuesin, por nuk e zëvendëson provën. Radha që funksionon: një shembull i gjallë, një e dhënë, pastaj shpjegimi.
+~ Përmirëso: “Librat janë të mirë, sepse të gjithë e thonë.”
++ Gjej gabimin | Thirrje te shumica.
++ Gjej një arsye të vërtetë | Leximi pasuron fjalorin.
++ Lidhe me pohimin | Kush ka më shumë fjalë, e shpreh më saktë mendimin.
+= Librat vlejnë, sepse na japin fjalë për mendime që pa to do të mbeteshin të turbullta.
+? “Mos e dëgjoni, ai as shkollën s’e ka mbaruar!” Cili gabim është?
+* Sulm ndaj personit
+- Dilemë e rreme
+- Shkak i rremë
+- Përgjithësim
+: Sulmohet njeriu, jo mendimi i tij.
+? “Ose e ndalim telefonin, ose shkolla merr fund.” Cili gabim është?
+* Dilemë e rreme
+- Sulm ndaj personit
+- Thirrje te shumica
+- Njeri prej kashte
+: Mes dy skajeve ka shumë zgjidhje.
+? Lidh rrugën e bindjes me shembullin.
+logos => të dhëna dhe arsyetim
+etos => përvoja dhe ndershmëria e folësit
+patos => një histori që prek
+: Tri rrugët punojnë më mirë bashkë.
+? Cili është argument i plotë?
+* Rruga duhet mbyllur për makinat, sepse pranë saj ka shkollë dhe trafiku i rrezikon fëmijët.
+- Rruga duhet mbyllur patjetër.
+- Rruga është shumë e gjatë, ka shkollë, ka dyqane, ka pemë dhe unë kaloj aty çdo ditë me shokët.
+- Kush nuk do ta mbyllë, nuk i do fëmijët.
+: Ka pohim, provë dhe lidhje.
+? “Që kur hapëm dritaren, notat janë rritur.” Çfarë duhet pyetur?
+* A ka një shkak tjetër?
+- Sa e madhe është dritarja?
+- Kush e hapi?
+- Çfarë ngjyre ka?
+: Radha në kohë nuk mjafton për shkak.
+?? A thotë: “Duhet më pak detyra shtëpie.” B përgjigjet: “Pra ti do që nxënësit të mos mësojnë fare!” Gabimi i B-së është
+* njeri prej kashte
+- thirrje te shumica
+- shkak i rremë
+- përgjithësim i nxituar
+: B sulmon një mendim që A nuk e tha.
+?? Cila fjali pranon kundërargumentin dhe e kthen në favor të tezës?
+* Uniforma kursen para, siç thonë mbrojtësit e saj, por kursimi nuk e justifikon humbjen e lirisë.
+- Uniforma është e keqe dhe kaq.
+- Mbrojtësit e uniformës nuk kuptojnë asgjë nga jeta e nxënësve dhe duhet të heshtin njëherë e mirë.
+- Disa e duan uniformën, disa jo.
+: Pjesa e drejtë pranohet, pastaj peshohet.
+?? “Të gjithë njerëzit gabojnë. Mësuesi është njeri. Pra mësuesi gabon.” Ky arsyetim është
+* i vlefshëm: përfundimi del nga dy pohimet
+- përgjithësim i nxituar, sepse flet për të gjithë
+- sulm ndaj mësuesit
+- dilemë e rreme
+: Është silogjizëm: nga e përgjithshmja te e veçanta.
+?? “Të gjithë zogjtë kanë pupla. Ky jastëk ka pupla. Pra është zog.” Pse nuk qëndron?
+* Pupla mund të kenë edhe gjëra që nuk janë zogj
+- Zogjtë nuk kanë pupla
+- Jastëku nuk ka pupla
+- Mungon një provë shkencore nga laboratori i zogjve
+: Rregulli nuk lexohet mbrapsht.
+
+# krahasimi-i-dy-teksteve | 12 | Leximi i teksteve | Krahasimi i dy teksteve | krahasim qendrim ton burim fakt opinion autor
+. Në nivel të lartë nuk mjafton ta kuptosh një tekst. Duhet të shohësh si dy autorë flasin për **të njëjtën gjë** në mënyra të ndryshme.
+. Mos i përmblidh njërin pas tjetrit. Krahasoji **pikë për pikë**.
+> Pesë pyetje për të dy: Cila është tema e përbashkët? Cili është qëndrimi i secilit? Me ç’prova? Me ç’ton? Për cilin lexues? Fjalët lidhëse: ndërsa, kurse, po ashtu, përkundrazi, të dy.
+~ Teksti 1 e quan zhurmën e qytetit “ndotje”, teksti 2 “muzikë”. Si e krahason?
++ Tema | E njëjtë: tingujt e qytetit.
++ Zgjedhja e fjalës | “Ndotje” gjykon, “muzikë” lavdëron.
++ Përfundimi me lidhëz | Ndërsa i pari ankohet, i dyti magjepset.
+= Të dy flasin për zhurmën, por fjalët e zgjedhura zbulojnë qëndrime të kundërta.
+! Dy tekste mund të mos bien dakord edhe kur faktet janë të njëjta. Dallo **faktin** nga **vlerësimi**.
+& Struktura e një përgjigjeje krahasuese | Fjali hyrëse me temën dhe dallimin kryesor. Pastaj një paragraf për qëndrimin, një për provat, një për tonin, gjithmonë me të dy tekstet brenda. Mbyllja thotë cili bind më shumë dhe pse.
+& Çfarë nuk thotë teksti | Heshtja është informacion. Kur një autor nuk e përmend koston ose kundërshtarët, pyet pse. Kjo quhet lexim kritik dhe shpesh dallon përgjigjen e shkëlqyer nga ajo e mirë.
+~ Teksti 1 sjell një shifër pa burim, teksti 2 përvojën e një banori me emër. Cila provë peshon më shumë?
++ Shifra | Duket e fortë, por pa burim nuk kontrollohet.
++ Përvoja | E besueshme për një rast, jo për të gjithë.
+= Asnjëra nuk mjafton vetëm: shifrës i duhet burimi, përvojës i duhen raste të tjera.
+" TEKSTI A. Sheshi i ri na ka ndryshuar jetën. Dje pashë tri breza në të njëjtin stol: gjyshen me kokrra luledielli, nënën me telefon, fëmijën me top. Dikur aty kalonin vetëm makina dhe ne kalonim me vrap. Po, humbëm ca vende parkimi, por fituam një vend ku të njihemi. Një qytet pa shesh është një shtëpi pa oborr. TEKSTI B. Pas mbylljes së rrugës, numri i klientëve në dyqanet e rrugicës anësore ra, thonë pesë nga tetë tregtarët që pyetëm. Bashkia njoftoi se do të matë trafikun për gjashtë muaj para se të vendosë. Deri atëherë askush nuk mund të thotë me siguri nëse sheshi e ka ndihmuar apo e ka dëmtuar zonën. Një gjë dihet: për parkim duhet një zgjidhje.
+? Cila është tema e përbashkët e dy teksteve?
+* Pasojat e sheshit të ri
+- Historia e bashkisë dhe e kryetarëve
+- Çmimet në dyqane
+- Lojërat e fëmijëve
+: Të dy flasin për ndryshimin që solli sheshi.
+? Cili është qëndrimi i tekstit A?
+* I favorshëm
+- Kundër
+- I pavendosur
+- Asnjanës, vetëm me shifra
+: “Na ka ndryshuar jetën”, “fituam”.
+? Si është toni i tekstit B?
+* I matur
+- Entuziast
+- Ironik
+- I zemëruar
+: “Askush nuk mund të thotë me siguri”.
+? Për cilën pikë bien dakord të dy tekstet?
+* Parkimi është bërë më i vështirë
+- Tregtarët e rrugicës kanë fituar më shumë
+- Sheshi duhet mbyllur
+- Fëmijët nuk luajnë më
+: A thotë “humbëm ca vende parkimi”, B “për parkim duhet një zgjidhje”.
+? Cila figurë është “Një qytet pa shesh është një shtëpi pa oborr”?
+* Metaforë
+- Hiperbolë
+- Onomatope
+- Pyetje retorike
+: Krahasim pa “si”.
+?? Cila është dobësia e provës në tekstin B?
+* Janë pyetur vetëm tetë tregtarë, dhe rënia nuk është matur
+- Nuk përmend asnjë burim, as tregtarët dhe as bashkinë
+- Përdor shumë metafora
+- Flet për një qytet tjetër
+: Tregtarët “thonë”; numri është i vogël.
+?? Çfarë **nuk** e përmend teksti A, edhe pse do ta dobësonte tezën e tij?
+* Tregtarët e rrugicës anësore
+- Makinat që kalonin aty dikur
+- Vendet e parkimit
+- Tri brezat në stol
+: Heshtja për ta duket vetëm kur lexon edhe tekstin B.
+?? Cila fjali krahason më mirë?
+* Ndërsa A mbështetet te një skenë e parë vetë, B sjell zërat e tregtarëve dhe pret matjen.
+- Teksti A flet për sheshin, për gjyshen dhe për stolin. Teksti B flet për dyqanet dhe për bashkinë.
+- A është më i bukur se B.
+- Të dy tekstet kanë fjali.
+: Vë përballë të njëjtin tipar, provat.
+?? Nga të dy tekstet së bashku, cili përfundim është i drejtë?
+* Sheshi është bërë vend takimi, por ndikimi te tregtia ende nuk dihet
+- Sheshi dështoi plotësisht dhe banorët kërkojnë t’u kthehet rruga e vjetër
+- Bashkia do ta heqë sheshin
+- Të gjithë tregtarët janë kundër
+: I vetmi që përdor saktë të dy burimet.
+
+# huazimet-dhe-pasurimi-i-leksikut | 12 | Përdorimi i gjuhës | Huazimet dhe pasurimi i fjalorit | latinizma turqizma greqizma anglicizma neologjizma pastrimi i gjuhes
+. Fjalori është si një qytet i vjetër: në themel fjalët tona, mbi to gurët që sollën fqinjët dhe pushtuesit.
+. “Mik” dhe “qytet” vijnë nga latinishtja, “çantë” nga turqishtja, “kompjuter” nga anglishtja. Sot të gjitha janë shqipe.
+> Burimet e fjalëve të reja: prejardhja dhe kompozimi me lëndë tonën (shtypës, ditëlindje), kuptimi i ri i një fjale të vjetër (miu i kompjuterit), huazimi. Huazimi pranohet kur mbush një mungesë, shmanget kur fjala shqipe ekziston.
+~ “Evenimenti” apo “ngjarja”?
++ Pyetja | A ka shqipja një fjalë të saktë?
++ Përgjigjja | Po, “ngjarje”.
+= Zgjidh “ngjarje”.
+! Jo çdo fjalë e huaj është e panevojshme. “Teatër”, “atom” dhe “demokraci” janë ndërkombëtare dhe nuk kanë pse të hiqen.
+& Fjala huazohet, pastaj bëhet e jona | Huazimi merr mbaresa shqipe: kompjuteri, kompjuterit, kompjuterë. Pas disa brezash folësi nuk e ndien më si të huaj. Prandaj gjuhëtarët dallojnë huazimet e vjetra, të rrënjosura, nga fjalët e huaja që sapo hyjnë.
+& Kalku | Ndonjëherë nuk marrim fjalën, por ndërtimin e saj, dhe e përkthejmë pjesë për pjesë: “rrokaqiell” ndjek modelin e gjuhëve të tjera, si anglishtja “skyscraper”. Duket krejt shqip, por ideja ka ardhur nga jashtë.
+~ Përmirëso: “Prezantova performancën time dhe mora feedback.”
++ “prezantova” | paraqita.
++ “performancën” | punën, rezultatin.
++ “feedback” | vlerësim, mendime.
+= Paraqita punën time dhe mora vlerësime.
+? Cila fjalë është formuar me lëndë shqipe?
+* ditëlindje
+- kompjuter
+- eveniment
+- feedback
+: Ditë dhe lindje.
+? Miu i kompjuterit e mori emrin me
+* zgjerim të kuptimit
+- huazim nga turqishtja
+- parashtesë
+- shkurtim
+: Një fjalë e vjetër mori një kuptim të ri.
+? Cilin huazim mund ta zëvendësojmë pa humbur asgjë?
+* eveniment
+- matematikë
+- televizion
+- temperaturë
+: Kemi fjalën “ngjarje”.
+? Si quhet përkthimi pjesë për pjesë i një fjale të huaj?
+* Kalk
+- Arkaizëm
+- Homonim
+- Dialektalizëm
+: Rrokaqiell është shembull.
+? Kur pranohet më lehtë një huazim?
+* Kur emërton diçka që nuk ka emër në shqip
+- Kur tingëllon bukur
+- Kur është më i gjatë
+- Kur e përdor një person i famshëm në televizor
+: Nevoja është kriteri i parë.
+?? Cila fjali është më e pastër dhe po aq e saktë?
+* Projekti u zbatua me sukses.
+- Projekti u implementua me sukses.
+- Projekti u realizua suksesivisht me implementim.
+- Projekti pati implementimin sukses.
+: “Zbatoj” e thotë saktësisht të njëjtën gjë.
+?? “Suksesivisht” do të thotë
+* njëra pas tjetrës
+- me sukses të plotë
+- pa pasur asnjë sukses
+- me shpejtësi të madhe
+: Fjalët e huaja shpesh përdoren gabim, sepse ngjajnë me të tjera.
+?? Një nxënës thotë: “Duhen hequr të gjitha fjalët me burim të huaj.” Cila është përgjigjja më e fortë?
+* Atëherë do të hiqnim edhe fjalë si “mik” dhe “qytet”
+- Fjalët e huaja janë gjithmonë më të bukura se tonat
+- Gjuha nuk ka rëndësi
+- Shqipja nuk ka fjalë të vetat
+: Shembulli tregon ku të çon rregulli po ta zbatosh deri në fund.
+
+#+ eseja-argumentuese
+& Paragrafi me pesë hapa | Pohimi, shpjegimi, shembulli, analiza e shembullit, lidhja me tezën. Hapi i katërt harrohet më shpesh: shembulli nuk flet vetë, ti duhet të thuash çfarë vërteton.
+& Hyrja që nuk është e zbrazët | Shmang “Që nga kohët e lashta njeriu…”. Nis me një rast konkret, një paradoks ose një pyetje të vërtetë, dhe arri te teza brenda tri a katër fjalish.
+~ Shkruaj një paragraf për tezën “Qyteti duhet të mbjellë më shumë pemë”.
++ Pohimi | Pemët e bëjnë verën të durueshme.
++ Shpjegimi | Hija dhe avullimi nga gjethet e freskojnë ajrin.
++ Shembulli | Në të njëjtën pasdite, stoli nën rrap është plot, ai në diell bosh.
++ Analiza | Njerëzit zgjedhin me këmbë: ku ka hije, ka jetë.
++ Lidhja | Prandaj pema nuk është zbukurim, por pjesë e rrugës.
+= Pesë fjali, një mendim i plotë
+?? Cili hap mungon? “Sporti mëson bashkëpunimin. Në futboll, për shembull, askush nuk fiton vetëm.”
+* Analiza dhe lidhja me tezën
+- Pohimi me të cilin nis paragrafi
+- Shembulli
+- Asgjë
+: Duhet thënë si kalon ky mësim nga fusha në jetë.
+?? Cila hyrje është më e fortë?
+* Çdo mëngjes, 25 nxënës hyjnë në klasë dhe 25 telefona hyjnë bashkë me ta.
+- Që nga kohët e lashta njeriu ka komunikuar në shumë mënyra të ndryshme dhe interesante.
+- Në këtë ese do të flas për telefonat.
+- Telefoni është një send shumë i rëndësishëm.
+: Rasti konkret të fut drejt te problemi.
+?? Teza jote është kundër reklamave për fëmijë. Cili kundërargument duhet marrë seriozisht?
+* Pa reklama, shumë programe falas për fëmijë do të mbylleshin
+- Fëmijëve u pëlqejnë ngjyrat
+- Disa reklama janë të shkurtra
+- Kush është kundër reklamave me siguri nuk ka televizor në shtëpi
+: Prek një pasojë të vërtetë, prandaj kërkon përgjigje.
+
+#+ kuptimet-e-fjaleve
+& Si zgjerohet kuptimi | Me metaforë, nga ngjashmëria: “koka” e gozhdës. Me metonimi, nga afërsia: “e gjithë salla duartrokiti”, pra njerëzit në sallë. Me sinekdokë, pjesa për të tërën: “dy duar pune” për një punëtor.
+& Ngjyrimi | Sinonimet ndryshojnë në ngjyrë dhe shkallë: “i kursyer” lavdëron, “dorështrënguar” qorton, edhe pse sjellja është e njëjtë. Zgjedhja e fjalës është tashmë një gjykim.
+?? “Lexova gjithë Migjenin.” Çfarë është “Migjeni” këtu?
+* Metonimi: autori për veprën
+- Metaforë: autori krahasohet me librin
+- Homonim: dy fjalë me një formë
+- Antonim: kuptim i kundërt
+: Lexohen librat, jo njeriu.
+?? Cila fjalë e tregon të njëjtën sjellje me ngjyrim pozitiv?
+* i vendosur
+- kokëfortë
+- kryeneç
+- inatçi
+: Të tjerat e qortojnë.
+?? Te cila fjali “gjuhë” është përdorur me kuptimin e parë, të organit?
+* Kafshova gjuhën duke ngrënë.
+- Flas dy gjuhë.
+- Gjuha e këpucës u gris.
+- Gjuhët e zjarrit arritën tavanin.
+: Të tjerat vijnë prej saj me afërsi ose ngjashmëri.
+
+#+ drejtshkrimi
+& z- apo s- në fillim | Parashtesa shkruhet z- para bashkëtingëlloreve të zëshme dhe s- para të shurdhërave: zbardh, zverdh, zgjat, por skuq. Dëgjo tingullin që vjen pas.
+& Bashkë apo ndaras | Bashkë: dyqind, dykatësh, mosmarrëveshje, asnjëherë. Ndaras: njëzet e pesë, për shembull, më tepër. Kur dy fjalë kanë krijuar një kuptim të vetëm, zakonisht janë ngjitur.
+~ Ndreq: “Skuqi e zverdhi, por spati asnjë mosmarveshje.”
++ “skuqi” dhe “zverdhi” | Të sakta: k e shurdhër, v e zëshme.
++ “spati” | Mohimi me apostrof: s’pati.
++ “mosmarveshje” | mosmarrëveshje, me rr dhe ë.
+= Skuqi e zverdhi, por s’pati asnjë mosmarrëveshje.
+?? Cila është e shkruar saktë?
+* zgjidh
+- sgjidh
+- zkuq
+- sbardh
+: gj është e zëshme, prandaj z-.
+?? Cila fjali është pa gabime?
+* S’e di ç’është, por s’më pëlqen.
+- Se di çfarë është, por s’më pëlqen.
+- S’e di se çështë, por s’më pëlqen.
+- S’e di ç’është, por s’më pëlqenë.
+: Apostrofi te s’ dhe ç’, dhe ë në vendin e vet.
+?? Si shkruhet numri 225 me fjalë?
+* dyqind e njëzet e pesë
+- dy qind e njëzet e pesë
+- dyqindenjëzetepesë
+- dyqind njëzetepesë
+: Qindëshet bashkë, pjesët e tjera ndaras me “e”.
+
+#+ mbiemri-dhe-peremri
+& Pse shqipja e thotë dy herë | Te “I dhashë Anës librin” trajta “i” përsërit “Anës”. Dhanorja në shqip e kërkon gjithmonë trajtën e shkurtër, prandaj “Dhashë Anës librin” është e gabuar. Kjo është një nga vetitë që shqipja e ndan me gjuhë të tjera të Ballkanit.
+& Trajtat e bashkuara | më + e: ma. të + e: ta. i + e: ia. na + e: na e. ju + e: jua. u + e: ua. “Ia” është për një person, “ua” për shumë.
+?? “U dhashë nxënësve librat.” Me trajta të bashkuara bëhet
+* Ua dhashë.
+- Ia dhashë.
+- I dhashë.
+- Jua dhashë.
+: Nxënësve është shumës, veta e tretë: u + i jep ua.
+?? Cila fjali i përdor drejt trajtat e shkurtra?
+* Tregojani historinë Benit.
+- Tregojeni historinë Benit.
+- Tregoni historinë Benit.
+- Tregojani Benin historinë.
+: Dhanorja kërkon trajtë, dhe kundrinori i shquar e merr me vete: i + e.
+?? Te “Ma tregoi gjyshja”, trajta “ma” bashkon
+* mua dhe atë
+- mua dhe ty
+- atij dhe atë
+- neve dhe ato
+: më (mua) + e (atë).
+
+#+ ideja-kryesore
+& Tema, ideja, teza | Tema është një emër (“vetmia”). Ideja kryesore është një fjali e plotë (“Vetmia mund të jetë edhe zgjedhje”). Teza është një ide që mund të kundërshtohet, prandaj duhet mbrojtur.
+& Përmbledhja me rregullin e tretës | Për çdo paragraf shkruaj një fjali. Bashkoji me lidhëza logjike (prandaj, megjithatë). Hiq shembujt, citimet dhe përsëritjet, pa shtuar mendimin tënd.
+?? Cila është ide kryesore, jo temë?
+* Loja u mëson fëmijëve të humbasin pa u thyer
+- Lojërat e fëmijëve në fshat dhe në qytet
+- Lojërat dje dhe sot në Shqipëri
+- Rreth lojës dhe kohës së lirë
+: Vetëm e para thotë diçka për temën.
+?? Një paragraf jep tri shembuj qytetesh që mbyllën qendrën për makinat dhe në fund thotë se ajri u pastrua. Fjalia kryesore është
+* në fund
+- në fillim
+- te shembulli i dytë
+- askund
+: Paragraf induktiv: nga rastet te përfundimi.
+?? Cila fjali nuk ka vend në një përmbledhje?
+* Unë mendoj se autori e tepron.
+- Autori mbron transportin publik.
+- Sipas tij, kostoja është e përballueshme.
+- Ai kërkon më shumë autobusë.
+: Gjykimi yt i takon komentit, jo përmbledhjes.

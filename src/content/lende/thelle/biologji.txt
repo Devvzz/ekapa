@@ -1,0 +1,739 @@
+// Niveli i lartë i biologjisë. Temat ndjekin programin e Maturës (QSHA) për klasat 10–12; shpjegimet dhe ushtrimet janë tonat.
+
+# enzimat-ne-thellesi | 11 | Diversiteti | Enzimat: qendra aktive, pH dhe frenuesit | enzime substrat temperature denatyrim frenues konkurrues katalizator
+. Pa enzima një vakt do të tretej në vite. Enzima është proteinë me një xhep, **qendrën aktive**, ku hyn vetëm substrati i duhur.
+. Modeli i sotëm quhet "përshtatje e induktuar": xhepi shtrëngohet pak rreth substratit, si doreza rreth dorës.
+> Enzima ul energjinë e aktivizimit dhe del e pandryshuar. Shpejtësia varet nga temperatura, pH, sasia e substratit dhe e enzimës. Mbi temperaturën optimale enzima **denatyrohet**.
+~ Pse shpejtësia rritet me substratin, por pastaj ndalet në një vlerë?
++ Pak substrat | Shumë qendra aktive janë bosh.
++ Shumë substrat | Të gjitha qendrat janë të zëna.
++ Përfundimi | Vetëm më shumë enzimë e rrit shpejtësinë.
+= Është arritur shpejtësia maksimale
+! I ftohti **nuk** e denatyron enzimën, vetëm e ngadalëson. Kur ngrohet, punon përsëri. Nxehtësia e madhe e prish përgjithmonë.
+& Dy lloje frenuesish | Konkurruesi i ngjan substratit dhe zë xhepin: mjafton shtimi i substratit për ta mundur. Jokonkurruesi lidhet diku tjetër dhe ia ndryshon formën enzimës: më shumë substrat nuk ndihmon. Shumë ilaçe janë frenues.
+& Frenimi nga produkti i fundit | Kur produkti i një zinxhiri grumbullohet, ai vetë bllokon enzimën e parë. Kështu qeliza nuk harxhon energji kot.
+~ Në grafik, me një frenues shpejtësia maksimale arrihet, por vetëm me shumë substrat. Ç'lloj frenuesi është?
++ Shpejtësia maksimale | Nuk ndryshon.
++ Shpjegimi | Substrati e mposht frenuesin.
+= Konkurrues
+? Enzima është zakonisht
+* proteinë
+- lipid
+- sheqer
+- vitaminë
+: Disa ARN veprojnë po ashtu si katalizatorë, por janë përjashtim.
+? Pepsina punon më mirë në pH
+* rreth 2
+- rreth 7
+- rreth 9
+- rreth 13
+: Në stomak ka acid klorhidrik.
+? Denatyrimi do të thotë
+* humbje e formës së proteinës
+- prishje e atomeve të proteinës
+- ngrirje e enzimës në temperaturë të ulët
+- rritje e shpejtësisë së reaksionit
+: Xhepi ndryshon dhe substrati nuk hyn më.
+? Amilaza zbërthen
+* amidonin
+- proteinat
+- yndyrat
+- ADN-në
+: Enzima mban emrin e substratit.
+? Katalizatori në fund të reaksionit
+* mbetet i pandryshuar
+- harxhohet
+- bëhet produkt
+- denatyrohet gjithmonë
+: Një molekulë enzime punon mijëra herë.
+?? Shpejtësia është 8 njësi në 20 °C dhe dyfishohet çdo 10 °C deri te 40 °C. Sa është në 40 °C?
+$ 32 | | 8*2^2
+: Dy dyfishime.
+?? Shtohet shumë substrat, por shpejtësia maksimale mbetet më e ulët se pa frenues. Frenuesi është
+* jokonkurrues
+- konkurrues i substratit
+- katalizator i dytë
+- koenzimë ndihmëse
+: Një pjesë e enzimave është nxjerrë jashtë pune.
+?? Enzimat e një bakteri nga burimet termale kanë optimum afër
+* 80 °C
+- 37 °C
+- 10 °C
+- 25 °C
+: Përshtatja; këto enzima përdoren në PCR.
+
+# nga-gjeni-te-proteina | 12 | Diversiteti | Nga gjeni te proteina, hap pas hapi | transkriptim translatim kodon antikodon mutacion arn intron ribozom
+. ADN-ja është libri origjinal që nuk del nga biblioteka. ARN-ja mesazhere është fotokopja që shkon te punishtja, **ribozomi**.
+. Çdo tri shkronja, një **kodon**, japin një aminoacid.
+> Dyfishimi: A–T, G–C. Transkriptimi: A→U, T→A, G→C, C→G. Translatimi: 3 baza = 1 aminoacid. Fillimi AUG, mbarimi UAA, UAG, UGA.
+~ Vargu shabllon i ADN-së është TAC GGA ATT. Shkruaj ARNm.
++ T→A, A→U, C→G | TAC bëhet AUG.
++ Vazhdo | GGA bëhet CCU, ATT bëhet UAA.
+= AUG CCU UAA: fillim, prolinë, fund
+! Në ARN nuk ka T, por U. Antikodoni i ARNt është plotësues i kodonit, jo i njëjtë me të.
+& Kodi është i tepërt, por jo i paqartë | Ka 4³ = 64 kodone për 20 aminoacide. Disa aminoacide kanë disa kodone, por një kodon jep vetëm një aminoacid. Kodi është pothuajse i njëjtë në të gjitha gjallesat, provë e origjinës së përbashkët.
+& Llojet e mutacioneve | Zëvendësimi mund të mos ndryshojë gjë, të ndryshojë një aminoacid (drapërocitoza) ose të krijojë kodon fundi. Heqja ose shtimi i një baze e zhvendos leximin dhe prish gjithçka pas saj.
+& Intronet | Te eukariotet ARNm e parë pritet: hiqen intronet, bashkohen ekzonet. Nga i njëjti gjen mund të dalin disa proteina.
+~ Një proteinë ka 150 aminoacide. Sa baza ka pjesa koduese e ARNm, me kodonin e fundit?
++ Aminoacidet | 150 × 3 = 450.
++ Kodoni i fundit | 3.
+= 453 baza
+? ADN-ja ka 30% adeninë. Sa % guaninë ka?
+$ 20 | % | (100-60):2
+: A = T = 30%, mbeten 40% për G dhe C.
+? Ku ndodh translatimi?
+* Në ribozom
+- Në bërthamë
+- Në lizozom
+- Në membranë
+: Ribozomi lexon ARNm.
+? Sa aminoacide jep një ARNm me 60 baza koduese, pa kodon fundi?
+$ 20 | | 60:3
+: Tri për secilin.
+? Kodoni fillestar është
+* AUG
+- UAA
+- GGG
+- TAC
+: Jep metioninën.
+? Heqja e një baze të vetme zakonisht
+* zhvendos gjithë leximin pas saj
+- nuk ndryshon gjë
+- ndryshon vetëm një aminoacid
+- e dyfishon proteinën
+: Kjo është arsyeja pse është e rëndë.
+?? Një fragment ADN-je dyvargëshe ka 1000 çifte bazash dhe 300 timina. Sa citozina ka?
+$ 700 | | (2000-600):2
+: 2000 baza, A + T = 600.
+?? Dyfishimi gjysmëkonservativ: pas 3 dyfishimesh nga një molekulë, sa molekula kanë ende një varg origjinal?
+$ 2 | | 2
+: Dy vargjet origjinale ndahen dhe mbeten në dy molekula nga tetë.
+?? Antikodoni i ARNt është GCA. Kodoni në ARNm është
+* CGU
+- GCA
+- CGT
+- UGC
+: Plotësuesi, me U në vend të T.
+?? Cili mutacion është më pak i dëmshëm?
+* Zëvendësimi që jep të njëjtin aminoacid
+- Heqja e një baze të vetme në fillim të gjenit
+- Krijimi i një kodoni fundi në mes të gjenit
+- Shtimi i dy bazave pranë fillimit të gjenit
+: Quhet mutacion i heshtur.
+
+# trashegimia-dihibride | 12 | Diversiteti | Kryqëzimi dihibrid, gjenet e lidhura dhe seksi | mendel kodominance alele e shumefishte grup gjaku lidhur me seksin rikombinim pedigre
+. Mendeli me një tipar jep 3 : 1. Me dy tipare njëherësh lojën e luajnë dy zare, dhe del **9 : 3 : 3 : 1**.
+. Jeta reale shton komplikime: alele që shfaqen të dyja, gjene në të njëjtin kromozom, gjene në X.
+> Gjene në kromozome të ndryshme trashëgohen pavarësisht: shumëzo probabilitetet. AaBb × AaBb jep 9 : 3 : 3 : 1. Gjenet e lidhura thyejnë rregullin; kryqkëmbimi i ndan ndonjëherë.
+~ AaBb × AaBb. Sa është shansi për fenotipin A_bb?
++ A_ | {3/4}.
++ bb | {1/4}.
++ Shumëzo | {3/4} × {1/4}.
+= {3/16}
+! Raporti 9 : 3 : 3 : 1 vlen vetëm kur gjenet janë në kromozome të ndryshme dhe ka dominancë të plotë.
+& Grupet e gjakut | Alelet Iᴬ dhe Iᴮ janë **kodominante**, i është recesive. Gjenotipet: A (IᴬIᴬ, Iᴬi), B (IᴮIᴮ, Iᴮi), AB (IᴬIᴮ), 0 (ii).
+& Trashëgimia e lidhur me X | Daltonizmi dhe hemofilia janë recesive në X. Djali (XY) e merr X-in nga nëna, prandaj mjafton një alel. Vajza duhet të ketë dy. Nëna bartëse: gjysma e djemve preken.
+& Largësia e gjeneve | Përqindja e rikombinantëve tregon sa larg janë gjenet në kromozom: 1% rikombinim = 1 centimorgan. Kështu u bënë hartat e para gjenetike.
+~ Nëna me grup A (Iᴬi) dhe babai me grup B (Iᴮi). Cilat grupe mund të kenë fëmijët?
++ Gametet | Nëna Iᴬ, i. Babai Iᴮ, i.
++ Bashko | IᴬIᴮ, Iᴬi, Iᴮi, ii.
+= AB, A, B dhe 0, secili 25%
+? AaBb jep sa lloje gametesh?
+$ 4 | | 2^2
+: AB, Ab, aB, ab.
+? Fëmija me grup 0 ka gjenotip
+* ii
+- Iᴬi
+- IᴬIᴮ
+- Iᴮi
+: Të dy alelet recesive.
+? Kryqëzimi analizues është me
+* homozigot recesiv
+- homozigot dominant
+- heterozigot
+- vetveten
+: Pasardhësit zbulojnë gjenotipin.
+? Nëna bartëse e daltonizmit, babai i shëndetshëm. Sa % e **djemve** preken?
+$ 50 | % | 50
+: X-i i nënës është me alelin në gjysmën e rasteve.
+? Aa × Aa. Sa % e pasardhësve janë heterozigotë?
+$ 50 | % | 50
+: 1 : 2 : 1.
+?? AaBbCc × AaBbCc. Shansi për aabbcc është 1 në
+$ 64 | | 4^3
+: ({1/4})³.
+?? Kryqëzimi analizues jep 45 : 45 : 5 : 5. Sa centimorganë larg janë gjenet?
+$ 10 | | 5+5
+: Rikombinantët 10%.
+?? Nënë me grup 0, baba me grup AB. Cili fëmijë është i **pamundur**?
+* me grup 0
+- me grup A
+- me grup B
+- të gjithë janë të mundur
+: Babai jep gjithmonë Iᴬ ose Iᴮ.
+?? Mashkull me hemofili dhe grua pa alelin. Sa % e **vajzave** janë bartëse?
+$ 100 | % | 100
+: Çdo vajzë merr X-in e babait.
+
+# evolucioni | 11 | Diversiteti | Evolucioni dhe seleksionimi natyror | darvin pershtatje specie mutacion hardi vajnberg fosil antibiotik
+. Askush nuk e ka planifikuar qafën e gjirafës. Mjaftojnë tri gjëra: **ndryshime**, **trashëgimi** dhe **mbijetesë e pabarabartë**.
+> Ndryshueshmëria (mutacione, rikombinim) → konkurrenca → të përshtaturit lënë më shumë pasardhës → alelet e tyre shtohen. Evoluon popullata, jo individi.
+~ Si lind rezistenca ndaj antibiotikëve?
++ Ndryshueshmëria | Në miliona baktere disa kanë rastësisht një mutacion mbrojtës.
++ Seleksionimi | Antibiotiku vret të tjerët.
++ Trashëgimia | Të mbijetuarit shumëzohen.
+= Popullata bëhet rezistente
+! Bakteret nuk "mësohen" me antibiotikun dhe nuk ndryshojnë sepse duan. Mutacioni ishte aty më parë; bari vetëm zgjodhi.
+& Provat | Fosilet me forma kalimtare, organet homologe (dora, krahu i lakuriqit, flatra e balenës kanë të njëjtat kocka), krahasimi i ADN-së, dhe evolucioni që e shohim drejtpërdrejt te bakteret.
+& Hardi-Vajnberg | Pa seleksionim, mutacion dhe migrim, shpeshtësitë mbeten: p² + 2pq + q² = 1. Është si vija zero e matjes: kur popullata nuk e ndjek, diçka po vepron.
+& Si lind një specie e re | Një pengesë (mal, det) ndan popullatën. Grupet ndryshojnë pavarësisht. Kur takohen përsëri dhe nuk japin pasardhës pjellorë, janë dy specie. Liqeni i Ohrit ka shumë specie që nuk gjenden gjetkë, pikërisht nga izolimi i gjatë.
+~ Një sëmundje recesive prek 1 në 10 000 veta. Sa % janë bartës?
++ q² | 0,0001, pra q = 0,01.
++ p | 0,99.
++ 2pq | 2 × 0,99 × 0,01 = 0,0198.
+= Afër 2%, rreth 1 në 50
+? Çfarë evoluon?
+* Popullata
+- Individi
+- Vetëm kafshët
+- Vetëm bakteret
+: Ndryshojnë shpeshtësitë e aleleve.
+? Krahu i lakuriqit dhe dora e njeriut janë organe
+* homologe
+- analoge
+- të kota
+- të njëjta
+: Origjinë e njëjtë, punë e ndryshme.
+? Burimi i aleleve krejt të reja është
+* mutacioni
+- mitoza
+- ushqimi
+- mjedisi vetë
+: Rikombinimi vetëm i përzien alelet ekzistuese.
+? Pse duhet mbaruar kura me antibiotik siç thotë mjeku?
+* Që të mos mbijetojnë bakteret më të forta
+- Që bari të mos prishet në kuti
+- Që trupi të fitojë imunitet të përhershëm
+- Që antibiotiku të vrasë edhe viruset
+: Dhe kurrë nuk merret antibiotik pa mjek.
+? Dy popullata të ndara nga një mal janë shembull i izolimit
+* gjeografik
+- stinor
+- gjenetik
+- morfologjik
+: Hapi i parë drejt specieve të reja.
+?? q = 0,2 në ekuilibrin Hardi-Vajnberg. Sa % janë heterozigotë?
+$ 32 | % | 2*0,8*0,2*100
+: 2pq.
+?? 36% e popullatës është homozigote recesive. Sa është p?
+$ 0,4 | | 1-√0,36
+: q = 0,6.
+?? Aleli i drapërocitozës mbetet i shpeshtë ku ka malarie, sepse
+* heterozigotët mbrohen nga malaria
+- sëmundja është e padëmshme
+- malaria e krijon alelin
+- nuk ka seleksionim
+: Përparësia e heterozigotit.
+
+# fotosinteza-dy-fazat | 12 | Ciklet | Fotosinteza: faza e dritës dhe cikli i Kalvinit | kloroplast tilakoid strome atp nadph klorofil fotolize faktor kufizues
+. Fotosinteza janë dy punishte. E para, në **tilakoide**, prodhon bateri të ngarkuara (ATP, NADPH). E dyta, në **stromë**, i përdor për të ndërtuar sheqer.
+> Faza e dritës: H₂O → O₂ + ATP + NADPH. Cikli i Kalvinit: CO₂ + ATP + NADPH → sheqer. Gjithsej: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.
+~ Nga vjen oksigjeni që nxjerr bima, nga CO₂ apo nga uji?
++ Eksperimenti | Bimës i jepet ujë me izotopin ¹⁸O.
++ Rezultati | ¹⁸O gjendet te O₂ i çliruar.
+= Nga uji (fotoliza)
+! "Faza e errët" nuk ndodh natën. Ajo nuk do dritë drejtpërdrejt, por do ATP dhe NADPH që vijnë nga drita.
+& Faza e dritës hap pas hapi | Drita ngre elektronet e klorofilit. Uji ndahet dhe i zëvendëson. Elektronet kalojnë në një zinxhir që pompon H⁺ brenda tilakoidit. H⁺ dalin përmes ATP-sintazës dhe e rrotullojnë si turbinë: lind ATP.
+& Cikli i Kalvinit | 1) Enzima rubisko lidh CO₂ me RuBP (5C). 2) Me ATP dhe NADPH formohet G3P (3C). 3) Shumica e G3P rikrijon RuBP. Për një glukozë duhen 6 CO₂, 18 ATP dhe 12 NADPH.
+& Faktori kufizues | Shpejtësinë e vendos faktori më i pakët: drita, CO₂ ose temperatura. Në serrat e Lushnjës rritja e CO₂ ndihmon vetëm kur ka dritë të mjaftueshme.
+~ Në grafik, me dritë të fortë shpejtësia nuk rritet më, por me më shumë CO₂ po. Cili ishte faktori kufizues?
++ Drita | E ngopur: më shumë nuk ndihmon.
++ CO₂ | Rritja jep efekt.
+= CO₂
+? Ku ndodh cikli i Kalvinit?
+* Në stromë
+- Në tilakoide
+- Në mitokondri
+- Në bërthamë
+: Strome është lëngu i kloroplastit.
+? Cilat janë produktet e fazës së dritës?
+* ATP, NADPH, O₂
+- glukozë dhe ujë
+- CO₂ dhe ATP
+- vetëm O₂
+: Dy të parat shkojnë te Kalvini.
+? Pse gjethet duken të gjelbra?
+* E pasqyrojnë dritën e gjelbër
+- E thithin më fort dritën e gjelbër
+- Kanë bakër në molekulën e klorofilit
+- Prodhojnë vetë dritë të gjelbër
+: Klorofili thith kryesisht të kuqen dhe blunë.
+? Sa CO₂ duhen për një glukozë?
+$ 6 | | 6
+: Glukoza ka 6 karbone.
+? Uji ndahet në
+* fazën e dritës
+- ciklin e Kalvinit
+- glikolizë
+- ciklin e Krebsit
+: Quhet fotolizë.
+?? Sa ATP duhen për 3 molekula glukozë?
+$ 54 | | 18*3
+: 18 për secilën.
+?? Fiket papritur drita. Në sekondat e para
+* shtohet produkti 3C dhe bie RuBP
+- shtohet RuBP dhe bie produkti 3C
+- shtohen njëkohësisht ATP dhe NADPH
+- asgjë nuk ndryshon në ciklin e Kalvinit
+: CO₂ ende lidhet, por pa ATP dhe NADPH cikli nuk e rikrijon RuBP.
+?? Një gjethe në errësirë lëshon 2 mg CO₂ në orë. Në dritë thith neto 8 mg në orë. Sa mg CO₂ fikson fotosinteza në orë?
+$ 10 | mg | 8+2
+: Frymëmarrja vazhdon edhe në dritë.
+
+# frymemarrja-ne-faza | 12 | Ciklet | Frymëmarrja qelizore: glikoliza, Krebsi, zinxhiri | mitokondri atp nadh piruvat fermentim oksigjen kreshta
+. Qeliza nuk e djeg sheqerin me flakë. E zbërthen me dhjetëra hapa të vegjël, që energjia të kapet si **ATP** dhe jo të ikë si nxehtësi.
+> Glikoliza (citoplazmë): glukozë → 2 piruvat, 2 ATP neto. Cikli i Krebsit (matriks): CO₂, NADH. Zinxhiri i elektroneve (kreshtat): O₂ → H₂O, shumica e ATP. Gjithsej rreth 30–32 ATP.
+~ Pse vdesim brenda pak minutash pa oksigjen?
++ Roli i O₂ | Merr elektronet në fund të zinxhirit.
++ Pa të | Zinxhiri bllokohet dhe NADH nuk zbrazet.
++ Pasoja | Krebsi ndalet, mbetet vetëm glikoliza.
+= Truri nuk mbijeton me aq pak ATP
+! CO₂ që nxjerrim nuk vjen nga oksigjeni që thithim. Ai vjen nga karboni i ushqimit; oksigjeni bëhet ujë.
+& Kemiosmoza | Zinxhiri pompon H⁺ në hapësirën mes membranave. Kur kthehen përmes ATP-sintazës, prodhohet ATP. I njëjti parim si te kloroplasti. Cianuri bllokon pikërisht këtë zinxhir.
+& Fermentimi | Pa O₂ NADH duhet zbrazur ndryshe. Muskuli bën laktat, majaja bën etanol dhe CO₂. Kështu fryhet buka. Fitohen vetëm 2 ATP për glukozë.
+& Koeficienti i frymëmarrjes | KF = {CO₂ e nxjerrë/O₂ e harxhuar}. Sheqernat 1, yndyrat rreth 0,7. Kështu dihet çfarë po "djeg" trupi.
+~ Për C₁₈H₃₆O₂ + 26O₂ → 18CO₂ + 18H₂O, gjej KF.
++ Zëvendëso | {18/26}.
+= ≈ 0,69, tipike për yndyrat
+? Ku ndodh glikoliza?
+* Në citoplazmë
+- Në matriksin e mitokondrit
+- Në kreshtat e mitokondrit
+- Në bërthamën e qelizës
+: Nuk do as mitokondri, as oksigjen.
+? Sa ATP neto jep fermentimi i një glukoze?
+$ 2 | | 2
+: Vetëm nga glikoliza.
+? Pranuesi i fundit i elektroneve është
+* oksigjeni
+- NADH
+- CO₂
+- piruvati
+: Prandaj formohet uji.
+? Glukoza ndahet në sa molekula piruvat?
+$ 2 | | 2
+: 6C bëhet 2 × 3C.
+? Majaja e fryn bukën me
+* CO₂
+- O₂
+- H₂
+- azot
+: Produkt i fermentimit alkoolik.
+?? Me 32 ATP aerob dhe 2 ATP anaerob, sa herë më shumë jep oksigjeni?
+$ 16 | herë | 32:2
+: {32/2}.
+?? KF = 0,85. Trupi po përdor
+* përzierje sheqernash dhe yndyrash
+- vetëm sheqerna, pa asnjë yndyrë
+- vetëm yndyra, pa asnjë sheqer
+- vetëm proteina nga muskujt
+: Mes 0,7 dhe 1.
+?? Qelizat e spermës dhe të zemrës kanë shumë
+* mitokondri
+- kloroplaste
+- bërthama
+- mure qelizore
+: Duan shumë ATP.
+
+# transporti-ne-membrane | 11 | Sistemet | Transporti përmes membranës | difuzion osmoze transport aktiv mozaik fluid potencial uji endocitoze
+. Membrana është roje kufiri: lejon disa të kalojnë lirisht, të tjerëve u kërkon derë, dhe për disa paguan energji.
+. Modeli i **mozaikut fluid**: dy shtresa fosfolipidesh ku notojnë proteinat.
+> Pasiv (pa ATP, nga më shumë te më pak): difuzion, difuzion i lehtësuar, osmozë. Aktiv (me ATP, kundër gradientit): pompat. Molekulat e mëdha: endocitozë dhe ekzocitozë. Uji shkon nga potenciali më i lartë te më i ulëti.
+~ Pse nuk duhet pirë uji i detit?
++ Përqendrimi | Uji i detit ka më shumë kripë se gjaku.
++ Osmoza | Uji del nga qelizat drejt zorrës dhe gjakut.
++ Veshka | Do edhe më shumë ujë për ta nxjerrë kripën.
+= Trupi humb më shumë ujë sesa merr
+! Në osmozë lëviz **uji**, jo kripa. Dhe shkon drejt anës me më shumë lëndë të tretur.
+& Pompa natrium-kalium | Për çdo ATP nxjerr 3 Na⁺ dhe fut 2 K⁺. Krijon ndryshimin elektrik që u duhet nervave. Harxhon rreth një të katërtën e energjisë së trupit në qetësi.
+& Potenciali i ujit | Ψ = Ψs + Ψp. Uji i pastër ka 0; lënda e tretur e bën negativ; presioni i murit e rrit. Për bimën me Ψs = −0,8 MPa dhe Ψp = 0,5 MPa: Ψ = −0,3 MPa.
+& Çfarë kalon vetë | Molekulat e vogla jopolare (O₂, CO₂, hormonet steroide) kalojnë drejtpërdrejt. Jonet dhe glukoza duan proteina transportuese.
+~ Qeliza A ka Ψ = −0,5 MPa, qeliza fqinje B ka −0,9 MPa. Ku shkon uji?
++ Krahaso | −0,5 > −0,9.
+= Nga A te B
+? Rruazat e kuqe në ujë të pastër
+* fryhen dhe plasin
+- tkurren dhe rrudhosen
+- nuk ndryshojnë formë
+- ndahen në dy qeliza
+: Nuk kanë mur qelizor si bimët.
+? Cili proces kërkon ATP?
+* Transporti aktiv
+- Difuzioni
+- Osmoza
+- Difuzioni i lehtësuar
+: Kundër gradientit.
+? O₂ hyn në qelizë me
+* difuzion të thjeshtë
+- një pompë që harxhon ATP
+- endocitozë me fshikëza
+- osmozë përmes membranës
+: I vogël dhe jopolar.
+? Si i kap makrofagu bakteret?
+* Me endocitozë
+- Me osmozë
+- Me ekzocitozë
+- Me difuzion
+: Membrana i rrethon.
+? Për çdo 3 Na⁺ që dalin, sa K⁺ hyjnë?
+$ 2 | | 2
+: Pompa Na/K.
+?? Ψs = −1,2 MPa, Ψp = 0,7 MPa. Sa është Ψ, në MPa?
+$ −0,5 | | -1,2+0,7
+: Mblidhen.
+?? Glukoza hyn me shpejtësi që nuk rritet më kur përqendrimi rritet shumë. Transporti është
+* i lehtësuar me proteina
+- difuzion i thjeshtë përmes lipideve
+- osmozë
+- endocitozë
+: Transportuesit janë ngopur, si enzimat.
+?? Një kub me brinjë 1 cm ndahet në kube me brinjë 0,1 cm. Sa herë rritet sipërfaqja gjithsej?
+$ 10 | herë | 1000*6*0,01:6
+: Prandaj qelizat janë të vogla.
+
+# transporti-te-bimet | 11 | Sistemet | Bimët: ksilema, floema dhe hormonet | transpirim goje kohezion auksine giberelin etilen fototropizem
+. Një dru 100 m i lartë e çon ujin në majë pa zemër dhe pa pompë. Motori është **Dielli**: gjethja avullon dhe tërheq gjithë kolonën.
+> Ksilema: ujë dhe kripëra, lart, qeliza të vdekura. Floema: sheqer, nga burimi te vendi i përdorimit, qeliza të gjalla. Transpirimi rritet me dritën, nxehtësinë dhe erën, zvogëlohet me lagështinë.
+~ Shpjego teorinë kohezion-tension.
++ Gjethja | Uji avullon nga gojëzat.
++ Tensioni | Krijohet tërheqje në ksilemë.
++ Kohezioni | Molekulat mbahen bashkë me lidhje hidrogjenore.
++ Adezioni | Ngjiten edhe në murin e enës.
+= Kolona e ujit ngrihet pa u këputur
+! Bima nuk ushqehet me "ushqim nga toka". Nga toka merr ujë dhe kripëra; masën e ndërton me CO₂.
+& Si hapen gojëzat | Qelizat mbyllëse pompojnë K⁺ brenda, uji i ndjek me osmozë, qelizat fryhen dhe goja hapet. Në thatësirë hormoni ABA e nxjerr K⁺ dhe goja mbyllet.
+& Hormonet | Auksina zgjat qelizat në anën me hije: bima kthehet nga drita. Giberelina zgjat kërcellin dhe nis mbirjen. Etileni pjek frutat: një mollë e pjekur i piqet edhe të tjerat në qese.
+& Rryma nën presion në floemë | Te gjethja sheqeri hyn në floemë, uji e ndjek, presioni rritet. Te rrënja sheqeri del, presioni bie. Lëngu rrjedh nga presioni i lartë te i ulëti.
+~ Një degë me gjethe humb 12 ml ujë në 3 orë pa erë dhe 30 ml në 3 orë me erë. Sa herë më i shpejtë është transpirimi me erë?
++ Shpejtësitë | 4 dhe 10 ml në orë.
+= 2,5 herë
+? Ksilema çon
+* ujë dhe kripëra
+- sheqer
+- hormone kafshësh
+- oksigjen
+: Nga rrënja lart.
+? Ku hyn CO₂ në gjethe?
+* Nga gojëzat
+- Nga rrënja
+- Nga floema
+- Nga kutikula e trashë
+: Dhe nga aty humb edhe uji.
+? Hormoni që pjek frutat është
+* etileni
+- auksina
+- insulina
+- giberelina
+: Është gaz.
+? Kur transpirimi është më i shpejtë?
+* Ditë e nxehtë, e thatë, me erë
+- Natë e ftohtë, e lagësht, pa erë
+- Ditë e freskët, me mjegull dhe shi
+- Ditë e lagësht, me re dhe pa erë
+: Gradienti i avullit është më i madh.
+? Bima përkulet drejt dritës, sepse auksina
+* grumbullohet në anën me hije
+- grumbullohet në anën me dritë
+- shkatërron qelizat
+- ndalet kudo
+: Ana me hije zgjatet më shumë.
+?? Hiqet një unazë lëvoreje (me floemën) rreth trungut. Pas disa javësh
+* sheqeri grumbullohet mbi unazë dhe rrënja uritet
+- gjethet thahen menjëherë, sepse nuk u vjen më ujë nga rrënja
+- uji ndalet dhe rrënja mbushet me sheqer
+- sheqeri grumbullohet poshtë unazës, te rrënja
+: Ksilema është më brenda dhe vazhdon punën.
+?? Kaktusi i hap gojëzat natën, që të
+* humbë më pak ujë
+- marrë më shumë dritë
+- thithë oksigjen
+- ngrohet
+: CO₂ ruhet si acid dhe përdoret ditën.
+?? Një gjethe ka 250 gojëza në mm². Sa milionë ka një gjethe 40 cm²?
+$ 1 | | 250*4000:1000000
+: 40 cm² janë 4000 mm².
+
+# impulsi-nervor | 12 | Sistemet | Impulsi nervor dhe sinapsi | neuron akson potencial veprimi natrium kalium mielin neurotransmetues refleks
+. Mendimi yt lëviz si rrymë, por jo si në tel: është një **valë jonesh** që hyjnë e dalin nga membrana.
+> Në qetësi: −70 mV (brenda negativ). Depolarizimi: hyn Na⁺, deri +30 mV. Ripolarizimi: del K⁺. Pragu rreth −55 mV: ose gjithçka, ose asgjë. Mielina e bën impulsin të kërcejë dhe të shpejtohet.
+~ Si dallon truri një prekje të lehtë nga një e fortë, kur impulset janë njësoj?
++ Ose gjithçka, ose asgjë | Madhësia nuk ndryshon.
++ Shpeshtësia | Ngacmimi i fortë jep më shumë impulse në sekondë.
++ Numri | Aktivizohen më shumë neurone.
+= Me shpeshtësinë dhe numrin e neuroneve
+! Impulsi nuk kalon si shkëndijë nga neuroni te neuroni. Te sinapsi kalon **kimikisht**, me neurotransmetues.
+& Te sinapsi | Impulsi hap kanalet e Ca²⁺. Vezikulat derdhin neurotransmetuesin me ekzocitozë. Ai lidhet me receptorët dhe hap Na⁺ në neuronin tjetër. Pastaj zbërthehet ose rithithet. Sinapsi lejon kalim vetëm në një drejtim.
+& Ku veprojnë substancat | Nikotina imiton acetilkolinën. Kafeina bllokon receptorët e lodhjes. Shumë helme insektesh bllokojnë enzimën që e zbërthen acetilkolinën. Drogat e mashtrojnë sistemin e shpërblimit dhe krijojnë varësi.
+& Harku refleks | Receptor → neuron ndijor → palca kurrizore → neuron lëvizës → muskul. Dora tërhiqet para se truri ta ndiejë dhimbjen.
+~ Impulsi me mielinë shkon 100 m/s, pa mielinë 1 m/s. Sa kohë duhet për 1 m në secilin rast?
++ Me mielinë | {1/100} s = 10 ms.
++ Pa mielinë | {1/1} s = 1000 ms.
+= 10 ms dhe 1000 ms
+? Në depolarizim hyjnë jonet
+* Na⁺
+- K⁺
+- Cl⁻
+- Ca²⁺ nga gjaku
+: Brendësia bëhet pozitive.
+? Potenciali i qetësisë është afërsisht
+* −70 mV
+- +70 mV
+- 0 mV
+- −700 mV
+: Brenda është negativ.
+? Pjesa që merr sinjalet nga neuronet e tjera është
+* dendriti
+- aksoni
+- mielina
+- sinapsi
+: Aksoni i çon më tej.
+? Neurotransmetuesi del me
+* ekzocitozë
+- osmozë
+- mitozë
+- fagocitozë
+: Vezikulat bashkohen me membranën.
+? Sistemi që të përgatit për rrezik është
+* simpatiku
+- parasimpatiku
+- tretësi
+- limfatik
+: Zemra shpejtohet, bebëzat zgjerohen.
+?? Nga −70 mV në +30 mV ndryshimi është
+$ 100 | mV | 30+70
+: 30 − (−70).
+?? Në sklerozën e shumëfishtë dëmtohet mielina. Pasoja është
+* impulset ngadalësohen ose ndalen
+- impulset udhëtojnë më shpejt se zakonisht
+- zhduken të gjitha sinapset
+- gjaku mpikset në tru
+: Prandaj ka probleme me lëvizjen dhe shikimin.
+?? Periudha refraktare zgjat 2 ms. Sa impulse në sekondë mund të kalojnë më së shumti?
+$ 500 | | 1000:2
+: {1000/2}.
+
+# homeostaza-dhe-sheqeri | 12 | Sistemet | Homeostaza: sheqeri në gjak dhe diabeti | insuline glukagon pankreas feedback negativ temperature hipotalamus hipofize
+. Trupi yt është si një shtëpi me termostat: kur diçka largohet nga vlera e duhur, nis një mekanizëm që e kthen. Kjo është **lidhja e kundërt negative**.
+> Sheqeri lart → insulina (qelizat β) → glukoza hyn në qeliza dhe ruhet si glikogjen. Sheqeri poshtë → glukagoni (qelizat α) → mëlçia lëshon glukozë.
+~ Çfarë ndodh 30 minuta pas një vakti me bukë?
++ Rritja | Glukoza në gjak rritet.
++ Sinjali | Pankreasi lëshon insulinë.
++ Efekti | Muskujt e thithin, mëlçia ruan glikogjen.
++ Mbyllja | Sheqeri bie dhe insulina pakësohet.
+= Vlera kthehet te normalja
+! Glukagoni, glikogjeni dhe glukoza janë tri gjëra: hormoni, rezerva dhe sheqeri.
+& Dy diabetet | Tipi 1: imuniteti shkatërron qelizat β, nuk ka insulinë; duhet insulinë gjithë jetën. Tipi 2: qelizat nuk i binden insulinës; ndihmojnë lëvizja, ushqimi dhe ilaçet. Etja dhe urinimi i shpeshtë janë shenja për të shkuar te mjeku.
+& Hipotalamusi dhe hipofiza | Hipotalamusi është drejtori, hipofiza zëvendësi. TRH → TSH → tiroksina. Kur tiroksina mjafton, ajo vetë frenon hipotalamusin. ADH mban ujin, oksitocina ndihmon lindjen.
+& Lidhja e kundërt pozitive | E rrallë: e shton ndryshimin në vend që ta frenojë. Gjatë lindjes shtrëngimet shtojnë oksitocinën, dhe oksitocina shton shtrëngimet, deri te lindja.
+~ Pse një diabetik ka sheqer në urinë?
++ Filtrimi | Glukoza kalon në tubin e veshkës.
++ Rithithja | Transportuesit janë të kufizuar.
++ Tepricë | Mbi rreth 10 mmol/L nuk mjaftojnë.
+= Pjesa e tepërt del me urinë dhe merr ujë me vete
+? Insulina prodhohet në
+* pankreas
+- mëlçi
+- veshkë
+- hipofizë
+: Në ishujt e Langerhansit.
+? Kur ke ftohtë trupi
+* dridhet dhe ngushton enët e lëkurës
+- djersitet dhe i qetëson të gjithë muskujt
+- zgjeron enët e lëkurës dhe djersitet
+- e ndal djegien e sheqernave në muskuj
+: Prodhon nxehtësi dhe humb më pak.
+? Rezerva e glukozës në mëlçi është
+* glikogjeni
+- amidoni
+- celuloza
+- glukagoni
+: Amidoni është te bimët.
+? Tiroksina e lartë frenon TSH-në. Kjo është lidhje e kundërt
+* negative
+- pozitive
+- asnjanëse
+- e rastësishme
+: E ndal veten.
+? Hormoni i ujit (ADH) vepron te
+* veshka
+- mushkëria
+- stomaku
+- syri
+: E bën urinën më të përqendruar.
+?? Sheqeri para është 5 mmol/L, pas vaktit 8 mmol/L. Me sa % u rrit?
+$ 60 | % | 3:5*100
+: {3/5}.
+?? Një person ka insulinë të lartë dhe sheqer të lartë. Ka gjasa të jetë
+* tipi 2
+- tipi 1
+- i shëndetshëm
+- pa pankreas
+: Insulina ka, por qelizat nuk përgjigjen. Diagnozën e vë vetëm mjeku.
+?? Humbja e ujit nga djersa rrit ADH. Urina bëhet
+* më e pakët dhe më e përqendruar
+- më e shumtë dhe më e holluar
+- më e shumtë dhe pa ngjyrë
+- e njëjtë si më parë
+: Uji rithithet.
+
+# riprodhimi-dhe-zhvillimi | 11 | Sistemet | Riprodhimi i njeriut dhe hormonet e tij | vezore testikuj ovulacion spermatogjeneze ovogjeneze cikli menstrual pllenim placente
+. Një njeri i ri nis nga një qelizë e vetme, **zigota**. Para saj, dy procese përgatisin gametet me gjysmën e kromozomeve.
+> Spermatogjeneza: 1 qelizë → 4 spermatozoide, vazhdimisht nga puberteti. Ovogjeneza: 1 qelizë → 1 vezë (plus trupa polarë). Cikli rreth 28 ditë: FSH rrit folikulin, estrogjeni ndërton mukozën, LH shkakton ovulacionin, progesteroni e mban.
+~ Pse ndalet menstruacioni në shtatzëni?
++ Embrioni | Lëshon hormonin hCG.
++ Trupi i verdhë | Vazhdon progesteronin.
++ Mukoza | Nuk bie.
+= hCG është edhe ajo që gjen testi i shtatzënisë
+! Gjaku i nënës dhe i fëmijës **nuk** përzihen. Në placentë shkëmbejnë lëndë përmes një membrane të hollë.
+& Pllenimi | Ndodh në tubin e Fallopit. Kur hyn spermatozoidi i parë, membrana e vezës ndryshon dhe i ndal të tjerët. Bashkohen dy bërthama me 23 kromozome: 46.
+& Binjakët | Identikë: një zigotë që ndahet. Vëllazërorë: dy vezë, dy spermatozoide; ngjajnë si çdo vëlla e motër.
+& Çfarë kalon në placentë | Oksigjeni, ushqimi dhe antitrupat, por edhe alkooli, nikotina dhe disa viruse. Prandaj në shtatzëni nuk ka sasi alkooli të sigurt.
+~ Cikli është 28 ditë. Kur pritet ovulacioni?
++ Faza e dytë | Zgjat rreth 14 ditë.
++ Njehso | 28 − 14.
+= Rreth ditës 14; në jetën reale ndryshon nga gruaja te gruaja dhe nga muaji te muaji
+? Sa kromozome ka veza e njeriut?
+$ 23 | | 46:2
+: Haploide.
+? Ovulacionin e nis rritja e
+* LH
+- insulinës
+- ADH
+- tiroksinës
+: Kulmi i LH.
+? Ku ndodh zakonisht pllenimi?
+* Në tubin e Fallopit
+- Në brendësi të mitrës
+- Në vezore, para ovulimit
+- Në placentën e formuar
+: Pastaj embrioni udhëton drejt mitrës.
+? Nga një spermatocit i parë dalin
+$ 4 | | 4
+: Dy ndarje mejotike.
+? Seksin e foshnjës e vendos kromozomi i
+* spermatozoidit
+- vezës së ovuluar
+- placentës
+- mitrës
+: Veza jep gjithmonë X.
+?? 20 ovocite dhe 20 spermatocite të para. Sa gamete funksionale dalin gjithsej?
+$ 100 | | 20+80
+: 20 vezë dhe 80 spermatozoide.
+?? Progesteroni bie papritur në fund të ciklit. Çfarë ndodh?
+* Mukoza shkëputet
+- Ndodh ovulacion
+- Rritet LH menjëherë
+- Zhduket vezorja
+: Kështu nis cikli i ri.
+?? Zigota ndahet çdo 20 orë. Sa qeliza ka pas 80 orësh?
+$ 16 | | 2^4
+: Katër ndarje.
+
+# energjia-ne-ekosistem | 11 | Ndërveprimet | Energjia dhe ciklet e lëndës në ekosistem | nivel trofik efikasitet piramide biomase karbon azot eutrofikim
+. Pse ka shumë bar, më pak lepuj dhe fare pak dhelpra? Sepse në çdo hap humbet rreth **90%** e energjisë.
+. Energjia rrjedh dhe humbet; lënda rrotullohet dhe kthehet.
+> Efikasiteti = {energjia e nivelit/energjia e nivelit më poshtë} × 100%, zakonisht rreth 10%. Karboni: fotosinteza e merr, frymëmarrja dhe djegia e kthejnë. Azoti: bakteret e lidhin, bimët e përdorin, bakteret e kthejnë në ajër.
+~ Bari ka 20 000 kJ, lepujt 1800 kJ, dhelpra 180 kJ. Gjej efikasitetet.
++ Bar → lepur | {1800/20 000} = 9%.
++ Lepur → dhelpër | {180/1800} = 10%.
+= 9% dhe 10%
+! Piramida e numrave mund të jetë e përmbysur (një lis ushqen mijëra insekte), por ajo e energjisë **kurrë**.
+& Ku shkon energjia | Frymëmarrja dhe nxehtësia, lëvizja, pjesët që nuk hahen (rrënjë, kocka), jashtëqitjet. Prandaj një hektar grurë ushqen shumë më tepër njerëz sesa një hektar për mish.
+& Cikli i azotit | Lidhja: N₂ → NH₃ (rizobiumet te bishtajoret). Nitrifikimi: NH₄⁺ → NO₂⁻ → NO₃⁻. Bimët marrin NO₃⁻. Denitrifikimi: NO₃⁻ → N₂. Prandaj fermeri ndërron grurin me jonxhë.
+& Eutrofikimi | Plehu shkon në liqen → algat shpërthejnë → vdesin → bakteret që i zbërthejnë harxhojnë O₂ → peshqit ngordhin. Është rrezik real për liqenet dhe lagunat.
+~ Një person do 10 000 kJ në ditë. Sa kJ bimë duhen kur ha vetëm mish lope (efikasitet 10%)?
++ Lopa | 10 000 kJ mish.
++ Bimët | {10 000/0,1}.
+= 100 000 kJ, 10 herë më shumë
+? Kush e lidh azotin e ajrit te rrënjët e fasules?
+* Bakteret
+- Kërpudhat
+- Algat
+- Insektet
+: Rizobiumet në nyja.
+? Prodhuesit kanë 50 000 kJ, efikasiteti 10%. Sa kanë konsumatorët parësorë?
+$ 5000 | kJ | 50000*0,1
+: 10%.
+? Zbërthyesit janë kryesisht
+* baktere dhe kërpudha
+- bimë
+- grabitqarë
+- viruse
+: E kthejnë lëndën në tokë.
+? Cili proces e **ul** CO₂ në ajër?
+* Fotosinteza
+- Frymëmarrja
+- Djegia e naftës
+- Kalbja
+: Prandaj pyjet janë të rëndësishëm.
+? Eutrofikimi nis nga teprica e
+* lëndëve ushqyese
+- oksigjenit të tretur
+- klorurit të natriumit
+- peshqve grabitqarë
+: Nitratet dhe fosfatet.
+?? Bimët 80 000 kJ, efikasiteti 10% në çdo hap. Sa kJ arrin konsumatori i tretë?
+$ 80 | kJ | 80000*0,1^3
+: Tre hapa.
+?? Në shembullin me grabitqar e pre, kur preja pakësohet, grabitqari
+* pakësohet pak më vonë
+- shtohet menjëherë pas saj
+- nuk ndryshon fare në numër
+- pakësohet shumë para saj
+: Lëkundjet janë me vonesë.
+?? U kapën dhe u shënuan 40 peshq. Më vonë nga 50 të kapur, 10 kishin shenjë. Sa peshq ka afërsisht liqeni?
+$ 200 | | 40*50:10
+: {40/N} = {10/50}.
+
+#+ imuniteti
+& Dy ushtritë e imunitetit specifik | Limfocitet B prodhojnë **antitrupa** (imuniteti humoral). Limfocitet T vrasëse shkatërrojnë qelizat e infektuara; T ndihmëse komandojnë të dyja. HIV-i sulmon pikërisht T ndihmëse, prandaj bie gjithë mbrojtja.
+& Struktura e antitrupit | Forma Y: dy krahë të ndryshueshëm që lidhin antigjenin, si çelës në bravë, dhe një bisht konstant që thërret fagocitet.
+& Vaksina dhe imuniteti i grupit | Vaksina lë qeliza kujtese pa sëmundje. Kur një i sëmurë infekton mesatarisht R veta, duhet imune të paktën 1 − {1/R} e popullsisë.
+~ Për fruthin R është rreth 15. Sa % duhen imunë?
++ Formula | 1 − {1/15}.
+= ≈ 93%, prandaj mbulimi me vaksinë duhet të jetë shumë i lartë
+?? Për R = 4, sa % e popullsisë duhet imune?
+$ 75 | % | (1-1:4)*100
+: 1 − {1/4}.
+?? Antitrupat që foshnja merr nga qumështi i nënës japin imunitet
+* pasiv, që zgjat pak
+- aktiv, për gjithë jetën
+- jospecifik
+- asnjë
+: Trupi i foshnjës nuk i prodhon vetë.
+?? Pse përgjigjja e dytë ndaj të njëjtit virus është më e shpejtë?
+* Ka qeliza kujtese
+- Virusi është më i dobët
+- Ka më shumë rruaza të kuqe
+- Temperatura është më e ulët
+: Këtë përdor vaksina.
+
+#+ zemra-dhe-gjaku
+& Cikli kardiak dhe EKG | Vala P: tkurren veshoret. Kompleksi QRS: tkurren barkushet. Vala T: barkushet qetësohen. Ritmin e nis nyja sinoatriale, "stimuluesi" natyror.
+& Pse sistem i dyfishtë | Gjaku kalon dy herë në zemër: presion i ulët drejt mushkërive (që të mos dëmtohen hojëzat) dhe i lartë drejt trupit. Prandaj muri i barkushes së majtë është më i trashë.
+& Kurba e hemoglobinës | Ajo merr lehtë O₂ në mushkëri dhe e lëshon te muskuli. CO₂ dhe aciditeti e shtojnë lëshimin (efekti Bohr): pikërisht ku punohet shumë jepet më shumë oksigjen.
+~ Rrahjet janë 70 në minutë, vëllimi i një rrahjeje 80 ml. Sa litra pompon zemra në minutë?
++ Shumëzo | 70 × 80 = 5600 ml.
+= 5,6 litra: pothuajse gjithë gjaku i trupit
+?? Në sforcim: 180 rrahje, 120 ml. Sa litra në minutë?
+$ 21,6 | litra | 180*120:1000
+: Afër 4 herë më shumë.
+?? Në EKG mungon vala P. Problemi është te
+* veshoret
+- barkushet
+- valvulat e aortës
+- mushkëritë
+: P tregon tkurrjen e veshoreve. Diagnozën e vë mjeku.
+?? Në EKG largësia mes dy QRS është 0,75 s. Sa rrahje në minutë?
+$ 80 | | 60:0,75
+: {60/0,75}.

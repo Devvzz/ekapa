@@ -1,0 +1,845 @@
+// Matematikë: temat dhe radha sipas programeve orientuese PKAB dhe Matura Shtetërore 2026-2027 (QSHA).
+
+# bashkesite | 6 | Numri | Bashkësitë | prerja bashkimi diagrami venit element
+. Në një klasë, disa nxënës luajnë futboll dhe disa basketboll. Secili grup është një **bashkësi**, dhe çdo nxënës është një **element** i saj.
+. Bashkësinë e shkruajmë me kllapa gjarpëruese ose e vizatojmë me një rreth (diagrami i Venit). Elementet nuk përsëriten.
+> **Prerja** A ∩ B ka vetëm elementet që janë në të dyja bashkësitë. **Bashkimi** A ∪ B ka të gjitha elementet, por secilin vetëm një herë.
+~ A = {2; 4; 6} dhe B = {4; 6; 8}. Gjej prerjen dhe bashkimin.
++ Prerja | Kërkojmë numrat që janë edhe te A, edhe te B: janë 4 dhe 6.
++ Bashkimi | Marrim të gjithë numrat dhe i shkruajmë të përbashkëtit vetëm një herë: 2, 4, 6, 8.
+= A ∩ B = {4; 6} dhe A ∪ B = {2; 4; 6; 8}
+! Te bashkimi mos i shkruaj dy herë elementet e përbashkëta. {2; 4; 4; 6} nuk është e saktë.
+? A = {1; 3; 5} dhe B = {3; 5; 7}. Cila është A ∩ B?
+* {3; 5}
+- {1; 3; 5; 7}
+- {1; 7}
+- {3}
+: Vetëm 3 dhe 5 janë në të dyja bashkësitë.
+? A = {1; 2; 3} dhe B = {3; 4}. Sa elemente ka A ∪ B?
+$ 4 | | 3+2-1
+: Bashkimi është {1; 2; 3; 4}. Numri 3 shkruhet vetëm një herë.
+? 12 nxënës luajnë futboll, 9 luajnë basketboll dhe 4 luajnë të dyja. Sa nxënës luajnë të paktën një sport?
+$ 17 | | 12+9-4
+: 12 + 9 = 21, por 4 nxënës i numëruam dy herë, prandaj i zbresim: 21 − 4 = 17.
+? Çfarë do të thotë 5 ∈ A?
+* 5 është element i bashkësisë A
+- 5 nuk është në bashkësinë A
+- A ka 5 elemente
+- 5 është më i madh se A
+: Shenja ∈ lexohet “është element i”.
+? Lidh simbolin me kuptimin.
+∩ => prerja
+∪ => bashkimi
+⊂ => nënbashkësi
+∅ => bashkësi boshe
+: Prerja merr të përbashkëtat, bashkimi i merr të gjitha.
+
+# pjesetuesit-dhe-shumefishat | 6 | Numri | Pjesëtuesit, shumëfishat dhe numrat e thjeshtë | pmp shvp faktore te thjeshte zberthimi
+. 12 karamele mund t’i ndajmë njësoj mes 1, 2, 3, 4, 6 ose 12 fëmijëve. Këta numra janë **pjesëtuesit** e 12-s.
+. **Numri i thjeshtë** ka vetëm dy pjesëtues: 1 dhe veten. Të tillë janë 2, 3, 5, 7, 11, 13.
+> PMP është pjesëtuesi më i madh i përbashkët. SHVP është shumëfishi më i vogël i përbashkët. I gjejmë duke zbërthyer numrat në faktorë të thjeshtë.
+~ Gjej PMP dhe SHVP të numrave 12 dhe 18.
++ Zbërthe | 12 = 2 × 2 × 3 dhe 18 = 2 × 3 × 3.
++ PMP | Marrim vetëm faktorët e përbashkët: 2 × 3 = 6.
++ SHVP | Marrim çdo faktor aq herë sa shfaqet më shumë: 2 × 2 × 3 × 3 = 36.
+= PMP = 6 dhe SHVP = 36
+! Numri 1 nuk është i thjeshtë, sepse ka vetëm një pjesëtues.
+? Cili numër është i thjeshtë?
+* 13
+- 9
+- 15
+- 21
+: 13 pjesëtohet vetëm me 1 dhe me 13. Të tjerët pjesëtohen me 3.
+? Sa është PMP i numrave 20 dhe 30?
+$ 10 | | 2*5
+: 20 = 2 × 2 × 5 dhe 30 = 2 × 3 × 5. Të përbashkët janë 2 dhe 5.
+? Sa është SHVP i numrave 4 dhe 6?
+$ 12 | | 2*2*3
+: Shumëfishat e 4-s janë 4, 8, 12; të 6-s janë 6, 12. I pari i përbashkët është 12.
+? Cili është zbërthimi i 28 në faktorë të thjeshtë?
+* 2 × 2 × 7
+- 4 × 7
+- 2 × 14
+- 2 × 3 × 7
+: 4 dhe 14 nuk janë të thjeshtë. 2 × 2 × 7 = 28.
+? Një autobus niset çdo 10 minuta, një tjetër çdo 15 minuta. U nisën bashkë. Pas sa minutash nisen përsëri bashkë?
+$ 30 | minuta | 2*3*5
+: Kërkojmë SHVP të 10 dhe 15, që është 30.
+
+# fuqite-dhe-rrenjet | 8 | Numri | Fuqitë dhe rrënjët | eksponent baza rrenja katrore kubike
+. 2 × 2 × 2 × 2 e shkruajmë më shkurt 2⁴. Numri 2 është **baza**, numri 4 është **eksponenti**: tregon sa herë përsëritet baza.
+. Veprimi i kundërt është rrënja. √25 = 5, sepse 5 × 5 = 25.
+> Kur baza është e njëjtë: aᵐ × aⁿ = aᵐ⁺ⁿ dhe aᵐ : aⁿ = aᵐ⁻ⁿ. Gjithmonë a⁰ = 1 (kur a nuk është 0) dhe a⁻ⁿ = {1/aⁿ}.
+~ Thjeshto 2³ × 2⁴ : 2⁵.
++ Shumëzimi | Mbledhim eksponentët: 3 + 4 = 7, pra kemi 2⁷.
++ Pjesëtimi | Zbresim eksponentët: 7 − 5 = 2, pra kemi 2².
++ Llogarit | 2² = 4.
+= 2³ × 2⁴ : 2⁵ = 4
+! 2³ nuk është 2 × 3 = 6. Është 2 × 2 × 2 = 8.
+? Sa bën 3⁴?
+$ 81 | | 3^4
+: 3 × 3 × 3 × 3 = 81.
+? Me çfarë është e barabartë 5² × 5³?
+* 5⁵
+- 5⁶
+- 25⁵
+- 10⁵
+: Baza mbetet 5, eksponentët mblidhen: 2 + 3 = 5.
+? Sa bën 10⁻²?
+* 0,01
+- −100
+- −20
+- 0,1
+: 10⁻² = {1/100} = 0,01.
+? Lidh rrënjën me vlerën.
+√64 => 8
+√100 => 10
+√121 => 11
+√1 => 1
+: Rrënja katrore është numri që, i shumëzuar me vetveten, jep numrin brenda rrënjës.
+? Sa është rrënja kubike e 27?
+$ 3 | | 3
+: 3 × 3 × 3 = 27.
+
+# perqindja-ne-jete | 8 | Numri | Zbritjet, fitimi dhe interesi i thjeshtë | ulje cmimi banka kursime taksa hua
+. Në vitrinë shkruan “−25%”. Banka të premton “3% në vit”. Në të dyja rastet duhet të gjesh një **përqindje të një shume**.
+. Kur çmimi ulet 25%, paguan 75% të tij. Kur çmimi rritet 10%, paguan 110%.
+> Interesi i thjeshtë = shuma × përqindja × vitet. Banka e llogarit vetëm mbi shumën e fillimit.
+~ Ana kursen 20 000 lekë me interes të thjeshtë 4% në vit. Sa lekë ka pas 3 vjetësh?
++ Interesi për një vit | 4% e 20 000 është 20 000 × 0,04 = 800 lekë.
++ Interesi për 3 vjet | 800 × 3 = 2 400 lekë.
++ Shuma në fund | 20 000 + 2 400 = 22 400 lekë.
+= Ana ka 22 400 lekë.
+! Një ulje 20% dhe pastaj një ulje tjetër 10% nuk është ulje 30%. E dyta llogaritet mbi çmimin e ri.
+? Një palë këpucë kushton 5 000 lekë dhe ulet 30%. Sa paguan?
+$ 3500 | lekë | 5000*0,7
+: Mbetet 70% e çmimit: 5 000 × 0,7 = 3 500.
+? Një tregtar blen një çantë 2 000 lekë dhe e shet 2 500 lekë. Sa përqind është fitimi mbi çmimin e blerjes?
+$ 25% | | 500/2000
+: Fitimi është 500 lekë dhe 500 : 2 000 = 0,25 = 25%.
+? Sa është interesi i thjeshtë i 10 000 lekëve me 5% në vit për 2 vjet?
+$ 1000 | lekë | 10000*0,05*2
+: 5% e 10 000 është 500 për një vit. Për dy vjet: 1 000.
+? Pas një uljeje 20%, një libër kushton 800 lekë. Sa kushtonte më parë?
+$ 1000 | lekë | 800:0,8
+: 800 lekë janë 80% e çmimit të vjetër: 800 : 0,8 = 1 000.
+? Çmimi rritet 10%, pastaj ulet 10%. Çfarë ndodh?
+* Bëhet pak më i vogël se në fillim
+- Kthehet saktësisht në vlerën e fillimit
+- Bëhet pak më i madh se ç’ishte në fillim
+- Bëhet sa gjysma e çmimit të fillimit
+: 100 bëhet 110, pastaj 110 × 0,9 = 99.
+
+# interesi-i-perbere | 11 | Numri | Interesi i përbërë | banka rritje eksponenciale kursime
+. Te interesi i përbërë, banka e shton interesin te shuma. Vitin tjetër fiton interes **edhe mbi interesin**.
+. Çdo vit shuma shumëzohet me të njëjtin numër. Me 5% ky numër është 1,05.
+> S = S₀ × (1 + p)ⁿ, ku S₀ është shuma e fillimit, p përqindja si numër dhjetor dhe n numri i periudhave.
+~ 10 000 lekë rriten me interes të përbërë 10% në vit. Sa bëhen pas 2 vjetësh?
++ Gjej shumëzuesin | 1 + 0,10 = 1,1.
++ Përdor formulën | 10 000 × 1,1² = 10 000 × 1,21.
++ Llogarit | 10 000 × 1,21 = 12 100.
+= 12 100 lekë
+! Me interes të thjeshtë do të kishe 12 000 lekë. 100 lekët e tjera janë interesi mbi interesin.
+? Me cilin numër shumëzohet shuma çdo vit, kur interesi i përbërë është 3%?
+* 1,03
+- 0,03
+- 1,3
+- 3
+: 1 + 0,03 = 1,03.
+? 5 000 lekë me interes të përbërë 20% në vit. Sa bëhen pas 2 vjetësh?
+$ 7200 | lekë | 5000*1,2^2
+: 5 000 × 1,44 = 7 200.
+? Vlera e një makine bie 10% çdo vit. Sot vlen 1 000 000 lekë. Sa vlen pas 2 vjetësh?
+$ 810000 | lekë | 1000000*0,9^2
+: Mbetet 90% çdo vit: 1 000 000 × 0,81 = 810 000.
+? Cila formulë i takon interesit të përbërë?
+* S₀ × (1 + p)ⁿ
+- S₀ × p × n
+- S₀ + p + n
+- S₀ × (1 + p × n)
+: Fuqia tregon që shumëzojmë përsëri çdo vit.
+? Një popullatë bakteresh dyfishohet çdo orë. Në fillim janë 100. Sa janë pas 5 orësh?
+$ 3200 | | 100*2^5
+: 100 × 2⁵ = 100 × 32 = 3 200.
+
+# njesite-dhe-shkalla | 7 | Matja | Njësitë e matjes dhe shkalla e hartës | gjatesia masa koha harta cm km
+. Në hartë, Tirana dhe Durrësi janë pak centimetra larg. Në të vërtetë janë dhjetëra kilometra. **Shkalla** na tregon lidhjen.
+. Shkalla 1:100 000 do të thotë: 1 cm në hartë është 100 000 cm në tokë, pra 1 km.
+> Për të kaluar nga njësia e madhe te e vogla shumëzojmë, nga e vogla te e madhja pjesëtojmë. 1 km = 1000 m, 1 m = 100 cm, 1 kg = 1000 g, 1 orë = 60 minuta.
+~ Në një hartë me shkallë 1:50 000, dy fshatra janë 6 cm larg. Sa km janë në të vërtetë?
++ Shumëzo me shkallën | 6 × 50 000 = 300 000 cm.
++ Ktheji në metra | 300 000 : 100 = 3 000 m.
++ Ktheji në kilometra | 3 000 : 1 000 = 3 km.
+= 3 km
+! 1,5 orë nuk janë 1 orë e 50 minuta. Janë 1 orë e 30 minuta, sepse ora ka 60 minuta.
+? Sa metra janë 2,5 km?
+$ 2500 | m | 2,5*1000
+: Shumëzojmë me 1 000.
+? Sa minuta janë 2,25 orë?
+$ 135 | minuta | 2,25*60
+: 2 orë janë 120 minuta, 0,25 orë janë 15 minuta.
+? Shkalla e hartës është 1:200 000. Sa km janë 4 cm?
+$ 8 | km | 4*200000:100000
+: 1 cm është 2 km, prandaj 4 cm janë 8 km.
+? Një kullë 80 m paraqitet në model 16 cm e lartë. Cila është shkalla?
+* 1:500
+- 1:5
+- 1:50
+- 1:5000
+: 80 m = 8 000 cm dhe 8 000 : 16 = 500.
+? Lidh masat e barabarta.
+3 kg => 3000 g
+0,3 kg => 300 g
+30 g => 0,03 kg
+30 kg => 30000 g
+: 1 kg ka 1 000 g.
+
+# rrethi | 8 | Matja | Rrethi: perimetri, syprina dhe harku | rreze diameter pi sektori
+. Mat një rrotë rreth e përqark dhe pjesëto me diametrin. Del gjithmonë rreth 3,14. Ky numër quhet **π** (pi).
+. **Rrezja** r shkon nga qendra te buza. **Diametri** është dy herë rrezja.
+> Perimetri P = 2πr. Syprina S = πr². Për një pjesë të rrethit me kënd α marrim {α/360} të tyre.
+~ Një lulishte rrethore ka rreze 10 m. Gjej perimetrin dhe syprinën (π ≈ 3,14).
++ Perimetri | 2 × 3,14 × 10 = 62,8 m.
++ Syprina | 3,14 × 10² = 314 m².
+= P ≈ 62,8 m dhe S ≈ 314 m²
+! Mos i ngatërro formulat: syprina ka rrezen në katror dhe matet me m².
+? Rrezja është 5 cm. Sa është diametri?
+$ 10 | cm | 2*5
+: Diametri është dyfishi i rrezes.
+? Rrezja është 4 cm. Sa është perimetri (π ≈ 3,14)?
+$ 25,12 | cm | 2*3,14*4
+: 2 × 3,14 × 4 = 25,12.
+? Rrezja është 3 m. Sa është syprina (π ≈ 3,14)?
+$ 28,26 | m² | 3,14*9
+: 3,14 × 9 = 28,26.
+? Një fetë pice ka kënd 60°. Çfarë pjese e picës është?
+* {1/6}
+- {1/4}
+- {1/3}
+- {1/60}
+: 60 : 360 = {1/6}.
+? Rrezja dyfishohet. Çfarë ndodh me syprinën?
+* Bëhet 4 herë më e madhe
+- Bëhet 2 herë më e madhe
+- Nuk ndryshon
+- Bëhet 8 herë më e madhe
+: Rrezja është në katror: 2² = 4.
+
+# vellimi | 8 | Matja | Vëllimi dhe syprina e trupave | kubi kuboidi prizmi cilindri
+. Sa ujë mban një akuarium? Kjo është **vëllimi**: hapësira brenda trupit. Matet me cm³, m³ ose litra.
+. Sa letër duhet për ta mbështjellë një kuti? Kjo është **syprina e përgjithshme**: të gjitha faqet bashkë.
+> Vëllimi i kuboidit = gjatësia × gjerësia × lartësia. Vëllimi i kubit = a³. Vëllimi i cilindrit = πr² × h. 1 litër = 1 dm³ = 1000 cm³.
+~ Një akuarium ka përmasat 50 cm, 30 cm dhe 40 cm. Sa litra ujë mban?
++ Vëllimi | 50 × 30 × 40 = 60 000 cm³.
++ Në litra | 60 000 : 1 000 = 60 litra.
+= 60 litra
+! Kubi ka 6 faqe, prandaj syprina e tij e përgjithshme është 6a², jo a³.
+? Sa është vëllimi i një kubi me brinjë 4 cm?
+$ 64 | cm³ | 4^3
+: 4 × 4 × 4 = 64.
+? Sa është syprina e përgjithshme e një kubi me brinjë 3 cm?
+$ 54 | cm² | 6*3^2
+: Një faqe ka 9 cm² dhe faqet janë 6.
+? Një kuti është 10 cm, 5 cm dhe 2 cm. Sa është vëllimi?
+$ 100 | cm³ | 10*5*2
+: Shumëzojmë tri përmasat.
+? Sa litra janë 2 m³ ujë?
+* 2000
+- 20
+- 200
+- 2
+: 1 m³ = 1 000 litra.
+? Një cilindër ka rreze 2 cm dhe lartësi 10 cm. Sa është vëllimi (π ≈ 3,14)?
+$ 125,6 | cm³ | 3,14*4*10
+: 3,14 × 4 × 10 = 125,6.
+
+# trigonometria | 10 | Matja | Sinusi, kosinusi dhe tangjenti | kend trekendesh kenddrejte katet hipotenuze
+. Si e masim lartësinë e një peme pa u ngjitur? Matim këndin dhe largësinë, pastaj përdorim **trigonometrinë**.
+. Në trekëndëshin kënddrejtë shohim nga këndi α: kateti përballë, kateti pranë dhe hipotenuza.
+> sin α = {përballë/hipotenuzë}, cos α = {pranë/hipotenuzë}, tan α = {përballë/pranë}. Gjithmonë sin²α + cos²α = 1.
+~ Një shkallë 6 m bën kënd 30° me tokën. Sa lart arrin? (sin 30° = 0,5)
++ Çfarë kemi | Hipotenuza është 6 m. Kërkojmë katetin përballë këndit.
++ Zgjidh funksionin | Përballë dhe hipotenuzë: sinusi.
++ Llogarit | Lartësia = 6 × 0,5 = 3 m.
+= 3 m
+! “Përballë” dhe “pranë” varen nga këndi. Kur ndërron këndin, ato ndërrojnë vend.
+? Katetet janë 3 dhe 4, hipotenuza 5. Sa është sinusi i këndit përballë katetit 3?
+* {3/5}
+- {4/5}
+- {3/4}
+- {5/3}
+: Përballë është 3, hipotenuza është 5.
+? Lidh vlerat (përafërsisht).
+sin 30° => 0,5
+sin 90° => 1
+sin 0° => 0
+cos 45° => 0,71
+: cos 45° = {√2/2}, që është rreth 0,71.
+? sin α = 0,6 dhe α është kënd i ngushtë. Sa është cos α?
+$ 0,8 | | sqrt(1-0,6^2)
+: cos²α = 1 − 0,36 = 0,64 dhe rrënja është 0,8.
+? Hija e një peme është 10 m dhe rrezet e diellit bien me kënd 45° (tan 45° = 1). Sa e lartë është pema?
+$ 10 | m | 10*1
+: Lartësia = 10 × 1 = 10 m.
+? Cila formulë jep syprinën e trekëndëshit me brinjë a, b dhe kënd C mes tyre?
+* {1/2} × a × b × sin C
+- a × b × cos C
+- {1/2} × (a + b) × sin C
+- {1/2} × a × b × cos C
+: Lartësia mbi brinjën a është b × sin C.
+
+# vektoret | 10 | Matja | Vektorët | gjatesia drejtimi mbledhja koordinata
+. “Ec 3 km” nuk mjafton. Drejt cilës anë? **Vektori** ka gjatësi dhe drejtim, si një shigjetë.
+. Vektorin e shkruajmë me dy koordinata: (3; 4) do të thotë 3 djathtas dhe 4 lart.
+> Mbledhja bëhet koordinatë me koordinatë: (a; b) + (c; d) = (a + c; b + d). Gjatësia e vektorit (a; b) është √(a² + b²).
+~ Gjej shumën e vektorëve (1; 2) dhe (2; 2), pastaj gjatësinë e saj.
++ Mblidh | (1 + 2; 2 + 2) = (3; 4).
++ Gjatësia | √(3² + 4²) = √25 = 5.
+= Shuma është (3; 4) dhe gjatësia 5.
+! Gjatësia nuk është a + b. Përdor teoremën e Pitagorës.
+? Sa është (4; 1) + (−2; 3)?
+* (2; 4)
+- (6; 4)
+- (2; −2)
+- (5; 1)
+: 4 + (−2) = 2 dhe 1 + 3 = 4.
+? Sa është gjatësia e vektorit (6; 8)?
+$ 10 | | sqrt(6^2+8^2)
+: 36 + 64 = 100 dhe √100 = 10.
+? Sa është 3 × (2; −1)?
+* (6; −3)
+- (5; 2)
+- (6; −1)
+- (2; −3)
+: Shumëzojmë të dyja koordinatat me 3.
+? Pika A është (1; 1) dhe pika B është (4; 5). Sa është largësia mes tyre?
+$ 5 | | sqrt(3^2+4^2)
+: Vektori AB është (3; 4) dhe gjatësia e tij është 5.
+? Cilët vektorë janë paralelë?
+* (1; 2) dhe (3; 6)
+- (1; 2) dhe (2; 1)
+- (1; 0) dhe (0; 1)
+- (2; 3) dhe (3; 2)
+: (3; 6) është 3 herë vektori (1; 2).
+
+# kendet | 7 | Gjeometria | Këndet dhe trekëndëshat | kend i drejte i shtrire paralele shuma e kendeve
+. Një derë që hapet bën një kënd. Këndi i drejtë ka 90°, këndi i shtrirë 180°, rrotullimi i plotë 360°.
+. Trekëndëshi dybrinjënjëshëm ka dy brinjë të barabarta, dhe dy këndet në bazë janë të barabarta.
+> Shuma e këndeve të trekëndëshit është 180°. Shuma e këndeve të katërkëndëshit është 360°.
+~ Dy kënde të një trekëndëshi janë 50° dhe 60°. Sa është i treti?
++ Mblidhi | 50 + 60 = 110.
++ Zbrit nga 180 | 180 − 110 = 70.
+= 70°
+! Këndet e kundërta në kulm janë të barabarta; këndet shtuese e kanë shumën 180°. Mos i ngatërro.
+? Dy kënde të një trekëndëshi janë 90° dhe 35°. Sa është i treti?
+$ 55 | ° | 180-90-35
+: 180 − 90 − 35 = 55.
+? Në një trekëndësh dybrinjënjëshëm, këndi në majë është 40°. Sa është secili kënd në bazë?
+$ 70 | ° | (180-40):2
+: Mbeten 140°, të ndara në dy kënde të barabarta.
+? Dy kënde janë shtuese. Njëri është 120°. Sa është tjetri?
+$ 60 | ° | 180-120
+: Këndet shtuese bëjnë bashkë 180°.
+? Një kënd i paralelogramit është 80°. Sa është këndi pranë tij?
+* 100°
+- 80°
+- 90°
+- 280°
+: Dy këndet e njëpasnjëshme të paralelogramit bëjnë 180°.
+? Lidh këndin me emrin.
+45° => i ngushtë
+90° => i drejtë
+130° => i gjerë
+180° => i shtrirë
+: I ngushti është nën 90°, i gjeri mes 90° dhe 180°.
+
+# simetria-dhe-koordinatat | 7 | Gjeometria | Koordinatat dhe simetria | plani boshti ox oy pasqyrimi
+. Në lojën “Anijet” thua B4 dhe të gjithë e dinë kutinë. Plani koordinativ punon njësoj, me dy numra (x; y).
+. x tregon sa djathtas ose majtas, y tregon sa lart ose poshtë. Fillojmë gjithmonë nga (0; 0).
+> Simetria sipas boshtit Ox ndryshon shenjën e y. Simetria sipas boshtit Oy ndryshon shenjën e x.
+~ Gjej pikën simetrike të (3; 2) sipas boshtit Ox.
++ Mbaje x | x mbetet 3.
++ Ndrysho y | y nga 2 bëhet −2.
+= (3; −2)
+! Koordinata e parë është gjithmonë x. Pika (2; 5) nuk është njësoj si (5; 2).
+? Cila pikë është 4 njësi majtas dhe 1 njësi lart nga origjina?
+* (−4; 1)
+- (4; 1)
+- (1; −4)
+- (−1; 4)
+: Majtas do të thotë x negativ.
+? Cila është simetrikja e (−2; 5) sipas boshtit Oy?
+* (2; 5)
+- (−2; −5)
+- (2; −5)
+- (5; −2)
+: Ndryshon vetëm shenja e x.
+? Sa boshte simetrie ka katrori?
+$ 4 | | 4
+: Dy nëpër mesin e brinjëve dhe dy diagonalet.
+? Pika (3; 4) zhvendoset 5 njësi poshtë. Cila është koordinata e re y?
+$ -1 | | 4-5
+: Poshtë do të thotë zbresim nga y: 4 − 5 = −1.
+? Lidh figurën me numrin e boshteve të simetrisë.
+Drejtkëndëshi (jo katror) => 2
+Trekëndëshi barabrinjës => 3
+Gjashtëkëndëshi i rregullt => 6
+Trekëndëshi dybrinjënjëshëm => 1
+: Boshti e ndan figurën në dy gjysma që mbivendosen.
+
+# ngjashmeria | 9 | Gjeometria | Trekëndëshat e ngjashëm | raporti kongruenca shkalla zmadhimi
+. Një foto dhe zmadhimi i saj kanë të njëjtën formë, por madhësi të ndryshme. Figurat e tilla janë **të ngjashme**.
+. Kur edhe madhësia është e njëjtë, figurat janë **kongruente**.
+> Te trekëndëshat e ngjashëm këndet janë të barabarta dhe brinjët përgjegjëse kanë të njëjtin raport k. Syprinat kanë raportin k².
+~ Një shkop 1 m bën hije 2 m. Në të njëjtën kohë, një pemë bën hije 14 m. Sa e lartë është pema?
++ Raporti | Hija është dyfishi i lartësisë: 2 : 1.
++ Zbatoje te pema | 14 : 2 = 7.
+= Pema është 7 m e lartë.
+! Kur brinjët dyfishohen, syprina bëhet 4 herë më e madhe, jo 2 herë.
+? Dy trekëndësha janë të ngjashëm me raport 3. Brinja e të voglit është 5 cm. Sa është brinja përgjegjëse e të madhit?
+$ 15 | cm | 5*3
+: 5 × 3 = 15.
+? Brinjët e një trekëndëshi janë 3, 4, 5. Cili trekëndësh është i ngjashëm me të?
+* 6, 8, 10
+- 4, 5, 6
+- 6, 7, 8
+- 5, 12, 13
+: Çdo brinjë shumëzohet me 2.
+? Raporti i ngjashmërisë është 2. Syprina e vogël është 10 cm². Sa është e madhja?
+$ 40 | cm² | 10*2^2
+: Syprina shumëzohet me 2² = 4.
+? Sa kënde të barabarta mjaftojnë për të thënë që dy trekëndësha janë të ngjashëm?
+* Dy
+- Një
+- Asnjë
+- Vetëm të tria
+: Nëse dy kënde janë të barabarta, i treti del vetë i barabartë, sepse shuma është 180°.
+? Një shtyllë 3 m bën hije 4 m. Një ndërtesë bën hije 40 m. Sa e lartë është ndërtesa?
+$ 30 | m | 3:4*40
+: Hija e ndërtesës është 10 herë më e gjatë, prandaj edhe lartësia: 30 m.
+
+# drejteza-dhe-rrethi-ne-plan | 11 | Gjeometria | Drejtëza dhe rrethi në planin koordinativ | ekuacioni paralele pingule
+. Një drejtëz ose një rreth mund të shkruhet me ekuacion. Kështu problemet e gjeometrisë zgjidhen me algjebër.
+. Pjerrësia e drejtëzës nëpër dy pika është {y₂ − y₁/x₂ − x₁}.
+> Drejtëzat paralele kanë k₁ = k₂. Drejtëzat pingule kanë k₁ × k₂ = −1. Rrethi me qendër (a; b) dhe rreze r: (x − a)² + (y − b)² = r².
+~ Gjej drejtëzën që kalon nga (0; 1) dhe (2; 5).
++ Pjerrësia | (5 − 1) : (2 − 0) = 2.
++ Prerja me Oy | Kur x = 0, y = 1, prandaj t = 1.
+= y = 2x + 1
+! Te ekuacioni i rrethit në të djathtë është r², jo r. Nga r² = 9 del r = 3.
+? Sa është pjerrësia e drejtëzës nëpër (1; 2) dhe (3; 8)?
+$ 3 | | (8-2):(3-1)
+: 6 : 2 = 3.
+? Cila drejtëz është paralele me y = 4x + 1?
+* y = 4x − 7
+- y = −4x + 1
+- y = x + 4
+- y = 0,25x + 1
+: Paralelet kanë të njëjtin koeficient këndor.
+? Sa është rrezja e rrethit x² + y² = 49?
+$ 7 | | sqrt(49)
+: r² = 49, prandaj r = 7.
+? Cila është qendra e rrethit (x − 2)² + (y + 3)² = 16?
+* (2; −3)
+- (−2; 3)
+- (2; 3)
+- (4; 4)
+: y + 3 është y − (−3), prandaj koordinata e dytë është −3.
+? Sa është pjerrësia e drejtëzës pingule me y = 2x?
+$ -1/2 | | -1:2
+: 2 × k = −1, prandaj k = −{1/2}.
+
+# shprehjet-shkronjore | 7 | Algjebra dhe funksioni | Shprehjet me shkronja | reduktimi kllapat zberthimi monom
+. Një biletë kushton x lekë. Tri bileta kushtojnë 3x. Shkronja mban vendin e një numri që ende nuk e dimë.
+. Kufizat me të njëjtën shkronjë mblidhen: 3x + 2x = 5x. Por 3x + 2 mbetet ashtu.
+> Hapja e kllapave: a(b + c) = ab + ac. Katrori i shumës: (a + b)² = a² + 2ab + b². Ndryshesa e katrorëve: a² − b² = (a − b)(a + b).
+~ Thjeshto 2(x + 3) + 4x.
++ Hap kllapat | 2 × x + 2 × 3 = 2x + 6.
++ Mblidh të ngjashmet | 2x + 4x = 6x.
+= 6x + 6
+! (x + 3)² nuk është x² + 9. Është x² + 6x + 9.
+? Thjeshto 5a + 2a − a.
+* 6a
+- 7a
+- 6
+- 7a²
+: 5 + 2 − 1 = 6.
+? Sa është vlera e 3x + 4 kur x = 5?
+$ 19 | | 3*5+4
+: 3 × 5 + 4 = 19.
+? Me çfarë është e barabartë (x + 2)(x − 1)?
+* x² + x − 2
+- x² − 2
+- x² + 3x − 2
+- x² − x + 2
+: x² − x + 2x − 2 = x² + x − 2.
+? Me çfarë është e barabartë (−2x)³?
+* −8x³
+- 8x³
+- −6x³
+- −2x³
+: (−2)³ = −8.
+? Zbërthe x² − 25.
+* (x − 5)(x + 5)
+- (x − 5)²
+- (x + 5)²
+- x(x − 25)
+: Është ndryshesë katrorësh: 25 = 5².
+
+# funksioni-linear | 8 | Algjebra dhe funksioni | Funksioni linear | grafiku pjerresia koeficienti kendor drejteza
+. Taksia merr 300 lekë në fillim dhe 100 lekë për çdo km. Për x km paguan y = 100x + 300. Ky është **funksion linear**.
+. Grafiku i tij është një drejtëz.
+> y = kx + t. Numri k është **koeficienti këndor**: sa rritet y kur x rritet me 1. Numri t tregon ku e pret boshtin Oy.
+~ Sa paguan për 7 km me taksinë y = 100x + 300?
++ Zëvendëso x | y = 100 × 7 + 300.
++ Llogarit | 700 + 300 = 1000.
+= 1 000 lekë
+! Te y = 3 − 2x koeficienti këndor është −2, jo 3. Shiko numrin para x.
+? Sa është f(−2) për f(x) = 1 − 2x?
+$ 5 | | 1-2*(-2)
+: 1 − 2 × (−2) = 1 + 4 = 5.
+? Një drejtëz ka koeficient këndor 2 dhe pret Oy te 5. Cili është ekuacioni?
+* y = 2x + 5
+- y = 5x + 2
+- y = 2x − 5
+- y = 7x
+: k = 2 dhe t = 5.
+? Cili funksion është zbritës?
+* y = −3x + 1
+- y = 3x − 1
+- y = 0,5x
+- y = x − 10
+: Koeficienti këndor është negativ, prandaj drejtëza zbret.
+? Ku e pret boshtin Ox drejtëza y = 2x − 8? Shkruaj x.
+$ 4 | | 8:2
+: Vendosim y = 0: 2x = 8, x = 4.
+? Lidh funksionin me vlerën e tij për x = 2.
+y = x + 1 => 3
+y = 3x => 6
+y = 10 − x => 8
+y = 2x − 4 => 0
+: Zëvendësojmë x me 2.
+
+# inekuacionet | 9 | Algjebra dhe funksioni | Inekuacionet | me e madhe me e vogel bashkesia e zgjidhjeve interval
+. “Duhet të jesh të paktën 18 vjeç” e shkruajmë x ≥ 18. Ky është **inekuacion**: ka shumë zgjidhje, jo vetëm një.
+. Zgjidhet si ekuacioni, me një rregull shtesë për numrat negativë.
+> Kur shumëzojmë ose pjesëtojmë me një numër **negativ**, shenja kthehet: < bëhet > dhe anasjelltas.
+~ Zgjidh −2x + 1 < 7.
++ Hiq 1 | −2x < 6.
++ Pjesëto me −2 | Shenja kthehet: x > −3.
+= x > −3
+! Mos harro ta kthesh shenjën kur pjesëton me numër negativ.
+? Zgjidh x + 4 > 9.
+* x > 5
+- x > 13
+- x < 5
+- x > −5
+: Zbresim 4 nga të dyja anët.
+? Zgjidh −3x > 12.
+* x < −4
+- x > −4
+- x < 4
+- x > 4
+: Pjesëtojmë me −3 dhe shenja kthehet.
+? Cili numër është zgjidhje e 2x − 1 < 5?
+* 2
+- 3
+- 4
+- 10
+: 2x < 6, pra x < 3. Vetëm 2 është më i vogël se 3.
+? Cili është numri më i madh i plotë që plotëson x ≤ 6,7?
+$ 6 | | 6
+: 7 është më i madh se 6,7, prandaj ndalemi te 6.
+? Ke 1 000 lekë. Një fletore kushton 150 lekë. Sa fletore mund të blesh më së shumti?
+$ 6 | | 900:150
+: 150x ≤ 1 000 jep x ≤ 6,66. Blejmë 6 fletore të plota.
+
+# sistemet | 9 | Algjebra dhe funksioni | Sistemi i dy ekuacioneve | zevendesim mbledhje dy te panjohura
+. Dy kafe dhe një ujë kushtojnë 250 lekë. Një kafe dhe një ujë kushtojnë 150 lekë. Sa kushton secila? Kemi dy të panjohura dhe dy ekuacione.
+. Zgjidhja duhet t’i plotësojë **të dyja** ekuacionet njëkohësisht.
+> Mënyra 1: nxjerrim një shkronjë nga njëri ekuacion dhe e zëvendësojmë te tjetri. Mënyra 2: i mbledhim ose i zbresim ekuacionet që njëra shkronjë të zhduket.
+~ Zgjidh sistemin: x + 2y = 5 dhe x − y = 2.
++ Nxirr x | Nga i dyti: x = 2 + y.
++ Zëvendëso | 2 + y + 2y = 5, pra 3y = 3 dhe y = 1.
++ Gjej x | x = 2 + 1 = 3.
+= x = 3 dhe y = 1
+! Provoje zgjidhjen te të dyja ekuacionet, jo vetëm te njëri.
+? x + y = 10 dhe x − y = 4. Sa është x?
+$ 7 | | (10+4):2
+: I mbledhim: 2x = 14, prandaj x = 7.
+? Te i njëjti sistem (x + y = 10, x − y = 4), sa është y?
+$ 3 | | 10-7
+: y = 10 − 7 = 3.
+? Cila dyshe është zgjidhje e x + y = 5 dhe 2x + y = 8?
+* x = 3, y = 2
+- x = 2, y = 3
+- x = 4, y = 1
+- x = 5, y = 0
+: 3 + 2 = 5 dhe 2 × 3 + 2 = 8.
+? Dy kafe dhe një ujë kushtojnë 250 lekë, një kafe dhe një ujë 150 lekë. Sa kushton një kafe?
+$ 100 | lekë | 250-150
+: Kur zbresim ekuacionet, mbetet vetëm një kafe.
+? Çfarë tregon zgjidhja e sistemit në grafik?
+* Pikën ku priten dy drejtëzat
+- Pikën ku drejtëza pret boshtin Ox
+- Gjatësinë e drejtëzës mes boshteve
+- Syprinën mes dy drejtëzave dhe Ox
+: Pika e përbashkët i plotëson të dyja ekuacionet.
+
+# vargjet | 9 | Algjebra dhe funksioni | Vargjet dhe progresionet | kufiza aritmetik gjeometrik fibonaci
+. 1, 4, 7, 10… Çdo herë shtojmë 3. Ky është **progresion aritmetik**.
+. 2, 6, 18, 54… Çdo herë shumëzojmë me 3. Ky është **progresion gjeometrik**.
+> Aritmetik: aₙ = a₁ + (n − 1) × d. Gjeometrik: aₙ = a₁ × qⁿ⁻¹.
+~ Gjej kufizën e 10-të të vargut 1, 4, 7, 10…
++ Diferenca | d = 4 − 1 = 3.
++ Formula | a₁₀ = 1 + 9 × 3.
++ Llogarit | 1 + 27 = 28.
+= 28
+! Për kufizën e 10-të shtojmë diferencën 9 herë, jo 10 herë.
+? Cila kufizë vjen më pas: 5, 9, 13, 17, …?
+$ 21 | | 17+4
+: Shtojmë 4.
+? Cila formulë i takon vargut 1, 4, 7, 10…?
+* aₙ = 3n − 2
+- aₙ = n + 3
+- aₙ = 3n + 1
+- aₙ = 4n − 3
+: Për n = 1 del 1, për n = 2 del 4.
+? Sa është kufiza e 5-të e vargut 2, 6, 18…?
+$ 162 | | 2*3^4
+: 2 × 3⁴ = 2 × 81 = 162.
+? Vargu i Fibonaçit: 1, 1, 2, 3, 5, 8, … Cila kufizë vjen më pas?
+$ 13 | | 5+8
+: Çdo kufizë është shuma e dy të mëparshmeve.
+? Lidh vargun me llojin.
+3, 6, 9, 12 => aritmetik, d = 3
+3, 6, 12, 24 => gjeometrik, q = 2
+1, 4, 9, 16 => katrorët
+20, 15, 10, 5 => aritmetik, d = −5
+: Shiko nëse mes kufizave shtohet apo shumëzohet.
+
+# ekuacioni-i-fuqise-se-dyte | 10 | Algjebra dhe funksioni | Ekuacioni i fuqisë së dytë | dallori rrenjet parabola kuadratik
+. Një fushë ka syprinë 12 m² dhe gjatësia është 1 m më e madhe se gjerësia. Del ekuacioni x² + x − 12 = 0.
+. Ekuacioni me x² mund të ketë dy zgjidhje, një ose asnjë.
+> Për ax² + bx + c = 0 gjejmë **dallorin** D = b² − 4ac. Pastaj x = {−b ± √D/2a}. D > 0: dy rrënjë, D = 0: një, D < 0: asnjë rrënjë reale.
+~ Zgjidh x² − 5x + 6 = 0.
++ Shkruaj a, b, c | a = 1, b = −5, c = 6.
++ Dallori | D = 25 − 24 = 1.
++ Rrënjët | x = (5 + 1) : 2 = 3 ose x = (5 − 1) : 2 = 2.
+= x = 2 ose x = 3
+! Kur b është negativ, −b bëhet pozitiv. Me b = −5 kemi −b = 5.
+? Sa është dallori i x² + 4x + 3 = 0?
+$ 4 | | 4^2-4*1*3
+: 16 − 12 = 4.
+? Cilat janë rrënjët e x² − 9 = 0?
+* 3 dhe −3
+- Vetëm 3
+- 9 dhe −9
+- Nuk ka
+: x² = 9 ka dy zgjidhje.
+? Sa rrënjë reale ka x² + x + 5 = 0?
+* Asnjë
+- Një
+- Dy
+- Pesë
+: D = 1 − 20 = −19, që është negativ.
+? Sa është rrënja pozitive e x² + x − 12 = 0?
+$ 3 | | (-1+sqrt(1+48)):2
+: D = 49, x = (−1 + 7) : 2 = 3.
+? Për cilin ekuacion D = 0?
+* x² − 6x + 9 = 0
+- x² − 6x + 8 = 0
+- x² + 9 = 0
+- x² − 9 = 0
+: (−6)² − 4 × 9 = 0, sepse x² − 6x + 9 = (x − 3)².
+
+# eksponenti-dhe-logaritmi | 11 | Algjebra dhe funksioni | Funksioni eksponencial dhe logaritmi | log ln e rritja
+. Një video shpërndahet: 2 veta, pastaj 4, 8, 16… Kjo është rritje **eksponenciale**, y = 2ˣ.
+. Pas sa hapash arrijmë 64? Këtë pyetje e zgjidh **logaritmi**: log₂ 64 = 6, sepse 2⁶ = 64.
+> logₐ b = c do të thotë aᶜ = b. Rregullat: log(m × n) = log m + log n dhe log(mᵏ) = k × log m. Shkruajmë ln për logaritmin me bazë e ≈ 2,718.
+~ Zgjidh 3ˣ = 81.
++ Shkruaj 81 si fuqi | 81 = 3⁴.
++ Krahaso eksponentët | 3ˣ = 3⁴, prandaj x = 4.
+= x = 4, pra log₃ 81 = 4
+! log(m + n) nuk është log m + log n. Rregulli vlen për shumëzimin.
+? Sa është log₂ 32?
+$ 5 | | 5
+: 2⁵ = 32.
+? Sa është log₁₀ 1000?
+$ 3 | | 3
+: 10³ = 1 000.
+? Sa është logₐ 1 për çdo bazë të lejuar?
+* 0
+- 1
+- a
+- Nuk ekziston
+: a⁰ = 1.
+? Zgjidh 2ˣ⁺¹ = 16.
+$ 3 | | 4-1
+: 16 = 2⁴, prandaj x + 1 = 4.
+? Cili funksion është i anasjelltë i y = eˣ?
+* y = ln x
+- y = e⁻ˣ
+- y = x × e
+- y = {1/x}
+: ln e “zhbën” eksponentin me bazë e.
+
+# derivati | 12 | Algjebra dhe funksioni | Derivati | tangjentja pjerresia ekstremum rrites zbrites
+. Shpejtësimatësi i makinës tregon sa shpejt ndryshon rruga **tani**. Pikërisht këtë mat derivati: shpejtësinë e ndryshimit.
+. Në grafik, derivati f′(x) është pjerrësia e tangjentes në atë pikë.
+> (xⁿ)′ = n × xⁿ⁻¹. Derivati i një numri është 0. Kur f′ > 0 funksioni rritet, kur f′ < 0 zbret, dhe te ekstremumi f′ = 0.
+~ Gjej pikën më të ulët të f(x) = x² − 6x + 10.
++ Derivati | f′(x) = 2x − 6.
++ Barazoje me zero | 2x − 6 = 0, prandaj x = 3.
++ Vlera | f(3) = 9 − 18 + 10 = 1.
+= Minimumi është 1, te x = 3.
+! Derivati i x³ është 3x², jo x² dhe jo 3x³.
+? Sa është derivati i x⁵?
+* 5x⁴
+- x⁴
+- 5x⁵
+- 4x⁵
+: Eksponenti zbret përpara dhe pakësohet me 1.
+? f(x) = 3x² + 2x. Sa është f′(1)?
+$ 8 | | 6*1+2
+: f′(x) = 6x + 2, prandaj f′(1) = 8.
+? Për cilin x ka ekstremum f(x) = x² − 8x?
+$ 4 | | 8:2
+: 2x − 8 = 0 jep x = 4.
+? Në një interval f′(x) < 0. Çfarë bën funksioni?
+* Zbret
+- Rritet
+- Mbetet konstant
+- Është negativ
+: Pjerrësi negative do të thotë që grafiku ulet. Vlera e vetë funksionit mund të jetë pozitive.
+? Sa është pjerrësia e tangjentes së y = x² te x = 3?
+$ 6 | | 2*3
+: y′ = 2x dhe 2 × 3 = 6.
+
+# integrali | 12 | Algjebra dhe funksioni | Integrali | syprina primitivja njuton lajbnic
+. Nëse derivati nxjerr shpejtësinë nga rruga, **integrali** bën të kundërtën: nga shpejtësia gjen rrugën.
+. Integrali i caktuar jep edhe syprinën nën grafik, kur grafiku është mbi boshtin Ox.
+> ∫xⁿ dx = {xⁿ⁺¹/n + 1} + C (n ≠ −1). Integrali i caktuar nga a te b është F(b) − F(a) (formula Njuton–Lajbnic).
+~ Gjej syprinën nën y = 2x nga x = 0 te x = 3.
++ Primitivja | F(x) = x², sepse (x²)′ = 2x.
++ Zëvendëso kufijtë | F(3) − F(0) = 9 − 0.
+= Syprina është 9.
+! Te integrali i pacaktuar mos e harro konstanten C.
+? Cila është një primitive e 3x²?
+* x³
+- 6x
+- 3x³
+- x²
+: (x³)′ = 3x².
+? Sa është integrali i x² nga 0 te 3?
+$ 9 | | 3^3:3
+: F(x) = {x³/3} dhe F(3) = 27 : 3 = 9.
+? Sa është integrali i konstantes 4 nga 1 te 6?
+$ 20 | | 4*(6-1)
+: Është një drejtkëndësh me lartësi 4 dhe gjerësi 5.
+? Me çfarë është e barabartë ∫(2x + 1) dx?
+* x² + x + C
+- 2 + C
+- 2x² + x + C
+- x² + 1 + C
+: Integrojmë çdo kufizë veç.
+? Cili proces është i anasjelltë i integrimit?
+* Derivimi
+- Shumëzimi
+- Fuqizimi
+- Zbërthimi në faktorë
+: Kjo është teorema themelore e njehsimit.
+
+# mesatarja | 7 | Statistika dhe probabiliteti | Mesatarja, mesorja dhe moda | amplituda mesatare statistike notat
+. Notat e tua janë 7, 8, 8, 9, 10. Si ta thuash me një numër të vetëm sa mirë shkove?
+. Ka tri mënyra: mesatarja, mesorja (vlera në mes) dhe moda (vlera më e shpeshtë).
+> Mesatarja = shuma : numri i vlerave. Mesorja: i rendisim vlerat dhe marrim atë në mes. Moda: vlera që përsëritet më shumë. Amplituda = më e madhja − më e vogla.
+~ Gjej mesataren, mesoren dhe modën e 7, 8, 8, 9, 10.
++ Mesatarja | (7 + 8 + 8 + 9 + 10) : 5 = 42 : 5 = 8,4.
++ Mesorja | Vlera e tretë, në mes: 8.
++ Moda | 8 shfaqet dy herë.
+= Mesatarja 8,4; mesorja 8; moda 8
+! Para se të gjesh mesoren, rendit numrat nga më i vogli te më i madhi.
+? Sa është mesatarja e 6, 8, 10?
+$ 8 | | (6+8+10):3
+: 24 : 3 = 8.
+? Sa është mesorja e 9, 3, 5, 7, 1?
+$ 5 | | 5
+: Të renditur: 1, 3, 5, 7, 9. Në mes është 5.
+? Sa është moda e 2, 3, 3, 4, 5, 3, 2?
+$ 3 | | 3
+: 3 shfaqet tri herë.
+? Temperaturat ishin 12, 18, 9 dhe 15. Sa është amplituda?
+$ 9 | | 18-9
+: 18 − 9 = 9.
+? Mesatarja e katër notave është 8. Tri prej tyre janë 7, 8 dhe 8. Sa është e katërta?
+$ 9 | | 4*8-7-8-8
+: Shuma duhet të jetë 32. Mbeten 32 − 23 = 9.
+
+# probabiliteti | 8 | Statistika dhe probabiliteti | Probabiliteti | zari monedha ngjarja rastesia
+. Sa gjasa ka të bjerë 6 kur hedh një zar? Një rast i favorshëm nga gjashtë: {1/6}.
+. Probabiliteti është gjithmonë mes 0 (e pamundur) dhe 1 (e sigurt).
+> P = {rastet e favorshme/të gjitha rastet}. P(jo A) = 1 − P(A). Për dy ngjarje të pavarura: P(A dhe B) = P(A) × P(B).
+~ Në një qese janë 3 topa të kuq dhe 2 të kaltër. Sa është probabiliteti të nxjerrësh një të kuq?
++ Të gjitha rastet | 3 + 2 = 5 topa.
++ Të favorshme | 3 topa të kuq.
+= P = {3/5} = 0,6
+! Zari nuk mban mend. Edhe pasi ka rënë 6 tri herë, probabiliteti i 6-s mbetet {1/6}.
+? Sa është probabiliteti të bjerë numër çift te zari?
+* {1/2}
+- {1/3}
+- {1/6}
+- {2/3}
+: 2, 4 dhe 6 janë 3 nga 6 raste.
+? Gjasat për shi janë 30%. Sa për qind janë gjasat të mos bjerë shi?
+$ 70% | | 1-0,3
+: 100% − 30% = 70%.
+? Hedhim dy monedha. Sa është probabiliteti të bien dy “kokë”?
+* {1/4}
+- {1/2}
+- {1/3}
+- {2/3}
+: {1/2} × {1/2} = {1/4}.
+? Nga 40 nxënës, 10 mbajnë syze. Zgjedhim një rastësisht. Sa është probabiliteti që mban syze? Shkruaje si numër dhjetor.
+$ 0,25 | | 10:40
+: 10 : 40 = 0,25.
+? Cili probabilitet është i pamundur?
+* 1,2
+- 0
+- 0,99
+- {3/4}
+: Probabiliteti nuk mund të jetë më i madh se 1.
+
+# tabelat-dhe-diagramet | 8 | Statistika dhe probabiliteti | Tabelat dhe diagramet | denduria klasa modale histogrami rrethor kampioni
+. Një tabelë dendurie tregon sa herë shfaqet çdo vlerë. Diagrami e bën këtë të dukshme me një shikim.
+. Në diagramin rrethor, i gjithë rrethi 360° është 100% e të dhënave.
+> Këndi në diagramin rrethor = {pjesa/e gjitha} × 360°. Klasa modale është klasa me dendurinë më të madhe.
+~ Nga 30 nxënës, 10 vijnë me autobus. Sa gradë zë kjo pjesë në diagramin rrethor?
++ Pjesa | 10 : 30 = {1/3}.
++ Në gradë | 360 : 3 = 120.
+= 120°
+! Klasa modale është intervali (p.sh. 7–14 minuta), jo denduria e tij (p.sh. 18).
+? Telefonatat: 0–7 min: 5, 7–14 min: 18, 14–21 min: 10, 21–28 min: 7. Cila është klasa modale?
+* 7–14 min
+- 0–7 min
+- 14–21 min
+- 18
+: Denduria më e madhe është 18, te klasa 7–14.
+? Denduritë e një tabele janë 5, 18, 10 dhe 7. Sa të dhëna janë gjithsej?
+$ 40 | | 5+18+10+7
+: Mbledhim të gjitha denduritë.
+? 25% e një diagrami rrethor sa gradë janë?
+$ 90 | ° | 360*0,25
+: Një e katërta e 360°.
+? Cili diagram e tregon më mirë ndryshimin e temperaturës gjatë ditës?
+* Grafiku me vijë
+- Diagrami rrethor
+- Lista e emrave
+- Diagrami i Venit
+: Vija tregon si ndryshon diçka me kalimin e kohës.
+? Duam të dimë sportin e preferuar të gjithë shkollës. Cili kampion është më i mirë?
+* 50 nxënës të zgjedhur rastësisht nga të gjitha klasat
+- 50 anëtarë të ekipit të futbollit të shkollës
+- Të gjithë shokët dhe shoqet e klasës sime
+- 50 nxënës të zgjedhur rastësisht, por nga klasat e nënta
+: Zgjedhja e rastit u jep të gjithëve të njëjtën mundësi.

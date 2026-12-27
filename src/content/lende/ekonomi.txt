@@ -1,0 +1,309 @@
+// Ekonomi bërthamë: temat e programit të Maturës 2026-2027 (QSHA): Tregu 44%, Shteti dhe paraja 38%, Tregtia 6%, Financat dhe sipërmarrja 12%.
+
+# cfare-studion-ekonomia | 10 | Tregu dhe firma | Çfarë studion ekonomia | pakica kosto oportune nevojat burimet sistemet
+. Ke 1000 lekë dhe do edhe kinema, edhe pica. Duhet të zgjedhësh. Ekonomia studion pikërisht këtë: **zgjedhjen** kur nuk mjafton për gjithçka.
+. Ajo që lë, është çmimi i vërtetë i asaj që merr.
+> **Pakica**: burimet janë të kufizuara, dëshirat jo. **Kostoja oportune**: alternativa më e mirë që humb. Tri pyetjet: çfarë, si dhe për kë të prodhojmë?
+~ Një orë punë paguhet 400 lekë. Ti shkon 2 orë në plazh. Sa është kostoja oportune?
++ Çfarë humb | 2 orë punë.
++ Llogarit | 2 × 400 = 800.
+= 800 lekë, edhe pse plazhi është falas
+! Pakicë nuk do të thotë varfëri. Edhe i pasuri ka vetëm 24 orë në ditë.
+? Çfarë është kostoja oportune?
+* Alternativa më e mirë që lëmë
+- Çmimi i shkruar në etiketën e mallit
+- Taksa që paguajmë në çdo blerje
+- Fitimi që mbetet pas shpenzimeve
+: Çdo zgjedhje ka një të tillë.
+? Lë një punë 3-orëshe me 500 lekë/orë për të mësuar. Sa lekë është kostoja oportune?
+$ 1500 | lekë | 3*500
+: 3 × 500.
+? Kush vendos çfarë prodhohet në ekonominë e tregut?
+* Kryesisht blerësit dhe shitësit
+- Qeveria me një plan të përgjithshëm
+- Bankat bashkë me sindikatat
+- Askush, ndodh rastësisht
+: Në ekonominë e centralizuar vendoste shteti.
+? Lidh faktorin e prodhimit me shembullin.
+toka => ara me ullinj
+puna => punëtori
+kapitali => traktori
+sipërmarrja => ideja dhe rreziku
+: Katër faktorët e prodhimit.
+? Pse ka pakicë?
+* Dëshirat janë më të mëdha se burimet
+- Dyqanet mbyllen shumë herët në mbrëmje
+- Shteti shtyp shumë pak para për të gjithë
+- Njerëzit punojnë më pak orë se ç’duhet
+: Prandaj duhet zgjedhur.
+
+# kerkesa-dhe-oferta | 10 | Tregu dhe firma | Kërkesa, oferta dhe çmimi | ekuilibri kurba elasticiteti teprica mungesa
+. Në qershor qershitë janë të lira, në maj të shtrenjta. Askush nuk e vendos me dekret: e bën **tregu**.
+. Kur çmimi rritet, blerësit duan më pak, shitësit duan të shesin më shumë.
+> **Ekuilibri**: sasia e kërkuar = sasia e ofruar. Mbi të: tepricë. Nën të: mungesë. **Elasticiteti** = {ndryshimi % i sasisë/ndryshimi % i çmimit}.
+~ Kërkesa: Q = 100 − 2P. Oferta: Q = 3P. Cili është çmimi i ekuilibrit?
++ Barazo | 100 − 2P = 3P.
++ Zgjidh | 100 = 5P, P = 20.
++ Sasia | 3 × 20 = 60.
+= P = 20, Q = 60
+! Lëvizje përgjatë kurbës: ndryshoi çmimi. Zhvendosje e kurbës: ndryshoi diçka tjetër (të ardhurat, moda).
+? Kërkesa Q = 60 − P, oferta Q = 2P. Sa është çmimi i ekuilibrit?
+$ 20 | | 60:3
+: 60 − P = 2P, prandaj 60 = 3P.
+? Çmimi u rrit 10%, sasia e kërkuar ra 20%. Sa është elasticiteti në vlerë absolute?
+$ 2 | | 20:10
+: Më i madh se 1: kërkesë elastike.
+? Ngrica dëmton portokallet. Çfarë ndodh?
+* Oferta bie dhe çmimi rritet
+- Oferta rritet dhe çmimi bie
+- Asgjë
+- Kërkesa zhduket
+: Më pak mall për të njëjtën kërkesë.
+? Çmimi është mbi ekuilibrin. Çfarë krijohet?
+* Tepricë
+- Mungesë
+- Monopol
+- Inflacion
+: Shitësit ofrojnë më shumë nga sa duan blerësit.
+? Kafja shtrenjtohet. Çfarë ndodh me kërkesën për çaj?
+* Rritet
+- Bie
+- Nuk ndryshon kurrë
+- Bëhet zero
+: Janë mallra zëvendësues.
+
+# konsumatori-dhe-firma | 11 | Tregu dhe firma | Kostot, të ardhurat dhe fitimi | fikse variabile dobia marxhinale prodhimi firma
+. Një byrektore paguan qira edhe kur nuk shet asnjë byrek. Mielli paguhet vetëm kur gatuan. Dy lloje **kostosh**.
+. Edhe konsumatori ka një ligj: copa e parë e tortës është mrekulli, e pesta jo aq.
+> Kosto totale = kosto fikse + kosto variabile. **Fitimi = të ardhurat − kostot.** Dobia marxhinale bie me çdo njësi shtesë.
+~ Qiraja 30 000 lekë, përbërësit 20 lekë për byrek, çmimi 50 lekë. Sa fitohet nga 1500 byrekë?
++ Të ardhurat | 1500 × 50 = 75 000.
++ Kostot | 30 000 + 1500 × 20 = 60 000.
++ Fitimi | 75 000 − 60 000 = 15 000.
+= 15 000 lekë
+! Të ardhurat nuk janë fitim. Mund të shesësh shumë dhe prapë të humbësh.
+? Cila është kosto fikse?
+* Qiraja e dyqanit
+- Mielli për brumin
+- Qeset për klientët
+- Vaji për petullat
+: Paguhet njësoj, pavarësisht prodhimit.
+? Kosto fikse 10 000, variabile 40 për copë, 200 copë. Sa është kostoja totale?
+$ 18000 | lekë | 10000+40*200
+: 10 000 + 8 000.
+? Të ardhurat 90 000 dhe kostot 72 000. Sa është fitimi?
+$ 18000 | lekë | 90000-72000
+: 90 000 − 72 000.
+? Pse akullorja e tretë të gëzon më pak se e para?
+* Dobia marxhinale bie
+- Çmimi rritet
+- Oferta bie
+- Ka më pak sheqer
+: Ligji i dobisë marxhinale zbritëse.
+? 100 copë kushtojnë gjithsej 5 000 lekë. Sa është kostoja mesatare?
+$ 50 | lekë | 5000:100
+: 5 000 : 100.
+
+# strukturat-e-tregut | 11 | Tregu dhe firma | Konkurrenca, monopoli dhe tregu i punës | oligopoli paga konkurrenca monopolistike
+. Në pazarin e Tiranës njëqind shitës shesin domate. Por ujin e çezmës ta sjell vetëm një ndërmarrje. Dy tregje krejt të ndryshme.
+. Sa më pak shitës, aq më i fortë është secili prej tyre mbi çmimin.
+> **Konkurrencë e plotë**: shumë shitës, mall i njëjtë. **Konkurrencë monopolistike**: shumë shitës, mall i dalluar. **Oligopol**: pak firma. **Monopol**: një firmë.
+~ Në cilin treg janë restorantet e një qyteti?
++ Sa janë | Shumë.
++ A është njësoj malli | Jo, secili ka menunë e vet.
+= Konkurrencë monopolistike
+! Monopoli nuk mund të vendosë çdo çmim: nëse e tepron, blerësit heqin dorë.
+? Tri kompani telefonike mbulojnë gjithë vendin. Çfarë tregu është?
+* Oligopol
+- Monopol
+- Konkurrencë e plotë
+- Treg pune
+: Pak firma, secila shikon tjetrën.
+? Çfarë i sjell konkurrenca blerësit?
+* Çmime më të mira dhe zgjedhje
+- Më pak mallra dhe çmime më të larta
+- Radhë më të gjata nëpër dyqane
+- Çmim të vetëm nga shteti
+: Prandaj shteti e mbron konkurrencën.
+? Pse një mjek fiton zakonisht më shumë se një punëtor i pakualifikuar?
+* Aftësia e tij kërkon vite dhe është më e rrallë
+- Puna e tij bëhet gjithmonë natën vonë
+- Shteti ia paguan taksat dhe shpenzimet e shtëpisë
+- Kërkesa për mjekë është më e vogël se oferta
+: Paga varet nga kërkesa dhe oferta për atë aftësi.
+? Pse kompania e ujësjellësit është shpesh monopol natyror?
+* Dy rrjete tubash do të kushtonin tepër
+- Uji nuk mund të matet dhe të shitet lirisht
+- Njerëzit nuk kanë nevojë për ujë çdo ditë
+- Ligji e ndalon shitjen e ujit në shishe
+: Prandaj çmimin e mbikëqyr një rregullator.
+? Lidh tregun me shembullin.
+konkurrencë e plotë => domatet në pazar
+konkurrencë monopolistike => restorantet
+oligopoli => operatorët celularë
+monopoli => ujësjellësi
+: Numëro shitësit dhe krahaso mallin.
+
+# taksat-dhe-buxheti | 11 | Shteti dhe paraja | Shteti, taksat dhe buxheti | tvsh tatimi mbi te ardhurat deficit borxhi publik mallra publike
+. Kush e paguan mësuesin, rrugën dhe ambulancën? Ti, edhe kur blen një çamçakëz: pjesë e çmimit është **taksë**.
+. Disa gjëra tregu nuk i jep dot vetë, si dritat e rrugës: askush nuk paguan, të gjithë i përdorin. Quhen **mallra publike**.
+> **Buxheti**: të ardhura − shpenzime. Kur shpenzon më shumë, ka **deficit** dhe rritet borxhi. TVSH-ja normale në Shqipëri: 20% deri më 31.12.2026, **21% nga 1.1.2027**.
+~ Një xhaketë kushton 5000 lekë pa TVSH. Sa kushton në janar 2027 me 21%?
++ TVSH-ja | 5000 × 0,21 = 1050.
++ Çmimi | 5000 + 1050 = 6050.
+= 6050 lekë
+! TVSH-ja nuk është fitimi i dyqanit. Dyqani e mbledh dhe ia kalon shtetit.
+@ Drejtoria e Përgjithshme e Tatimeve | https://tatime.gov.al/njoftim-mbi-ndryshimet-e-normave-te-tvsh-se-nga-1-janari-2027/
+? Çmimi pa TVSH është 2000 lekë. Sa lekë është TVSH-ja me normën 21%?
+$ 420 | lekë | 2000*0,21
+: 2 000 × 0,21.
+? Shteti mbledh 600 dhe shpenzon 650 miliardë. Sa miliardë është deficiti?
+$ 50 | | 650-600
+: Shpenzimet minus të ardhurat.
+? Cila është mall publik?
+* Ndriçimi i rrugës
+- Një sanduiç
+- Një telefon
+- Një biletë kinemaje
+: Nuk mund të përjashtosh askënd, dhe përdorimi yt nuk e pakëson.
+? Çfarë është tatimi progresiv?
+* Kush fiton më shumë paguan përqindje më të lartë
+- Të gjithë paguajnë të njëjtën përqindje të ardhurash
+- Kush fiton më pak paguan përqindje më të lartë
+- Taksa rritet çdo vit për të gjithë
+: Synon shpërndarje më të drejtë.
+? Çmimi me TVSH 20% është 1200 lekë. Sa ishte pa TVSH?
+$ 1000 | lekë | 1200:1,2
+: 1 200 : 1,2. Jo 1 200 − 240!
+
+# paraja-dhe-bankat | 11 | Shteti dhe paraja | Paraja, bankat dhe inflacioni | banka e shqiperise interesi leku kredia depozita
+. Pa para, bukëpjekësi do të kërkonte një këpucar të uritur. **Paraja** e thjeshton shkëmbimin.
+. Por kur çmimet rriten, e njëjta kartëmonedhë blen më pak. Ky është **inflacioni**.
+> Funksionet e parasë: mjet këmbimi, masë vlere, ruajtje vlere. **Banka e Shqipërisë** nxjerr lekun dhe synon inflacion rreth **3%** në afat të mesëm. Kur e rrit interesin, kredia shtrenjtohet dhe çmimet ftohen.
+~ Shporta kushtonte 10 000 lekë, tani 10 500. Sa është inflacioni?
++ Rritja | 500.
++ Pjesëto | 500 : 10 000 = 0,05.
+= 5%
+! Inflacion 3% nuk do të thotë që çdo gjë rritet 3%. Është mesatarja e një shporte mallrash.
+@ Banka e Shqipërisë | https://www.bankofalbania.org/Politika_Monetare/Objektivi_dhe_strategjia/
+? Shporta rritet nga 20 000 në 20 800 lekë. Sa përqind është inflacioni?
+$ 4% | | 800:20000
+: 800 : 20 000 = 0,04.
+? Kush e nxjerr lekun?
+* Banka e Shqipërisë
+- Bankat tregtare private
+- Kuvendi i Shqipërisë
+- Ministria e Financave
+: Është banka qendrore.
+? Kursimi jep 2% interes, inflacioni është 3%. Çfarë ndodh me fuqinë blerëse?
+* Bie pak
+- Rritet shumë
+- Mbetet njësoj
+- Dyfishohet
+: Çmimet rriten më shpejt se kursimi.
+? Si fiton banka kryesisht?
+* Nga diferenca e interesit kredi–depozitë
+- Duke shtypur para të reja sa herë që i duhen
+- Nga taksat që mbledh për llogari të shtetit
+- Nga komisioni i lotarive dhe lojërave të fatit
+: Kredinë e jep më shtrenjtë se ç’paguan depozitën.
+? Çfarë bën zakonisht banka qendrore kur çmimet rriten shumë shpejt?
+* E rrit normën bazë të interesit
+- E ul normën e interesit drejt zeros
+- I urdhëron dyqanet të ulin çmimet
+- Shtyp më shumë para për qytetarët
+: Kredia shtrenjtohet, blihet më pak, çmimet ftohen.
+
+# pbb-papunesia | 12 | Shteti dhe paraja | PBB, papunësia dhe ciklet ekonomike | rritja recesioni forca e punes nominal real
+. Si e di një vend nëse po i shkon mirë? Mat gjithë mallrat dhe shërbimet që prodhohen në një vit: **PBB**.
+. Ekonomia merr frymë: ngjitet, zbret, ngjitet përsëri. Kjo është cikli ekonomik.
+> PBB = C + I + G + (X − M). Norma e papunësisë = {të papunët/forca e punës} × 100%. PBB **reale** e heq ndikimin e çmimeve. **Recesion**: ekonomia tkurret për disa muaj.
+~ Forca e punës është 1 000 000, të papunë 100 000. Sa është papunësia?
++ Pjesëto | 100 000 : 1 000 000 = 0,1.
+= 10%
+! Nxënësit dhe pensionistët nuk numërohen të papunë. I papunë është ai që kërkon punë dhe nuk gjen.
+? C = 80, I = 20, G = 15, X = 25, M = 30. Sa është PBB?
+$ 110 | | 80+20+15+25-30
+: 80 + 20 + 15 + (25 − 30).
+? 45 të papunë në një forcë pune prej 500. Sa përqind është papunësia?
+$ 9% | | 45:500
+: 45 : 500 = 0,09.
+? Kush quhet i papunë?
+* Kush nuk ka punë dhe po kërkon
+- Çdo nxënës
+- Çdo pensionist
+- Kush punon me kohë të pjesshme
+: Të tjerët janë jashtë forcës së punës ose të punësuar.
+? PBB nominale u rrit 6% dhe çmimet 4%. Sa u rrit përafërsisht PBB reale?
+$ 2% | | 0,06-0,04
+: Heqim rritjen e çmimeve.
+? Çfarë mund të bëjë shteti në recesion?
+* Të rrisë shpenzimet ose të ulë taksat
+- Të rrisë taksat dhe të shkurtojë pagat
+- Të ndalojë tregtinë me botën
+- Të mbyllë bankat për një vit
+: Quhet politikë fiskale zgjeruese.
+
+# tregtia-nderkombetare | 12 | Tregtia ndërkombëtare | Tregtia ndërkombëtare dhe kursi i këmbimit | eksporti importi avantazhi krahasues dogana euro
+. Shqipëria shet bimë medicinale dhe këpucë, blen makina dhe naftë të përpunuar. Pse të mos i bëjmë të gjitha vetë? Sepse secili fiton kur bën atë ku humb më pak.
+. Kjo quhet **avantazh krahasues**.
+> Eksport: shesim jashtë. Import: blejmë nga jashtë. **Bilanci tregtar** = eksport − import. **Kursi i këmbimit**: sa lekë për 1 euro. Leku i fortë: importi lirohet, eksporti vështirësohet.
+~ Eksporti 400, importi 700 (miliardë lekë). Sa është bilanci?
++ Zbrit | 400 − 700 = −300.
+= Deficit tregtar 300 miliardë
+! Leku i fortë nuk është mirë për të gjithë: eksportuesi dhe hoteli marrin më pak lekë për çdo euro.
+? Kursi është 98 lekë për euro. Sa lekë janë 50 euro?
+$ 4900 | lekë | 98*50
+: 98 × 50. (Kursi ndryshon çdo ditë.)
+? Eksporti 500, importi 450. Sa është bilanci tregtar?
+$ 50 | | 500-450
+: Pozitiv: suficit.
+? Çfarë është tarifa doganore?
+* Taksë mbi mallrat e importuara
+- Çmimi i pasaportës
+- Rrogë e doganierit
+- Zbritje për turistët
+: E bën mallin e huaj më të shtrenjtë.
+? Kush fiton kur euro bie ndaj lekut?
+* Importuesi
+- Eksportuesi
+- Hoteli që merr euro
+- Askush
+: E njëjta makinë në euro kushton më pak lekë.
+? Pse vendet specializohen?
+* Prodhojnë më shumë së bashku
+- I detyron OKB-ja me marrëveshje
+- Nuk dinë të prodhojnë gjë tjetër
+- Duan ta shmangin tregtinë
+: Pastaj shkëmbejnë.
+
+# buxheti-im | 9 | Financat dhe sipërmarrja | Buxheti im: kursimi dhe borxhi | paga pro neto shpenzimet 50 30 20 kredia kesti fondi i emergjences
+. Paraja e xhepit mbaron gjithmonë para fundit të javës? Nuk ke nevojë për më shumë para, por për një **plan**.
+. Shkruaj një javë rresht çdo shpenzim. Do të habitesh.
+> Një rregull i thjeshtë: rreth **50% nevoja, 30% dëshira, 20% kursim**. Së pari një **fond emergjence**. Borxhi kushton: shiko sa paguan **gjithsej**, jo sa është kësti.
+~ Telefoni kushton 40 000 lekë ose 12 këste nga 4 000. Sa paguan më shumë?
++ Me këste | 12 × 4 000 = 48 000.
++ Ndryshimi | 48 000 − 40 000 = 8 000.
+= 8 000 lekë më shumë
+! “Vetëm 4 000 në muaj” tingëllon pak. Pyet gjithmonë për shumën e plotë.
+? Të ardhurat janë 60 000 lekë. Sa lekë është kursimi me rregullin 20%?
+$ 12000 | lekë | 60000*0,2
+: 20% e 60 000.
+? Kursen 500 lekë në javë. Sa ke pas 10 javësh?
+$ 5000 | lekë | 500*10
+: Pak dhe rregullisht.
+? 24 këste nga 3 000 lekë. Sa paguan gjithsej?
+$ 72000 | lekë | 24*3000
+: 24 × 3 000.
+? Cila është nevojë, jo dëshirë?
+* Ushqimi
+- Këpucët e markës së re
+- Abonimi i lojës
+- Karikuesi i dytë me drita
+: Pa të nuk rrimë dot.
+? Për çfarë shërben fondi i emergjencës?
+* Për të papriturat, si një riparim
+- Për pushimet e verës me gjithë familjen
+- Për dhurata në fund të vitit
+- Për të provuar fatin në bixhoz
+: Që të mos marrësh borxh në panik.

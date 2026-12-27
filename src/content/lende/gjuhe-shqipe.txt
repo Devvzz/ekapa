@@ -1,0 +1,688 @@
+// Gjuhë shqipe: sipas kompetencave të programit PKAB 2026-2027 dhe Maturës Shtetërore 2026-2027 (QSHA).
+
+# ideja-kryesore | 6 | Leximi i teksteve | Ideja kryesore dhe hollësitë | tema paragrafi titulli lexim
+. Kur një shok të pyet “Për çfarë flet teksti?”, ti nuk ia lexon të gjithin. I tregon **idenë kryesore** me një fjali.
+. Hollësitë janë fakte të vogla që e mbështetin idenë kryesore: shembuj, numra, emra.
+> Pyet: për kë a për çfarë flitet dhe çfarë thuhet më e rëndësishmja për të? Përgjigjja është ideja kryesore.
+~ “Bletët pjalmojnë lulet. Pa to, shumë pemë nuk do të jepnin fruta. Prandaj duhet t’i mbrojmë.” Cila është ideja kryesore?
++ Për çfarë flitet? | Për bletët.
++ Çfarë thuhet? | Janë të rëndësishme për frutat dhe duhen mbrojtur.
+= Bletët janë të rëndësishme, prandaj duhen mbrojtur.
+! Fjalia e parë nuk është gjithmonë ideja kryesore. Ndonjëherë ajo vjen në fund.
+" Çdo mëngjes, Drini ndalet te furra e lagjes. Blen dy simite: një për vete dhe një për gjyshin e vetmuar të katit të parë. Gjyshi i thotë gjithmonë se simitja është e ngrohtë, por ajo që e ngroh vërtet është trokitja në derë.
+? Cila është ideja kryesore e tekstit?
+* Një gjest i vogël kujdesi e gëzon një njeri të vetmuar
+- Simitet e ngrohta janë më të shijshme se buka e zakonshme
+- Drini zgjohet herët, sepse e ka shkollën larg
+- Gjyshi jeton në katin e parë, pranë furrës
+: Të tjerat janë hollësi. Teksti flet për kujdesin ndaj gjyshit.
+? Cila është një hollësi e tekstit?
+* Drini blen dy simite
+- Mirësia ka vlerë
+- Të moshuarit kanë nevojë për shoqëri
+- Kujdesi të ngroh zemrën
+: Është një fakt i vogël që e gjejmë drejtpërdrejt në tekst.
+? Çfarë do të thotë “ajo që e ngroh vërtet është trokitja në derë”?
+* Gjyshin e gëzon vizita, jo vetëm ushqimi
+- Dera është pranë sobës dhe është e ngrohtë
+- Gjyshi ka ftohtë dhe kërkon batanije
+- Simitja është ftohur gjatë rrugës
+: Folja “ngroh” është përdorur në kuptim të figurshëm.
+? Çfarë lloj teksti është?
+* Rrëfyes
+- Argumentues
+- Informues
+- Udhëzues
+: Tregon një ngjarje me personazhe.
+? Cili titull i shkon më mirë?
+* Trokitja e mëngjesit
+- Si bëhet simitja
+- Historia e një furre
+- Kati i parë
+: Titulli duhet të lidhet me idenë kryesore.
+
+# llojet-e-teksteve | 9 | Leximi i teksteve | Llojet e teksteve jo letrare | pershkrues rrefyes argumentues informues
+. Një recetë, një lajm, një reklamë dhe një ditar nuk shkruhen njësoj, sepse kanë **qëllime** të ndryshme.
+. Në provim të duhet të njohësh llojin e tekstit dhe ta vërtetosh me shembuj.
+> Përshkrues: tregon si është diçka. Rrëfyes: tregon çfarë ndodhi. Informues: jep njohuri. Argumentues: mbron një mendim me arsye.
+~ “Uniforma duhet hequr, sepse çdo nxënës ka të drejtë të shprehet lirisht.” Çfarë lloj teksti është?
++ Gjej qëllimin | Autori do të na bindë.
++ Gjej shenjën | Fjala “sepse” sjell një arsye.
+= Tekst argumentues
+! Një tekst mund të përziejë lloje. Vendos sipas qëllimit kryesor.
+? Lidh tekstin me llojin.
+Ditari i një udhëtimi => rrëfyes
+Artikull enciklopedie => informues
+Fjalim zgjedhor => argumentues
+Portreti i një plaku => përshkrues
+: Llojin e përcakton qëllimi: të tregojë, të informojë, të bindë ose të përshkruajë.
+? Cila fjali jep një opinion, jo një fakt?
+* Vera është stina më e bukur
+- Shqipëria ka dalje në det
+- Java ka shtatë ditë
+- Uji ngrin në 0 °C
+: “Më e bukur” varet nga shija e secilit. Faktet mund të provohen.
+? Cilat fjalë janë tipike për tekstin argumentues?
+* prandaj, sepse, megjithatë
+- dikur, pastaj, papritur
+- majtas, djathtas, lart
+- gjysmë kilogrami, përziej, pjek
+: Këto fjalë lidhin mendimin me arsyet.
+? “Fabrika mbylli dyert. Qindra vetë mbetën pa punë.” Cila është lidhja mes dy fjalive?
+* Shkak dhe pasojë
+- Krahasim
+- Përkufizim
+- Problem dhe zgjidhje
+: Mbyllja është shkaku, humbja e punës është pasoja.
+? Si e kontrollon një lexues kritik besueshmërinë e një artikulli?
+* Shikon autorin dhe burimet që jep
+- Shikon sa i gjatë është dhe sa foto ka
+- Shikon sa njerëz e kanë pëlqyer në rrjet
+- Shikon a përputhet me mendimin e vet
+: Autori dhe burimet tregojnë nëse informacioni është i sigurt.
+
+# leximi-ushtrim-tekst | 10 | Leximi i teksteve | Punë me tekst: uji i rubinetit | ushtrim lexim kritik kontekst
+. Në Maturë, pjesa e parë është një tekst që nuk e ke parë kurrë. Mos u frikëso: përgjigjet janë në tekst.
+. Lexoje dy herë. Herën e parë për kuptimin, herën e dytë me pyetjet në dorë.
+> Për çdo përgjigje gjej një fjali të tekstit që e vërteton. Nëse nuk e gjen, përgjigjja ndoshta është hamendje.
+~ Si e gjejmë kuptimin e një fjale të panjohur?
++ Shiko rreth saj | Lexo fjalinë para dhe pas.
++ Provo një fjalë tjetër | Zëvendësoje me një fjalë që e njeh.
++ Kontrollo | A ka ende kuptim fjalia? Atëherë je afër.
+= Kuptimi del nga konteksti.
+! Mos u përgjigj me atë që di vetë, por me atë që thotë teksti.
+" Ne e hapim rubinetin pa u menduar. Një dush dhjetëminutësh harxhon rreth njëqind litra ujë, sa pi një njeri për gati dy muaj. Disa thonë se një familje e vetme nuk ndryshon asgjë. Por një qytet përbëhet pikërisht nga familje të vetme. Kush e mbyll rubinetin ndërsa lan dhëmbët, nuk e shpëton botën; thjesht refuzon ta shpërdorojë.
+? Cili është qëndrimi i autorit?
+* Edhe kursimi i një familjeje ka rëndësi
+- Kursimi i ujit nga një familje është i kotë
+- Duhet të ndalohet dushi
+- Vetëm qyteti duhet të kursejë
+: “Një qytet përbëhet pikërisht nga familje të vetme.”
+? Pse autori përmend “disa thonë se një familje e vetme nuk ndryshon asgjë”?
+* Për ta kundërshtuar më pas
+- Sepse pajtohet me ta
+- Për të ndryshuar temën
+- Për të treguar një ngjarje
+: Është kundërargument. Autori e sjell dhe pastaj i përgjigjet me “por”.
+? Çfarë do të thotë “shpërdoroj” në tekst?
+* Harxhoj pa nevojë
+- Kursej për më vonë
+- Mbledh në enë
+- Ndaj me të tjerët
+: Fjala vjen pas shembullit të ujit që rrjedh kot.
+? Sipas tekstit, 100 litra i mjaftojnë një njeriu për të pirë gati dy muaj. Sa litra janë afërsisht në ditë, nëse marrim 50 ditë?
+$ 2 | litra | 100:50
+: 100 : 50 = 2 litra në ditë.
+? Çfarë lloj teksti është?
+* Argumentues
+- Përshkrues
+- Rrëfyes
+- Udhëzues
+: Autori mbron një mendim dhe i përgjigjet një kundërargumenti.
+
+# paragrafi | 7 | Të shkruarit | Si ndërtohet një paragraf i mirë | fjalia kryesore shkrimi hyrja
+. Paragrafi është si një sanduiç: buka lart (ideja), mbushja (shpjegimi dhe shembulli), buka poshtë (mbyllja).
+. Çdo paragraf mban **një** ide. Ide e re, paragraf i ri.
+> 1) Fjalia kryesore thotë idenë. 2) Dy-tri fjali e shpjegojnë me shembuj. 3) Fjalia e fundit e mbyll.
+~ Shkruaj një paragraf për idenë “Leximi të pasuron fjalorin”.
++ Fjalia kryesore | Leximi na mëson fjalë të reja pa e kuptuar.
++ Shembulli | Kur lexova “Sinbadin”, mësova dhjetëra fjalë për detin.
++ Mbyllja | Kështu, çdo libër lë pas disa fjalë të reja.
+= Tri pjesë, një ide e vetme.
+! Mos fillo çdo fjali me “Dhe pastaj…”. Përdor edhe: më pas, ndërkohë, prandaj, për shembull.
+? Cila fjali i shërben më mirë si fillim një paragrafi për sportin?
+* Sporti na mëson të punojmë në ekip
+- Pastaj shkuam në shtëpi
+- Për shembull, topi
+- Dhe kështu mbaroi
+: E thotë qartë idenë e paragrafit.
+? Cila fjali nuk i takon paragrafit për dobinë e gjumit?
+* Dhoma ime ka dy dritare
+- Gjumi na ndihmon të mbajmë mend
+- Pa gjumë jemi nervozë
+- Adoleshentët kanë nevojë për 8 deri 10 orë gjumë
+: Dritaret nuk lidhen me idenë kryesore.
+? Lidh fjalën lidhëse me punën e saj.
+prandaj => pasojë
+megjithatë => kundërshtim
+për shembull => ilustrim
+së fundi => mbyllje
+: Fjalët lidhëse i tregojnë lexuesit si lidhen idetë.
+? Kur hapim një paragraf të ri?
+* Kur kalojmë te një ide tjetër
+- Kur kemi shkruar tri fjali radhazi
+- Kur mbaron rreshti i fundit i faqes
+- Kur duam të përsërisim të njëjtën ide
+: Një paragraf mban një ide.
+? Cila është radha e punës së mirë me shkrim?
+* Planifikoj, shkruaj, rilexoj, korrigjoj
+- Shkruaj, korrigjoj, planifikoj, përfundoj
+- Korrigjoj, shkruaj, përfundoj, planifikoj
+- Përfundoj, rilexoj, planifikoj, korrigjoj
+: Plani vjen i pari, gabimet i heqim në fund.
+
+# eseja-argumentuese | 10 | Të shkruarit | Eseja argumentuese | teza argumenti kunderargumenti matura hyrja mbyllja
+. Eseja e Maturës sjell rreth **20% të pikëve** të provimit të gjuhës dhe letërsisë. Me një plan të mirë, gjysma e punës është bërë.
+. Eseja argumentuese mbron një mendim (**tezën**) me arsye dhe shembuj.
+> Hyrja: tema dhe teza. Zhvillimi: 2–3 paragrafë, secili me argument, shembull dhe lidhje me tezën, si dhe një kundërargument me përgjigje. Mbyllja: teza me fjalë të tjera.
+~ Bëj planin për temën “A duhen ndaluar telefonat në shkollë?”
++ Teza | Telefonat duhen lejuar vetëm kur i kërkon mësuesi.
++ Argumenti 1 | Njoftimet na e prishin vëmendjen; shembull: një mesazh gjatë testit.
++ Argumenti 2 | Por telefoni ndihmon për të kërkuar informacion në orë.
++ Mbyllja | Jo ndalim i plotë, por rregulla të qarta.
+= Teza, dy argumente dhe mbyllja: plani është gati.
+! Mos sill ide të reja në mbyllje. Mbyllja përmbledh.
+? Çfarë është teza?
+* Mendimi që mbron eseja
+- Fjalia e fundit e mbylljes
+- Një citim nga një libër
+- Titulli i librit
+: E gjithë eseja punon për ta mbrojtur tezën.
+? Cila është një tezë e mirë?
+* Vullnetarizmi duhet futur në shkollë, sepse mëson përgjegjësi
+- Në këtë ese do të flas për vullnetarizmin dhe për historinë e tij
+- Çfarë është vullnetarizmi dhe kur ka filluar të përhapet në Shqipëri?
+- Vullnetarizmi në shkollat tona, dje dhe sot, sipas disa të dhënave
+: Shpreh një qëndrim dhe një arsye.
+? Pse vendosim një kundërargument?
+* Për të treguar se e njohim mendimin tjetër dhe i përgjigjemi
+- Për ta zgjatur esenë kur nuk kemi më argumente tona për tezën
+- Për ta ndryshuar tezën në fund të esesë
+- Sepse nuk jemi të sigurt për atë që mendojmë
+: Përgjigjja ndaj kundërargumentit e bën esenë më bindëse.
+? Ku vendoset shembulli?
+* Pas argumentit që mbështet
+- Në hyrje, para se të dalë teza
+- Në titull, që të tërheqë lexuesin
+- Pas mbylljes, si shtojcë e esesë
+: Shembulli e provon argumentin.
+? Lidh pjesën me përmbajtjen.
+Hyrja => tema dhe teza
+Zhvillimi => argumente dhe shembuj
+Mbyllja => përmbledhja e tezës
+Plani => idetë para shkrimit
+: Kjo është struktura klasike e esesë.
+
+# cv-dhe-letra-zyrtare | 11 | Të shkruarit | CV-ja dhe letra zyrtare | aplikim pune email motivimi
+. Programi i Maturës kërkon edhe tekste praktike: jetëshkrim (CV), kërkesë për punë, letër zyrtare.
+. Këto tekste lexohen shpejt. Prandaj duhet të jenë të shkurtra, të sakta dhe pa gabime.
+> Letra zyrtare: vendi dhe data, përshëndetja, pse shkruaj, çfarë ofroj, falënderimi, emri. CV-ja: të dhënat, arsimi, përvoja, gjuhët, aftësitë, nga më e reja te më e vjetra.
+~ Shkruaj fillimin e një kërkese për punë verore në një librari.
++ Përshëndetja | I nderuar drejtues i librarisë,
++ Qëllimi | Ju shkruaj për vendin e punës verore që shpallët më 1 qershor.
++ Çfarë ofroj | Lexoj shumë, flas anglisht dhe kam punuar vullnetar në bibliotekën e shkollës.
+= Tri fjali dhe lexuesi e di pse shkruan.
+! Në letër zyrtare nuk shkruajmë “Ç’kemi?” dhe nuk përdorim shkurtime si “flm”.
+? Si renditet përvoja në CV?
+* Nga më e reja te më e vjetra
+- Sipas alfabetit
+- Nga më e gjata te më e shkurtra
+- Rastësisht
+: Lexuesin e intereson më shumë çfarë bën tani.
+? Cila mbyllje është zyrtare?
+* Me respekt, Elira Hoxha
+- Pusho mirë dhe shihemi, Elira
+- Të fala të gjithëve, Elira
+- Me shumë puthje, Elira Hoxha
+: Është e shkurtër dhe e sjellshme.
+? Çfarë nuk i duhet një CV-je?
+* Hollësi private, si feja ose sëmundjet
+- Gjuhët që flet dhe niveli i tyre
+- Arsimi, trajnimet dhe përvoja e deritanishme
+- Numri i telefonit dhe emaili
+: Të dhënat e tilla janë private dhe nuk lidhen me punën.
+? Çfarë vendosim te fusha “Subjekti” e një emaili zyrtar?
+* Temën me pak fjalë, p.sh. “Kërkesë për punë verore”
+- Përshëndetjen, p.sh. “I nderuar zoti drejtor”
+- Asgjë, sepse subjekti nuk lexohet
+- Të gjithë letrën, që të lexohet menjëherë
+: Lexuesi e kupton menjëherë pse i shkruan.
+? Cila fjali është më e mirë për një CV?
+* Organizova panairin e librit me 5 vullnetarë
+- Jam shumë i mirë në gjithçka që nis të bëj në punë
+- Më pëlqejnë shumë gjërat e bukura dhe udhëtimet
+- Punoj ndonjëherë, kur kam kohë dhe dëshirë të mirë
+: Është konkrete dhe mund të provohet.
+
+# fjalia-dhe-gjymtyret | 6 | Përdorimi i gjuhës | Kryefjala dhe kallëzuesi | fjalia gjymtyret kryesore sintakse
+. “Macja fle.” Dy fjalë, një mendim i plotë. Kush fle? Macja. Çfarë bën macja? Fle.
+. Këto janë **gjymtyrët kryesore** të fjalisë.
+> **Kryefjala** tregon kush e kryen veprimin (pyetja: kush? cili?). **Kallëzuesi** tregon çfarë bën ose çfarë është kryefjala. Ato përshtaten në vetë dhe numër.
+~ Gjej gjymtyrët kryesore: “Fëmijët e lagjes luajnë në park.”
++ Gjej foljen | luajnë: ky është kallëzuesi.
++ Pyet “kush?” | Kush luajnë? Fëmijët: kjo është kryefjala.
+= Kryefjala: fëmijët. Kallëzuesi: luajnë.
+! Kryefjala mund të mungojë: te “Shkova në shkollë” nënkuptohet “unë”.
+? Cila është kryefjala? “Në mbrëmje, gjyshja tregonte përralla.”
+* gjyshja
+- mbrëmje
+- përralla
+- tregonte
+: Kush tregonte? Gjyshja.
+? Cili është kallëzuesi? “Lumi rridhte qetë.”
+* rridhte
+- Lumi
+- qetë
+- Lumi rridhte
+: Tregon çfarë bënte lumi.
+? Cila fjali ka kryefjalë të nënkuptuar?
+* Lexuam gjithë natën
+- Vëllai lexon gjithë natën
+- Era fryn fort
+- Nxënësit u çuan
+: Nënkuptohet “ne”.
+? Cila fjali është e saktë?
+* Nxënësit po shkruajnë
+- Nxënësit e rinj po shkruan
+- Nxënësi i ri po shkruajnë
+- Nxënësit tanë po shkruaj
+: Kryefjala në shumës kërkon foljen në shumës.
+? Te “Tirana është kryeqytet”, cili është kallëzuesi?
+* është kryeqytet
+- Tirana
+- Vetëm “kryeqytet”
+- Vetëm “është”
+: Është kallëzues emëror: folja “jam” dhe një emër.
+
+# gjymtyret-e-dyta | 8 | Përdorimi i gjuhës | Kundrinori, rrethanori dhe përcaktori | gjymtyret e dyta i drejte i zhdrejte
+. “Ana lexon.” Çfarë lexon? Ku? Kur? Gjymtyrët e dyta e plotësojnë fjalinë.
+. “Ana lexon **një libër** (çfarë?) **interesant** (çfarë libri?) **në kopsht** (ku?).”
+> Kundrinori plotëson foljen (kë? çfarë? kujt? me kë?). Rrethanori tregon ku, kur, si, pse. Përcaktori shoqëron një emër (cili? i kujt?).
+~ Analizo: “Dje, Beni i dha librin mësueses.”
++ Kur? | Dje: rrethanor kohe.
++ Çfarë? | librin: kundrinor i drejtë.
++ Kujt? | mësueses: kundrinor i zhdrejtë pa parafjalë.
+= dje (rrethanor), librin (kundrinor i drejtë), mësueses (kundrinor i zhdrejtë)
+! Kundrinori i drejtë nuk merr kurrë parafjalë. “Flas **me Anën**” ka kundrinor të zhdrejtë me parafjalë.
+? Çfarë është “një letër” te “Gjyshi shkroi një letër”?
+* Kundrinor i drejtë
+- Kryefjalë e fjalisë
+- Rrethanor i mënyrës
+- Kundrinor i zhdrejtë
+: Çfarë shkroi? Një letër.
+? Çfarë rrethanori është “nga frika” te “U drodh nga frika”?
+* Rrethanor shkaku
+- Rrethanor vendi
+- Rrethanor kohe
+- Rrethanor qëllimi
+: Pse u drodh? Nga frika.
+? Lidh pyetjen me gjymtyrën.
+ku? => rrethanor vendi
+kur? => rrethanor kohe
+kujt? => kundrinor i zhdrejtë
+i kujt? => përcaktor
+: Pyetja të çon gjithmonë te gjymtyra e duhur.
+? Cila fjalë është përcaktor te “Shtëpia e gurtë qëndronte vetëm”?
+* e gurtë
+- Shtëpia
+- qëndronte
+- vetëm
+: Tregon çfarë shtëpie.
+? Te “Erdhi për të na ndihmuar”, pjesa “për të na ndihmuar” është:
+* rrethanor qëllimi
+- rrethanor kohe
+- kryefjalë
+- kundrinor i drejtë
+: Përse erdhi? Me çfarë qëllimi? Për të na ndihmuar.
+
+# fjalia-e-perbere | 9 | Përdorimi i gjuhës | Fjalia e thjeshtë dhe fjalia e përbërë | bashkerenditje nenrenditje pjesa kryesore varur
+. “Binte shi.” Një folje, një fjali e thjeshtë. “Binte shi, **prandaj** qëndruam brenda.” Dy folje, një fjali e përbërë.
+. Pjesët lidhen ose si të barabarta, ose njëra varet nga tjetra.
+> **Bashkërenditje**: pjesë të barabarta (dhe, por, ose, prandaj). **Nënrenditje**: një pjesë varet nga kryesorja (që, sepse, kur, nëse, megjithëse).
+~ Çfarë lloj fjalie është “Do të vij, nëse mbaroj detyrat”?
++ Numëro foljet | do të vij, mbaroj: dy folje, pra e përbërë.
++ Shiko lidhëzën | “nëse” sjell një kusht; pjesa e dytë nuk qëndron vetëm.
+= Fjali e përbërë me nënrenditje, me pjesë të varur kushtore.
+! Numëro foljet, jo presjet. “Bleva mollë, dardha dhe rrush” është fjali e thjeshtë.
+? Cila fjali është e përbërë?
+* Kur u zgjova, binte shi
+- Shiu i natës e lagu rrugën
+- Ana, Beni dhe Drini luajnë
+- Pas shkollës, në park, luajta gjatë
+: Ka dy folje: u zgjova, binte.
+? “U përpoqa shumë, por nuk fitova.” Çfarë lidhjeje ka?
+* Bashkërenditje kundërshtore
+- Nënrenditje shkakore
+- Bashkërenditje shtuese pa lidhëz
+- Nënrenditje kohore
+: “Por” lidh dy pjesë të barabarta që kundërshtohen.
+? Lidh lidhëzën me llojin e pjesës së varur.
+sepse => shkakore
+nëse => kushtore
+megjithëse => lejore
+derisa => kohore
+: Lidhëza tregon marrëdhënien mes pjesëve.
+? Cila është pjesa e varur te “Libri që më dhe është i bukur”?
+* që më dhe
+- Libri është i bukur
+- është i bukur
+- Libri
+: E përcakton emrin “libri” dhe nuk qëndron vetëm.
+? Kthe në ligjëratë të zhdrejtë: Ana tha: “Jam e lodhur.”
+* Ana tha se ishte e lodhur
+- Ana tha jam e lodhur
+- Ana tha se jam e lodhur
+- Ana: ishte e lodhur
+: Hiqen thonjëzat, shtohet “se” dhe ndryshojnë veta e koha.
+
+# emri | 6 | Përdorimi i gjuhës | Emri: gjinia, numri dhe rasat | njejes shumes emerore gjinore dhanore kallezore rrjedhore
+. Emrat tregojnë njerëz, sende, vende dhe ide. Në shqip emri ndryshon sipas punës që bën në fjali: këto ndryshime quhen **rasa**.
+. Rasat janë pesë: emërore, gjinore, dhanore, kallëzore, rrjedhore.
+> Emërore: kush? Gjinore: i, e kujt? Dhanore: kujt? Kallëzore: kë? çfarë? Rrjedhore: prej kujt?
+~ Në cilën rasë është “vajzës” te “I dhashë vajzës një lule”?
++ Bëj pyetjen | Kujt i dhashë? Vajzës.
++ Gjej rasën | “Kujt?” është pyetja e dhanores.
+= Rasa dhanore
+! Gjinorja dhe dhanorja kanë mbaresa të njëjta. Gjinorja ka nyjë përpara: libri **i** vajzës.
+? Në cilën rasë është “librin” te “Lexova librin”?
+* Kallëzore
+- Emërore
+- Dhanore
+- Rrjedhore
+: Çfarë lexova? Librin.
+? Lidh pyetjen me rasën.
+kush? => emërore
+i kujt? => gjinore
+kujt? => dhanore
+prej kujt? => rrjedhore
+: Çdo rasë ka pyetjen e saj.
+? Cili emër e ndryshon gjininë në shumës (njëjës mashkullor, shumës femëror)?
+* mendim, mendime
+- djalë, djem
+- libër, libra të rinj
+- shok, shokë
+: Themi “një mendim i mirë”, por “mendime të mira”.
+? Cili shumës është i saktë?
+* dy zogj
+- dy zogë
+- dy zoga
+- dy zogje
+: zog bëhet zogj, me ndërrim tingulli.
+? Cila trajtë është e shquar?
+* djali
+- një djalë
+- djalë
+- disa djem
+: Trajta e shquar tregon një djalë të njohur.
+
+# folja | 7 | Përdorimi i gjuhës | Folja: koha, mënyra dhe format | deftore lidhore habitore pjesore pashtjelluara
+. Folja është motori i fjalisë. Ajo tregon veprimin, por edhe **kur** ndodh dhe **si** e shohim.
+. Shqipja ka një mënyrë të veçantë, **habitoren**: “Paska rënë borë!” E përdorim kur habitemi.
+> Mënyra dëftore: tregon fakte. Lidhore: me “të” (të shkoj). Kushtore: do të shkoja. Dëshirore: shkofsha. Urdhërore: shko! Habitore: shkuakam. Format e pashtjelluara: pjesorja, përcjellorja, paskajorja, mohorja.
+~ Përcakto foljen te “Do të shkruaja, po të kisha kohë”.
++ Shiko ndërtimin | do të shkruaja = do + lidhorja e pakryer.
++ Shiko kuptimin | Veprimi varet nga një kusht.
+= Mënyra kushtore, koha e tashme
+! “Duke punuar” është përcjellore. Format e pashtjelluara nuk kanë vetë, prandaj vetëm me to nuk bëhet një fjali e plotë.
+? Në cilën mënyrë është “qofsh i lumtur”?
+* Dëshirore
+- Dëftore
+- Urdhërore
+- Lidhore
+: Shpreh një urim.
+? Në cilën mënyrë është folja te “Paske mësuar shumë!”?
+* Habitore
+- Kushtore
+- Dëftore
+- Urdhërore
+: Shpreh habi për diçka të papritur.
+? Lidh kohën me foljen.
+e tashme => punoj
+e pakryer => punoja
+e kryer e thjeshtë => punova
+e ardhme => do të punoj
+: Të gjitha janë në mënyrën dëftore, veta e parë njëjës.
+? Cila është formë e pashtjelluar?
+* për të lexuar
+- lexova
+- lexoni
+- të lexojmë
+: Është paskajore: nuk ka as vetë, as numër.
+? Cila folje është jokalimtare (nuk merr kundrinor të drejtë)?
+* fle
+- lexoj
+- ndërtoj
+- gjej
+: Nuk mund të themi “fle diçka” si “lexoj diçka”.
+
+# mbiemri-dhe-peremri | 7 | Përdorimi i gjuhës | Mbiemri, përemri dhe trajtat e shkurtra | shkalla pronor deftor lidhor ma ta ia
+. **Mbiemri** tregon cilësi: i lartë, e kuqe, trim. **Përemri** zë vendin e emrit: unë, ky, imi, dikush.
+. “Librin **ta** dhashë.” Fjala e vogël “ta” mban brenda dy përemra: të + e.
+> Trajtat e shkurtra bashkohen: më + e = ma, të + e = ta, i + e = ia, na + e = na e, u + e = ua. Shkallët e mbiemrit: pohore, krahasore (më i lartë), sipërore (shumë i lartë, më i larti).
+~ Thuaj me trajta të shkurtra: “I dhashë Anës librin.”
++ Anës | “i” (asaj)
++ librin | “e” (atë)
++ Bashkoji | i + e = ia
+= Ia dhashë.
+! Shkruajmë “ma dha” (pa apostrof), por “m’u duk” me apostrof.
+? Si shkruhet saktë: “më + e + solli”?
+* ma solli
+- m’a solli
+- më e solli
+- m a solli
+: Trajta e bashkuar shkruhet pa apostrof.
+? Çfarë lloj përemri është “kjo”?
+* Dëftor
+- Vetor
+- Pronor
+- Pyetës
+: Tregon diçka që është afër.
+? Lidh përemrin me llojin.
+unë => vetor
+imi => pronor
+cili? => pyetës
+dikush => i pacaktuar
+: Lloji varet nga kuptimi.
+? Në cilën shkallë është “më i shpejtë se era”?
+* Krahasore
+- Pohore
+- Sipërore
+- Nuk ka shkallë
+: Krahason dy gjëra me “më… se”.
+? Cila fjali është e saktë?
+* Ua tregova fëmijëve përrallën
+- Ia tregova fëmijëve përrallën
+- U a tregova fëmijëve përrallën
+- I tregova fëmijëve përrallën
+: Për shumësin “atyre” përdorim u + e = ua.
+
+# fjaleformimi | 8 | Përdorimi i gjuhës | Si formohen fjalët | parashtese prapashtese perberje perngjitje rrenja nyjezim
+. Nga “punë” dalin: punoj, punëtor, papunë, punëdhënës. Fjalët kanë familje, si njerëzit.
+. Pjesa e përbashkët quhet **rrënjë**.
+> Prejardhja: shtojmë parashtesë (pa-punë) ose prapashtesë (punë-tor). Kompozimi: bashkojmë dy fjalë (hekurudhë). Përngjitja: fjalët ngjiten siç thuhen (kurrgjë). Nyjëzimi: i shtojmë nyjë (i sotëm).
+~ Si është formuar “padrejtësi”?
++ Gjej rrënjën | drejt.
++ Gjej shtesat | pa- përpara dhe -ësi prapa.
+= Me prejardhje: parashtesë dhe prapashtesë
+! “Pakuptim” ka parashtesën pa-, por “pallat” jo. Shiko nëse pjesa që mbetet është fjalë.
+? Cila fjalë është e përbërë (dy fjalë të bashkuara)?
+* bregdet
+- detar
+- bregor
+- peshkatar
+: breg + det.
+? Cila fjalë ka parashtesë?
+* zhvesh
+- vesh
+- veshje
+- veshur
+: zh- + vesh tregon të kundërtën.
+? Cila fjalë është e thjeshtë?
+* dorë
+- dorezë
+- dorëshkrim
+- dorac
+: Nuk mund të ndahet më tej në pjesë me kuptim.
+? Cila nuk i takon familjes së fjalës “shkruaj”?
+* shkrumb
+- shkrim
+- shkrimtar
+- nënshkrim
+: Shkrumbi është ajo që mbetet nga djegia; ka rrënjë tjetër.
+? Lidh fjalën me mënyrën e formimit.
+mësues => me prapashtesë
+jonormal => me parashtesë
+vendlindje => me kompozim
+i këtushëm => me nyjëzim dhe prapashtesim
+: Shiko çfarë i është shtuar rrënjës.
+
+# kuptimet-e-fjaleve | 7 | Përdorimi i gjuhës | Sinonimet, antonimet dhe shprehjet frazeologjike | homonime polisemi kuptimi i figurshem
+. “I zgjuar”, “i mençur”, “i mprehtë”: tri fjalë, pothuajse një kuptim. Janë **sinonime**.
+. “Ma mori mendja” nuk do të thotë që mendja vodhi diçka. Është **shprehje frazeologjike**: kuptimi del nga e gjithë shprehja.
+> Sinonime: kuptim i afërt. Antonime: kuptim i kundërt. Homonime: e njëjta formë, kuptime pa lidhje. Polisemi: një fjalë me disa kuptime të lidhura.
+~ Çfarë do të thotë “i hipi në majë të hundës”?
++ Mos e merr fjalë për fjalë | Askush nuk hipi askund.
++ Mendo kur përdoret | Kur dikush të mërzit shumë.
+= E mërziti, e acaroi.
+! Sinonimet nuk zëvendësohen gjithmonë: “i lartë” për malin, por “i gjatë” për njeriun.
+? Cili është antonimi i “bujar”?
+* koprrac
+- zemërgjerë
+- i pasur
+- dorëhapur
+: Bujari jep, koprraci mban.
+? Cila dyshe është sinonime?
+* gëzim, hare
+- ditë, natë
+- hap, mbyll
+- libër, fletë
+: Të dyja tregojnë lumturi.
+? Çfarë do të thotë “mbylli gojën si peshku”?
+* Nuk foli fare
+- Hëngri peshk
+- Notoi
+- U sëmur
+: Peshku nuk flet: kuptimi është i figurshëm.
+? Te “këmba e tryezës”, fjala “këmbë” është përdorur:
+* në kuptim të figurshëm
+- në kuptim të drejtpërdrejtë
+- si mbiemër
+- si antonim
+: Tryeza nuk ka këmbë të vërtetë; i ngjan për nga puna.
+? Lidh shprehjen me kuptimin.
+me gisht në gojë => pa asgjë, i zhgënjyer
+i ra bretku => u lodh shumë
+bëj një sy qorr => shtirem sikur nuk e pashë
+me zemër të hapur => sinqerisht
+: Kuptimi del nga shprehja e plotë.
+
+# drejtshkrimi | 6 | Përdorimi i gjuhës | Drejtshkrimi: ë, ç, q dhe shkronja e madhe | apostrofi rregulla gabime
+. “Është” apo “eshte”? Në telefon shpesh i lëmë jashtë ë dhe ç, por në shkollë dhe në provim duhen shkruar.
+. Bashkëtingëllorja në fund dëgjohet ndryshe nga ç’shkruhet: themi “i math”, por shkruajmë “i madh”.
+> Për bashkëtingëlloren në fund, ndrysho fjalën: i madh, e **madhe**; zog, **zogu**. ë shkruhet te -ër, -ël, -ërr në fund: letër, vegël, ëndërr. Emrat e muajve dhe të ditëve shkruhen me të vogël.
+~ Si shkruhet: “elb” apo “elp”?
++ Ndrysho fjalën | elbi, i elbit.
++ Dëgjo tingullin | Dëgjohet qartë b.
+= elb
+! Shkruajmë “e hënë”, “janar”, “shqiptar” me shkronjë të vogël, por “Shqipëri” me të madhe.
+? Cila fjalë është shkruar saktë?
+* i lodhur
+- i lodhurë
+- i lothur
+- i ludhur
+: Nga lodh, lodhem.
+? Cila fjali është e saktë?
+* Të hënën shkojmë në Durrës
+- Të Hënën shkojmë në durrës
+- Të hënën shkojmë në durrës
+- Të Hënën shkojmë në Durrës
+: Dita me të vogël, qyteti me të madhe.
+? Cila është e saktë?
+* s’kam kohë
+- skam kohë
+- s kam kohë
+- s’ kam’ kohë
+: Pjesëza “s’” shkruhet me apostrof.
+? Cila fjalë është e saktë?
+* çmoj
+- cmoj
+- ç’moj
+- qmoj
+: ç- është pjesë e fjalës, prandaj nuk ka apostrof.
+? Cila fjalë ka ë në vendin e duhur?
+* këmbë
+- kembë
+- kambë
+- këmb
+: Dy herë ë: k-ë-m-b-ë.
+
+# pikesimi | 7 | Përdorimi i gjuhës | Shenjat e pikësimit | presja pika dy pikat thonjezat
+. “Hajde të hamë, gjyshe!” ose “Hajde të hamë gjyshen!” Një presje shpëton gjyshen.
+. Shenjat e pikësimit tregojnë ku ndalemi dhe si lidhen fjalët.
+> Presja ndan: elementet e një vargu, thirrorin (Ana, eja!), pjesët para “por”, “prandaj”, “kurse”. Dy pikat sjellin numërim ose fjalë të dikujt.
+~ Vendos shenjat: Nëna pyeti a erdhe
++ Kush flet? | Nëna: para fjalëve të saj vëmë dy pika.
++ Fjalët e saj | I mbyllim në thonjëza, me shkronjë të madhe dhe pikëpyetje.
+= Nëna pyeti: “A erdhe?”
+! Para “dhe” zakonisht nuk vëmë presje kur lidh dy fjalë: “Ana dhe Beni”.
+? Cila fjali e ka presjen në vendin e duhur?
+* Beni, mbylle derën
+- Beni mbylle, derën
+- Beni mbylle derën,
+- Beni mbylle, derën,
+: Pas thirrorit vihet presje.
+? Cila fjali është e saktë?
+* Bleva bukë, djathë dhe mollë
+- Bleva, bukë djathë dhe mollë
+- Bleva bukë djathë, dhe, mollë
+- Bleva bukë djathë dhe, mollë
+: Presja ndan elementet e vargut; para “dhe” nuk duhet.
+? Çfarë shenje vëmë para një numërimi: “Më duhen__ laps, gomë, vizore”?
+* Dy pika
+- Pikëpyetje
+- Thonjëza
+- Pikë
+: Dy pikat paralajmërojnë listën.
+? Cila fjali e ka të saktë ligjëratën e drejtë?
+* Ajo tha: “Do të vij.”
+- Ajo tha “do të vij
+- Ajo, tha do të vij.
+- Ajo tha; do të vij!
+: Dy pika, thonjëza dhe shkronjë e madhe.
+? Lidh shenjën me përdorimin.
+pikëpyetja => pyetje
+pikëçuditja => habi ose urdhër
+tri pikat => mendim i lënë përgjysmë
+kllapat => shpjegim shtesë
+: Çdo shenjë i jep fjalisë një ton.
+
+# leximi-tregim-i-shkurter | 8 | Leximi i teksteve | Leximi i një tregimi të shkurtër | rrefimtari personazhi ideja mesazhi detaji kuptimi i nenkuptuar
+. Tregimi të thotë shumë gjëra pa i shkruar. Kur një personazh “e shikon orën për të tretën herë”, ti kupton se është i padurueshëm.
+. Kjo quhet **kuptim i nënkuptuar**: e nxjerr nga shenjat.
+> Pyet gjithmonë: **Kush** rrëfen? **Ku** dhe **kur**? **Çfarë** dëshiron personazhi? **Çfarë** e pengon? **Çfarë** ndryshon në fund?
+~ “Agimi hapi derën ngadalë, pa ndezur dritën.” Çfarë nënkuptohet?
++ Shenjat | Ngadalë, pa dritë.
++ Përfundimi | Nuk do që ta dëgjojnë.
+= Agimi po fshihet ose nuk do të zgjojë dikë.
+! Mos shpik gjëra që teksti nuk i mbështet. Për çdo përgjigje trego fjalën që e vërteton.
+" Gjyshi e mbante orën e vjetër në një kuti teneqeje. “Nuk punon,” më tha, “por mos e hidh.” Unë qesha: ç’i duhet dikujt një orë që nuk ecën? Verën që gjyshi u sëmur, e hapa kutinë. Brenda kapakut ishte gdhendur një emër, Drita, dhe një datë. Gjyshja nuk foli kur ia tregova. Vetëm e afroi orën te veshi, si të dëgjonte diçka shumë larg, dhe buzëqeshi. Që atë ditë nuk pyeta më pse e ruanin.
+? Kush e rrëfen ngjarjen?
+* Nipi ose mbesa, në vetën e parë
+- Gjyshi
+- Gjyshja
+- Një rrëfimtar që nuk merr pjesë
+: “Unë qesha”, “e hapa kutinë”: veta e parë.
+? Pse e ruante gjyshi orën?
+* Kishte vlerë si kujtim
+- Ishte prej ari
+- Punonte shumë mirë
+- Donte ta shiste
+: Emri dhe data brenda kapakut e lidhin me një njeri të dashur.
+? Kush ka gjasa të jetë Drita?
+* Gjyshja
+- Një fqinje
+- Orëndreqësja
+- Mbesa
+: Teksti nuk e thotë drejtpërdrejt, por gjyshja e merr orën dhe buzëqesh.
+? Çfarë tregon fjalia “Gjyshja nuk foli kur ia tregova”?
+* U prek thellë
+- U zemërua
+- Nuk dëgjonte mirë
+- Nuk e njohu orën
+: Pas heshtjes vjen buzëqeshja: është mallëngjim.
+? Cila është ideja kryesore e tregimit?
+* Disa sende vlejnë për kujtimet, jo për përdorimin
+- Orët e vjetra duhen riparuar sa më shpejt
+- Fëmijët nuk duhet të hapin kutitë e të rriturve
+- Orët e vjetra shiten më shtrenjtë se të rejat
+: Në fund rrëfimtari e kupton dhe nuk pyet më.

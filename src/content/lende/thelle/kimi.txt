@@ -1,0 +1,865 @@
+// Niveli i lartë i kimisë. Temat ndjekin programin e Maturës (QSHA) dhe kapitujt e tekstit të klasës 12; shpjegimet dhe ushtrimet janë tonat.
+
+# numrat-kuantike | 12 | Struktura e atomit | Numrat kuantikë dhe orbitalet | orbital nennivel konfigurim aufbau pauli hund spin elektron
+. Elektroni nuk rrotullohet si planet. Dimë vetëm **ku ka gjasa** të gjendet: kjo hapësirë quhet orbital.
+. Katër numra kuantikë janë si adresa e tij: kati, lloji i dhomës, dhoma dhe krevati.
+> n: niveli (1, 2, 3…). l: nënniveli (0 = s, 1 = p, 2 = d, 3 = f). m: orbitali. s: spini +{1/2} ose −{1/2}. Vendet: s 2, p 6, d 10, f 14. Niveli n mban 2n² elektrone.
+~ Shkruaj konfigurimin e hekurit (Z = 26).
++ Radha e mbushjes | 1s, 2s, 2p, 3s, 3p, 4s, 3d.
++ Mbush | 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² mbajnë 20 elektrone.
++ Mbeten 6 | Shkojnë te 3d.
+= [Ar] 3d⁶ 4s²
+! 4s mbushet **para** 3d, por kur atomi bëhet jon, 4s zbrazet i pari: Fe²⁺ është [Ar] 3d⁶.
+& Tri rregullat | Aufbau: së pari energjia më e ulët. Pauli: dy elektrone në një atom nuk mund t'i kenë të katër numrat njësoj, prandaj një orbital mban e shumta dy. Hundi: elektronet zënë së pari orbitale të ndryshme me spin paralel, si njerëzit në autobus.
+& Përjashtimet krom dhe bakër | Cr është [Ar] 3d⁵ 4s¹ dhe Cu [Ar] 3d¹⁰ 4s¹. Nënniveli d gjysmë i plotë ose krejt i plotë është më i qëndrueshëm.
+~ Sa elektrone të paçiftuara ka atomi i fosforit (Z = 15)?
++ Konfigurimi | [Ne] 3s² 3p³.
++ Hundi | Tri elektronet p zënë tri orbitale të ndryshme.
+= 3 elektrone të paçiftuara
+? Sa elektrone mban më së shumti niveli n = 3?
+$ 18 | | 2*3^2
+: 2n².
+? Nënniveli d ka sa orbitale?
+$ 5 | | 10:2
+: 10 elektrone, nga dy për orbital.
+? Konfigurimi i oksigjenit (Z = 8) është
+* 1s² 2s² 2p⁴
+- 1s² 2s² 2p⁶
+- 1s² 2p⁶
+- 1s² 2s⁴ 2p²
+: 2 + 2 + 4 = 8.
+? Kush thotë që dy elektrone nuk mund t'i kenë të katër numrat njësoj?
+* Pauli
+- Hundi
+- Bori
+- Avogadro
+: Parimi i përjashtimit.
+? Numri kuantik l = 1 do të thotë nënniveli
+* p
+- s
+- d
+- f
+: 0 = s, 1 = p.
+?? Sa elektrone të paçiftuara ka joni Fe³⁺ (Z = 26)?
+$ 5 | | 5
+: [Ar] 3d⁵: pesë orbitale me nga një.
+?? Atomi ka konfigurimin [Ar] 3d¹⁰ 4s² 4p⁵. Sa është Z?
+$ 35 | | 18+10+2+5
+: Është bromi.
+?? Cili grup numrash kuantikë është i **pamundur**?
+* n = 2, l = 2, m = 0
+- n = 3, l = 2, m = −1
+- n = 1, l = 0, m = 0
+- n = 4, l = 3, m = 3
+: l shkon vetëm deri te n − 1.
+?? Sa orbitale ka gjithsej niveli n = 4?
+$ 16 | | 4^2
+: n² = 1 + 3 + 5 + 7.
+
+# periodiciteti | 12 | Sistemi periodik | Rrezja, jonizimi dhe elektronegativiteti | rreze atomike energji jonizimi afersi elektronegativitet periode grup
+. Tabela periodike është një hartë. Nëse di ku ndodhet elementi, mund t'i parashikosh vetitë pa i mësuar përmendsh.
+. Dy forca luftojnë: bërthama tërheq elektronet, shtresat e brendshme i mbrojnë prej saj.
+> Majtas → djathtas: rrezja zvogëlohet, energjia e jonizimit dhe elektronegativiteti rriten. Lart → poshtë: rrezja rritet, energjia e jonizimit dhe elektronegativiteti zvogëlohen.
+~ Rendit sipas rrezes Na, Mg, K.
++ Na dhe Mg | Në të njëjtën periodë: Na > Mg.
++ Na dhe K | Në të njëjtin grup: K > Na.
+= K > Na > Mg
+! Joni pozitiv është **më i vogël** se atomi i tij, joni negativ më i madh. Na⁺ ka humbur një shtresë të tërë.
+& Ngarkesa efektive | Në një periodë shtohen protone, por elektronet hyjnë në të njëjtën shtresë dhe mbrojnë pak. Bërthama tërheq më fort dhe atomi tkurret.
+& Kërcimi i energjive të jonizimit | Energjia e parë, e dytë, e tretë rriten pak nga pak, por kur fillon një shtresë e brendshme bëjnë një kërcim të madh. Për Mg kërcimi vjen pas të dytit: prandaj Mg jep vetëm Mg²⁺.
+& Dy përjashtime | Jonizimi i B është më i vogël se i Be (elektroni p është më lart), dhe i O më i vogël se i N (te O fillon çiftimi në p dhe elektronet shtyhen).
+~ Një element ka energji jonizimi (kJ/mol) 578, 1817, 2745, 11 577. Në cilin grup është?
++ Kërcimi | Mes të tretës dhe të katërtës.
++ Përfundimi | Ka 3 elektrone valence.
+= Grupi IIIA (alumini)
+? Cili ka rrezen më të madhe?
+* Cs
+- Li
+- Na
+- F
+: Poshtë majtas atomet janë më të mëdha.
+? Elementi më elektronegativ është
+* fluori
+- oksigjeni
+- ceziumi
+- klori
+: Vlera 4,0 në shkallën e Paulingut.
+? Cili jon është më i vogël?
+* Mg²⁺
+- Na⁺
+- F⁻
+- O²⁻
+: Të gjithë kanë 10 elektrone, por Mg ka 12 protone.
+? Në një grup, nga lart poshtë, energjia e jonizimit
+* zvogëlohet
+- rritet
+- nuk ndryshon
+- bëhet zero
+: Elektroni i jashtëm është më larg.
+? Sa elektrone valence ka elementi i grupit VIA?
+$ 6 | | 6
+: Numri i grupit A.
+?? Oksidi i cilit element është bazik?
+* Na
+- S
+- Cl
+- P
+: Oksidet e metaleve japin baza; të jometaleve japin acide.
+?? Energjitë: 496, 4562, 6910 kJ/mol. Cili jon formohet?
+* X⁺
+- X²⁺
+- X³⁺
+- X⁻
+: Kërcimi vjen pas elektronit të parë.
+?? Cila renditje sipas rrezes është e saktë?
+* S²⁻ > Cl⁻ > K⁺ > Ca²⁺
+- Ca²⁺ > K⁺ > Cl⁻ > S²⁻
+- K⁺ > Ca²⁺ > S²⁻ > Cl⁻
+- Cl⁻ > S²⁻ > Ca²⁺ > K⁺
+: Të gjithë kanë 18 elektrone; më shumë protone, më i vogël.
+
+# metalet-dhe-halogjenet | 12 | Sistemi periodik | Metalet IA e IIA dhe halogjenet | natrium kalcium klor brom reaktivitet oksid hidroksid zevendesim gaze te plogeta
+. Grupi IA dhe VIIA janë fqinjët më "nervozë" të tabelës: njëri do të japë një elektron, tjetri do të marrë një.
+. Kur takohen, bëhen të qetë: natriumi që shpërthen në ujë dhe klori helmues japin kripën e gjellës.
+> IA: 2M + 2H₂O → 2MOH + H₂. Reaktiviteti rritet poshtë te metalet dhe **zvogëlohet** poshtë te halogjenet. Halogjeni më i fortë zëvendëson më të dobëtin: Cl₂ + 2KBr → 2KCl + Br₂.
+~ A vepron klori me KI? Po jodi me KCl?
++ Radha | F₂ > Cl₂ > Br₂ > I₂.
++ Klori me KI | Klori është më i fortë: Cl₂ + 2KI → 2KCl + I₂.
++ Jodi me KCl | Jodi është më i dobët.
+= Po, dhe jo
+! Metalet e IA ruhen në vaj, sepse veprojnë me ajrin dhe ujin. Nuk provohen kurrë në shtëpi.
+& Pse reaktiviteti shkon në drejtime të kundërta | Metali duhet të **humbë** elektron: më lehtë kur është larg bërthamës, pra poshtë. Halogjeni duhet të **marrë** elektron: më lehtë kur bërthama është afër, pra lart.
+& Uji i fortë | Jonet Ca²⁺ dhe Mg²⁺ e bëjnë ujin "të fortë". Kur zihet, Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O, dhe gëlqerja mbetet në çajnik. Uthulla e tret.
+& Zbërthimi termik | Karbonatet e grupit IIA zbërthehen: CaCO₃ → CaO + CO₂. Poshtë grupit duhen temperatura më të larta, sepse joni i madh e shtrembëron më pak karbonatin.
+~ 4,6 g natrium vepron me ujë. Sa litra H₂ dalin në kushte normale (22,4 L/mol)?
++ Molet e Na | {4,6/23} = 0,2 mol.
++ Molet e H₂ | Gjysma: 0,1 mol.
++ Vëllimi | 0,1 × 22,4.
+= 2,24 L
+? Cili metal vepron më fort me ujin?
+* K
+- Li
+- Na
+- Mg
+: Reaktiviteti rritet poshtë grupit.
+? Produktet e Na me ujë janë
+* NaOH dhe H₂
+- Na₂O dhe O₂
+- NaCl dhe H₂
+- NaH dhe O₂
+: Tretësira bëhet bazike.
+? Halogjeni i lëngët në temperaturën e dhomës është
+* bromi
+- klori
+- jodi
+- fluori
+: F₂ dhe Cl₂ janë gaze, I₂ i ngurtë.
+? Pse gazet e plogëta veprojnë rrallë?
+* Kanë shtresën e jashtme të plotë
+- Kanë masë atomike shumë të madhe
+- Nuk kanë elektrone rreth bërthamës
+- Janë metale me shkëlqim
+: Tetë elektrone (He ka dy).
+? Formula e kripës së kalciumit me klorin është
+* CaCl₂
+- CaCl
+- Ca₂Cl
+- CaCl₃
+: Ca²⁺ me dy Cl⁻.
+?? Br₂ vepron me
+* KI
+- KCl
+- KF
+- NaCl
+: Vetëm jodi është më i dobët se bromi.
+?? 10 g CaCO₃ zbërthehen plotësisht. Sa gram CO₂ dalin (Ca 40, C 12, O 16)?
+$ 4,4 | g | 10:100*44
+: 0,1 mol.
+?? Në Cl₂ + 2NaOH → NaCl + NaClO + H₂O klori
+* oksidohet dhe reduktohet njëkohësisht
+- vetëm oksidohet, natriumi reduktohet
+- vetëm reduktohet, oksigjeni oksidohet
+- nuk e ndryshon numrin e oksidimit
+: Nga 0 shkon në −1 dhe në +1: disproporcionim. Kështu bëhet zbardhuesi.
+
+# forma-e-molekulave | 12 | Lidhjet kimike | Forma e molekulave (VSEPR) dhe hibridizimi | gjeometri kend lidhje sigma pi cift i lire tetraedrike polare sp3
+. Molekula ka tri përmasa, dhe forma vendos gjithçka: erën, tretshmërinë, a hyn bari në receptor.
+. Ideja VSEPR: çiftet elektronike shtyhen, prandaj rrinë sa më **larg** njëri-tjetrit.
+> 2 çifte: lineare 180°. 3 çifte: trekëndore 120°. 4 çifte: tetraedrike 109,5°. Çifti i lirë shtyn më fort: NH₃ 107° dhe H₂O 104,5°.
+~ Çfarë forme ka NH₃?
++ Çiftet te azoti | 5 elektrone valence: 3 lidhje dhe 1 çift i lirë.
++ Vendosja e çifteve | 4 çifte, tetraedrike.
++ Forma e atomeve | Çifti i lirë nuk shihet.
+= Piramidë trekëndore, rreth 107°
+! Mos e ngatërro vendosjen e çifteve me formën e molekulës. Uji ka 4 çifte, por forma është **e përkulur**.
+& Hibridizimi | sp³: 4 orbitale të barabarta (CH₄). sp²: 3, plus një p i lirë për lidhjen π (C₂H₄). sp: 2, plus dy p (C₂H₂). Numëro atomet e lidhura dhe çiftet e lira: 4, 3 ose 2.
+& Lidhja σ dhe π | σ formohet kokë më kokë dhe lejon rrotullim. π formohet anash dhe e bllokon rrotullimin. Lidhja dyfishe është σ + π, trefishja σ + 2π.
+& Lidhje polare, molekulë jopolare | Në CO₂ të dy lidhjet janë polare, por në drejtime të kundërta dhe fshihen. Në ujë, për shkak të përkuljes, nuk fshihen. Prandaj uji tret kripën dhe CO₂ jo.
+~ Sa lidhje σ dhe π ka C₂H₄?
++ Lidhjet C–H | 4 lidhje σ.
++ Lidhja C=C | 1 σ dhe 1 π.
+= 5 σ dhe 1 π
+? Forma e CH₄ është
+* tetraedrike
+- katrore e rrafshët
+- lineare me kënd 180°
+- piramidë trigonale
+: 4 çifte lidhëse, pa çift të lirë.
+? Këndi në CO₂ është
+$ 180 | ° | 180
+: Lineare.
+? Sa çifte të lira ka oksigjeni në H₂O?
+$ 2 | | (6-2):2
+: 6 elektrone valence, 2 në lidhje.
+? Lidhja trefishe N≡N përbëhet nga
+* 1 σ dhe 2 π
+- 3 σ
+- 2 σ dhe 1 π
+- 3 π
+: Lidhja e parë është gjithmonë σ.
+? Cila molekulë është polare?
+* H₂O
+- CO₂
+- CH₄
+- O₂
+: Dipolet nuk fshihen.
+?? Hibridizimi i karbonit në CO₂ është
+* sp
+- sp²
+- sp³
+- nuk ka
+: Dy atome të lidhura, pa çift të lirë.
+?? Cila molekulë është trekëndore plane?
+* BF₃
+- NH₃
+- PCl₃
+- H₂S
+: Bori ka vetëm 3 çifte.
+?? Sa lidhje σ ka C₂H₅OH?
+$ 8 | | 5+1+1+1
+: 5 C–H, 1 C–C, 1 C–O, 1 O–H.
+?? Rendit sipas këndit: CH₄, NH₃, H₂O.
+* CH₄ > NH₃ > H₂O
+- H₂O > NH₃ > CH₄
+- NH₃ > CH₄ > H₂O
+- janë njësoj
+: Sa më shumë çifte të lira, aq më i vogël këndi.
+
+# forcat-ndermolekulare | 12 | Lidhjet kimike | Forcat mes molekulave | hidrogjenore london dipol temperatura e vlimit tretshmeri
+. Kur uji vlon, molekulat H₂O **nuk** prishen. Ndahen vetëm nga njëra-tjetra. Sa fort mbahen bashkë, aq e lartë është pika e vlimit.
+> Nga më e dobëta: forcat e Londonit (te të gjitha, rriten me masën), dipol-dipol (molekula polare), lidhja hidrogjenore (H i lidhur me N, O ose F).
+~ Pse uji vlon në 100 °C dhe H₂S në −60 °C, kur H₂S është më i rëndë?
++ Te H₂S | Vetëm London dhe dipol-dipol.
++ Te H₂O | Lidhje hidrogjenore, shumë më e fortë.
+= Lidhja hidrogjenore e mban ujin të lëngët
+! Lidhja hidrogjenore nuk është lidhja O–H brenda molekulës, por tërheqja **mes** molekulave.
+& Pse akulli noton | Në akull çdo molekulë lidhet me katër të tjera në rrjetë të hapur, me hapësira bosh. Prandaj akulli ka dendësi më të vogël dhe liqenet ngrijnë nga sipër: peshqit mbijetojnë.
+& E ngjashmja tret të ngjashmen | Tretësit polarë (uji) tretin substanca polare dhe jonike; jopolarët (benzina) tretin yndyrat. Sapuni ka një skaj për ujin dhe një për yndyrën, prandaj i lidh të dyja.
+& Katër llojet e kristaleve | Jonik (NaCl): i fortë, thyhet, përcjell kur shkrihet. Metalik: përkulet, përcjell. Atomik (diamanti): shumë i fortë. Molekular (akulli, jodi): shkrihet lehtë.
+~ Butani (C₄H₁₀) vlon në −1 °C, propanoli (C₃H₇OH) në 97 °C, me masa afër njëra-tjetrës. Pse?
++ Butani | Jopolar: vetëm London.
++ Propanoli | Grupi –OH jep lidhje hidrogjenore.
+= Grupi –OH e ngre pikën e vlimit rreth 100 gradë
+? Cila forcë vepron mes **të gjitha** molekulave?
+* Londoni
+- Hidrogjenore
+- Dipol-dipol
+- Jonike
+: Vjen nga lëvizja e çastit e elektroneve.
+? Cila molekulë formon lidhje hidrogjenore me vetveten?
+* NH₃
+- CH₄
+- HCl
+- CO₂
+: Duhet H i lidhur me N, O ose F.
+? Cili vlon në temperaturën më të lartë?
+* I₂
+- Br₂
+- Cl₂
+- F₂
+: Masa më e madhe, London më i fortë.
+? Jodi tretet më mirë në
+* heksan
+- ujë
+- ujë me kripë
+- uthull
+: Të dy janë jopolarë.
+? NaCl i ngurtë nuk e përcjell rrymën, sepse
+* jonet nuk lëvizin
+- nuk ka jone
+- është metal
+- nuk ka elektrone
+: I shkrirë ose i tretur e përcjell.
+?? Cila renditje e pikave të vlimit është e saktë?
+* CH₄ < C₂H₆ < CH₃OH < H₂O
+- H₂O < CH₃OH < C₂H₆ < CH₄
+- CH₃OH < CH₄ < H₂O < C₂H₆
+- CH₄ < H₂O < C₂H₆ < CH₃OH
+: Uji formon më shumë lidhje hidrogjenore se metanoli.
+?? HF vlon më lart se HCl, HBr dhe HI, sepse
+* ka lidhje hidrogjenore
+- është më i rëndë
+- është përbërje jonike
+- ka më shumë elektrone në molekulë
+: Nga HCl te HI pika e vlimit rritet me masën.
+?? Një substancë shkrihet në 801 °C, thyhet lehtë dhe përcjell vetëm e shkrirë ose e tretur. Kristali është
+* jonik
+- metalik
+- molekular
+- atomik
+: Është NaCl.
+
+# reagenti-kufizues | 11 | Barazimet dhe stekiometria | Formula empirike, reagenti kufizues dhe rendimenti | stekiometri tepricë mol rendiment formula molekulare perqendrim perberje
+. Me 10 copa bukë dhe 3 feta djathë bën vetëm 3 sanduiçe. Në kimi, ai që mbaron i pari quhet **reagent kufizues**.
+. Peshorja mat gram, por reaksionet numërojnë mole. Gjithmonë kthe në mole.
+> n = {m/M}, n = {V/22,4 L} (gaz në kushte normale), n = c × V. Pjesëto molet me koeficientin: më i vogli është kufizuesi. Rendimenti = {sasia reale/sasia teorike} × 100%.
+~ 6 g H₂ dhe 32 g O₂ japin ujë. Sa gram ujë formohen?
++ Barazimi | 2H₂ + O₂ → 2H₂O.
++ Molet | H₂: 3 mol, O₂: 1 mol.
++ Kufizuesi | H₂: {3/2} = 1,5, O₂: {1/1} = 1. Kufizon O₂.
++ Uji | 2 mol × 18 g.
+= 36 g ujë, dhe tepron 1 mol H₂
+! Kufizuesi nuk është ai me më pak **gramë**. Këtu kishte më pak gramë H₂, por kufizoi oksigjeni.
+& Nga përqindjet te formula | Merr 100 g: përqindjet bëhen gramë. Ktheji në mole, pjesëto me më të voglin, dhe ke formulën empirike. Formula molekulare = empirike × {M/M empirike}.
+& Barazimi jonik | Në Ag⁺ + Cl⁻ → AgCl shkruajmë vetëm atë që ndryshon. Jonet që rrinë në tretësirë (Na⁺, NO₃⁻) janë spektatorë.
+~ Një përbërje ka 40% C, 6,7% H, 53,3% O dhe M = 180 g/mol. Gjej formulën.
++ Molet në 100 g | C 3,33, H 6,7, O 3,33.
++ Raporti | 1 : 2 : 1, pra CH₂O me M = 30.
++ Shumëfishi | {180/30} = 6.
+= C₆H₁₂O₆, glukoza
+? Sa mole janë 88 g CO₂ (M = 44)?
+$ 2 | mol | 88:44
+: {88/44}.
+? Sa litra zënë 0,5 mol gaz në kushte normale (22,4 L/mol)?
+$ 11,2 | litra | 0,5*22,4
+: 0,5 × 22,4.
+? 200 ml tretësirë 0,5 mol/L përmban sa mole?
+$ 0,1 | mol | 0,2*0,5
+: c × V, me V në litra.
+? Pritej 50 g, dolën 40 g. Rendimenti është
+$ 80 | % | 40:50*100
+: {40/50}.
+? Formula empirike e C₆H₆ është
+* CH
+- C₆H₆
+- C₂H₂
+- CH₂
+: Raporti 1 : 1.
+?? 5,4 g Al (M = 27) me 0,3 mol Cl₂: 2Al + 3Cl₂ → 2AlCl₃. Sa mole AlCl₃ formohen?
+$ 0,2 | mol | 5,4:27
+: Al 0,2 mol dhe Cl₂ 0,3 mol janë saktësisht në raportin 2 : 3.
+?? 28 g N₂ me 9 g H₂: N₂ + 3H₂ → 2NH₃. Sa gram H₂ teprojnë?
+$ 3 | g | 9-3*2
+: 1 mol N₂ do 3 mol H₂, pra 6 g.
+?? Djegia e 1 mol hidrokarbur jep 3 mol CO₂ dhe 4 mol H₂O. Sa mole O₂ u harxhuan?
+$ 5 | mol | 3+4:2
+: C₃H₈ + 5O₂.
+?? 25 ml HCl 0,4 mol/L me tepricë AgNO₃. Sa gram AgCl bien (M = 143,5)?
+$ 1,435 | g | 0,025*0,4*143,5
+: 0,01 mol.
+
+# ligji-i-hesit | 12 | Termokimia dhe kinetika | Entalpia dhe ligji i Hesit | ekzotermik endotermik entalpi formimi djegie energji lidhjeje kalorimeter
+. Të ngjitesh në Dajt me teleferik apo në këmbë, lartësia që fiton është e njëjtë. Njësoj entalpia: rruga nuk ka rëndësi, vetëm **fillimi dhe fundi**.
+> ΔH = ΣΔHf(produktet) − ΣΔHf(reaktantët). Me energjitë e lidhjeve: ΔH = të thyerat − të formuarat. Eksperimenti: q = mcΔT.
+~ Gjej ΔH për CH₄ + 2O₂ → CO₂ + 2H₂O(l). ΔHf: CH₄ −75, CO₂ −394, H₂O −286 kJ/mol.
++ Produktet | −394 + 2 × (−286) = −966.
++ Reaktantët | −75 (elementi O₂ ka zero).
++ Diferenca | −966 + 75.
+= −891 kJ/mol, ekzotermik
+! Me energjitë e lidhjeve radha është e **kundërt**: reaktantët minus produktet, sepse thyerja kërkon energji dhe formimi e lëshon.
+& Rregullat e llogarisë | Kur e kthen reaksionin mbrapsht, ndërron shenja e ΔH. Kur e shumëzon barazimin me 2, shumëzohet edhe ΔH. Pastaj barazimet mblidhen si në algjebër.
+& Entropia dhe energjia e Gibsit | ΔG = ΔH − TΔS. Kur ΔG < 0 reaksioni shkon vetë. Prandaj akulli shkrihet vetë mbi 0 °C, edhe pse shkrirja është endotermike: fiton çrregullsia.
+~ Gjej ΔH për C + {1/2}O₂ → CO, kur C + O₂ → CO₂ ka −394 dhe CO + {1/2}O₂ → CO₂ ka −283 kJ.
++ Mbaj të parin | C + O₂ → CO₂, −394.
++ Kthe të dytin | CO₂ → CO + {1/2}O₂, +283.
++ Mblidh | −394 + 283.
+= −111 kJ
+? Reaksioni me ΔH = +120 kJ është
+* endotermik
+- ekzotermik
+- i pamundur
+- asnjanës
+: Merr nxehtësi nga mjedisi.
+? ΔHf e O₂ gaz është
+$ 0 | kJ/mol | 0
+: Elementi në gjendjen standarde.
+? 100 g ujë nxehet me 10 °C (c = 4,2 J/(g·°C)). Sa J mori?
+$ 4200 | J | 100*4,2*10
+: mcΔT.
+? A → B ka ΔH = −50 kJ. Për 2B → 2A ΔH është, në kJ,
+$ 100 | kJ | 50*2
+: Kthimi ndërron shenjën, dyfishimi shumëzon me 2.
+? Formimi i një lidhjeje kimike
+* lëshon energji
+- kërkon energji
+- nuk ka lidhje me energjinë
+- varet nga ngjyra
+: Thyerja e kërkon.
+?? H₂ + Cl₂ → 2HCl. Lidhjet: H–H 436, Cl–Cl 242, H–Cl 431 kJ/mol. Sa është ΔH, në kJ?
+$ −184 | kJ | 436+242-2*431
+: 678 − 862.
+?? N₂ + 3H₂ → 2NH₃ ka ΔH = −92 kJ. Sa është ΔHf e NH₃, në kJ/mol?
+$ −46 | kJ/mol | -92:2
+: Për 2 mole NH₃.
+?? Djegia e 4,6 g etanol (M = 46) lëshon 136,7 kJ. Sa kJ lëshon 1 mol?
+$ 1367 | kJ | 136,7:0,1
+: 4,6 g janë 0,1 mol.
+?? Një reaksion ka ΔH > 0 dhe ΔS > 0. Ai shkon vetë
+* në temperatura të larta
+- në çdo temperaturë mbi 0 K
+- në asnjë temperaturë, sado e lartë
+- vetëm në temperatura nën 0 °C
+: TΔS duhet të kalojë ΔH.
+
+# kinetika-kimike | 12 | Termokimia dhe kinetika | Shpejtësia dhe rendi i reaksionit | rend barazimi i shpejtesise energji aktivizimi katalizator mekanizem goditje
+. Diamanti "duhet" të bëhet grafit, por nuk e bën, sepse është tepër i ngadalshëm. Termodinamika thotë **a** mundet, kinetika thotë **sa shpejt**.
+. Që dy molekula të veprojnë, duhet të goditen me energji të mjaftueshme dhe në drejtimin e duhur.
+> v = k[A]ᵐ[B]ⁿ. Eksponentët gjenden vetëm me **eksperiment**, jo nga koeficientët. Rendi = m + n. Katalizatori ul energjinë e aktivizimit.
+~ Kur [A] dyfishohet, v bëhet 4 herë. Kur [B] dyfishohet, v dyfishohet. Gjej rendin.
++ Për A | 2ᵐ = 4, pra m = 2.
++ Për B | 2ⁿ = 2, pra n = 1.
+= v = k[A]²[B], rendi 3
+! Katalizatori nuk e ndryshon ΔH dhe nuk e zhvendos ekuilibrin. E shpejton njësoj në të dy drejtimet.
+& Mekanizmi dhe hapi i ngadalshëm | Shumica e reaksioneve ndodhin me hapa. Hapi më i ngadalshëm vendos shpejtësinë, si kasa më e ngadaltë e supermarketit. Prandaj rendi nuk lexohet nga barazimi i përgjithshëm.
+& Pse 10 gradë bëjnë shumë | Shpërndarja e energjive ka një "bisht" molekulash të shpejta. Kur temperatura rritet pak, ky bisht mbi energjinë e aktivizimit rritet shumë. Rregulli i përafërt i Vant Hofit: 10 °C dyfishojnë deri katërfishojnë shpejtësinë.
+~ Të dhënat: [A] 0,1 dhe [B] 0,1 japin v = 2 × 10⁻³ mol/(L·s). Me v = k[A][B], sa është k?
++ Zëvendëso | k = {2 × 10⁻³/0,1 × 0,1}.
+= 0,2 L/(mol·s)
+? Çfarë ndryshon katalizatori?
+* Energjinë e aktivizimit
+- ΔH
+- Produktet
+- Konstanten e ekuilibrit
+: Hap një rrugë tjetër, më të ulët.
+? Përqendrimi bie nga 0,8 në 0,2 mol/L në 30 s. Shpejtësia mesatare është, në mol/(L·s),
+$ 0,02 | | (0,8-0,2):30
+: {0,6/30}.
+? v = k[A]². [A] trefishohet. Shpejtësia bëhet
+$ 9 | herë | 3^2
+: 3².
+? Pluhuri i zinkut vepron më shpejt se copa, sepse
+* ka sipërfaqe më të madhe
+- është më i rëndë
+- ka një formulë kimike tjetër
+- është më i ftohtë
+: Më shumë goditje.
+? Për v = k[A][B]² rendi i përgjithshëm është
+$ 3 | | 1+2
+: Mblidhen eksponentët.
+?? Shpejtësia dyfishohet çdo 10 °C. Sa herë rritet nga 20 °C në 60 °C?
+$ 16 | herë | 2^4
+: Katër dyfishime.
+?? v = k[A]²[B]. Vëllimi i enës përgjysmohet. Shpejtësia bëhet
+$ 8 | herë | 2^3
+: Të gjitha përqendrimet dyfishohen.
+?? Reaksion i rendit të parë me gjysmëjetë 20 min. Sa % mbetet pas 1 ore?
+$ 12,5 | % | 100:2^3
+: Tri gjysmëjetë.
+
+# konstantja-e-ekuilibrit | 12 | Ekuilibrat | Konstantja e ekuilibrit K | ekuiliber dinamik perqendrim raport zhvendosje haber
+. Në ekuilibër asgjë nuk duket se ndodh, por reaksioni vazhdon në të dy drejtimet me të njëjtën shpejtësi. Është si një shkallë lëvizëse që e ngjit me aq hapa sa ajo të zbret.
+. Numri K tregon ku ndalet lojë: te produktet apo te reaktantët.
+> Për aA + bB ⇌ cC + dD: K = {[C]ᶜ[D]ᵈ/[A]ᵃ[B]ᵇ}. K i madh: fitojnë produktet. Të ngurtat dhe tretësi nuk shkruhen. K ndryshon vetëm me **temperaturën**.
+~ H₂ + I₂ ⇌ 2HI. Në ekuilibër [H₂] = 0,1, [I₂] = 0,1, [HI] = 0,7 mol/L. Sa është K?
++ Shprehja | {[HI]²/[H₂][I₂]}.
++ Zëvendëso | {0,49/0,01}.
+= 49
+! Presioni dhe katalizatori nuk e ndryshojnë K. Presioni vetëm e zhvendos përbërjen.
+& Raporti Q | Llogarit të njëjtën shprehje me përqendrimet e çastit. Q < K: reaksioni shkon djathtas. Q > K: majtas. Q = K: ekuilibër.
+& Procesi Haber | N₂ + 3H₂ ⇌ 2NH₃, ekzotermik. E ftohta jep më shumë amoniak, por reaksioni është i ngadaltë. Kompromisi: rreth 450 °C, 200 atm dhe katalizator hekuri. Prej këtij amoniaku bëhet plehu që ushqen një pjesë të madhe të botës.
+~ Në një enë 1 L vihen 1 mol H₂ dhe 1 mol I₂, K = 36. Sa HI formohet?
++ Tabela | Nga secili harxhohet x, formohet 2x.
++ Barazimi | {(2x)²/(1 − x)²} = 36, pra {2x/1 − x} = 6.
++ Zgjidh | 2x = 6 − 6x, x = 0,75.
+= 1,5 mol HI
+? K = 10⁸ do të thotë që në ekuilibër
+* ka pothuajse vetëm produkte
+- ka pothuajse vetëm reaktantë
+- reaksioni është i ngadaltë
+- nuk ka ekuilibër
+: K nuk thotë gjë për shpejtësinë.
+? Reaksioni ekzotermik nxehet. Ekuilibri shkon
+* majtas
+- djathtas
+- nuk lëviz
+- varet nga katalizatori
+: Sistemi e kundërshton nxehjen.
+? K e reaksionit është 4. Sa është K e reaksionit të kthyer?
+$ 0,25 | | 1:4
+: E anasjellta.
+? Për N₂ + 3H₂ ⇌ 2NH₃, rritja e presionit
+* jep më shumë NH₃
+- jep më pak NH₃
+- nuk ndryshon gjë
+- ndryshon K
+: 4 mole gaz bëhen 2.
+? Cili nuk shkruhet në K për CaCO₃(ng) ⇌ CaO(ng) + CO₂(g)?
+* CaCO₃ dhe CaO
+- CO₂
+- asnjë, shkruhen të tre
+- vetëm CaO
+: Të ngurtat kanë përqendrim konstant.
+?? Për A ⇌ 2B, [A] = 0,2 dhe [B] = 0,4 në ekuilibër. Sa është K?
+$ 0,8 | | 0,4^2:0,2
+: {0,16/0,2}.
+?? H₂ + I₂ ⇌ 2HI, K = 49. Përqendrimet e çastit: H₂ 0,2, I₂ 0,2, HI 1,2. Reaksioni shkon
+* djathtas
+- majtas
+- është në ekuilibër
+- nuk mund të dihet
+: Q = {1,44/0,04} = 36 < 49.
+?? 1 mol H₂ dhe 1 mol I₂ në 1 L, K = 16. Sa mole HI ka në ekuilibër? Shkruaje si thyesë.
+$ 4/3 | | 2*2:3
+: {2x/1 − x} = 4, x = {2/3}.
+
+# acidet-e-dobeta-dhe-tamponet | 12 | Ekuilibrat | Ka, pH e acideve të dobëta dhe tretësirat tampone | acid i dobet konstante tampon ph poh hidrolize bronshtet
+. Gjaku ka pH rreth 7,4. Nëse bie nën 7 ose kalon 7,8, jeta është në rrezik. Çfarë e mban aq të qëndrueshëm? Një **tretësirë tampone**.
+. Acidi i fortë i jep të gjithë H⁺; i dobëti vetëm një pjesë të vogël.
+> pH = −log[H⁺], pH + pOH = 14. Acid i dobët: Ka = {[H⁺][A⁻]/[HA]} dhe afërsisht [H⁺] ≈ √(Ka × c). Tamponi: pH = pKa + log{[A⁻]/[HA]}.
+~ Gjej pH e acidit acetik 0,1 mol/L, me Ka ≈ 10⁻⁵.
++ Përafrimi | [H⁺] = √(10⁻⁵ × 10⁻¹) = √(10⁻⁶).
++ Rrënja | 10⁻³ mol/L.
+= pH ≈ 3
+! "I dobët" nuk është "i holluar". HCl 0,001 mol/L është acid i fortë dhe i holluar; acidi acetik 5 mol/L është i dobët dhe i përqendruar.
+& Bronshted-Lauri | Acidi jep proton, baza e merr. Çdo acid ka bazën e tij të konjuguar: CH₃COOH dhe CH₃COO⁻. Sa më i fortë acidi, aq më e dobët baza e konjuguar. Për çiftin: Ka × Kb = 10⁻¹⁴.
+& Si punon tamponi | Ka edhe acid të dobët, edhe bazën e tij. H⁺ e shtuar kapet nga A⁻; OH⁻ e shtuar kapet nga HA. Raporti ndryshon pak dhe logaritmi e zbut edhe më shumë.
+& Hidroliza e kripërave | Kripa e acidit të fortë me bazë të dobët (NH₄Cl) jep pH < 7. Acid i dobët me bazë të fortë (CH₃COONa) jep pH > 7. Fort me fort (NaCl) jep 7.
+~ Tamponi ka 0,2 mol/L acid acetik dhe 0,2 mol/L acetat, pKa = 4,75. Sa është pH? Po me 10 herë më shumë acetat?
++ Raporti 1 | log 1 = 0, pra pH = pKa.
++ Raporti 10 | log 10 = 1.
+= 4,75 dhe 5,75
+? [H⁺] = 10⁻⁴ mol/L. Sa është pH?
+$ 4 | | 4
+: Eksponenti me shenjë të ndërruar.
+? pH = 9. Sa është pOH?
+$ 5 | | 14-9
+: Shuma 14.
+? pH e NaOH 0,01 mol/L është
+$ 12 | | 14-2
+: pOH = 2.
+? Kripa CH₃COONa në ujë jep tretësirë
+* bazike
+- acide
+- asnjanëse
+- pa jone
+: Acetati merr H⁺ nga uji.
+? pH ndryshon nga 5 në 3. [H⁺] rritet
+$ 100 | herë | 10^2
+: Dy njësi.
+?? HA 0,01 mol/L me Ka = 10⁻⁶. Sa është pH afërsisht?
+$ 4 | | 4
+: √(10⁻⁸) = 10⁻⁴.
+?? Sa ml ujë duhen shtuar te 10 ml HCl me pH 2 që pH të bëhet 3?
+$ 90 | ml | 10*10-10
+: Vëllimi duhet 10 herë më i madh.
+?? Cila përzierje është tampon?
+* NH₃ dhe NH₄Cl
+- HCl dhe NaCl
+- NaOH dhe NaCl
+- HCl dhe NaOH
+: Bazë e dobët dhe acidi i saj i konjuguar.
+?? Përzihen 50 ml HCl 0,1 mol/L me 50 ml NaOH 0,08 mol/L. Sa është pH?
+$ 2 | | 2
+: Teprojnë 0,005 − 0,004 = 0,001 mol H⁺ në 0,1 L, pra [H⁺] = 0,01 = 10⁻² mol/L.
+
+# produkti-i-tretshmerise | 12 | Ekuilibrat | Produkti i tretshmërisë | kps precipitat tretshmeri jon i perbashket ngopje
+. Edhe kripërat "e patretshme" treten pak. Tretësira e ngopur është ekuilibër mes të ngurtës dhe joneve.
+> Për AₘBₙ: Kpt = [A]ᵐ[B]ⁿ. Prodhimi i joneve > Kpt: bie precipitat. Joni i përbashkët e **ul** tretshmërinë.
+~ Kpt(AgCl) ≈ 1,6 × 10⁻¹⁰. Sa është tretshmëria s?
++ Jonet | [Ag⁺] = [Cl⁻] = s.
++ Zgjidh | s² = 1,6 × 10⁻¹⁰.
+= s ≈ 1,26 × 10⁻⁵ mol/L
+! Për CaF₂, [F⁻] = 2s, prandaj Kpt = s × (2s)² = 4s³, jo s³ dhe jo 2s³.
+& Joni i përbashkët | Te AgCl shtojmë NaCl 0,1 mol/L: [Ag⁺] = {1,6 × 10⁻¹⁰/0,1} = 1,6 × 10⁻⁹. Tretshmëria bie mijëra herë. Është parimi i Lë Shatëljesë në praktikë.
+& Ku e sheh në jetë | Gurët në veshka (oksalat kalciumi), stalaktitet në shpella, gëlqerja në tub. Fluori në pastën e dhëmbëve formon një përbërje më pak të tretshme se smalti dhe e mbron.
+~ Përzihen vëllime të barabarta Pb²⁺ 0,002 mol/L dhe SO₄²⁻ 0,002 mol/L. Kpt(PbSO₄) = 1,6 × 10⁻⁸. A bie precipitat?
++ Hollimi | Secili bëhet 0,001 mol/L.
++ Prodhimi | 10⁻³ × 10⁻³ = 10⁻⁶.
++ Krahaso | 10⁻⁶ > 1,6 × 10⁻⁸.
+= Po
+? Kpt = 10⁻¹⁰ për kripën AB. Tretshmëria është 10 në fuqinë
+$ −5 | | -10:2
+: s² = Kpt.
+? Kur shtohet NaCl, tretshmëria e AgCl
+* zvogëlohet
+- rritet
+- nuk ndryshon
+- bëhet zero
+: Joni i përbashkët Cl⁻.
+? Prodhimi i joneve është më i vogël se Kpt. Atëherë
+* nuk bie precipitat
+- bie precipitat
+- tretësira është e ngopur
+- Kpt ndryshon
+: Mund të tretet edhe më.
+? Kpt për Ag₂CrO₄ është
+* [Ag⁺]²[CrO₄²⁻]
+- [Ag⁺][CrO₄²⁻]
+- 2[Ag⁺][CrO₄²⁻]
+- [Ag⁺][CrO₄²⁻]²
+: Koeficienti bëhet eksponent.
+? Kripa më pak e tretshme (të gjitha të tipit AB) ka Kpt
+* 10⁻³⁰
+- 10⁻⁵
+- 10⁻¹⁰
+- 10⁻¹⁶
+: Më i vogli.
+?? s(CaF₂) = 2 × 10⁻⁴ mol/L. Kpt është a × 10⁻¹¹. Sa është a?
+$ 3,2 | | 4*2^3:10
+: 4s³ = 32 × 10⁻¹².
+?? Kpt(BaSO₄) = 10⁻¹⁰. Në tretësirë me [SO₄²⁻] = 0,01, [Ba²⁺] më i madh është 10 në fuqinë
+$ −8 | | -10+2
+: {10⁻¹⁰/10⁻²}.
+?? pH i ngopur i Mg(OH)₂ është 10. Sa është [Mg²⁺], në 10⁻⁴ mol/L?
+$ 0,5 | | 1:2
+: [OH⁻] = 10⁻⁴ dhe Mg²⁺ është gjysma.
+
+# redoksi-barazimi | 12 | Elektrokimia | Numri i oksidimit dhe barazimi redoks | oksidues reduktues elektrone permanganat numer oksidimi
+. Ndryshku, frymëmarrja, bateria, djegia: të gjitha janë i njëjti proces, **kalimi i elektroneve**.
+. Kush jep elektrone oksidohet (numri rritet), kush merr reduktohet (numri zvogëlohet).
+> Rregullat: elementi i lirë 0, H zakonisht +1, O zakonisht −2, shuma në molekulë 0, në jon sa ngarkesa. Elektronet e dhëna = elektronet e marra.
+~ Barazo Cu + HNO₃ → Cu(NO₃)₂ + NO + H₂O.
++ Ndryshimet | Cu: 0 → +2 (jep 2). N: +5 → +2 (merr 3).
++ Shumëfishi | 3 Cu dhe 2 NO.
++ Azoti gjithsej | 6 në Cu(NO₃)₂ dhe 2 në NO: 8 HNO₃.
++ Uji | 8 H japin 4 H₂O.
+= 3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O
+! Oksiduesi është ai që **reduktohet**. Emri tregon çfarë u bën të tjerëve.
+& Metoda me gjysmëreaksione | Shkruaj veç oksidimin dhe reduktimin. Barazo O me H₂O, H me H⁺ (mjedis acid), ngarkesën me elektrone. Pastaj shumëzo që elektronet të fshihen.
+& Permanganati | MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Ngjyra vjollcë zhduket vetë kur mbaron reduktuesi, prandaj titullimi nuk ka nevojë për tregues.
+~ Barazo MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺ në mjedis acid.
++ Mangani | Merr 5 elektrone.
++ Hekuri | Jep 1, prandaj duhen 5.
++ Oksigjeni dhe H⁺ | 4 H₂O dhe 8 H⁺.
+= MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O
+? Numri i oksidimit të S në H₂SO₄ është
+$ 6 | | 8-2
+: 2 × 1 + x − 8 = 0.
+? Numri i oksidimit të Mn në KMnO₄ është
+$ 7 | | 8-1
+: 1 + x − 8 = 0.
+? Zn → Zn²⁺ + 2e⁻ është
+* oksidim
+- reduktim
+- asnjanësim
+- hidrolizë
+: Jep elektrone.
+? Në Zn + CuSO₄ → ZnSO₄ + Cu, oksiduesi është
+* Cu²⁺
+- Zn
+- SO₄²⁻
+- Cu
+: Merr elektronet e zinkut.
+? Numri i oksidimit të O në H₂O₂ është
+$ −1 | | -2:2
+: Peroksidet janë përjashtim.
+?? Numri i oksidimit të Cr në Cr₂O₇²⁻ është
+$ 6 | | (14-2):2
+: 2x − 14 = −2.
+?? Sa elektrone shkëmben 1 mol Cr₂O₇²⁻ kur bëhet 2Cr³⁺?
+$ 6 | | 2*3
+: Çdo krom merr 3.
+?? 20 ml KMnO₄ 0,02 mol/L oksidojnë 10 ml Fe²⁺ në mjedis acid. Sa mol/L është Fe²⁺?
+$ 0,2 | mol/L | 5*20*0,02:10
+: Raporti 1 : 5.
+
+# elektroliza | 12 | Elektrokimia | Elektroliza dhe ligji i Faradeit | anode katode kulon galvanizim elektrolit kloralkali
+. Bateria kthen kiminë në rrymë. **Elektroliza** bën të kundërtën: me rrymë detyrojmë një reaksion që vetë nuk do të ndodhte.
+. Kështu bëhet alumini, klori dhe veshja me argjend.
+> Katoda (−): reduktim, vijnë jonet pozitive. Anoda (+): oksidim. Faradei: m = {M × I × t/z × F}, me F ≈ 96 500 C/mol.
+~ Sa gram bakër (M = 64) mblidhen me 9,65 A në 2000 s nga CuSO₄?
++ Ngarkesa | 9,65 × 2000 = 19 300 C.
++ Molet e elektroneve | {19 300/96 500} = 0,2 mol.
++ Bakri | Cu²⁺ do 2 elektrone: 0,1 mol.
+= 6,4 g
+! Në tretësirë ujore metalet shumë aktive (Na, K, Al) nuk dalin në katodë: në vend të tyre reduktohet uji dhe del H₂.
+& Kush del i pari | Në katodë: metali poshtë hidrogjenit në radhën e aktivitetit (Cu, Ag) ose H₂. Në anodë: halogjenuret (Cl⁻, Br⁻, I⁻) para OH⁻; sulfati dhe nitrati mbeten.
+& Elementi galvanik dhe potencialet | E = E(katoda) − E(anoda). Për Zn dhe Cu: 0,34 − (−0,76) = 1,10 V. Kur E > 0 reaksioni shkon vetë.
+& Korrozioni | Hekuri është anodë, vendi me më shumë oksigjen katodë. Zinku që e mbulon oksidohet në vend të hekurit: mbrojtje edhe kur shtresa gërvishtet.
+~ Çfarë del në elektrolizën e NaCl të tretur në ujë?
++ Katoda | 2H₂O + 2e⁻ → H₂ + 2OH⁻.
++ Anoda | 2Cl⁻ → Cl₂ + 2e⁻.
++ Në tretësirë | Mbeten Na⁺ dhe OH⁻.
+= H₂, Cl₂ dhe NaOH
+? Në katodë ndodh gjithmonë
+* reduktimi
+- oksidimi
+- asnjanësimi
+- djegia
+: Si te elementi galvanik, edhe te elektroliza.
+? Sa mole elektrone duhen për 1 mol Al nga Al³⁺?
+$ 3 | mol | 3
+: Al³⁺ + 3e⁻.
+? Nga NaCl e **shkrirë** në katodë del
+* Na
+- H₂
+- Cl₂
+- O₂
+: Nuk ka ujë që ta zëvendësojë.
+? 2 A për 100 s japin ngarkesë
+$ 200 | C | 2*100
+: q = It.
+? Hekuri mbrohet nga ndryshku duke e veshur me
+* zink
+- bakër
+- argjend
+- ar
+: Zinku është më aktiv dhe oksidohet i pari.
+?? Sa gram Ag (M = 108) mblidhen me 0,05 mol elektrone?
+$ 5,4 | g | 0,05*108
+: Ag⁺ do vetëm një elektron.
+?? Dy enë në seri: CuSO₄ dhe AgNO₃. Kur mblidhen 3,2 g Cu (64), sa gram Ag (108) mblidhen?
+$ 10,8 | g | 3,2:64*2*108
+: 0,05 mol Cu janë 0,1 mol elektrone.
+?? E°(Ag⁺/Ag) = 0,80 V, E°(Zn²⁺/Zn) = −0,76 V. Sa volt jep elementi?
+$ 1,56 | V | 0,80+0,76
+: 0,80 − (−0,76).
+?? Sa sekonda duhen me 5 A për 0,025 mol H₂ (F = 96 500)?
+$ 965 | s | 0,025*2*96500:5
+: 2 elektrone për çdo H₂.
+
+# izomeria | 12 | Kimia organike | Izomeria: e njëjta formulë, tjetër substancë | izomer strukturor vargu pozicioni cis trans optike kiral iupac
+. C₄H₁₀ mund të jetë varg i drejtë ose i degëzuar. E njëjta formulë, dy substanca me veti të ndryshme: **izomerë**.
+. Dallimi mund të jetë jetik: e njëjta formulë mund të jetë ilaç në njërën formë dhe e dëmshme në tjetrën.
+> Strukturorë: vargu, pozicioni, grupi funksionor. Hapësinorë: cis-trans (rreth C=C) dhe optikë (karbon me katër grupe të ndryshme).
+~ Gjej izomerët e C₅H₁₂.
++ Vargu 5 | pentan.
++ Vargu 4 | 2-metilbutan.
++ Vargu 3 | 2,2-dimetilpropan.
+= 3 izomerë
+! Mos i numëro dy herë: 3-metilbutani është 2-metilbutani i lexuar nga ana tjetër.
+& Emërtimi IUPAC | 1) Vargu më i gjatë me grupin kryesor. 2) Numëro nga ana ku grupi merr numrin më të vogël. 3) Degët në rend alfabetik. Shembull: CH₃CH(CH₃)CH₂CH₂OH është 3-metilbutan-1-ol.
+& Cis-trans | Lidhja π nuk lejon rrotullim. Kushti: çdo karbon i lidhjes dyfishe ka dy grupe **të ndryshme**. But-2-eni i ka, but-1-eni jo.
+& Izomeria optike | Dy forma si dora e majtë dhe e djathtë. Rrotullojnë dritën e polarizuar në drejtime të kundërta. Aminoacidet e trupit janë pothuajse të gjitha të formës L.
+~ A ka izomerë optikë butan-2-oli?
++ Karboni 2 | Lidhet me H, OH, CH₃, C₂H₅.
++ Krahaso | Katër grupe të ndryshme.
+= Po, dy enantiomerë
+? Sa izomerë ka C₄H₁₀?
+$ 2 | | 2
+: Butani dhe 2-metilpropani.
+? Etanoli dhe dimetileteri (të dy C₂H₆O) janë izomerë të
+* grupit funksionor
+- vargut të karbonit
+- pozicionit të grupit
+- hapësirës (cis-trans)
+: Alkool dhe eter.
+? Cili ka izomerë cis-trans?
+* but-2-eni
+- propeni
+- but-1-eni
+- eteni
+: Dy grupe të ndryshme në secilin karbon.
+? Karboni kiral ka
+* katër grupe të ndryshme
+- një lidhje dyfishe
+- dy hidrogjene
+- vetëm karbone
+: Prandaj nuk përputhet me pasqyrën e tij.
+? Propan-1-oli dhe propan-2-oli janë izomerë të
+* pozicionit
+- vargut
+- grupit funksionor
+- optikë
+: –OH në vend tjetër.
+?? Sa izomerë strukturorë ka C₆H₁₄?
+$ 5 | | 5
+: Heksan, 2- dhe 3-metilpentan, 2,2- dhe 2,3-dimetilbutan.
+?? Emri i CH₃CH(OH)CH₂CH(CH₃)₂ është
+* 4-metilpentan-2-ol
+- 2-metilpentan-4-ol
+- heksan-2-ol
+- 1,1-dimetilbutan-3-ol
+: –OH merr numrin më të vogël.
+?? Cila molekulë është kirale?
+* 2-klorobutani
+- 2-kloropropani
+- 1-klorobutani
+- 2-metilpropani
+: Karboni 2 lidhet me H, Cl, CH₃, C₂H₅.
+
+# mekanizmat-organike | 12 | Kimia organike | Reaksionet organike dhe mekanizmat | adicion zevendesim eliminim radikal markovnikov esterifikim polimer benzen
+. Kimia organike duket si mijëra reaksione për t'u mësuar përmendsh. Në fakt janë katër lojëra: **shto, hiq, zëvendëso, oksido**.
+> Alkanet: zëvendësim radikalar. Alkenet: adicion. Alkoolet: eliminim, oksidim, esterifikim. Benzeni: zëvendësim elektrofil. Markovnikovi: H shkon te karboni që ka më shumë H.
+~ Çfarë jep propeni me HBr?
++ Lloji | Adicion në lidhjen dyfishe.
++ Markovnikovi | H shkon te CH₂, Br te CH.
+= 2-bromopropan
+! Uji i bromit çngjyroset nga alkenet, jo nga alkanet (pa dritë). Kjo është prova klasike e lidhjes dyfishe.
+& Zinxhiri radikalar | Fillimi: Cl₂ → 2Cl• me dritë. Zhvillimi: Cl• + CH₄ → HCl + CH₃•, pastaj CH₃• + Cl₂ → CH₃Cl + Cl•. Mbyllja: dy radikale bashkohen. Një foton mund të nisë mijëra hapa.
+& Pse vlen Markovnikovi | H⁺ lidhet i pari dhe lë një karbokation. Karbokationi terciar është më i qëndrueshëm se sekondari, dhe ky se primari, prandaj rruga kalon nga më i qëndrueshmi.
+& Rrjeta e shndërrimeve | alkan → halogjenalkan → alkool → aldehid → acid karboksilik → ester. Alkeni kthehet në alkool me ujë dhe acid; alkooli kthehet në alken me H₂SO₄ të përqendruar dhe nxehtësi.
+~ Si bëhet etil etanoati nga eteni?
++ Hapi 1 | C₂H₄ + H₂O → C₂H₅OH (acid).
++ Hapi 2 | Një pjesë oksidohet: C₂H₅OH → CH₃COOH.
++ Hapi 3 | CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.
+= Adicion, oksidim, esterifikim
+? CH₄ + Cl₂ në dritë është
+* zëvendësim radikalar
+- adicion në lidhjen dyfishe
+- eliminim me formim alkeni
+- esterifikim me katalizator
+: Një H zëvendësohet me Cl.
+? C₂H₅OH → C₂H₄ + H₂O është
+* eliminim
+- adicion
+- zëvendësim
+- oksidim
+: Hiqet një molekulë ujë.
+? Oksidimi i plotë i alkoolit primar jep
+* acid karboksilik
+- keton me dy radikale
+- eter me dy vargje
+- alkan me po aq karbone
+: Përmes aldehidit.
+? Polimeri i etenit është
+* polieteni
+- PVC
+- najloni
+- polistireni
+: Adicion me vetveten, pa produkt anësor.
+? Acidi me alkoolin jep
+* ester dhe ujë
+- kripë dhe hidrogjen
+- aldehid dhe ujë
+- eter dhe hidrogjen
+: Era e frutave vjen nga esteret.
+?? But-1-eni me HCl jep kryesisht
+* 2-klorobutan
+- 1-klorobutan
+- 1,2-diklorobutan
+- butan
+: Markovnikovi.
+?? Alkooli që oksidohet në keton është
+* propan-2-oli
+- propan-1-oli
+- 2-metilpropan-2-oli
+- etanoli
+: Sekondar. Terciari nuk oksidohet lehtë.
+?? Pse benzeni jep zëvendësim e jo adicion?
+* Adicioni do ta prishte unazën aromatike të qëndrueshme
+- Unaza nuk ka asnjë elektron π që të sulmohet nga reagjenti
+- Benzeni është alkan, pra i ngopur
+- Karbonet e unazës nuk kanë hidrogjen
+: Gjashtë elektronet π janë të shpërndara në të gjithë unazën.
+?? Polimeri me n = 2000 njësi eteni (M = 28) ka masë molare
+$ 56000 | g/mol | 2000*28
+: Adicioni nuk humb asgjë.
+
+#+ acidet-bazat-ph
+& Kurba e titullimit | Kur acidit i shtohet pak nga pak bazë, pH rritet ngadalë, pastaj kërcen papritur pranë pikës së ekuivalencës. Treguesi zgjidhet që të ndërrojë ngjyrë brenda kërcimit.
+& Shpërbashkimi i ujit | Edhe uji i pastër ka jone: [H⁺][OH⁻] = 10⁻¹⁴ në 25 °C. Prandaj uji asnjanës ka pH 7. Në temperaturë më të lartë prodhimi rritet dhe pH asnjanës është pak nën 7.
+~ 25 ml H₂SO₄ asnjanësohen me 40 ml NaOH 0,5 mol/L. Sa është përqendrimi i acidit?
++ Molet e NaOH | 0,04 × 0,5 = 0,02 mol.
++ Raporti | H₂SO₄ do 2 NaOH: 0,01 mol.
++ Përqendrimi | {0,01/0,025}.
+= 0,4 mol/L
+?? Përzihen 100 ml HCl 0,3 mol/L me 200 ml NaOH 0,1 mol/L. Sa mole acid teprojnë?
+$ 0,01 | mol | 0,1*0,3-0,2*0,1
+: 0,03 − 0,02.
+?? Sa gram NaOH (M = 40) duhen për 500 ml tretësirë me pH 13?
+$ 2 | g | 0,5*0,1*40
+: [OH⁻] = 0,1 mol/L.
+?? Ca(OH)₂ 0,005 mol/L ka pH
+$ 12 | | 14-2
+: [OH⁻] = 0,01.

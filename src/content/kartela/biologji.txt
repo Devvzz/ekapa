@@ -1,0 +1,40 @@
+# Ciklet
+Bërthama => ruan ADN-në
+Mitokondria => çliron energji (ATP)
+Ribozomet => ndërtojnë proteina
+Kloroplasti => vendi i fotosintezës
+Prokariotet => qeliza pa bërthamë
+Transkriptimi => ADN → ARN
+Translatimi => ARN → proteinë
+Kodoni => tri baza = një aminoacid
+Çiftet e bazave në ADN => A–T dhe G–C
+Mitoza => 2 qeliza të njëjta
+Mejoza => 4 gamete të ndryshme
+Kromozomet te trupi i njeriut => 46
+Kromozomet te gameta e njeriut => 23
+Kryqëzimi Aa × Aa => 3 dominantë : 1 reçesiv
+Fotosinteza => 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂
+Fermentimi => energji e pakët, pa oksigjen
+Osmoza => kalimi i ujit përmes membranës
+Enzima => katalizator për një substrat të caktuar
+# Sistemet
+Arteriet => e largojnë gjakun nga zemra
+Venat => e kthejnë gjakun te zemra
+Hemoglobina => mban oksigjenin
+Limfocitet B => bëjnë antitrupa
+Limfocitet T => vrasin qelizat e infektuara
+Insulina => ul sheqerin në gjak
+Glukagoni => rrit sheqerin në gjak
+ADH => rrit rithithjen e ujit në veshka
+Nefroni => njësia që filtron gjakun
+Sinapsi => lidhja mes dy neuroneve
+Ksilema => çon ujë dhe kripëra lart
+Floema => çon sheqer nga gjethet
+# Ndërveprimet
+Prodhuesit => bimët
+Konsumatorët e parë => barngrënësit
+Zbërthyesit => kërpudhat dhe bakteret
+Energjia që kalon te niveli tjetër => rreth 10%
+# Diversiteti
+Seleksionimi natyror => të përshtaturit lënë më shumë pasardhës
+Çfarë evoluon => popullata, jo individi

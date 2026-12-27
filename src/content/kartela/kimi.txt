@@ -1,0 +1,48 @@
+# Struktura e atomit
+Numri atomik Z => numri i protoneve
+Numri i masës A => protone + neutrone
+Izotopet => i njëjti Z, neutrone të ndryshme
+Elektronet më të shumta në nivelin n => 2n²
+# Sistemi periodik
+Numri i grupit A => elektronet e shtresës së jashtme
+Numri i periodës => numri i shtresave
+Rrezja nga e majta në të djathtë => zvogëlohet
+Elektronegativiteti nga lart poshtë => zvogëlohet, sepse largohet bërthama
+# Lidhjet kimike
+Lidhja jonike => elektronet kalojnë: NaCl
+Lidhja kovalente => elektronet ndahen: H₂O
+Lidhja metalike => elektronet lëvizin të lira: Cu
+Forma e metanit CH₄ => tetraedër, 109,5°
+Lidhja hidrogjenore => H i lidhur me N, O ose F
+# Barazimet dhe stekiometria
+Sasia e lëndës n => {m/M}
+Përqendrimi molar => {n/V}, me V në litra
+1 mol gaz në kushte normale => rreth 22,4 L
+Kur barazojmë, ndryshojmë vetëm => koeficientët
+# Acidet, bazat dhe kripërat
+pH < 7 => acid
+pH > 7 => bazik
+Neutralizimi => acid + bazë → kripë + ujë
+pH => −log[H⁺]
+pH + pOH => 14
+# Termokimia dhe kinetika
+ΔH < 0 => ekzotermik: çliron nxehtësi
+ΔH > 0 => endotermik: merr nxehtësi
+Katalizatori => ul energjinë e aktivizimit
+# Ekuilibrat
+Parimi i Lë Shatëljesë => ekuilibri e kundërshton ndryshimin
+Konstantja K ndryshon vetëm me => temperaturën
+# Elektrokimia
+Oksidimi => humbje elektronesh
+Reduktimi => marrje elektronesh
+Te anoda ndodh => oksidimi
+Te katoda ndodh => reduktimi
+# Kimia organike
+Alkanet => CₙH₂ₙ₊₂, lidhje njëfishe
+Alkenet => CₙH₂ₙ, një lidhje dyfishe
+Alkinet => CₙH₂ₙ₋₂, një lidhje trefishe
+Grupi −OH => alkool
+Grupi −CHO => aldehid
+Grupi −COOH => acid karboksilik
+Acid + alkool => ester + ujë
+Izomeret => e njëjta formulë, ndërtim tjetër

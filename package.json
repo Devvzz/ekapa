@@ -1,0 +1,53 @@
+{
+  "name": "ekapa",
+  "private": true,
+  "version": "0.7.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5199 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5198 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "node --experimental-strip-types e2e/run.mjs",
+    "build:web": "vite build --mode web && vite build --ssr --config server/vite.config.ts",
+    "start": "node --env-file-if-exists=.env dist-server/main.js",
+    "admin": "node --env-file-if-exists=.env dist-server/admin.js",
+    "build:app": "vite build --mode app && cap sync android",
+    "e2e:web": "node e2e/web.mjs",
+    "eval": "vite build --logLevel error --config eval/vite.config.ts && node --env-file-if-exists=.env dist-eval/run.js",
+    "build:vercel": "npm run build:web && vite build --ssr --config server/vercel.config.ts && node tools/vercel.mjs",
+    "e2e:vercel": "node e2e/web.mjs --vercel",
+    "e2e:static": "node e2e/static.mjs",
+    "e2e:android": "node e2e/android.mjs",
+    "build:static": "vite build --mode static",
+    "deploy:ai": "npm run build:vercel && npm run e2e:vercel && npx --yes vercel@latest link --yes --project ekapa --cwd dist-vercel && npx --yes vercel@latest deploy --prod --yes --cwd dist-vercel",
+    "deploy": "npm run build:static && npm run e2e:static && npx --yes vercel@latest link --yes --project ekapa --cwd dist-static && npx --yes vercel@latest deploy --prod --yes --cwd dist-static"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.7.2",
+    "@capacitor/app": "^8.1.3",
+    "@capacitor/cli": "^8.7.2",
+    "@capacitor/core": "^8.7.2",
+    "@capacitor/local-notifications": "^8.3.2",
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-socket": "^0.3.5",
+    "@fontsource-variable/rubik": "^6.0.0",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  }
+}

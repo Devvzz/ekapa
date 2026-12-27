@@ -1,0 +1,54 @@
+# Bazat e fizikës
+Dendësia ρ => {m/V}
+Presioni p => {F/S}
+Trupi noton kur => dendësia e tij është më e vogël se e lëngut
+# Kinematika
+Shpejtësia v => {s/t}
+Nga m/s në km/h => shumëzo me 3,6
+Nxitimi a => {v − v₀/t}
+Rruga nga prehja me nxitim => {a × t²/2}
+Nxitimi qendërsynues => {v²/R}
+# Dinamika
+Ligji i parë i Njutonit => pa forcë rezultante, lëvizja nuk ndryshon
+Ligji i dytë i Njutonit => F = m × a
+Ligji i tretë i Njutonit => çdo veprim ka kundërveprim të barabartë
+Pesha => m × g
+Impulsi => m × v
+Momenti i forcës => F × d
+Forca e fërkimit => μN
+Tërheqja e gjithësishme => G × {m₁m₂/r²}
+# Puna dhe energjia
+Puna => F × s
+Energjia kinetike => {m × v²/2}
+Energjia potenciale => m × g × h
+Fuqia mekanike => {A/t}
+Rendimenti => {energjia e dobishme/energjia e harxhuar}
+# Termodinamika
+Nxehtësia Q => c × m × Δt
+Kalimi nga °C në K => shto 273
+Gazi ideal => pV = nRT
+Parimi i parë => Q = ΔU + A
+# Elektrostatika
+Ligji i Kulonit => k × {q₁ × q₂/r²}
+Fusha elektrike E => {F/q}
+Kapaciteti C => {q/U}
+# Rryma elektrike
+Ligji i Omit => I = {U/R}
+Rezistenca në seri => R₁ + R₂
+Rezistenca në paralel => {1/R} = {1/R₁} + {1/R₂}
+Fuqia elektrike => U × I
+# Magnetizmi
+Forca mbi një tel pingul me fushën => B × I × l
+Induksioni lind kur => ndryshon fluksi magnetik
+Transformatori => {U₁/U₂} = {N₁/N₂}
+# Lëkundjet dhe valët
+Frekuenca => {1/T}
+Shpejtësia e valës => λ × f
+Shpejtësia e zërit në ajër => rreth 340 m/s
+Shpejtësia e dritës => 300 000 km/s
+# Optika gjeometrike
+Ligji i pasqyrimit => këndi i rënies = këndi i pasqyrimit
+Ligji i përthyerjes => n₁ × sin α = n₂ × sin β
+# Fizika kuantike
+Energjia e fotonit => h × f
+Pas n gjysmëjetësh mbetet => {1/2ⁿ} e sasisë

@@ -1,0 +1,40 @@
+# Përdorimi i gjuhës
+Kryefjala => tregon kush e kryen veprimin
+Kallëzuesi => tregon çfarë bën ose çfarë është kryefjala
+Kundrinori => plotëson foljen: kë? çfarë? kujt?
+Rrethanori => tregon ku, kur, si ose pse
+Përcaktori => shoqëron një emër: cili? i kujt?
+Rasa emërore => kush?
+Rasa gjinore => i, e kujt?
+Rasa dhanore => kujt?
+Rasa kallëzore => kë? çfarë?
+Rasa rrjedhore => prej kujt?
+Bashkërenditja => pjesë të barabarta: dhe, por, ose
+Nënrenditja => një pjesë varet nga kryesorja: që, sepse, kur
+Mënyra habitore e foljes “shkoj” => shkuakam
+Mënyra dëshirore e foljes “shkoj” => shkofsha
+Mënyra kushtore e foljes “shkoj” => do të shkoja
+më + e => ma
+i + e => ia
+u + e => ua
+Sinonime => fjalë me kuptim të afërt
+Antonime => fjalë me kuptim të kundërt
+Homonime => e njëjta formë, kuptime pa lidhje
+Kompozimi => bashkimi i dy fjalëve: hekurudhë
+Shkronjat e alfabetit shqip => 36: 7 zanore dhe 29 bashkëtingëllore
+Kongresi i Manastirit => nëntor 1908, alfabeti
+Kongresi i Drejtshkrimit => nëntor 1972, Tiranë
+# Leximi i teksteve
+Teksti përshkrues => tregon si është diçka
+Teksti rrëfyes => tregon çfarë ndodhi
+Teksti argumentues => mbron një mendim me arsye
+Anafora => përsëritje në fillim të vargjeve
+Epifora => përsëritje në fund të vargjeve
+Asindeti => numërim pa lidhëza
+Inversioni => radhë e kthyer e fjalëve
+# Të shkruarit
+Teza => mendimi që eseja do të mbrojë
+Argumenti i plotë => pohim, provë dhe lidhja mes tyre
+Kundërargumenti => mendimi i kundërt, me përgjigje
+Përgjithësimi i nxituar => përfundim i madh nga pak raste
+Njeriu prej kashte => shtrembërimi i mendimit të tjetrit

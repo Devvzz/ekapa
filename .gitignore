@@ -1,0 +1,12 @@
+node_modules
+dist*
+android
+.env
+.env.*
+!.env.example
+.vercel
+data
+*.apk
+e2e/shots
+eval/photos
+eval/out

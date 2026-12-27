@@ -1,0 +1,404 @@
+// Fizikë: kapitujt e programit orientues të Maturës 2026-2027 (QSHA), plus bazat për klasat 6-9.
+
+# dendesia-dhe-presioni | 7 | Bazat e fizikës | Dendësia dhe presioni | masa vellimi forca syprina noton
+. Pse guri fundoset dhe druri noton? Jo nga pesha, por nga **dendësia**: sa masë ka në çdo cm³.
+. Pse thembra e hollë lë gjurmë në parket? E njëjta forcë mbi një sipërfaqe të vogël bën **presion** të madh.
+> Dendësia: ρ = {m/V}. Presioni: p = {F/S}. Uji ka dendësi 1 g/cm³ (1000 kg/m³). Trupi noton kur dendësia e tij është më e vogël se e lëngut.
+~ Një kub ka masë 80 g dhe vëllim 100 cm³. A noton në ujë?
++ Dendësia | 80 : 100 = 0,8 g/cm³.
++ Krahaso | 0,8 është më pak se 1.
+= Po, noton.
+! Një anije hekuri noton, sepse është e zbrazët: dendësia mesatare e saj është më e vogël se e ujit.
+? Masa është 270 g, vëllimi 100 cm³. Sa është dendësia?
+$ 2,7 | g/cm³ | 270:100
+: 270 : 100 = 2,7. Kjo është dendësia e aluminit.
+? Një forcë 600 N vepron mbi 2 m². Sa është presioni?
+$ 300 | Pa | 600:2
+: 1 Pa = 1 N/m².
+? Çfarë ndodh me presionin kur syprina përgjysmohet?
+* Dyfishohet
+- Përgjysmohet
+- Nuk ndryshon
+- Bëhet zero
+: E njëjta forcë në gjysmën e vendit.
+? Pse skiatori nuk fundoset në borë?
+* Pesha shpërndahet në një syprinë të madhe
+- Skitë e zvogëlojnë masën dhe peshën e skiatorit
+- Bora nën ski kthehet menjëherë në akull të fortë
+- Skiatori lëviz tepër shpejt për t’u fundosur
+: Syprinë e madhe do të thotë presion i vogël.
+? Lidh madhësinë me njësinë.
+masa => kg
+forca => N
+presioni => Pa
+vëllimi => m³
+: Këto janë njësitë e sistemit ndërkombëtar SI.
+
+# shpejtesia | 7 | Kinematika | Shpejtësia, rruga dhe koha | levizja drejtvizore e njetrajtshme km/h m/s
+. Autobusi bën 120 km në 2 orë. Mesatarisht 60 km çdo orë: kjo është **shpejtësia mesatare**.
+. Shpejtësia matet me m/s ose km/h.
+> v = {s/t}, prandaj s = v × t dhe t = {s/v}. Nga m/s në km/h shumëzojmë me 3,6.
+~ Një çiklist ecën me 5 m/s. Sa metra bën në 2 minuta?
++ Koha në sekonda | 2 × 60 = 120 s.
++ Rruga | 5 × 120 = 600 m.
+= 600 m
+! Njësitë duhet të përputhen. Mos shumëzo m/s me minuta.
+? Një makinë bën 180 km në 3 orë. Sa është shpejtësia mesatare?
+$ 60 | km/h | 180:3
+: 180 : 3 = 60.
+? Sa km/h janë 10 m/s?
+$ 36 | km/h | 10*3,6
+: 10 × 3,6 = 36.
+? Sa sekonda duhen për 100 m me 4 m/s?
+$ 25 | s | 100:4
+: t = 100 : 4 = 25.
+? Si duket grafiku rrugë–kohë për shpejtësi konstante?
+* Drejtëz e pjerrët
+- Vijë e drejtë horizontale
+- Kurbë në formë parabole
+- Vijë e drejtë vertikale
+: Çdo sekondë shtohet e njëjta rrugë. Vija horizontale do të thotë që trupi rri.
+? Drita bën 300 000 km në sekondë. Dielli është 150 000 000 km larg. Sa sekonda i duhen dritës?
+$ 500 | s | 150000000:300000
+: 500 sekonda janë rreth 8 minuta e 20 sekonda.
+
+# nxitimi | 10 | Kinematika | Nxitimi dhe rënia e lirë | levizja e pershpejtuar g formula
+. Kur makina niset nga semafori, shpejtësia rritet çdo sekondë. Sa shpejt rritet: kjo është **nxitimi**.
+. Pa ajrin, guri dhe pupla bien njësoj, me nxitim g ≈ 10 m/s² (më saktë 9,8).
+> a = {v − v₀/t}. Nga prehja: v = a × t dhe s = {a × t²/2}. Në rënie të lirë a = g.
+~ Një gur bie nga prehja për 3 s (g = 10 m/s²). Sa thellë bie?
++ Formula | s = g × t² : 2.
++ Zëvendëso | 10 × 9 : 2 = 45.
+= 45 m
+! Nxitimi matet me m/s², jo me m/s.
+? Një makinë shkon nga 0 në 20 m/s për 5 s. Sa është nxitimi?
+$ 4 | m/s² | 20:5
+: Shpejtësia rritet 4 m/s çdo sekondë.
+? Me çfarë shpejtësie arrin guri pas 2 s rënie të lirë (g = 10 m/s²)?
+$ 20 | m/s | 10*2
+: v = g × t.
+? Një makinë frenon nga 30 m/s në 10 m/s për 4 s. Sa është nxitimi?
+$ -5 | m/s² | (10-30):4
+: Shpejtësia ulet, prandaj nxitimi është negativ.
+? Një pupël dhe një çekiç lëshohen në Hënë, ku nuk ka ajër. Cili arrin i pari?
+* Arrijnë njëkohësisht
+- Çekiçi
+- Pupla
+- Asnjëri nuk bie
+: Pa rezistencë të ajrit, nxitimi nuk varet nga masa.
+? Koha e rënies dyfishohet. Sa herë rritet rruga?
+* 4 herë
+- 2 herë
+- 8 herë
+- Nuk ndryshon
+: Koha është në katror.
+
+# ligjet-e-njutonit | 9 | Dinamika | Forcat dhe ligjet e Njutonit | inercia masa pesha ferkimi reaksioni
+. Autobusi ndalet papritur dhe ti shkon përpara. Trupi yt “don” të vazhdojë lëvizjen: kjo është **inercia**.
+. Forcat i masim me njuton (N).
+> Ligji I: pa forcë rezultante, trupi rri ose lëviz njëtrajtësisht. Ligji II: F = m × a. Ligji III: çdo veprimi i përgjigjet një kundërveprim i barabartë dhe i kundërt. Pesha = m × g.
+~ Sa forcë duhet për t’i dhënë 2 m/s² një karroce 15 kg?
++ Zgjidh ligjin | F = m × a.
++ Llogarit | 15 × 2 = 30.
+= 30 N
+! Masa (kg) është e njëjtë kudo. Pesha (N) në Hënë është rreth 6 herë më e vogël.
+? Sa është pesha e një trupi 7 kg (g = 10 N/kg)?
+$ 70 | N | 7*10
+: 7 × 10 = 70.
+? Një forcë 50 N vepron mbi 10 kg. Sa është nxitimi?
+$ 5 | m/s² | 50:10
+: a = F : m.
+? Një makinë ecën drejt me shpejtësi konstante. Sa është forca rezultante?
+* Zero
+- E barabartë me peshën
+- Gjithnjë në rritje
+- E barabartë me shpejtësinë
+: Pa ndryshim shpejtësie nuk ka nxitim, prandaj F = 0.
+? Ti shtyn murin. Çfarë bën muri?
+* Të shtyn ty me të njëjtën forcë
+- Asgjë, sepse nuk lëviz
+- Të shtyn me forcë më të madhe
+- Të tërheq drejt vetes
+: Ky është ligji III.
+? Koeficienti i fërkimit është 0,2 dhe forca normale 100 N. Sa është fërkimi?
+$ 20 | N | 0,2*100
+: Forca e fërkimit = μ × N = 0,2 × 100.
+
+# impulsi | 11 | Dinamika | Impulsi dhe goditjet | ruajtja e impulsit momenti i forces ekuilibri
+. Pse e ndalon më lehtë një top tenisi sesa një kamion me të njëjtën shpejtësi? Kamioni ka më shumë **impuls**.
+. Në një goditje, impulsi kalon nga një trup te tjetri, por shuma nuk humbet.
+> p = m × v. Në një sistem të mbyllur shuma e impulseve ruhet. Impulsi i forcës F × t = ndryshimi i impulsit. Momenti i forcës M = F × d.
+~ Një karrocë 2 kg me 3 m/s godet dhe ngjitet me një tjetër 1 kg në prehje. Me ç’shpejtësi lëvizin?
++ Para goditjes | 2 × 3 = 6 kg·m/s.
++ Pas goditjes | Masa është 3 kg: 3 × v = 6.
+= v = 2 m/s
+! Kur trupat ngjiten (goditje joelastike), impulsi ruhet, por një pjesë e energjisë kinetike bëhet nxehtësi.
+? Sa është impulsi i një trupi 4 kg me 5 m/s?
+$ 20 | | 4*5
+: p = 4 × 5 = 20 kg·m/s.
+? Pse jastëku i ajrit na mbron?
+* Zgjat kohën e ndalimit dhe ul forcën
+- E rrit shpejtësinë tonë drejt timonit
+- E bën impulsin tonë zero para goditjes
+- E ul masën e trupit tonë gjatë goditjes
+: F × t është i njëjtë: kur t rritet, F zvogëlohet.
+? Një forcë 20 N vepron në krahun 0,5 m. Sa është momenti i forcës?
+$ 10 | N·m | 20*0,5
+: M = F × d.
+? Një fëmijë 30 kg rri 2 m nga boshti i kolovajzës. Sa larg duhet të rrijë një fëmijë 40 kg për ekuilibër?
+$ 1,5 | m | 30*2:40
+: 30 × 2 = 40 × d.
+? Çfarë ruhet gjithmonë në goditje të sistemit të mbyllur?
+* Impulsi i përgjithshëm
+- Energjia kinetike
+- Shpejtësia e secilit trup
+- Forca
+: Energjia kinetike ruhet vetëm në goditjet elastike.
+
+# puna-energjia-fuqia | 9 | Puna dhe energjia | Puna, energjia dhe fuqia | kinetike potenciale rendimenti xhaul vat
+. Nëse mban një valixhe pa lëvizur, lodhesh, por në fizikë nuk bën **punë**. Punë ka vetëm kur forca lëviz trupin.
+. Energjia kalon nga një formë në tjetrën, por nuk zhduket.
+> Puna A = F × s. Energjia kinetike = {m × v²/2}. Energjia potenciale = m × g × h. Fuqia P = {A/t}. Rendimenti = {e dobishme/e harxhuar}.
+~ Një top 0,5 kg është në lartësi 8 m (g = 10 N/kg). Me ç’energji arrin në tokë?
++ Lart | Energjia potenciale: 0,5 × 10 × 8 = 40 J.
++ Poshtë | Pa fërkim, e gjitha bëhet kinetike.
+= 40 J
+! Kur shpejtësia dyfishohet, energjia kinetike bëhet 4 herë më e madhe. Prandaj shpejtësia në rrugë është kaq e rrezikshme.
+? Një forcë 40 N lëviz një arkë 5 m. Sa është puna?
+$ 200 | J | 40*5
+: 40 × 5 = 200.
+? Sa është energjia kinetike e 2 kg me 3 m/s?
+$ 9 | J | 2*3^2:2
+: 2 × 9 : 2 = 9.
+? Një motor bën 600 J punë në 3 s. Sa është fuqia?
+$ 200 | W | 600:3
+: 1 W = 1 J/s.
+? Një llambë merr 100 J dhe jep 80 J dritë. Sa përqind është rendimenti?
+$ 80% | | 80:100
+: 80 : 100 = 0,8.
+? Ku është energjia kinetike e lavjerrësit më e madhe?
+* Në pikën më të ulët
+- Në pikën më të lartë
+- Kudo njësoj
+- Askund
+: Poshtë shpejtësia është më e madhe dhe lartësia më e vogël.
+
+# nxehtesia | 9 | Termodinamika | Nxehtësia dhe temperatura | kelvin celsius gjendjet gazi ideal parimi i pare
+. Temperatura tregon sa shpejt lëvizin grimcat. **Nxehtësia** është energjia që kalon nga trupi i ngrohtë te i ftohti.
+. Rëra nxehet shpejt, deti ngadalë: uji ka nxehtësi specifike të madhe.
+> Q = c × m × Δt. Për ujin c = 4200 J/(kg·°C). T(K) = t(°C) + 273. Parimi i parë: Q = ΔU + A.
+~ Sa nxehtësi duhet për të ngrohur 2 kg ujë nga 20 °C në 30 °C?
++ Ndryshimi | 30 − 20 = 10 °C.
++ Formula | 4200 × 2 × 10 = 84 000.
+= 84 000 J = 84 kJ
+! Gjatë shkrirjes dhe vlimit temperatura nuk rritet, edhe pse japim nxehtësi.
+? Sa kelvin janë 27 °C?
+$ 300 | K | 27+273
+: 27 + 273 = 300.
+? Sa nxehtësi duhet për 1 kg ujë që të ngrohet 5 °C (c = 4200)?
+$ 21000 | J | 4200*1*5
+: 4 200 × 5 = 21 000.
+? Një gaz merr 500 J nxehtësi dhe kryen 200 J punë. Sa rritet energjia e brendshme?
+$ 300 | J | 500-200
+: ΔU = Q − A.
+? Pse ndiejmë metalin më të ftohtë se drurin në të njëjtën dhomë?
+* E largon nxehtësinë nga dora më shpejt
+- Metali është vërtet më i ftohtë se druri
+- Druri prodhon vetë pak nxehtësi
+- Metali nuk ka fare temperaturë
+: Metali është përcjellës i mirë i nxehtësisë.
+? Lidh kalimin me emrin.
+i ngurtë në lëng => shkrirje
+lëng në gaz => avullim
+gaz në lëng => kondensim
+lëng në të ngurtë => ngurtësim
+: Avullimi dhe shkrirja kërkojnë nxehtësi, dy të tjerat e çlirojnë.
+
+# elektrostatika | 11 | Elektrostatika | Ngarkesat dhe ligji i Kulonit | fusha elektrike potenciali kondensatori
+. Fërko një tullumbace te flokët: ato ngrihen. **Elektronet** kaluan nga njëri te tjetri.
+. Ngarkesat e njëjta shtyhen, të kundërtat tërhiqen.
+> Ligji i Kulonit: F = k × {q₁ × q₂/r²}. Fusha: E = {F/q}. Tensioni: U = {A/q}. Kapaciteti: C = {q/U}.
+~ Largësia mes dy ngarkesave dyfishohet. Si ndryshon forca?
++ Shiko formulën | r është në katror, poshtë vijës së thyesës.
++ Llogarit | 2² = 4.
+= Forca bëhet 4 herë më e vogël.
+! Lëvizin elektronet, jo protonet. Trupi me ngarkesë pozitive ka humbur elektrone.
+? Një ngarkesë 2 C ndjen forcë 10 N. Sa është fusha elektrike?
+$ 5 | N/C | 10:2
+: E = F : q.
+? Dy trupa me ngarkesë negative:
+* shtyhen
+- tërhiqen
+- nuk veprojnë mbi njëri-tjetrin
+- bëhen neutralë
+: Ngarkesat me të njëjtën shenjë shtyhen.
+? Largësia mes ngarkesave bëhet 3 herë më e madhe. Sa herë zvogëlohet forca?
+$ 9 | herë | 3^2
+: 3² = 9.
+? Kondensatori ka ngarkesë 0,006 C me tension 3 V. Sa është kapaciteti?
+$ 0,002 | F | 0,006:3
+: C = q : U.
+? Një trup ka humbur elektrone. Çfarë ngarkese ka?
+* Pozitive
+- Negative
+- Zero
+- Varet nga ngjyra
+: Mbeten më shumë protone se elektrone.
+
+# rryma-elektrike | 9 | Rryma elektrike | Rryma, tensioni dhe ligji i Omit | rezistenca qarku ne seri ne paralel fuqia faturat
+. Mendo ujin në një tub: **tensioni** e shtyn, **rryma** rrjedh, **rezistenca** e pengon.
+. Llambat e shtëpisë janë në paralel: kur digjet njëra, të tjerat punojnë.
+> Ligji i Omit: I = {U/R}. Në seri: R = R₁ + R₂. Në paralel: {1/R} = {1/R₁} + {1/R₂}. Fuqia: P = U × I. Energjia: E = P × t.
+~ Një rezistencë 10 Ω lidhet me 20 V. Sa është rryma dhe fuqia?
++ Rryma | 20 : 10 = 2 A.
++ Fuqia | 20 × 2 = 40 W.
+= 2 A dhe 40 W
+! Në paralel rezistenca e përbashkët është më e vogël se secila prej tyre.
+? U = 12 V dhe R = 4 Ω. Sa është rryma?
+$ 3 | A | 12:4
+: I = U : R.
+? Dy rezistenca 6 Ω dhe 3 Ω lidhen në seri. Sa është rezistenca e përbashkët?
+$ 9 | Ω | 6+3
+: Në seri mblidhen.
+? Të njëjtat rezistenca, 6 Ω dhe 3 Ω, lidhen në paralel. Sa është rezistenca?
+$ 2 | Ω | 1:(1/6+1/3)
+: {1/6} + {1/3} = {1/2}, prandaj R = 2 Ω.
+? Një ngrohëse 2 kW punon 3 orë. Sa kWh harxhon?
+$ 6 | kWh | 2*3
+: 2 × 3 = 6 kWh.
+? Me çfarë matet rryma dhe si lidhet aparati?
+* Ampermetër, në seri
+- Voltmetër, në seri
+- Ampermetër, në paralel
+- Termometër
+: Rryma duhet të kalojë nëpër ampermetër.
+
+# magnetizmi | 11 | Magnetizmi | Magnetizmi dhe induksioni | fusha magnetike lorenci amperi faradei transformatori
+. Një tel me rrymë e lëviz gjilpërën e busullës. Rryma krijon **fushë magnetike**.
+. Edhe e kundërta vlen: një magnet që lëviz pranë një bobine krijon rrymë. Kështu punojnë gjeneratorët e hidrocentraleve.
+> Forca mbi përcjellësin pingul me fushën: F = B × I × l. Forca mbi ngarkesën: F = q × v × B. Induksioni: tensioni lind kur ndryshon fluksi magnetik. Transformatori: {U₁/U₂} = {N₁/N₂}.
+~ Një tel 0,5 m me rrymë 4 A është pingul me një fushë 0,2 T. Sa është forca?
++ Formula | F = B × I × l.
++ Llogarit | 0,2 × 4 × 0,5 = 0,4.
+= 0,4 N
+! Një magnet i palëvizshëm nuk krijon rrymë. Duhet ndryshim.
+? B = 0,1 T, I = 5 A, l = 2 m, pingul. Sa është forca?
+$ 1 | N | 0,1*5*2
+: 0,1 × 5 × 2 = 1.
+? Transformatori ka 1000 spira në hyrje dhe 100 në dalje. Hyrja është 220 V. Sa është dalja?
+$ 22 | V | 220*100:1000
+: Spirat janë 10 herë më pak, prandaj edhe tensioni.
+? Çfarë ndodh kur ndan një magnet përgjysmë?
+* Secila gjysmë ka pol veriu dhe jugu
+- Njëra ka veriun, tjetra jugun
+- Të dyja e humbin magnetizmin
+- Të dyja ngarkohen me elektricitet
+: Polet magnetike nuk ndahen kurrë.
+? Kur lind rrymë në një bobinë?
+* Kur ndryshon fusha magnetike nëpër të
+- Kur magneti qëndron brenda saj pa lëvizur
+- Kur teli i saj bëhet me bakër më të trashë
+- Kur bobina vendoset larg çdo fushe magnetike
+: Ky është ligji i Faradeit.
+? Një ngarkesë lëviz paralel me fushën magnetike. Sa është forca mbi të?
+* Zero
+- Më e madhja e mundshme
+- E barabartë me peshën
+- E pafundme
+: Forca varet nga pjesa pingule e shpejtësisë.
+
+# lekundjet-dhe-valet | 10 | Lëkundjet dhe valët | Lëkundjet dhe valët | frekuenca perioda gjatesia e vales zeri herc interferenca
+. Hidh një gur në liqen: valët përhapen, por uji nuk ecën bashkë me to. Vala mbart **energji**, jo lëndë.
+. Zëri është valë gjatësore dhe kërkon mjedis. Drita është valë tërthore dhe kalon edhe në zbrazëti.
+> f = {1/T}. v = λ × f. Zëri në ajër: rreth 340 m/s. Drita: 300 000 km/s.
+~ Një valë ka frekuencë 50 Hz dhe gjatësi vale 4 m. Sa është shpejtësia?
++ Formula | v = λ × f.
++ Llogarit | 4 × 50 = 200.
+= 200 m/s
+! Frekuenca e lartë do të thotë zë i hollë, jo zë i fortë. Forcën e tregon amplituda.
+? Perioda është 0,2 s. Sa është frekuenca?
+$ 5 | Hz | 1:0,2
+: f = 1 : T.
+? Zëri (340 m/s) ka frekuencë 170 Hz. Sa është gjatësia e valës?
+$ 2 | m | 340:170
+: λ = v : f.
+? Bubullima dëgjohet 3 s pas vetëtimës. Sa larg ra rrufeja (zëri 340 m/s)?
+$ 1020 | m | 340*3
+: 340 × 3 = 1 020 m, rreth 1 km.
+? Pse nuk dëgjohet zëri në hapësirë?
+* Nuk ka mjedis ku të përhapet
+- Temperatura është tepër e ulët
+- Burimi i zërit është shumë larg
+- Drita e Diellit e pengon zërin
+: Zëri ka nevojë për grimca.
+? Çfarë është interferenca?
+* Mbivendosja e dy valëve
+- Zhdukja e valës në ajër
+- Pasqyrimi i dritës
+- Matja e zërit
+: Valët mund ta forcojnë ose ta shuajnë njëra-tjetrën.
+
+# optika-gjeometrike | 9 | Optika gjeometrike | Drita: pasqyrimi, përthyerja dhe thjerrat | pasqyra lente vatra dioptri indeksi
+. Shkopi në ujë duket i thyer. Drita ndryshon drejtim kur kalon nga uji në ajër: kjo është **përthyerja**.
+. Syzet, mikroskopi dhe telefoni përdorin thjerra që e mbledhin ose e shpërndajnë dritën.
+> Pasqyrimi: këndi i rënies = këndi i pasqyrimit. Përthyerja: n₁ × sin α = n₂ × sin β. Thjerra: {1/F} = {1/d} + {1/f}. Fuqia optike D = {1/F}, me F në metra.
+~ Një thjerrë mbledhëse ka vatër 10 cm. Sendi është 30 cm larg. Ku formohet shëmbëllimi?
++ Formula | {1/f} = {1/10} − {1/30}.
++ Llogarit | {3/30} − {1/30} = {2/30} = {1/15}.
+= 15 cm pas thjerrës
+! Këndet maten nga pingulja, jo nga sipërfaqja e pasqyrës.
+? Drita bie në pasqyrë me kënd 35° nga pingulja. Sa është këndi i pasqyrimit?
+$ 35 | ° | 35
+: Të dy këndet janë të barabarta.
+? Largësia vatrore është 0,5 m. Sa dioptri ka thjerra?
+$ 2 | dioptri | 1:0,5
+: D = 1 : 0,5 = 2.
+? Çfarë bën një thjerrë mbledhëse me rrezet paralele?
+* I mbledh në vatër
+- I ndalon
+- I kthen prapa
+- I ngjyros
+: Prandaj quhet edhe thjerrë përqendruese.
+? Sendi rri 40 cm nga një thjerrë me vatër 20 cm. Sa cm larg është shëmbëllimi?
+$ 40 | cm | 1:(1/20-1/40)
+: {1/20} − {1/40} = {1/40}.
+? Pse formohet ylberi?
+* Pikat e ujit e përthyejnë dhe e ndajnë dritën e bardhë
+- Retë me ngjyra pasqyrohen te toka pas shiut
+- Dielli e ndryshon ngjyrën kur bie shi
+- Ajri ngrin dhe drita ngec në të
+: Çdo ngjyrë përthyhet pak ndryshe.
+
+# fizika-kuantike | 12 | Fizika kuantike | Fotonet dhe fizika bërthamore | plank ajnshtajn efekti fotoelektrik gjysmejeta
+. Panelet diellore punojnë, sepse drita godet si grimca të vogla energjie: **fotone**.
+. Bërthamat e paqëndrueshme shpërbëhen vetë. Koha që gjysma të shpërbëhet quhet **gjysmëjetë**.
+> Energjia e fotonit: E = h × f. Efekti fotoelektrik: h × f = puna e daljes + energjia kinetike. Pas n gjysmëjetësh mbetet {1/2ⁿ}.
+~ Një burim ka 80 g lëndë radioaktive me gjysmëjetë 5 vjet. Sa mbetet pas 15 vjetësh?
++ Sa gjysmëjetë? | 15 : 5 = 3.
++ Përgjysmo 3 herë | 80, 40, 20, 10.
+= 10 g
+! Te efekti fotoelektrik, drita më e fortë nxjerr më shumë elektrone, por jo më të shpejta. Shpejtësinë e rrit frekuenca.
+? Mbeten sa gram nga 64 g pas 4 gjysmëjetësh?
+$ 4 | g | 64:2^4
+: 64 : 16 = 4.
+? Fotoni ka energji 5 eV, puna e daljes është 2 eV. Sa është energjia kinetike më e madhe e elektronit?
+$ 3 | eV | 5-2
+: 5 − 2 = 3.
+? Nga varet energjia e fotonit?
+* Nga frekuenca
+- Nga shkëlqimi
+- Nga masa
+- Nga largësia
+: E = h × f.
+? Cila rrezatim ka fotone me më shumë energji?
+* Rrezet X
+- Drita e kuqe
+- Valët e radios
+- Mikrovalët
+: Rrezet X kanë frekuencën më të lartë.
+? Kush e shpjegoi efektin fotoelektrik me fotone?
+* Ajnshtajni
+- Radhërfordi
+- Hajzenbergu
+- Shrëdingeri
+: Për këtë mori çmimin Nobel në fizikë.

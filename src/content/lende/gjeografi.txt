@@ -1,0 +1,375 @@
+// Gjeografi: sipas nëntematikave të programit të Maturës 2026-2027 (QSHA): 40% procese natyrore, 60% njerëzit, vendet dhe rajonet.
+
+# levizjet-e-tokes | 6 | Proceset natyrore | Lëvizjet e Tokës: dita, nata dhe stinët | rrotullimi boshti eklipsi hena solstici ekuinoksi
+. Tani që lexon, po lëviz me mbi 100 000 km në orë rreth Diellit. Nuk e ndien, sepse gjithçka lëviz bashkë me ty.
+. Toka bën dy lëvizje: rreth **boshtit** të vet dhe rreth **Diellit**.
+> Rreth boshtit: rreth 24 orë → **dita dhe nata**. Rreth Diellit: rreth 365,25 ditë → bashkë me **pjerrësinë** e boshtit sjell **stinët**. Hëna rreth Tokës: rreth 27 ditë.
+~ Pse në dhjetor kemi dimër?
++ Pjerrësia | Gjysmësfera veriore është e kthyer larg Diellit.
++ Rrezet | Bien më pjerrët dhe dita është më e shkurtër.
+= Më pak ngrohtësi, pra dimër
+! Stinët nuk vijnë nga largësia prej Diellit. Në janar Toka është madje pak më afër tij!
+? Çfarë shkakton ditën dhe natën?
+* Rrotullimi i Tokës rreth boshtit
+- Lëvizja rreth Diellit
+- Hëna
+- Retë
+: Gjysma e kthyer nga Dielli ka ditë.
+? Pse çdo katër vjet kemi një ditë më shumë?
+* Viti zgjat rreth 365,25 ditë
+- Toka ngadalësohet papritur
+- Hëna mungon
+- Shkurti është i shkurtër
+: Katër herë 0,25 bëjnë 1 ditë.
+? Kur ka eklips të Diellit?
+* Kur Hëna kalon mes Diellit dhe Tokës
+- Kur Toka kalon mes Diellit dhe Hënës
+- Kur bie nata
+- Kur ka re
+: Hija e Hënës bie mbi Tokë.
+? Kur në Shqipëri është verë, në Australi është:
+* dimër
+- verë
+- pranverë
+- gjithmonë vjeshtë
+: Gjysmësfera jugore ka stinë të kundërta.
+? Sa gradë rrotullohet Toka në 1 orë?
+$ 15 | ° | 360:24
+: 360° : 24 orë = 15°.
+
+# harta-dhe-ora | 7 | Proceset natyrore | Harta, koordinatat dhe brezat orarë | gjeresia gjatesia ekuatori grinuici shkalla
+. Anija në det nuk ka adresë rruge. Ka **koordinata**: gjerësi dhe gjatësi gjeografike.
+. Kur ti ha drekë, në Nju-Jork sapo po zgjohen. Bota është ndarë në 24 **breza orarë**.
+> **Gjerësia**: nga ekuatori 0° deri te polet 90° (V ose J). **Gjatësia**: nga Grinuiçi 0° deri 180° (L ose P). Çdo 15° gjatësi = 1 orë. Drejt lindjes shtojmë, drejt perëndimit zbresim.
+~ Në Londër (0°) është ora 12. Sa është ora në një vend 45° në lindje?
++ Sa breza | 45 : 15 = 3.
++ Drejtimi | Lindje: shtojmë.
+= Ora 15
+! Shqipëria është rreth 41° **V** dhe 20° **L**. Mos i ndërro vendet.
+? Nga cila vijë matet gjerësia gjeografike?
+* Nga ekuatori
+- Nga Grinuiçi
+- Nga poli jugor
+- Nga Tirana
+: Ekuatori ka gjerësi 0°.
+? Në Tiranë është ora 18. Në Nju-Jork janë 6 orë më pak. Sa është ora atje?
+$ 12 | | 18-6
+: 18 − 6 = 12.
+? Sa orë ndryshim ka mes dy vendeve me 60° gjatësi largësi?
+$ 4 | orë | 60:15
+: 60 : 15 = 4.
+? Cila hartë tregon më shumë hollësi?
+* 1:10 000
+- 1:100 000
+- 1:1 000 000
+- 1:10 000 000
+: Sa më i vogël numri i dytë, aq më i madh vizatimi.
+? Pse asnjë hartë e botës nuk është krejt e saktë?
+* Sfera shtrembërohet kur shtrihet në plan
+- Hartografët gabojnë shpesh gjatë matjeve në terren
+- Kufijtë e shteteve ndryshojnë pothuajse çdo vit
+- Letra është shumë e vogël për gjithë Tokën
+: Provo ta shtrish lëkurën e një portokalli!
+
+# atmosfera-dhe-klima | 7 | Proceset natyrore | Atmosfera, moti dhe klima | trysnia era reshjet serra ndryshimet klimatike mesdhetare
+. “Sot bie shi” është **moti**. “Dimrat në Vlorë janë të butë” është **klima**: mesatarja e shumë viteve.
+. Pa atmosferë do të ngrinim natën dhe do të digjeshim ditën.
+> Ajri: rreth 78% azot, 21% oksigjen. Temperatura ulet rreth 6 °C për çdo 1000 m lartësi. **Era** fryn nga trysnia e lartë te e ulëta. Gazet serrë (CO₂, metani) e mbajnë nxehtësinë.
+~ Në Durrës (0 m) janë 24 °C. Sa pritet të jenë në një majë 2000 m?
++ Sa herë 1000 m | 2.
++ Ulja | 2 × 6 = 12 °C.
+= 24 − 12 = 12 °C
+! Vrima e ozonit dhe ngrohja globale janë dy probleme të ndryshme.
+? Cili gaz zë pjesën më të madhe të ajrit?
+* Azoti
+- Oksigjeni
+- CO₂
+- Hidrogjeni
+: Rreth 78%.
+? Në fushë janë 20 °C. Sa gradë priten 1500 m më lart (6 °C për 1000 m)?
+$ 11 | °C | 20-6*1,5
+: 6 × 1,5 = 9 dhe 20 − 9 = 11.
+? Çfarë klime ka bregdeti shqiptar?
+* Mesdhetare: verë e thatë, dimër i butë
+- Polare: verë e freskët, dimër shumë i gjatë
+- Shkretinore: gati pa shi gjatë gjithë vitit
+- Tropikale: nxehtë dhe shi gjatë gjithë vitit
+: Bimët, si ulliri, janë përshtatur me verën e thatë.
+? Nga fryn era?
+* Nga trysnia e lartë te e ulëta
+- Nga trysnia e ulët te e larta
+- Gjithmonë nga veriu
+- Nga deti vetëm
+: Ajri lëviz për të barazuar trysninë.
+? Çfarë i shton më shumë gazet serrë?
+* Djegia e qymyrit, naftës dhe gazit
+- Prodhimi i energjisë me panele diellore
+- Mbjellja e pyjeve të reja
+- Ecja në këmbë dhe biçikletat
+: Djegia çliron CO₂ që ishte nën tokë.
+
+# hidrosfera | 7 | Proceset natyrore | Uji në Tokë: detet, lumenjtë, liqenet | cikli i ujit baticat rrymat akullnajat nentokesore
+. Toka është planeti blu, por vetëm rreth 3% e ujit është i ëmbël, dhe shumica e tij është e ngrirë.
+. I njëjti ujë qarkullon pa pushim: avullon, bëhet re, bie shi, rrjedh, avullon përsëri.
+> Cikli: **avullim → kondensim → reshje → rrjedhje**. **Baticat** i shkakton kryesisht Hëna. Rryma e Golfit e ngroh Evropën Perëndimore. Lumi: burimi, rrjedha, gryka.
+~ Pse Londra ka dimër më të butë se vende të tjera në të njëjtën gjerësi?
++ Rryma | Uji i ngrohtë vjen nga Atlantiku tropikal.
++ Era | E çon ngrohtësinë drejt tokës.
+= Rryma e Golfit e zbut klimën.
+! Akullnajat në tokë, kur shkrihen, e ngrenë detin. Akulli që noton pothuajse jo.
+? Çfarë e shkakton kryesisht baticën?
+* Tërheqja e Hënës
+- Era që fryn nga deti
+- Derdhja e lumenjve
+- Tërmetet në fund të detit
+: Edhe Dielli ndikon, por më pak.
+? Si quhet vendi ku lumi derdhet në det?
+* Grykëderdhje
+- Burim i lumit
+- Pellg ujëmbledhës
+- Shtrat i lumit
+: Aty shpesh formohen delta.
+? Sa përqind e ujit të Tokës është përafërsisht i ëmbël?
+* 3%
+- 30%
+- 50%
+- 97%
+: Rreth 97% është i kripur.
+? Lidh procesin me përshkrimin.
+avullimi => uji bëhet gaz
+kondensimi => formohen retë
+reshjet => shi ose borë
+infiltrimi => uji futet në tokë
+: Kështu mbyllet cikli.
+? Pse janë të rëndësishme ujërat nëntokësore?
+* Japin ujë të pijshëm dhe burime
+- Krijojnë vullkane dhe tërmete në det
+- E ngrohin ajrin gjatë dimrit
+- E bëjnë detin të kripur
+: Shumë qytete pinë ujë nga burimet dhe puset.
+
+# termetet-dhe-shkembinjte | 8 | Proceset natyrore | Pllakat tektonike, tërmetet dhe shkëmbinjtë | litosfera magma epiqendra rihter vullkani erozioni
+. Më **26 nëntor 2019** Durrësi u trondit nga një tërmet me magnitudë 6,4. Pse ndodh kjo te ne? Jetojmë pranë kufirit të dy pllakave.
+. Korja e Tokës është e ndarë në **pllaka** që lëvizin disa centimetra në vit.
+> **Hipoqendra**: ku nis tërmeti, në thellësi. **Epiqendra**: pika mbi të, në sipërfaqe. Shkëmbinjtë: magmatikë (graniti), sedimentarë (gëlqerori), metamorfikë (mermeri).
+~ Çfarë bën gjatë një tërmeti brenda shtëpisë?
++ Ulu | Që të mos rrëzohesh.
++ Mbulohu | Nën një tavolinë të fortë, larg dritareve.
++ Mbahu | Derisa të mbarojë, pastaj dil me kujdes.
+= Ulu, mbulohu, mbahu. Mos përdor ashensorin.
+! Askush nuk mund ta parashikojë ditën dhe orën e një tërmeti. Mos u beso mesazheve të tilla.
+? Si quhet pika në sipërfaqe mbi vatrën e tërmetit?
+* Epiqendra
+- Hipoqendra
+- Krateri
+- Ekuatori
+: Aty lëkundjet janë zakonisht më të forta.
+? Cili shkëmb formohet nga shtresat në det?
+* Gëlqerori
+- Graniti
+- Bazalti
+- Mermeri i bardhë
+: Është sedimentar dhe shpesh ka fosile. Mermeri formohet prej tij me nxehtësi dhe presion.
+? Një pllakë lëviz 3 cm në vit. Sa metra lëviz në 1000 vjet?
+$ 30 | m | 3*1000:100
+: 3 000 cm = 30 m.
+? Çfarë duhet bërë gjatë tërmetit?
+* Ulu, mbulohu, mbahu
+- Vrapo në ashensor
+- Dil në ballkon
+- Qëndro pranë dritares
+: Shumica e plagëve vijnë nga sendet që bien.
+? Çfarë është erozioni?
+* Gërryerja e tokës nga uji, era ose akulli
+- Shpërthimi i një vullkani në fundin e detit
+- Formimi i maleve nga përplasja e pllakave
+- Ngurtësimi i lavës në ajër
+: Pyjet me rrënjët e tyre e ngadalësojnë.
+
+# natyra-e-shqiperise | 7 | Njerëzit, vendet dhe rajonet | Natyra e Shqipërisë | relievi korabi drini vjosa liqeni i shkodres krahinat
+. Në një vend me vetëm **28 748 km²** mund të notosh në mëngjes dhe të ngjitesh mbi 2 000 m pasdite.
+. Pjesa më e madhe është kodra dhe male. Maja më e lartë: **Korabi, 2 764 m**.
+> Katër krahina: **Alpet Shqiptare**, **Krahina Malore Qendrore**, **Krahina Malore Jugore**, **Ultësira Perëndimore**. Lumi më i gjatë: Drini. Vjosa është park kombëtar i lumit të egër që nga viti 2023.
+~ Pse hidrocentralet janë në veri, mbi Drin?
++ Uji | Drini ka shumë ujë nga shirat dhe bora.
++ Relievi | Lugina të thella, rënie e madhe.
+= Ujë dhe pjerrësi: energji e madhe
+! Shqipëria laget nga dy dete: Adriatiku dhe, në jug të Vlorës, Joni.
+? Cila është maja më e lartë?
+* Korabi
+- Jezerca
+- Tomorri
+- Dajti
+: 2 764 m, në kufi me Maqedoninë e Veriut.
+? Cila krahinë është më e ulët dhe më e populluar?
+* Ultësira Perëndimore
+- Alpet Shqiptare
+- Krahina Malore Qendrore
+- Krahina Malore Jugore
+: Aty janë Tirana, Durrësi, Fieri.
+? Cili liqen është më i thellë?
+* Liqeni i Ohrit
+- Liqeni i Shkodrës
+- Liqeni i Prespës
+- Liqeni i Butrintit
+: Është një nga më të vjetrit në Evropë. I Shkodrës është më i madhi në sipërfaqe.
+? Lidh qytetin me ujin pranë.
+Shkodra => liqeni dhe Buna
+Pogradeci => liqeni i Ohrit
+Saranda => deti Jon
+Durrësi => deti Adriatik
+: Shumica e qyteteve lindën pranë ujit.
+? Cili lumë u shpall park kombëtar më 2023?
+$$ Vjosa ; Vjosë
+: Një nga lumenjtë e fundit të mëdhenj të egër në Evropë.
+
+# popullsia-dhe-migrimi | 8 | Njerëzit, vendet dhe rajonet | Popullsia dhe migrimi | instat censusi dendesia lindjet mosha emigracioni urbanizimi
+. Censusi i vitit 2023 numëroi rreth **2,4 milionë** banorë. Më 2011 ishin rreth 2,8 milionë.
+. Dy arsye: shumë vetë **emigrojnë**, dhe lindin më pak fëmijë.
+> Dendësia = {banorë/km²}. Shtimi natyror = lindje − vdekje. Faktorë shtytës (papunësia) dhe tërheqës (paga, studimet). Tirana rritet nga lëvizja e brendshme.
+~ Sa është përafërsisht dendësia e Shqipërisë?
++ Të dhënat | 2 400 000 banorë, 28 748 km².
++ Pjesëto | rreth 83.
+= Rreth 83 banorë për km²
+! Një vend mund të ketë shtim natyror pozitiv dhe prapë të humbë banorë nga emigrimi.
+? Një bashki ka 60 000 banorë dhe 500 km². Sa është dendësia?
+$ 120 | banorë/km² | 60000:500
+: 60 000 : 500 = 120.
+? Në një vit lindën 25 000 dhe vdiqën 23 000. Sa është shtimi natyror?
+$ 2000 | | 25000-23000
+: Lindje minus vdekje.
+? Cili është faktor tërheqës?
+* Paga më e lartë jashtë
+- Papunësia në vendlindje
+- Lufta
+- Thatësira
+: Të tjerët janë faktorë shtytës.
+? Çfarë është urbanizimi?
+* Rritja e popullsisë së qyteteve
+- Ndërtimi i rrugëve mes fshatrave
+- Kthimi i njerëzve në fshat
+- Rritja e tokave bujqësore
+: Tirana dhe Durrësi u rritën shpejt pas vitit 1990.
+? Çfarë janë remitancat?
+* Paratë që emigrantët dërgojnë në shtëpi
+- Taksat që paguhen në doganë
+- Paratë që shteti u jep emigrantëve
+- Kreditë për të blerë shtëpi
+: Janë ndihmë e madhe për shumë familje.
+
+# ekonomia-e-shqiperise | 9 | Njerëzit, vendet dhe rajonet | Ekonomia dhe organizimi i Shqipërisë | bujqesia turizmi hidrocentralet qarqet bashkite kromi
+. Ulliri i Beratit, kromi i Bulqizës, plazhet e Himarës, qendrat e telefonatave në Tiranë: e gjithë kjo është **ekonomi**.
+. Ndahet në tre sektorë.
+> **Parësor**: bujqësi, peshkim, miniera. **Dytësor**: industri, ndërtim, energji. **Tretësor**: shërbime, turizëm, tregti. Vendi ka **12 qarqe** dhe **61 bashki**. Energjia elektrike prodhohet kryesisht nga uji.
+~ Në cilin sektor është një hotel që prodhon edhe djathin e vet?
++ Hoteli | Shërbim: tretësor.
++ Qumështi | Bujqësi: parësor.
++ Djathi | Përpunim: dytësor.
+= Në të tre: quhet agroturizëm.
+! Energjia nga uji është e pastër, por varet nga shiu. Në vite të thata vendi importon.
+? Cili sektor përfshin turizmin?
+* Tretësor
+- Parësor
+- Dytësor
+- Asnjëri
+: Turizmi është shërbim.
+? Sa bashki ka Shqipëria pas reformës territoriale?
+$ 61 | | 
+: Reforma u miratua më 2014 dhe u zbatua nga viti 2015.
+? Cili mineral lidhet me Bulqizën?
+* Kromi
+- Ari
+- Qymyri
+- Diamanti
+: Shqipëria është prodhuese e njohur kromi.
+? Pse varësia nga një burim i vetëm energjie është rrezik?
+* Kur mungon shiu, mungon edhe prodhimi
+- Uji i lumenjve është i shtrenjtë
+- Digat e Drinit janë shumë të vogla
+- Digat prodhojnë energji vetëm gjatë natës
+: Prandaj ndërtohen edhe parqe diellore dhe me erë.
+? Lidh punën me sektorin.
+peshkatari => parësor
+murator => dytësor
+mësuesja => tretësor
+: Pyet: merr nga natyra, përpunon, apo shërben?
+
+# kosova-dhe-trevat | 8 | Njerëzit, vendet dhe rajonet | Kosova dhe trevat e tjera shqiptare | prishtina dukagjini tetova ulqini presheva
+. Shqip flitet edhe jashtë kufijve të Republikës së Shqipërisë: në Kosovë, Maqedoninë e Veriut, Mal të Zi, Serbinë jugore dhe Greqi.
+. **Kosova**, me kryeqytet **Prishtinën**, është rreth 10 900 km², e rrethuar me male.
+> Dy fusha të mëdha: **Rrafshi i Dukagjinit** (perëndim) dhe **Fusha e Kosovës** (lindje). Pasuri: linjit, plumb e zink (Trepça). Popullsi e re në krahasim me Evropën. Përdor euron.
+~ Pse Fusha e Kosovës është e populluar dendur?
++ Relievi | E rrafshët, e mirë për bujqësi dhe rrugë.
++ Burimet | Linjiti dhe industria pranë Prishtinës.
+= Tokë, rrugë dhe punë
+! Kosova nuk ka dalje në det. Porti më i afërt për të është Durrësi.
+? Cili është kryeqyteti i Kosovës?
+* Prishtina
+- Prizreni
+- Peja
+- Mitrovica
+: Është edhe qyteti më i madh.
+? Lidh qytetin me shtetin.
+Tetova => Maqedonia e Veriut
+Ulqini => Mali i Zi
+Presheva => Serbia
+Gjakova => Kosova
+: Në të gjitha jetojnë shqiptarë.
+? Cila pasuri natyrore përdoret për energji në Kosovë?
+* Linjiti
+- Nafta
+- Era e detit
+- Uraniumi
+: Është qymyr i ri; djegia e tij ndot ajrin.
+? Cila monedhë përdoret në Kosovë?
+* Euro
+- Leku
+- Dinari
+- Franga
+: Kosova e përdor, edhe pse nuk është anëtare e BE-së.
+? Si quhet rrafshi perëndimor i Kosovës?
+* Rrafshi i Dukagjinit
+- Rrafshi i Korçës dhe Devollit
+- Rrafshi i Fushë-Kosovës
+- Rrafshi i Gjirokastrës
+: Aty janë Peja, Gjakova dhe Prizreni.
+
+# evropa-dhe-bota | 9 | Njerëzit, vendet dhe rajonet | Evropa, kontinentet dhe sfidat globale | pabarazia zhvillimi be oqeanet izhn uji
+. Telefoni yt: projektuar në një kontinent, me metale nga një i dytë, i montuar në një të tretë. Kjo është **globalizimi**.
+. Por bota nuk është e barabartë: diku fëmijët ecin orë të tëra për ujë.
+> Kontinenti më i madh: **Azia**. Oqeani më i madh: **Paqësori**. Zhvillimin e matim me **IZHNJ**: jetëgjatësi, arsim, të ardhura. OKB-ja ka 17 objektiva për zhvillim të qëndrueshëm deri më 2030.
+~ Pse të ardhurat nuk mjaftojnë për të matur zhvillimin?
++ Mesatarja gënjen | Disa shumë të pasur e ngrenë mesataren.
++ Mungon jeta | Nuk tregon shëndetin dhe shkollën.
+= Prandaj IZHNJ mat tri gjëra bashkë.
+! Afrika nuk është një vend. Është kontinent me 54 shtete.
+? Cili është oqeani më i madh?
+* Paqësori
+- Atlantiku
+- Indiani
+- Arktiku
+: Mbulon rreth një të tretën e Tokës.
+? Cilat tri gjëra mat IZHNJ?
+* Jetëgjatësinë, arsimin, të ardhurat
+- Ushtrinë, arin, naftën
+- Popullsinë, sipërfaqen, dendësinë
+- Prodhimin industrial, bujqësinë, turizmin
+: Indeksi i Zhvillimit Njerëzor.
+? Çfarë do të thotë zhvillim i qëndrueshëm?
+* Të plotësojmë nevojat pa dëmtuar brezat e ardhshëm
+- Të rritemi sa më shpejt, pa menduar për burimet
+- Të ndalim çdo ndërtim dhe çdo fabrikë
+- Të mos tregtojmë me vendet e tjera
+: Ekonomia, shoqëria dhe mjedisi bashkë.
+? Lidh vendin me kontinentin.
+Egjipti => Afrika
+Brazili => Amerika e Jugut
+Japonia => Azia
+Norvegjia => Evropa
+: Kontinentet kanë dhjetëra vende secili.
+? Cila është pasojë e mirë e globalizimit?
+* Shkëmbimi i shpejtë i dijes
+- Ndotja nga transporti i mallrave
+- Zhdukja e gjuhëve me pak folës
+- Varësia nga një prodhues i vetëm
+: Të tjerat janë rreziqe për të cilat duhet kujdes.

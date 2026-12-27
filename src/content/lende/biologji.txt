@@ -1,0 +1,406 @@
+// Biologji: tematikat Diversiteti, Ciklet, Sistemet, Ndërveprimet të programit të Maturës 2026-2027 (QSHA).
+
+# qeliza | 7 | Diversiteti | Qeliza: tulla e jetës | berthama mitokondria kloroplasti prokariote eukariote organelet
+. Trupi yt ka triliona qeliza. Një bakter ka vetëm një. Të gjitha gjallesat janë ndërtuar nga **qeliza**.
+. Qeliza është si një qytet i vogël: ka drejtori, central energjie dhe mure.
+> **Bërthama** ruan ADN-në. **Mitokondria** çliron energji. **Ribozomet** ndërtojnë proteina. **Membrana** kontrollon hyrje-daljet. Qeliza bimore ka edhe mur qelizor, kloroplaste dhe vakuolë të madhe. Prokariotet (bakteret) nuk kanë bërthamë.
+~ Një qelizë ka mur, kloroplaste dhe bërthamë. E kujt është?
++ Bërthama | Është eukariote, jo bakter.
++ Kloroplastet | Bën fotosintezë.
+= Qelizë bimore
+! Edhe bimët kanë mitokondri. Ato bëjnë fotosintezë dhe frymëmarrje.
+? Cili organel çliron energji?
+* Mitokondria
+- Bërthama
+- Ribozomi
+- Vakuola
+: Aty ndodh frymëmarrja qelizore.
+? Çfarë nuk ka bakteri?
+* Bërthamë
+- Membranë
+- ADN
+- Ribozome
+: ADN-ja e bakterit rri e lirë në citoplazmë.
+? Cila pjesë gjendet te bimët, por jo te kafshët?
+* Kloroplasti
+- Mitokondria
+- Bërthama
+- Membrana
+: Kloroplastet kanë klorofil dhe bëjnë fotosintezë.
+? Lidh organelin me krahasimin.
+bërthama => drejtoria
+mitokondria => centrali i energjisë
+membrana => porta me roje
+ribozomi => fabrika e proteinave
+: Krahasimet ndihmojnë për t’i mbajtur mend.
+? Mikroskopi zmadhon 400 herë. Një qelizë duket 20 mm. Sa mm është në të vërtetë?
+$ 0,05 | mm | 20:400
+: 20 : 400 = 0,05 mm.
+
+# molekulat-e-jetes | 10 | Diversiteti | Molekulat e jetës dhe enzimat | karbohidratet yndyrat proteinat aminoacidet substrati
+. Buka, vaji dhe veza na japin tri familje molekulash: **karbohidrate**, **yndyrna**, **proteina**.
+. Përtyp bukën gjatë dhe do të bëhet e ëmbël: **enzima** amilazë e kthen niseshtenë në sheqer.
+> Karbohidratet: energji e shpejtë. Yndyrnat: rezervë energjie. Proteinat: ndërtim, nga aminoacidet. Enzima është katalizator: secila i përshtatet vetëm substratit të saj, si çelësi te brava. Nxehtësia e madhe e **shformon**.
+~ Pse temperatura 42 °C është e rrezikshme për trupin?
++ Enzimat | Punojnë më mirë rreth 37 °C.
++ Tepër nxehtë | Forma e tyre prishet dhe substrati nuk hyn më.
+= Reaksionet e jetës ngadalësohen ose ndalen.
+! Enzima nuk harxhohet në reaksion: përdoret përsëri e përsëri.
+? Nga çfarë ndërtohen proteinat?
+* Nga aminoacidet
+- Nga glukoza
+- Nga acidet yndyrore
+- Nga vitaminat
+: Radha e aminoacideve vendos formën e proteinës.
+? Cila molekulë jep energji më shpejt?
+* Glukoza
+- Proteina
+- Yndyra
+- ADN
+: Prandaj sportistët hanë fruta ose glukozë.
+? Çfarë ndodh me enzimën kur nxehet shumë?
+* Humb formën dhe nuk punon më
+- Vazhdon të punojë edhe më shpejt
+- Shndërrohet në vitaminë të tretshme
+- Rritet dhe kap më shumë substrat
+: Quhet denatyrim (shformim).
+? Pse amilaza nuk i zbërthen proteinat?
+* Çdo enzimë i përshtatet substratit të vet
+- Është shumë e vogël për proteinat
+- Punon vetëm natën, kur flemë
+- Proteinat nuk zbërthehen nga enzimat
+: Modeli i çelësit dhe bravës.
+? Lidh ushqimin me lëndën kryesore.
+buka => karbohidrate
+vaji i ullirit => yndyrna
+veza dhe mishi => proteina
+fara e grurit => niseshte
+: Niseshteja është vetë një karbohidrat.
+
+# adn-dhe-proteinat | 11 | Diversiteti | ADN-ja dhe sinteza e proteinave | bazat e azotuara arn transkriptimi translatimi kodoni
+. Në çdo qelizë ke rreth 2 metra **ADN**, të mbështjellë në bërthamë. Është libri i recetave të trupit.
+. Bazat janë katër: A, T, C, G. Ato lidhen gjithmonë në çifte: A me T, C me G.
+> Dyfishimi: çdo varg shërben si kallëp për një të ri. **Transkriptimi**: ADN → ARN në bërthamë (në vend të T vjen U). **Translatimi**: ARN → proteinë te ribozomi. Tri baza (një kodon) = një aminoacid.
+~ Vargu i ADN-së është T A C G G A. Cila është ARN-ja informative?
++ Rregulla | T→A, A→U, C→G, G→C.
++ Zbatoje | T A C G G A jep A U G C C U.
+= AUG CCU, dy kodone, dy aminoacide
+! ARN-ja nuk ka T. Vendin e saj e zë U.
+? Me cilën bazë lidhet C te ADN-ja?
+* G
+- A
+- T
+- U
+: C me G dhe A me T.
+? Sa aminoacide kodojnë 12 baza?
+$ 4 | | 12:3
+: Tri baza për çdo aminoacid.
+? Në një ADN, 30% e bazave janë A. Sa për qind janë G?
+$ 20% | | (1-2*0,3):2
+: A = T = 30%, mbeten 40% për C dhe G, pra 20% secila.
+? Ku ndodh translatimi?
+* Te ribozomet
+- Te mitokondria
+- Në membranë
+- Në vakuolë
+: Aty lidhen aminoacidet.
+? Çfarë është mutacioni?
+* Ndryshim në radhën e bazave të ADN-së
+- Ndarje e qelizës në dy qeliza bija
+- Lidhje e dy qelizave seksuale
+- Prodhim i proteinave në ribozom
+: Mund të jetë i dëmshëm, i dobishëm ose pa pasoja.
+
+# trashegimia | 9 | Ciklet | Trashëgimia dhe ligjet e Mendelit | gjenet alelet dominant reçesiv fenotipi gjenotipi katrori i punetit
+. Pse ke sytë e gjyshes? Nga çdo prind merr një kopje të çdo gjeni. Variantet e gjenit quhen **alele**.
+. Aleli **dominant** (A) shfaqet edhe kur është vetëm një. Aleli **reçesiv** (a) shfaqet vetëm kur janë dy.
+> Gjenotipi: AA, Aa ose aa. Fenotipi: si duket. Kryqëzimi Aa × Aa jep: 1 AA : 2 Aa : 1 aa, pra 3 me tiparin dominant dhe 1 me reçesivin.
+~ Prindërit janë të dy Aa. Sa është probabiliteti që fëmija të jetë aa?
++ Tabela | AA, Aa, Aa, aa.
++ Numëro | 1 nga 4.
+= {1/4} = 25%
+! 3 : 1 është probabilitet, jo premtim. Çdo fëmijë është një “hedhje” e re.
+? Kryqëzimi Aa × aa. Sa për qind e pasardhësve pritet të jenë aa?
+$ 50% | | 2:4
+: Tabela jep Aa, Aa, aa, aa.
+? Një njeri ka gjenotip Bb. Çfarë shfaqet?
+* Tipari dominant B
+- Tipari reçesiv b
+- Asnjë
+- Të dy gjithmonë përzier
+: Një alel dominant mjafton. (Përjashtim: kodominanca, si grupi i gjakut AB.)
+? Çfarë do të thotë fenotip?
+* Si duket tipari
+- Cilat alele ka
+- Numri i qelizave
+- Lloji i gjakut të nënës
+: Gjenotipi është recepta, fenotipi është gatimi.
+? Cilat kromozome seksuale kanë zakonisht meshkujt?
+* XY
+- XX
+- YY
+- XO
+: Femrat zakonisht kanë XX.
+? Në një popullatë, frekuenca e alelit a është 0,3. Sa është frekuenca e aa sipas Hardi–Vajnbergut?
+$ 0,09 | | 0,3^2
+: q² = 0,3 × 0,3.
+
+# fotosinteza-dhe-frymemarrja | 8 | Sistemet | Fotosinteza dhe frymëmarrja qelizore | klorofili glukoza oksigjeni atp drita fermentimi
+. Gjethja është kuzhinë me diell: nga uji dhe CO₂ bën sheqer dhe na jep oksigjen.
+. Qelizat e djegin sheqerin ngadalë dhe marrin energji. Këtë e bëjnë edhe bimët, ditë e natë.
+> Fotosinteza (kloroplast): 6CO₂ + 6H₂O + dritë → C₆H₁₂O₆ + 6O₂. Frymëmarrja (mitokondri): C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energji (ATP). Pa oksigjen: **fermentim**, me pak energji.
+~ Pse të djegin muskujt kur vrapon shumë shpejt?
++ Oksigjeni | Nuk arrin mjaftueshëm.
++ Fermentimi laktik | Muskuli çliron pak energji pa oksigjen dhe formohet laktat.
+= Trupi punon përkohësisht pa oksigjen të mjaftueshëm.
+! Bimët nuk marrin frymë vetëm natën. Marrin frymë gjithmonë; ditën fotosinteza e mbulon.
+? Çfarë merr bima nga ajri për fotosintezën?
+* CO₂
+- O₂
+- N₂
+- Glukozë
+: Karboni i sheqerit vjen nga CO₂.
+? Ku ndodh fotosinteza?
+* Te kloroplastet
+- Te mitokondritë
+- Te rrënjët
+- Te bërthama
+: Klorofili kap dritën.
+? Si quhet “monedha” e energjisë në qelizë?
+$$ ATP
+: ATP-ja çliron energji aty ku duhet.
+? Çfarë prodhon fermentimi i majasë në brumë?
+* CO₂ dhe alkool
+- Oksigjen
+- Dritë
+- Acid klorhidrik
+: Flluskat e CO₂ e fryjnë brumin; alkooli avullon gjatë pjekjes.
+? Cili faktor NUK e kufizon fotosintezën?
+* Zëri
+- Drita
+- CO₂
+- Temperatura
+: Drita, CO₂, temperatura dhe uji kanë rëndësi.
+
+# mitoza-dhe-mejoza | 10 | Sistemet | Mitoza dhe mejoza | ndarja e qelizes kromozomet gametet kanceri
+. Kur të mbyllet një plagë, qelizat kopjojnë veten: **mitoza**. Për të bërë vezë dhe spermatozoide duhet diçka tjetër: **mejoza**.
+. Njeriu ka 46 kromozome në çdo qelizë trupore, por vetëm 23 në gametë.
+> Mitoza: 1 qelizë → 2 qeliza të njëjta (46 kromozome). Mejoza: 1 qelizë → 4 gamete të ndryshme (23 kromozome). Kur mitoza del jashtë kontrollit, lind **kanceri**.
+~ Pse gametet kanë gjysmën e kromozomeve?
++ Pllenimi | 23 nga nëna + 23 nga babai.
++ Rezultati | 23 + 23 = 46.
+= Numri mbetet i njëjtë brez pas brezi.
+! Mejoza ka dy ndarje, jo një.
+? Sa kromozome ka një spermatozoid i njeriut?
+$ 23 | | 46:2
+: Gjysma e 46.
+? Një qelizë bën 5 mitoza radhazi. Sa qeliza janë në fund?
+$ 32 | | 2^5
+: Çdo herë dyfishohen: 2⁵.
+? Cila ndarje e shëron plagën?
+* Mitoza
+- Mejoza
+- Pllenimi
+- Fermentimi
+: Duhen qeliza të njëjta me të vjetrat.
+? Pse vëllezërit nuk janë të njëjtë?
+* Mejoza i përzien kromozomet dhe gjenet
+- Mitoza gabon
+- Kanë ushqim të ndryshëm
+- Kanë numër të ndryshëm kromozomesh
+: Kryqkëmbimi dhe ndarja rastësore bëjnë gamete unike.
+? Lidh fazën e mitozës me ngjarjen.
+profaza => kromozomet duken
+metafaza => rreshtohen në mes
+anafaza => ndahen drejt poleve
+telofaza => formohen dy bërthama
+: Radha është: pro, meta, ana, telo.
+
+# zemra-dhe-gjaku | 8 | Sistemet | Zemra dhe qarkullimi i gjakut | arteriet venat kapilaret hemoglobina presioni kolesteroli
+. Zemra jote rreh rreth 100 000 herë në ditë, pa pushim. Është një muskul sa grushti yt.
+. Gjaku bën dy rrugë: te mushkëritë për oksigjen dhe te trupi për ta shpërndarë.
+> Ana e djathtë dërgon gjak te mushkëritë, ana e majtë te trupi. **Arteriet** e largojnë gjakun nga zemra, **venat** e kthejnë. Hemoglobina te rruazat e kuqe mban oksigjenin.
+~ Ndiq gjakun nga trupi deri në aortë.
++ Kthimi | Vena → atriumi i djathtë → ventrikuli i djathtë.
++ Mushkëritë | Merr oksigjen, kthehet te atriumi i majtë.
++ Dalja | Ventrikuli i majtë → aorta.
+= Gjaku kalon dy herë nga zemra: qarkullim i dyfishtë.
+! Jo çdo arterie ka gjak me oksigjen: arteria pulmonare mban gjak me pak oksigjen.
+? Cila enë e largon gjakun nga zemra?
+* Arteria
+- Vena
+- Kapilari
+- Valvula
+: Arteriet kanë mure të trasha, sepse presioni është i lartë.
+? Cila pjesë ka murin më të trashë?
+* Ventrikuli i majtë
+- Atriumi i djathtë
+- Atriumi i majtë
+- Ventrikuli i djathtë
+: Ai e shtyn gjakun në gjithë trupin.
+? Pulsi është 70 rrahje në minutë dhe çdo rrahje nxjerr 0,07 L. Sa litra në minutë?
+$ 4,9 | L | 70*0,07
+: 70 × 0,07 = 4,9.
+? Cili zakon e dëmton zemrën?
+* Duhanpirja
+- Ecja e përditshme
+- Gjumi i mjaftueshëm
+- Perimet
+: Duhani dëmton enët e gjakut dhe mushkëritë.
+? Lidh pjesën e gjakut me detyrën.
+rruazat e kuqe => mbajnë oksigjenin
+rruazat e bardha => mbrojnë nga infeksionet
+trombocitet => ndalin gjakderdhjen
+plazma => transporton lëndët e tretura
+: Plazma është pjesa e lëngshme.
+
+# imuniteti | 10 | Sistemet | Imuniteti dhe vaksinat | antitrupat antigjeni limfocitet virus bakter antibiotik
+. Çdo ditë trupi mposht mikrobe pa e marrë vesh ti. Lëkura është muri, qelizat e bardha janë ushtria.
+. Pas një beteje, disa qeliza **mbajnë mend** armikun. Këtë e përdor vaksina.
+> Përgjigjja jospecifike: lëkura, temperatura, **fagocitet** që gëlltisin mikrobe. Specifike: **limfocitet B** bëjnë antitrupa, **limfocitet T** vrasin qelizat e infektuara. Vaksina mëson trupin pa e kaluar sëmundjen.
+~ Pse vaksina na mbron muaj ose vite më vonë?
++ Takimi i parë | Trupi njeh antigjenin e padëmshëm.
++ Kujtesa | Mbeten qeliza kujtese.
+= Herën tjetër përgjigjja është e shpejtë dhe e fortë.
+! Antibiotikët vrasin bakteret, jo viruset. Kundër gripit nuk ndihmojnë.
+? Kush i prodhon antitrupat?
+* Limfocitet B
+- Rruazat e kuqe
+- Trombocitet
+- Neuronet
+: Çdo antitrup i përshtatet një antigjeni.
+? Kundër kujt veprojnë antibiotikët?
+* Baktereve
+- Viruseve
+- Alergjive
+- Vitaminave
+: Përdorimi i tepërt krijon baktere rezistente.
+? Çfarë bëjnë fagocitet?
+* Gëlltisin mikrobet
+- Mbajnë oksigjen
+- Mpiksin gjakun
+- Prodhojnë hormone
+: “Fago” do të thotë “ha”.
+? Pse nuk duhet ndërprerë antibiotiku pa e pyetur mjekun?
+* Mbijetojnë bakteret më të forta
+- Trupi ynë bëhet rezistent ndaj barit
+- Vaksinat e mëparshme e humbin efektin
+- Viruset që mbeten kthehen në baktere
+: Kështu lind rezistenca. Ndiq gjithmonë mjekun.
+? Lidh mbrojtjen me llojin.
+lëkura => pengesë fizike
+temperatura => përgjigje jospecifike
+antitrupat => përgjigje specifike
+vaksina => imunitet i fituar artificialisht
+: Trupi mbrohet me disa shtresa.
+
+# nervat-dhe-hormonet | 11 | Sistemet | Sistemi nervor dhe hormonet | neuroni sinapsi refleksi insulina adrenalina truri
+. Prek sobën dhe e tërheq dorën para se ta mendosh. Sinjali shkoi te palca e kurrizit dhe u kthye: **refleks**.
+. Trupi ka dy rrjete: nervat (të shpejtë, si telefoni) dhe hormonet (të ngadalshme, si posta).
+> **Neuroni** mbart impuls elektrik; te **sinapsi** kalon me lëndë kimike. **Hormonet** udhëtojnë në gjak: insulina ul sheqerin, glukagoni e rrit, adrenalina na përgatit për rrezik.
+~ Çfarë ndodh me sheqerin pas një dreke të madhe?
++ Rritet | Glukoza hyn në gjak.
++ Pankreasi përgjigjet | Lëshon insulinë; qelizat dhe mëlçia marrin glukozë.
+= Sheqeri kthehet në normë: homeostazë.
+! Te diabeti i tipit 1 pankreasi nuk prodhon insulinë. Nuk vjen nga “tepër ëmbëlsira”.
+? Cili hormon e ul sheqerin në gjak?
+* Insulina
+- Adrenalina
+- Glukagoni
+- Tiroksina
+: E prodhon pankreasi.
+? Si kalon sinjali nga një neuron te tjetri?
+* Me lëndë kimike te sinapsi
+- Me dritë që kalon nëpër akson
+- Me hormone që barten nga gjaku
+- Me rruaza të kuqe te sinapsi
+: Quhen neurotransmetues.
+? Impulsi ecën me 100 m/s. Sa sekonda i duhen për 1 m?
+$ 0,01 | s | 1:100
+: 1 : 100 = 0,01 s.
+? Pse reflekset janë të shpejta?
+* Nuk presin vendimin e trurit
+- Përcillen nga hormonet në gjak
+- Truri i vendos më shpejt
+- Janë të mësuara përmendsh
+: Harku refleks mbyllet te palca e kurrizit.
+? Çfarë është homeostaza?
+* Qëndrueshmëria e mjedisit të brendshëm
+- Rritja e shpejtë e trupit gjatë adoleshencës
+- Ndarja e qelizave për të krijuar inde të reja
+- Sëmundje e gjakut që trashëgohet nga prindërit
+: P.sh. temperatura rreth 37 °C dhe sheqeri i qëndrueshëm.
+
+# ekosistemi | 8 | Ndërveprimet | Ekosistemi dhe zinxhiri ushqimor | prodhuesit konsumatoret biodiversiteti energjia veshka
+. Bari, lepuri, dhelpra. Po të zhduket dhelpra, lepujt shtohen dhe hanë gjithë barin. Gjithçka është e lidhur.
+. Dielli hyn te bimët dhe energjia kalon më tej. Në çdo hap humbet shumica.
+> **Prodhuesit** (bimët) → **konsumatorët** e parë (barngrënës) → të dytë (mishngrënës) → **zbërthyesit** (kërpudha, baktere). Vetëm rreth **10%** e energjisë kalon te niveli tjetër.
+~ Bimët kanë 10 000 kJ energji. Sa arrin te mishngrënësi?
++ Barngrënësi | 10% e 10 000 = 1 000 kJ.
++ Mishngrënësi | 10% e 1 000 = 100 kJ.
+= 100 kJ
+! Shigjeta e zinxhirit tregon ku shkon energjia: bari → lepuri, jo anasjelltas.
+? Kush e fillon çdo zinxhir ushqimor?
+* Prodhuesit
+- Zbërthyesit
+- Mishngrënësit
+- Njeriu
+: Vetëm ata e kapin energjinë e diellit.
+? Barngrënësit kanë 5 000 kJ. Sa kalon te niveli tjetër me rregullin 10%?
+$ 500 | kJ | 5000*0,1
+: 10% e 5 000.
+? Çfarë bëjnë zbërthyesit?
+* Kthejnë lëndët ushqyese në tokë
+- Bëjnë fotosintezë në errësirë
+- Gjuajnë kafshët barngrënëse
+- Prodhojnë oksigjen në tokë
+: Pa ta, toka do të mbulohej me mbetje.
+? Pse biodiversiteti është i rëndësishëm?
+* E bën ekosistemin më të qëndrueshëm
+- E mban ekosistemin me një lloj të vetëm
+- E ul sasinë e oksigjenit që prodhojnë bimët
+- E ndalon krejt konkurrencën mes llojeve
+: Kur mungon një lloj, të tjerët e mbajnë sistemin.
+? Lidh gjallesën me rolin.
+lisi => prodhues
+dhia => konsumator i parë
+ujku => konsumator i dytë
+kërpudha => zbërthyes
+: Roli varet nga burimi i energjisë.
+
+# veshka-dhe-ekuilibri | 11 | Ndërveprimet | Veshka dhe ekuilibri i ujit | nefroni urina osmoza adh
+. Dy veshkat e tua e pastrojnë gjithë gjakun dhjetëra herë në ditë. Mbajnë atë që duhet dhe nxjerrin të tjerat.
+. Kur pi pak ujë, urina bëhet e errët: veshka po e kursen ujin.
+> **Nefroni** punon me hapa: filtrim, rithithje, sekretim. Hormoni **ADH** e rrit rithithjen e ujit. Uji kalon me **osmozë**: nga tretësira e holluar te e përqendruara.
+~ Është vapë dhe nuk ke pirë ujë. Çfarë bën trupi?
++ Truri e vëren | Gjaku është i përqendruar.
++ ADH | Lëshohet më shumë; veshka rithith ujë.
+= Pak urinë, e errët. Ndien edhe etje.
+! Uji i detit nuk e shuan etjen: kripa e tepërt i nxjerr ujin qelizave.
+? Si quhet njësia e punës së veshkës?
+* Nefroni
+- Neuroni
+- Alveola
+- Ribozomi
+: Çdo veshkë ka rreth një milion.
+? Veshkat filtrojnë 180 L në ditë dhe dalin 1,5 L urinë. Sa litra rithithen?
+$ 178,5 | L | 180-1,5
+: Pothuajse gjithçka kthehet në gjak.
+? Çfarë bën ADH-ja?
+* Rrit rithithjen e ujit
+- Ul sheqerin
+- Përshpejton zemrën
+- Tret ushqimin
+: Quhet edhe hormoni antidiuretik.
+? Vendos një fetë patate në ujë shumë të kripur. Çfarë ndodh?
+* Humb ujë dhe zbutet
+- Fryhet
+- Bëhet e ëmbël
+- Asgjë
+: Uji del me osmozë drejt kripës.
+? Cila lëndë nuk duhet të gjendet në urinën e një njeriu të shëndetshëm?
+* Glukoza
+- Uji
+- Urea
+- Kripërat
+: Glukoza normalisht rithithet e gjitha. Prania e saj duhet kontrolluar nga mjeku.

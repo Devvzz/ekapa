@@ -1,0 +1,708 @@
+// Niveli i lartë: psikologji, sociologji, filozofi. Informacion i përgjithshëm; për shëndetin mendor flitet me psikologun ose mjekun.
+
+# piazhe-zhvillimi | 11 | Psikologji | Zhvillimi i mendimit: Piazhe dhe Vigotski | stade sensomotor paraoperacional konkret formal konservimi zona e zhvillimit
+. Derdh ujin nga një gotë e gjerë në një të ngushtë. Fëmija 4-vjeçar thotë: “Tani ka më shumë!” Nuk është i pakujdesshëm: ai mendon **ndryshe**.
+. Zhan Piazhe tregoi se fëmija nuk është i rritur i vogël. Mendimi ndërtohet shkallë-shkallë.
+> Sensomotor (0–2 vjet): bota me shqisa. Paraoperacional (2–7): fjalë dhe lojë, egocentrizëm. Operacione konkrete (7–11): logjikë me sende. Operacione formale (rreth 12 e lart): hipoteza dhe abstraksion. Moshat janë të përafërta.
+~ Një fëmijë zgjidh “3 mollë + 2 mollë”, por ngec te “x + 2 = 5”. Në cilin stad është?
++ Me sende | Arsyeton mirë.
++ Me simbole abstrakte | Ende jo.
+= Operacione konkrete
+! Stadet nuk janë provim. Fëmijët ndryshojnë, dhe një mosha pak më e vonë nuk tregon problem.
+& Përvetësim dhe përshtatje | Fëmija ka “skema”. Sheh një zebër dhe thotë “kalë”: e fut në skemën e vjetër (**asimilim**). Kur i thonë se është tjetër, krijon skemë të re (**akomodim**). Të mësosh do të thotë të kalosh nga e para te e dyta.
+& Vigotski: mësojmë bashkë | Mes asaj që bën vetëm dhe asaj që nuk bën dot fare, ka një zonë ku ia del **me ndihmë**. Aty duhet të punojë mësuesi: jo shumë lehtë, jo shumë vështirë, dhe ndihma hiqet pak nga pak.
+& Kritikat | Eksperimentet e mëvonshme tregojnë se foshnjat kuptojnë disa gjëra më herët se ç’mendonte Piazhe, dhe se kultura e shkolla ndikojnë. Teoria mbetet e rëndësishme, por jo e paprekshme.
+~ Një 3-vjeçar luan fshehurazi duke mbyllur vetëm sytë e vet. Pse?
++ Ai nuk sheh | Mendon se as të tjerët nuk e shohin.
+= Egocentrizëm: ende nuk e ndan këndvështrimin e vet nga i tjetrit
+? Fëmija kupton që sasia e ujit nuk ndryshon kur ndërron gota. Kjo quhet
+* konservim
+- egocentrizëm
+- imitim
+- kushtëzim
+: Arrihet zakonisht në stadin konkret.
+? Mendimi me hipoteza abstrakte është tipik për stadin
+* formal
+- sensomotor
+- paraoperacional
+- konkret
+: Rreth 12 vjet e lart.
+? Foshnja kërkon lodrën e fshehur nën batanije. Ajo ka kuptuar
+* se sendi ekziston edhe kur nuk duket
+- konservimin
+- algjebrën
+- rregullat e lojës që luajnë të rriturit
+: Quhet qëndrueshmëri e objektit.
+? Fëmija e quan “qen” çdo kafshë me katër këmbë. Kjo është
+* asimilim
+- akomodim
+- harresë
+- refleks
+: Përdor skemën që ka.
+? Zona ku nxënësi ia del me ndihmë është ide e
+* Vigotskit
+- Frojdit
+- Pavllovit
+- Skinerit
+: Zona e zhvillimit të afërt.
+?? Mësuesja jep një shembull të zgjidhur, pastaj një gjysmë të zgjidhur, pastaj një bosh. Çfarë po përdor?
+* Mbështetje që hiqet gradualisht
+- Ndëshkim për gabimet
+- Kushtëzim klasik si te Pavlovi
+- Test inteligjence me tri nivele
+: Skelë në zonën e zhvillimit të afërt.
+?? Fëmija thotë “hëna më ndjek mua”. Kjo tregon
+* egocentrizëm të moshës
+- gënjeshtër të qëllimshme
+- mungesë inteligjence për moshën
+- mendim formal të hershëm
+: E sheh botën nga vetja.
+?? Një pyetje si “Po sikur njerëzit të mos flinin kurrë?” është më e lehtë për një 14-vjeçar se për një 7-vjeçar, sepse kërkon
+* arsyetim hipotetik
+- kujtesë afatshkurtër
+- fuqi muskulore
+- më shumë lodra
+: Është operacion formal.
+
+# kushtezimi-dhe-modeli | 11 | Psikologji | Të nxënit: kushtëzimi, pasojat dhe modeli | skiner pavllov bandura perforcim ndeshkim pavllovi imitim zakone
+. Pse e shikon telefonin edhe kur nuk ka njoftim? Nuk e vendose. **E mësove**, pa e kuptuar.
+. Tri rrugë kryesore: lidhja mes dy ngjarjeve, pasoja e veprimit, dhe shikimi i të tjerëve.
+> **Klasik** (Pavllovi): një sinjal paralajmëron diçka. **Operant** (Skineri): sjellja rritet ose bie nga pasoja. Përforcim = e **shton** sjelljen; ndëshkim = e **pakëson**. **Pozitiv** = diçka jepet; **negativ** = diçka hiqet. **Nga modeli** (Bandura): duke parë.
+~ Vendos rripin në makinë që të ndalet bip-i. Çfarë është?
++ Sjellja | Shtohet: përforcim.
++ Çfarë ndodh | Diçka e bezdisshme hiqet: negativ.
+= Përforcim negativ
+! “Negativ” nuk do të thotë “i keq” dhe përforcimi negativ **nuk** është ndëshkim. Shiko: a shtohet apo pakësohet sjellja?
+& Shpërblimi i paparashikuar | Kur shpërblimi vjen herë pas here dhe pa rregull, sjellja bëhet shumë e qëndrueshme. Kështu punojnë makinat e fatit, dhe pjesërisht rrjetet sociale: ndoshta ky rrëshqitje sjell diçka të mirë.
+& Pse ndëshkimi mëson pak | Tregon çfarë të mos bësh, jo çfarë të bësh. Shpesh mëson vetëm të mos kapesh, dhe krijon frikë. Përforcimi i sjelljes së mirë funksionon zakonisht më gjatë.
+& Bandura dhe kukulla | Fëmijët që panë një të rritur ta godiste kukullën Bobo e imituan më shumë. Mësojmë edhe pa shpërblim, vetëm duke vëzhguar, sidomos kur modeli duket i suksesshëm.
+~ Një fëmijë kafshohet nga një qen dhe pastaj trembet nga të gjithë qentë. Shpjegoje.
++ Lidhja | Qen + dhimbje.
++ Zgjerimi | Frika kalon te qentë e tjerë: përgjithësim.
++ Zgjidhja | Takime të qeta e të sigurta e dobësojnë: shuarje.
+= Kushtëzim klasik me përgjithësim
+? Qeni ulet dhe merr biskotë. Kjo është
+* përforcim pozitiv
+- përforcim negativ
+- ndëshkim
+- kushtëzim klasik
+: Diçka jepet, sjellja shtohet.
+? Hiqet telefoni pas një gënjeshtre, që gënjeshtra të mos përsëritet. Kjo është
+* ndëshkim negativ
+- përforcim negativ
+- përforcim pozitiv
+- shuarje
+: Diçka hiqet dhe sjellja duhet të pakësohet.
+? Kush studioi të nxënit nga modeli?
+* Bandura
+- Pavllovi
+- Piazhe
+- Durkemi
+: Me eksperimentin e kukullës Bobo.
+? Te Pavllovi, zilja pas mësimit është
+* ngacmues i kushtëzuar
+- ngacmues i pakushtëzuar
+- shpërblim
+- ndëshkim
+: Vetë ushqimi ishte i pakushtëzuar.
+? Kur zilja bie shumë herë pa ushqim, përgjigjja
+* shuhet
+- forcohet
+- nuk ndryshon
+- bëhet kujtesë
+: Quhet shuarje.
+?? Nxënësi bën zhurmë dhe nxirret nga ora që e urren. Zhurma e tij shtohet. Për të, nxjerrja ishte
+* përforcim negativ
+- ndëshkim
+- përforcim pozitiv
+- shuarje
+: I hoqi diçka të bezdisshme dhe sjellja u shtua.
+?? Cili orar shpërblimi e bën sjelljen më të vështirë për t’u shuar?
+* I paparashikueshëm
+- Çdo herë
+- Vetëm herën e parë
+- Kurrë
+: Mungesa e një shpërblimi nuk bie në sy.
+?? Do të krijosh zakonin e leximit. Cila lidhje është më e mençura?
+* Lexo 5 faqe menjëherë pas larjes së dhëmbëve
+- Lexo sa herë të kesh dëshirë dhe kohë të lirë
+- Ndëshko veten çdo mbrëmje që nuk lexon
+- Lexo një libër të tërë ditën e parë, pastaj pusho
+: Një sinjal i qëndrueshëm dhe hap i vogël.
+
+# teorite-e-personalitetit | 12 | Psikologji | Personaliteti: Frojdi dhe pesë tiparet | id ego superego mekanizma mbrojtes introvert ekstrovert big five neuroticizem
+. Pse dikush e nis festën dhe dikush ikën herët? Personaliteti janë mënyrat e **qëndrueshme** me të cilat mendojmë, ndiejmë dhe veprojmë.
+. Teoritë e hershme shpjegonin me histori; të sotmet masin me të dhëna.
+> Frojdi: **Id** (dëshira), **Ego** (realiteti), **Superego** (ndërgjegjja). Pesë tiparet: hapja ndaj përvojës, ndërgjegjshmëria, ekstraversioni, dashamirësia, neuroticizmi. Tiparet janë shkallë, jo kuti.
+~ Je me dietë dhe sheh një tortë. Si flasin tri pjesët e Frojdit?
++ Id | “E dua tani!”
++ Superego | “Turp, i premtove vetes!”
++ Ego | “Një copë e vogël pas darkës.”
+= Ego gjen marrëveshjen
+! Testet e internetit që të japin “tipin” me katër shkronja nuk janë matje shkencore. Askush nuk është 100% introvert.
+& Mekanizmat mbrojtës | Mohimi: “Nuk ka asnjë problem.” Projeksioni: ia vë tjetrit ndjenjën tënde. Racionalizimi: “Rrushi ishte i papjekur.” Zhvendosja: zihesh me vëllanë, sepse të bërtiti trajneri. Janë të zakonshëm; bëhen problem kur na pengojnë ta shohim realitetin.
+& Çfarë mbetet nga Frojdi | Ideja që nuk i njohim të gjitha arsyet tona mbijetoi. Shumë pohime të tjera nuk provohen dot, sepse shpjegojnë çdo rezultat pas ngjarjes. Teoria shkencore duhet të thotë edhe çfarë do ta **rrëzonte**.
+& Gjenet apo mjedisi? | Studimet me binjakë tregojnë se të dyja kanë rol, dhe ndikojnë te njëra-tjetra. Tiparet janë mjaft të qëndrueshme, por ndryshojnë pak me moshën dhe përvojën.
+~ Dikush që gënjen shpesh thotë: “Të gjithë po më gënjejnë!” Cili mekanizëm është?
++ Ndjenja e vet | Pandershmëria.
++ Ku e vendos | Te të tjerët.
+= Projeksion
+? Pjesa që kërkon kënaqësi të menjëhershme te Frojdi është
+* Id
+- Ego
+- Superego
+- vetëdija
+: Vepron sipas parimit të kënaqësisë.
+? Cili **nuk** është nga pesë tiparet?
+* Inteligjenca
+- Ekstraversioni
+- Dashamirësia
+- Ndërgjegjshmëria
+: Mungojnë edhe hapja dhe neuroticizmi.
+? “Mora notë të keqe se mësuesi më ka inat”, kur nuk kishe mësuar. Kjo është
+* racionalizim
+- mohim i ngjarjes
+- kushtëzim
+- konservim
+: Gjen një shpjegim që e mbron veten.
+? Dikush i organizuar, i saktë dhe i besueshëm ka të lartë
+* ndërgjegjshmërinë
+- paqëndrueshmërinë emocionale
+- prirjen për ekstraversion
+- hapjen ndaj përvojës
+: Lidhet edhe me rezultatet në shkollë.
+? Roli i Egos është të
+* pajtojë dëshirat me realitetin
+- ndëshkojë gjithmonë
+- fshijë kujtesën
+- krijojë ëndrra
+: Ndërmjetëson mes Id-it, Superegos dhe botës.
+?? Pse një teori që shpjegon **çdo** rezultat është e dobët shkencërisht?
+* Nuk mund të provohet e gabuar
+- Është tepër e gjatë
+- E përdorin shumë veta
+- Ka fjalë të vështira
+: Kriteri i përgënjeshtrueshmërisë, i Karl Poperit.
+?? Dy binjakë identikë të rritur veç ngjajnë shumë, por jo plotësisht. Kjo tregon që
+* ndikojnë si gjenet, ashtu edhe mjedisi
+- vendosin vetëm gjenet, jo rritja në familje
+- vendos vetëm mjedisi ku është rritur secili
+- binjakët identikë kanë gjene të ndryshme
+: Ngjashmëria flet për gjenet, dallimi për mjedisin.
+?? Kryetari i klasës inatoset me drejtorin dhe i bërtet një nxënësi më të vogël. Ky mekanizëm është
+* zhvendosje
+- projeksion
+- mohim
+- sublimim
+: Zemërimi shkon te një shënjestër më e sigurt.
+
+# ndikimi-shoqeror | 12 | Psikologji | Ndikimi i grupit: Ashi, Milgrami dhe spektatorët | konformizem bindje autoritet efekti i spektatorit presion grup
+. Të gjithë thonë se vija A është më e gjata, por ti e sheh qartë që është B. A do ta thuash?
+. Në eksperimentin e Solomon Ashit rreth **tre të katërtat** iu bindën grupit të paktën një herë, edhe pse përgjigjja ishte e dukshme.
+> **Konformizëm**: ndjek grupin. **Bindje**: ndjek autoritetin. **Efekti i spektatorit**: sa më shumë njerëz shohin, aq më pak ndien secili përgjegjësinë. Një aleat i vetëm e ul fort presionin.
+~ Dikush rrëzohet në një shesh plot njerëz dhe askush nuk lëviz. Si e thyen efektin?
++ Problemi | “Dikush tjetër do ta bëjë.”
++ Zgjidhja | Zgjidh një njeri: “Ti me xhup të kuq, thirr 112!”
+= Përgjegjësia bëhet personale
+! Këto eksperimente nuk tregojnë që njerëzit janë të këqij, por që **situata** është më e fortë se ç’mendojmë.
+& Milgrami | Pjesëmarrësit besonin se po i jepnin goditje elektrike një tjetri (ishte aktor, pa rrymë). 65% shkuan deri te 450 volt, sepse një njeri me përparëse u thoshte të vazhdonin. Kur autoriteti largohej, ose dikush refuzonte, bindja binte.
+& Etika e kërkimit | Pjesëmarrësit e Milgramit u stresuan shumë dhe u mashtruan. Sot duhet pëlqim i informuar, e drejta të largohesh në çdo çast, shpjegim në fund dhe miratim nga një komision etik.
+& Përdorimi i mirë | I njëjti mekanizëm punon edhe për mirë: kur njerëzit mësojnë se shumica e fqinjëve kursejnë ujë, kursejnë edhe ata. Norma e dukshme tërheq.
+~ Pse shokët e bullizuesit qeshin, edhe pse nuk u pëlqen?
++ Konformizëm | Frika se përjashtohen.
++ Keqkuptim | Secili mendon se të tjerëve u pëlqen.
+= Mjafton një që thotë “mjaft”: thyen iluzionin
+? Eksperimenti me vijat ishte i
+* Ashit
+- Milgramit
+- Banduras
+- Skinerit
+: Studionte konformizmin.
+? Te Milgrami studiohej kryesisht
+* bindja ndaj autoritetit
+- ndikimi i ndëshkimit te kujtesa
+- inteligjenca e pjesëmarrësve
+- ndikimi i gjumit te sjellja
+: Autoriteti ishte njeriu me përparëse.
+? Sa përqind shkuan deri në 450 volt te varianti bazë i Milgramit?
+$ 65 | % |
+: 26 nga 40 pjesëmarrës.
+? Efekti i spektatorit është më i fortë kur
+* ka shumë njerëz përreth
+- je i vetmi që e sheh viktimën
+- ka vetëm dy veta që shohin
+- është natë dhe rruga është bosh
+: Përgjegjësia ndahet.
+? Në eksperimentin e Ashit, prania e një aleati
+* e uli konformizmin
+- e rriti konformizmin
+- nuk ndryshoi gjë
+- e ndali eksperimentin
+: Nuk je më i vetmi ndryshe.
+?? Në cilin rast bindja do të ishte më e ulët?
+* Udhëzuesi flet vetëm me telefon
+- Udhëzuesi rri pranë pjesëmarrësit
+- Laboratori duket serioz dhe zyrtar
+- Të tjerët binden
+: Autoriteti i largët peshon më pak.
+?? Një nxënës ndërron mendim sepse shoku i solli prova. Kjo është
+* ndikim informues
+- konformizëm normativ
+- efekt spektatori
+- bindje e verbër
+: Ndjek provën, jo frikën e përjashtimit.
+?? Cila **nuk** lejohet sot në një kërkim me njerëz?
+* T’i ndalosh të largohen
+- T’u kërkosh pëlqimin
+- T’ua fshehësh emrat në raport
+- T’u shpjegosh qëllimin në fund
+: E drejta për t’u larguar është bazë.
+
+# metodat-e-kerkimit | 11 | Sociologji | Metodat e kërkimit: si e dimë? | ankete eksperiment mostra korrelacion hipoteze variabel grup kontrolli
+. “Nxënësit që hanë mëngjes kanë nota më të mira.” Pra mëngjesi i ngre notat? Ngadalë.
+. Shkenca shoqërore fillon pikërisht këtu: si e ndajmë **lidhjen** nga **shkaku**?
+> Anketa: shumë veta, pak thellësi. Intervista: pak veta, shumë thellësi. Vëzhgimi: sjellja reale. **Eksperimenti**: ndryshon një gjë, mban të tjerat njësoj; vetëm ai tregon bindshëm shkakun. Mostra e mirë është **e rastësishme**.
+~ Do të dish nëse muzika ndihmon mësimin. Ndërto eksperimentin.
++ Dy grupe | Të ndara me short.
++ Ndryshon | Njëri me muzikë, tjetri pa.
++ Njësoj | Teksti, koha, dhoma, testi.
+= Nëse rezultatet ndryshojnë qartë, shkaku ka gjasa të jetë muzika
+! Mostra e madhe nuk e shëron mostrën e keqe. Një milion përgjigje nga një sondazh në internet janë vetëm nga ata që donin të përgjigjeshin.
+& Ndryshorja e tretë | Mëngjesi dhe notat mund të kenë një shkak të përbashkët: një familje me kohë dhe para. Kjo quhet ndryshore ngatërruese. Shorti i ndan ngatërruesit njësoj në të dy grupet.
+& E besueshme dhe e vlefshme | E besueshme: matja jep të njëjtin rezultat kur përsëritet. E vlefshme: mat atë që duhet. Një peshore që gabon gjithmonë me 3 kg është e besueshme, por jo e vlefshme.
+& Pyetjet që e shtyjnë përgjigjen | “A nuk mendoni se detyrat janë të tepërta?” e ka përgjigjen brenda. Neutrale: “Sa kohë ju marrin detyrat në ditë?” Edhe radha e pyetjeve ndikon.
+~ Anketohen 200 nxënës të zgjedhur me short nga 1000; 120 duan orar më të vonë. Sa pritet në gjithë shkollën?
++ Pjesa | {120/200} = 60%.
++ Shkolla | 60% e 1000.
+= Rreth 600, me një gabim të vogël të mundshëm
+? Cila metodë e tregon më mirë shkakun?
+* Eksperimenti
+- Anketa
+- Intervista
+- Vëzhgimi
+: Kontrollon ndryshoret e tjera.
+? Në eksperiment, ajo që ndryshon kërkuesi quhet ndryshore
+* e pavarur
+- e varur
+- ngatërruese
+- e fshehtë
+: E varura është rezultati që matet.
+? Pse ndahen grupet me short?
+* Që dallimet e tjera të shpërndahen njësoj
+- Që eksperimenti të kërkojë më pak pjesëmarrës
+- Që të dalë rezultati i dëshiruar nga studiuesi
+- Që të kursehen para dhe kohë gjatë studimit
+: Shorti mbron nga ngatërruesit.
+? Për të kuptuar thellë përvojën e disa emigrantëve, zgjedh
+* intervistën
+- anketën me 5 pyetje
+- eksperimentin
+- numërimin
+: Metodë cilësore.
+? Një test IQ që jep çdo ditë rezultat krejt tjetër për të njëjtin njeri nuk është
+* i besueshëm
+- i gjatë
+- i shkruar
+- anonim
+: Mungon qëndrueshmëria.
+?? Ku ka më shumë zjarrfikës, dëmi është më i madh. Shpjegimi më i mirë:
+* zjarret e mëdha sjellin edhe zjarrfikës, edhe dëm
+- zjarrfikësit e shtojnë dëmin me ujin dhe mjetet e tyre
+- dëmi i madh i lodh zjarrfikësit dhe ata punojnë më keq
+- është rastësi e pastër, pa asnjë shkak të përbashkët
+: Ndryshore e tretë: madhësia e zjarrit.
+?? Pyet për përdorimin e bibliotekës vetëm nxënësit **brenda** bibliotekës. Gabimi quhet
+* mostër e njëanshme
+- pyetje e gjatë
+- grup kontrolli
+- pavlefshmëri e testit
+: Ata që nuk vijnë nuk pyeten kurrë.
+?? Grupi i kontrollit merr një pilulë sheqeri. Kjo bëhet për të matur
+* efektin e pritjes (placebo)
+- shijen
+- efektin e sheqerit te nota
+- numrin e pjesëmarrësve
+: Vetë besimi mund ta ndryshojë rezultatin.
+
+# durkem-veber-marks | 12 | Sociologji | Tre baballarët e sociologjisë: Durkemi, Veberi, Marksi | fakt social anomi klase autoritet karizme burokraci konflikt
+. I njëjti qytet, tri syze. Njëri sheh **lidhjen**, tjetri **konfliktin**, i treti **kuptimin** që njerëzit u japin veprimeve.
+. Asnjëra nuk është “e sakta”. Secila tregon diçka që tjetra e lë në hije.
+> **Durkemi**: faktet sociale na detyrojnë nga jashtë; çfarë e mban shoqërinë bashkë? **Marksi**: kush i zotëron mjetet e prodhimit; konflikti i klasave. **Veberi**: kuptimi i veprimit; autoriteti tradicional, karizmatik, ligjor-racional.
+~ Pse i japim dhuratë dasme edhe dikujt që mezi e njohim? Shpjegoje me Durkemin.
++ Nga jashtë | Askush nuk na detyron me ligj, por turpi po.
++ Funksioni | Dhurata forcon lidhjet e grupit.
+= Fakt social që mban solidaritetin
+! Të lexosh Marksin si sociolog nuk do të thotë të pranosh regjimet që u thirrën në emrin e tij. Analiza dhe politika janë dy gjëra.
+& Anomia | Kur rregullat e vjetra bien dhe të rejat nuk janë formuar, njerëzit humbin orientimin. Durkemi e quajti **anomi**. Ndihmon për të kuptuar tronditjet e shoqërisë shqiptare pas vitit 1990.
+& Solidariteti mekanik dhe organik | Në fshatin e vjetër njerëzit i bashkon **ngjashmëria**. Në qytet i bashkon **ndryshimi**: bukëpjekësi ka nevojë për mjekun, mjeku për elektricistin.
+& Kafazi i hekurt | Veberi e shihte burokracinë si mënyrën më efikase të organizimit: rregulla, zyra, dokumente. Por paralajmëroi se rregullat mund të na mbyllin brenda, kur harrohet pse u bënë.
+~ Një shkollë kalon nga një drejtor i dashur e karizmatik te një me rregullore të shkruara. Përshkruaje me Veberin.
++ Para | Autoritet karizmatik: vjen nga personi.
++ Pas | Ligjor-racional: vjen nga posti.
+= Rutinizim i karizmës: më i qëndrueshëm, më i ftohtë
+? Kush e vuri në qendër konfliktin e klasave?
+* Marksi
+- Durkemi
+- Veberi
+- Konti
+: Mes atyre që zotërojnë dhe atyre që shesin punën.
+? Policisti urdhëron në bazë të
+* autoritetit ligjor-racional
+- karizmës së tij personale te qytetarët
+- traditës së trashëguar në familje
+- autoritetit tradicional të zakonit
+: Autoriteti vjen nga ligji dhe posti.
+? Anomia është
+* mungesë ose paqartësi e normave
+- zbatim i rreptë i normave
+- një lloj familjeje e zgjeruar
+- ngjitje në një shtresë më të lartë
+: Koncept i Durkemit.
+? Mbreti që sundon se ashtu ka qenë gjithmonë ka autoritet
+* tradicional
+- karizmatik
+- ligjor-racional
+- demokratik
+: Burimi është zakoni.
+? Solidariteti që mbështetet te ndarja e punës quhet
+* organik
+- mekanik
+- karizmatik
+- klasor
+: Pjesët ndryshojnë, si organet e trupit.
+?? “Shkolla riprodhon pabarazinë, sepse fëmijët e pasur nisin më përpara.” Cilat syze janë këto?
+* Teoria e konfliktit
+- Funksionalizmi
+- Ndërveprimi simbolik
+- Psikanaliza
+: Trashëgimi e mendimit marksist.
+?? “Shkolla i përgatit njerëzit për role të ndryshme dhe u jep vlera të përbashkëta.” Cilat syze janë këto?
+* Funksionalizmi
+- Teoria e konfliktit
+- Ekzistencializmi
+- Bihejviorizmi
+: E afërt me Durkemin.
+?? Veberi do të pyeste për emigrantin që kthehet çdo verë:
+* çfarë kuptimi ka për të kthimi
+- sa fiton kapitalisti prej tij
+- sa peshon valixhja
+- cili ligj fizik e shtyn
+: Sociologji kuptuese (Verstehen).
+
+# logjika-dhe-gabimet | 11 | Filozofi | Logjika: argumenti i vlefshëm dhe gabimet e arsyetimit | silogjizem premisa perfundim deduksion induksion falacitet
+. “Të gjithë peshqit notojnë. Unë notoj. Pra jam peshk.” Ku është gabimi?
+. Logjika nuk pyet a të pëlqen përfundimi. Pyet: a **rrjedh** ai nga premisat?
+> **I vlefshëm**: nëse premisat janë të vërteta, përfundimi s’mund të jetë i gabuar. **I shëndoshë**: i vlefshëm **dhe** me premisa të vërteta. Deduksioni jep siguri; induksioni jep gjasë.
+~ “Nëse bie shi, rruga laget. Rruga është e lagur. Pra ra shi.” A është i vlefshëm?
++ Kërko kundërshembull | Mund ta ketë larë bashkia.
++ Forma | Pohoi pasojën, jo kushtin.
+= Jo i vlefshëm
+! Një argument i vlefshëm mund të ketë përfundim të gabuar, kur një premisë është e gabuar. Prandaj kontrollo dy gjëra veç e veç: formën dhe faktet.
+& Dy format e sigurta | **Modus ponens**: nëse A, atëherë B; A; pra B. **Modus tollens**: nëse A, atëherë B; jo B; pra jo A. E dyta është mënyra me të cilën shkenca i rrëzon hipotezat.
+& Gabimet që dëgjon çdo ditë | **Ad hominem**: sulmon njeriun. Njeriu prej kashte: shtrembëron çfarë tha tjetri. Dilemë e rreme: “Ose me ne, ose kundër nesh.” Rrëshqitja: “Sot një minutë vonesë, nesër rrënohet shkolla.” Shumica: “Të gjithë e bëjnë.”
+& Kufiri i induksionit | Mijëra mjellma të bardha nuk e provojnë që të gjitha janë të bardha; në Australi u gjetën të zeza. Hjumi pyeti: me ç’të drejtë mendojmë që e ardhmja i ngjan së shkuarës?
+~ “Nëse e di përgjigjen, e shkruan. Nuk e shkroi. Pra nuk e dinte.” Vlerëso.
++ Forma | Jo B, pra jo A: modus tollens, i vlefshëm.
++ Premisa e parë | A është e vërtetë? Mund t’i ketë mbaruar koha.
+= I vlefshëm, por ndoshta jo i shëndoshë
+? “Mos e dëgjo për klimën, ai vishet keq.” Ky është
+* ad hominem
+- modus ponens
+- dilemë e rreme
+- induksion
+: Rrobat nuk kanë lidhje me argumentin.
+? Të gjithë zogjtë kanë pendë. Pinguini është zog. Pra
+* pinguini ka pendë
+- pinguini fluturon
+- çdo gjë me pendë është pinguin
+- pinguini nuk është zog
+: Silogjizëm i vlefshëm.
+? “Ose blen këtë telefon, ose mbetesh i prapambetur.” Gabimi është
+* dilemë e rreme
+- sulm ndaj personit
+- modus tollens i gabuar
+- përgjithësim i nxituar
+: Ka edhe rrugë të tjera.
+? Nga 100 raste të vëzhguara nxjerr një rregull të përgjithshëm. Kjo është
+* induksion
+- deduksion
+- silogjizëm
+- kontradiktë
+: Jep gjasë, jo siguri.
+? Një argument është i shëndoshë kur
+* është i vlefshëm me premisa të vërteta
+- përfundimi na pëlqen dhe na duket bindës
+- e thotë një ekspert i njohur në atë fushë
+- është i vlefshëm, edhe pse një premisë është e rreme
+: Duhen të dyja.
+?? “Nëse je në Tiranë, je në Shqipëri. Nuk je në Tiranë. Pra nuk je në Shqipëri.” Argumenti është
+* i pavlefshëm: mund të jesh në Vlorë
+- i vlefshëm: modus tollens
+- i vlefshëm: modus ponens
+- i shëndoshë
+: Mohimi i kushtit nuk e mohon pasojën.
+?? Të gjitha macet janë blu. Garfildi është mace. Pra Garfildi është blu. Argumenti është
+* i vlefshëm, por jo i shëndoshë
+- i pavlefshëm, por me premisa të vërteta
+- i vlefshëm dhe i shëndoshë
+- induktiv dhe i mundshëm
+: Forma është e saktë, premisa e parë e gabuar.
+?? A thotë “duhen më pak detyra”. B përgjigjet: “Pra ti do që askush të mos mësojë!” B përdori
+* njeriun prej kashte
+- induksionin nga pak raste
+- sulmin ad hominem ndaj A-së
+- rregullin modus ponens
+: E shtrembëroi pohimin që ta rrëzojë më lehtë.
+?? Sa rreshta ka tabela e së vërtetës për tri pohime A, B, C?
+$ 8 | | 2^3
+: Çdo pohim ka dy vlera.
+
+# platoni-dhe-aristoteli | 12 | Filozofi | Platoni dhe Aristoteli: ide apo gjëra? | shpella idete forma substanca mesatarja e arte virtyt kater shkaqet
+. Të burgosur që nga lindja, me fytyrë nga muri, shohin vetëm hije. Për ta hijet **janë** bota. Kështu fillon miti i shpellës.
+. Nxënësi i Platonit, Aristoteli, nuk u pajtua: e vërteta, tha, është këtu, te gjërat.
+> **Platoni**: idetë (format) janë të përjetshme, gjërat janë kopje; dija është kujtim i tyre. **Aristoteli**: forma dhe lënda janë bashkë në çdo gjë; dija nis nga shqisat. Virtyti: **mesatarja** mes dy skajeve, e fituar me ushtrim.
+~ Gjej mesataren e artë për trimërinë.
++ Mungesa | Frika, frikacaku.
++ Teprica | Pamatura, i çmenduri që s’sheh rrezikun.
+= Trimëria: i frikësohesh asaj që duhet, sa duhet, kur duhet
+! Mesatarja e artë nuk është mesatare aritmetike dhe as “pak nga të gjitha”. Për disa veprime, si vrasja, nuk ka masë të mirë.
+& Çfarë është një rreth i përsosur? | Çdo rreth i vizatuar ka gabime, por ti e kupton **rrethin**. Për Platonin kjo provon që ideja ekziston pavarësisht nga vizatimet. Për Aristotelin mendja e nxjerr nga shumë rrathë të parë.
+& Katër shkaqet | Për një statujë: lënda (bronzi), forma (figura), shkaku veprues (skulptori), qëllimi (nderimi). Aristoteli pyet gjithmonë edhe “**për çfarë?**”. Shkenca moderne e hoqi qëllimin nga natyra, por jo nga veprimet njerëzore.
+& Kush duhet të qeverisë? | Platoni: filozofët, sepse kanë dalë nga shpella. Aristoteli: më e sigurta është një shtresë e mesme e gjerë dhe sundimi i ligjit. Debati mes **ekspertëve** dhe **qytetarëve** vazhdon ende.
+~ Lexo mitin e shpellës për kohën tonë: kush janë hijet?
++ Muri | Ekrani.
++ Kush i mban figurat | Kush zgjedh çfarë të shfaqet.
++ Dalja | Krahasimi i burimeve, dhe në fillim dhemb syri.
+= Të dalësh nga shpella do të thotë të pyesësh kush e tregon këtë, dhe pse
+? Hijet në mur përfaqësojnë te Platoni
+* pamjen që e marrim për realitet
+- idetë e vërteta e të përjetshme
+- ligjet e shtetit të drejtë
+- shpirtrat e njerëzve të vdekur
+: Idetë janë jashtë shpellës.
+? Sipas Aristotelit, bujaria është mesatarja mes
+* koprracisë dhe shkapërdarisë
+- trimërisë dhe frikës së tepruar
+- gëzimit dhe trishtimit të thellë
+- dijes së madhe dhe padijes së plotë
+: Mungesa dhe teprica e dhënies.
+? Virtyti sipas Aristotelit fitohet
+* me ushtrim e zakon
+- vetëm me lindje
+- me para
+- duke lexuar një herë
+: Bëhemi të drejtë duke vepruar drejt.
+? Kush ishte mësuesi i Aristotelit?
+* Platoni
+- Sokrati
+- Dekarti
+- Epikuri
+: Dhe mësuesi i Platonit ishte Sokrati.
+? Druri i një tavoline është shkaku i saj
+* lëndor
+- formal
+- veprues
+- qëllimor
+: Prej çfarë është bërë.
+?? I burgosuri i liruar kthehet dhe të tjerët tallen me të. Kjo të kujton fatin e
+* Sokratit
+- Aristotelit
+- Homerit
+- Pitagorës
+: Athina e dënoi me vdekje për mësimet e tij.
+?? “Numri 7 do të ekzistonte edhe po të mos kishte njerëz.” Ky mendim është i afërt me
+* Platonin
+- Aristotelin
+- Hjumin
+- Marksin
+: Edhe sot quhet platonizëm matematik.
+?? Cili është shkaku **qëllimor** i një thike?
+* Prerja
+- Çeliku
+- Farkëtari
+- Forma e mprehtë
+: Për çfarë shërben.
+
+# nga-dekarti-te-kanti | 12 | Filozofi | Nga Dekarti te Kanti: ç’mund të dimë? | dyshimi metodik racionalizem empirizem lok hjum fenomen
+. Dekarti vendosi të dyshonte për gjithçka: shqisat gabojnë, ndoshta po ëndërron. Çfarë mbetet? Që **dikush po dyshon**.
+. Nga kjo pikë e vogël lindi filozofia moderne.
+> **Racionalistët** (Dekarti, Spinoza, Lajbnici): dija e sigurt vjen nga arsyeja. **Empiristët** (Loku, Berkli, Hjumi): nga përvoja. **Kanti** i bashkon: përvoja jep lëndën, mendja jep formën.
+~ Dylli shkrihet: ndryshon era, forma, ngjyra. Si e di që është i njëjti dyll? (shembull i Dekartit)
++ Shqisat | Gjithçka që tregonin ndryshoi.
++ Mendja | E kupton si të njëjtën gjë.
+= Për Dekartin: e njohim me mendje, jo vetëm me sy
+! “Mendoj, pra jam” nuk do të thotë “jam i zgjuar”. Do të thotë: edhe po të gabohem në gjithçka, duhet të ekzistoj që të gabohem.
+& Loku: fletë e bardhë | Mendja lind pa ide të gatshme, dhe përvoja shkruan mbi të. Pasoja politike: nëse askush nuk lind i zgjedhur, pushteti duhet të vijë nga pëlqimi i njerëzve.
+& Hjumi dhe shkaku | Sheh topin A të godasë B dhe B lëviz. Por **shkakun** nuk e pe: pe vetëm njërën pas tjetrës. Pritja jonë është zakon. Kjo e zgjoi Kantin nga “gjumi dogmatik”, siç thoshte vetë.
+& Revolucioni i Kantit | Koha, hapësira dhe shkaku nuk janë gjëra jashtë, por syzet me të cilat mendja e rregullon përvojën. Prandaj ligjet vlejnë për **fenomenet** (si na shfaqen), por **gjënë në vete** nuk e njohim dot.
+~ “Të gjithë beqarët janë të pamartuar” dhe “Të gjithë beqarët e klasës luajnë futboll”: si ndryshojnë?
++ E para | E vërtetë vetëm nga kuptimi i fjalëve (analitike).
++ E dyta | Duhet të shkosh e të shohësh (sintetike, nga përvoja).
+= E para nuk na mëson gjë për botën, e dyta po
+? Metoda e Dekartit fillon me
+* dyshimin
+- besimin
+- eksperimentin
+- votimin
+: Dyshim metodik, për të gjetur diçka të sigurt.
+? “Mendja është fletë e bardhë” është ide e
+* Lokut
+- Dekartit
+- Platonit
+- Kantit
+: Empirist anglez.
+? Kush tha se shkakun nuk e shohim, por e presim nga zakoni?
+* Hjumi
+- Spinoza
+- Aristoteli
+- Lajbnici
+: Kritikë e madhe e induksionit.
+? Racionalisti mbështetet kryesisht te
+* arsyeja
+- shqisat
+- tradita
+- shumica
+: Modeli i tij është matematika.
+? Sipas Kantit, ne njohim
+* fenomenet
+- gjënë në vete
+- vetëm ëndrrat
+- asgjë
+: Botën ashtu siç na shfaqet.
+?? “7 + 5 = 12 e di pa numëruar mollë.” Për Kantin kjo dije është
+* a priori
+- nga zakoni
+- e pasigurt
+- e pamundur
+: Nuk varet nga përvoja.
+?? Programi i simulimit që shohim në filma të kujton cilin argument të Dekartit?
+* Demonin mashtrues
+- Dyllin që shkrin pranë zjarrit
+- Fletën e bardhë të mendjes
+- Mesataren e artë të virtytit
+: Po sikur gjithçka të ishte mashtrim?
+?? Një robot me kamera, por pa asnjë program për ta renditur çfarë sheh, nuk kupton gjë. Cilin mendim ilustron?
+* Kantin: përvoja ka nevojë për formë
+- Lokun: mjafton përvoja e shqisave
+- Dekartin: arsyeja mjafton edhe pa shqisat
+- Hjumin: bota jashtë nesh nuk ekziston
+: Intuitat pa koncepte janë të verbra, thoshte ai me fjalët e tij.
+
+# etika | 12 | Filozofi | Etika: pasojat, detyra apo virtyti? | utilitarizem kanti detyra benthami mill virtyt dilema tramvaji
+. Një tramvaj shkon drejt pesë vetave. Mund ta kthesh te një tjetër, ku është një njeri i vetëm. Çfarë bën, dhe **pse**?
+. Përgjigjja ka rëndësi më pak se arsyeja. Tri teori japin tri arsye.
+> **Utilitarizmi** (Bentami, Milli): më e mira është ajo që sjell më shumë mirëqenie për më shumë njerëz. **Detyra** (Kanti): vepro sipas një rregulli që mund të bëhet ligj për të gjithë; njeriu është qëllim, jo mjet. **Virtyti** (Aristoteli): çfarë do të bënte një njeri i mirë?
+~ Të gënjesh për të kopjuar detyrat. Provoje me Kantin.
++ Rregulli | “Kur më duhet, gënjej.”
++ Bëje ligj për të gjithë | Askush nuk do t’i besonte më askujt.
++ Pasoja logjike | Edhe gënjeshtra ime do të ishte e kotë.
+= Rregulli shkatërron vetveten: nuk lejohet
+! “Çdo mendim vlen njësoj” nuk është tolerancë, por fund i diskutimit. Mund ta respektosh njeriun dhe prapë ta kundërshtosh argumentin.
+& Kritika e utilitarizmit | A do të vrisje një njeri të shëndoshë për t’u dhënë organet pesë të sëmurëve? Llogaria thotë “po”, por pothuajse të gjithë thonë “jo”. Kjo tregon se të drejtat nuk mblidhen e zbriten si para.
+& Kritika e Kantit | Një vrasës të pyet ku fshihet shoku yt. A duhet t’i thuash të vërtetën? Rregulli pa përjashtime duket i egër. Në Shqipëri gjatë Luftës së Dytë shumë familje i fshehën hebrenjtë dhe gënjyen për t’i mbrojtur.
+& Velloja e padijes | Xhon Rolsi (John Rawls) propozoi: zgjidh rregullat e shoqërisë **pa ditur** kush do të jesh: i pasur, i varfër, i sëmurë. Cilat rregulla do t’i pranoje atëherë? Është një provë e mirë për drejtësinë.
+~ Një makinë pa shofer duhet të programohet: të mbrojë pasagjerin apo këmbësorët?
++ Utilitarizmi | Shpëto sa më shumë jetë.
++ Detyra | Mos e përdor askënd si mjet; rregull i njëjtë për të gjithë.
++ Velloja | Nuk e di a je pasagjer apo këmbësor.
+= Nuk ka përgjigje të lehtë, por tani arsyet duken qartë
+? “Më shumë mirëqenie për më shumë njerëz” është parimi i
+* utilitarizmit
+- etikës së detyrës
+- skepticizmit
+- stoicizmit
+: Bentami dhe Milli.
+? Sipas Kantit, njeriu nuk duhet përdorur kurrë vetëm si
+* mjet
+- qëllim
+- mik
+- qytetar
+: Ka dinjitet, jo çmim.
+? Etika e virtytit pyet kryesisht
+* çfarë njeriu duhet të jem
+- çfarë pasojash sjell veprimi im
+- cilin rregull duhet të zbatoj
+- sa veta më shohin
+: Vjen nga Aristoteli.
+? “Velloja e padijes” është ide e
+* Rolsit
+- Millit
+- Platonit
+- Dekartit
+: Për të zgjedhur rregulla të drejta.
+? Një veprim që jep rezultat të mirë, por u bë vetëm për famë, Kanti do ta quante
+* pa vlerë morale të vërtetë
+- virtytin më të lartë
+- krim
+- detyrë
+: Vlera vjen nga vullneti i mirë.
+?? Një spital ka ilaç për 5 veta me nga një dozë, ose për 1 që do 5 doza. Të zgjedhësh pesë është arsyetim
+* utilitarist
+- kantian
+- skeptik
+- ekzistencialist
+: Krahason sa veta shpëtohen.
+?? Cili rregull do të rrëzohej nga testi i Kantit?
+* “Nuk i kthej borxhet kur nuk më leverdis”
+- “I ndihmoj të tjerët sa herë që kam mundësi”
+- “Mbaj fjalën edhe kur më kushton”
+- “Nuk vjedh, edhe kur nuk më sheh njeri”
+: Si ligj për të gjithë, askush nuk do të jepte më hua.
+?? Pas vellos së padijes, shumica do të zgjidhnin
+* një siguri minimale për më të dobëtin
+- gjithçka për një njeri
+- rregulla sipas ngjyrës së syve
+- asnjë rregull
+: Më i dobëti mund të jesh ti.
+
+#+ si-meson-truri
+& Kujtesa e punës është e vogël | Mban afërsisht 4–7 njësi njëherësh. Truku quhet **grupim**: 1912 1944 1990 janë 12 shifra, por vetëm tri data. Eksperti nuk ka kujtesë më të madhe, por grupe më të mëdha.
+& Kujtimi ndërtohet sa herë | Kujtesa nuk është video. Çdo herë e rindërtojmë, dhe mund të futen detaje të gabuara. Prandaj dëshmitari i sigurt mund të gabohet sinqerisht, dhe pyetjet që e shtyjnë përgjigjen janë të rrezikshme.
+~ Mbaj mend 149217891912 pas një leximi.
++ Grupo | 1492, 1789, 1912.
++ Kuptimi | Kolombi, Revolucioni Francez, Pavarësia.
+= Tri grupe në vend të dymbëdhjetë shifrave
+?? Mëson italisht dhe pastaj spanjisht, dhe fjalët spanjisht të pengojnë të kujtosh italishten. Kjo është
+* interferencë prapavepruese
+- grupim i fjalëve në njësi kuptimore
+- kujtesë shqisore shumë e shkurtër
+- interferencë përparavepruese
+: E reja pengon të vjetrën.
+?? Shahisti e kujton pozicionin e lojës me një shikim, por jo figura të vëna rastësisht. Pse?
+* Njeh grupe me kuptim
+- Ka sy më të mirë
+- Ka kujtesë pa kufi
+- I mëson përmendsh rastësisht
+: Pa kuptim nuk ka grupe.
+?? Të mësosh në të njëjtin vend ku do të japësh provimin ndihmon pak, sepse
+* rrethanat shërbejnë si shenja për kujtesën
+- vendet e reja e fshijnë krejt kujtesën
+- lodhesh më pak
+- koha ecën më ngadalë
+: Kujtesë e varur nga konteksti. Por testet e shumta ndihmojnë më shumë.
+
+#+ shoqeria-dhe-kultura
+& Etnocentrizëm dhe relativizëm | Etnocentrizmi e gjykon çdo kulturë me masën e vet. Relativizmi kulturor kërkon ta kuptosh së pari nga brenda. Por të kuptosh nuk do të thotë të justifikosh: gjakmarrja kuptohet nga Kanuni, dhe prapë shkel të drejtën e jetës.
+& Lëvizshmëria shoqërore | Kur fëmija i fermerit bëhet mjeke, ngjitet në shtresim. Statusi **i lindur** (familja) dhe **i fituar** (profesioni) garojnë. Shkolla publike është shkalla kryesore, nëse është vërtet e njëjtë për të gjithë.
+~ Fëmija i emigrantëve flet shqip në shtëpi dhe gjermanisht në shkollë. Si e quajnë sociologët këtë përvojë?
++ Dy kultura | Merr norma nga të dyja.
++ Rezultati | Nuk është “gjysmë”, por zotëron dy kode.
+= Identitet dykulturor
+?? “Ushqimi i tyre është i çuditshëm, i yni është normal.” Kjo është
+* etnocentrizëm
+- relativizëm
+- socializim dytësor
+- anomi
+: Masa e vet merret si e vetmja.
+?? Cili është status i **fituar**?
+* Inxhiniere
+- Motër
+- 16 vjeç
+- Shqiptar nga lindja
+: Kërkon veprim dhe zgjedhje.
+?? Nëna që është edhe mësuese e fëmijës së vet në klasë përjeton
+* konflikt rolesh
+- lëvizshmëri shoqërore
+- stereotip gjinor
+- anomi, mungesë normash
+: Dy role me kërkesa të ndryshme njëherësh.

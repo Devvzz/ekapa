@@ -1,0 +1,613 @@
+// Niveli i lartë i anglishtes (B2–C1). Shpjegimet në shqip, shembujt në anglisht; të gjitha tekstet janë tonat.
+
+# relative-participle-clauses | 11 | Gramatika dhe leksiku | Relative dhe participle clauses | who which whose where pjesore fjali lidhore defining non-defining
+. “Vajza **që** jeton këtu” dhe “Ana, **e cila** jeton këtu”: presja ndryshon kuptimin. Në anglisht ndryshon edhe fjala që lejohet.
+. Kur fjalia bëhet e gjatë, pjesorja (-ing ose -ed) e shkurton.
+> Defining (pa presje): tregon **cilin**; lejohet that. Non-defining (me presje): shton informacion; **vetëm** who / which / whose, kurrë that. Shkurtim: active → -ing, passive → past participle.
+~ Bashko: “The bridge was built in 1780. It is still in use.”
++ Zgjidh lidhëzën | Ura është send: which.
++ Vendose pranë emrit | The bridge, which was built in 1780, is still in use.
++ Shkurto (pësore) | Hiq which was.
+= The bridge, built in 1780, is still in use.
+! Subjekti i pjesores duhet të jetë subjekti i fjalisë. “Walking home, the rain started” thotë që shiu po ecte.
+& Kur hiqet lidhëza | Në defining clause mund ta heqësh kur është kundrinë: the book (that) I bought. Kur është kryefjalë, jo: the man who called.
+& Which për gjithë fjalinë | Which mund t’i referohet të gjithë idesë para saj: He was late again, which annoyed everyone. Këtu përpara duhet presje.
+& Parafjala | Stil i zakonshëm: the person I spoke to. Stil zyrtar: the person to whom I spoke. Pas parafjalës përdoret whom ose which, jo who apo that.
+~ Shkurto: “Because she had finished the test, she left the room.”
++ Veprimi i parë mbaroi më herët | Having + past participle.
++ I njëjti subjekt | she dhe she: lejohet.
+= Having finished the test, she left the room.
+? My brother, ___ lives in Milan, is a nurse.
+* who
+- that
+- which
+- whom
+: Ka presje, pra that nuk lejohet.
+? That’s the girl ___ father teaches physics.
+* whose
+- who’s
+- which
+- whom
+: Whose tregon pronësinë. Who’s është who is.
+? In which sentence can you leave out “that”?
+* The film that we saw was great.
+- The film that won the prize was great.
+- The dog that bit me ran away.
+- The car that hit the wall was red.
+: Në të parën that është kundrinë: we saw the film.
+? ___ by the noise, the baby started to cry.
+* Woken
+- Waking
+- Having woke
+- To wake
+: Kuptim pësor: foshnja u zgjua nga zhurma.
+? She failed the exam, ___ surprised us all.
+* which
+- what
+- that
+- who
+: Which i referohet gjithë fjalisë.
+?? Which sentence is correct?
+* Opening the window, I saw the mountains.
+- Opening the window, the mountains appeared.
+- Opened the window, I saw the mountains.
+- Opening the window, there was a view of mountains.
+: Subjekti i pjesores dhe i fjalisë duhet të jetë i njëjtë: I.
+?? “My sister who lives in Rome is a doctor.” What does the missing comma tell us?
+* The speaker has more than one sister
+- The speaker has only one sister, a doctor
+- The sister is not a doctor any longer
+- The speaker lives in Rome with the sister
+: Pa presje, fjalia zgjedh cilën motër.
+?? Choose the formal version of “the company I applied to”.
+* the company to which I applied
+- the company to that I applied
+- the company which I applied
+- the company to where I applied
+: Parafjalë + which.
+?? Complete with one word: Not ___ known the answer, he guessed.
+$$ having
+: Not having + pjesore: veprimi i parë, i mohuar.
+
+# wish-mixed-conditionals | 11 | Gramatika dhe leksiku | Wish, if only dhe kushtoret e përziera | wish regret mixed conditional past perfect would rather
+. “Sikur të kisha mësuar më shumë!” Për keqardhjen anglishtja shkon **një hap prapa** në kohë.
+. Kushtorja e përzier lidh të shkuarën me të tashmen: **atëherë** bëra diçka, **tani** kam pasojën.
+> wish + past simple: për tani. wish + past perfect: për të shkuarën. wish + would: ankesë për dikë tjetër. Mixed: If + had done (atëherë), would + bazë (tani).
+~ Thuaj: “Më vjen keq që nuk e mora atë punë.”
++ Kur ndodhi? | Në të shkuarën.
++ Një hap prapa | took → had taken
+= I wish I had taken that job.
+! Mos thuaj “I wish I would be taller”. Me vetveten përdoret past ose could, jo would.
+& Dy drejtime të përzierjes | E shkuar → tani: If I had slept, I wouldn’t be tired now. Gjendje e përhershme → e shkuar: If I were braver, I would have said something yesterday.
+& Were në vend të was | Në stil të kujdesshëm: if I were you, I wish it were true. Kjo është mbetje e mënyrës lidhore. Në të folur dëgjohet shpesh edhe was.
+& Të njëjtin rregull ndjekin | would rather: I’d rather you came tomorrow. It’s time: It’s time we left. As if: He talks as if he knew everything. Folja duket në të shkuarën, por kuptimi është tani.
+~ Përktheje: “Po të mos e kisha humbur trenin, tani do të isha në Vjenë.”
++ Kushti: e shkuar | If I hadn’t missed the train
++ Pasoja: tani | I would be in Vienna now
+= If I hadn’t missed the train, I would be in Vienna now.
+? I wish I ___ more time these days.
+* had
+- have
+- had had
+- would have
+: These days: tani, pra past simple.
+? I wish you ___ playing that song! It’s driving me mad.
+* would stop
+- stopped to
+- had stopped
+- will stop
+: Ankesë për dikë tjetër: wish + would.
+? If she had studied medicine, she ___ a doctor now.
+* would be
+- would have been
+- will be
+- was
+: Pasoja është tani: kushtore e përzier.
+? It’s time we ___ home.
+* went
+- go
+- had gone
+- will go
+: It’s time + past simple.
+? If only I ___ that message last night!
+* hadn’t sent
+- didn’t send
+- haven’t sent
+- wouldn’t send
+: Last night: past perfect.
+?? “If he weren’t so shy, he would have talked to her.” What is true?
+* He is shy and he didn’t talk to her
+- He was shy but he talked to her anyway
+- He isn’t shy any more, so he talked to her
+- He is shy but he will talk to her soon
+: Gjendje e përhershme tani, pasojë në të shkuarën.
+?? I’d rather you ___ anyone about this.
+* didn’t tell
+- don’t ever tell
+- haven’t told
+- won’t be telling
+: Would rather + person tjetër + past simple.
+?? Complete with two words: If I had saved money, I ___ ___ a car now. (own)
+$$ would own ; could own ; might own
+: E shkuar te kushti, e tashme te pasoja.
+
+# inversion-emphasis | 12 | Gramatika dhe leksiku | Inversioni dhe theksimi | never have i cleft sentences what it is hardly not only emphasis
+. “Never have I seen such a mess!” Rendi i fjalëve ndryshon si te pyetja, por nuk është pyetje. Është **theksim**.
+. Përdoret në ese, fjalime dhe letërsi. Në bisedë tingëllon dramatik.
+> Shprehje mohuese ose kufizuese në fillim + ndihmëse + kryefjalë: Never, Rarely, Seldom, Hardly… when, No sooner… than, Not only… but also, Only then, Under no circumstances.
+~ Theksoje: “I have never heard such nonsense.”
++ Never në fillim | Never…
++ Ndërro vendet | have I
+= Never have I heard such nonsense.
+! Kur nuk ka folje ndihmëse, shto do / does / did: “Rarely **does** he complain”, jo “Rarely he complains”.
+& Ku ndodh inversioni | Me not until dhe only when, inversioni bëhet në fjalinë **kryesore**: Not until I got home did I notice. Pjesa pas until mbetet normale.
+& Cleft sentences | Një mënyrë tjetër për të theksuar: It was Ana who called. What I need is time. E ndan fjalinë në dysh dhe vë dritën mbi një pjesë.
+& Kushtorja pa if | Në stil zyrtar: Had I known = If I had known. Should you need help = If you need help. Were I to refuse = If I refused.
+~ Theksoje: “He finished the book and immediately started another.” Përdor No sooner.
++ Past perfect i kthyer | No sooner had he finished the book
++ Pjesa e dytë me than | than he started another
+= No sooner had he finished the book than he started another.
+? Rarely ___ such a talented student.
+* have I met
+- I have met
+- I met
+- did I met
+: Rarely në fillim kërkon inversion.
+? Not only ___ late, but he also forgot the keys.
+* was he
+- he was
+- he did
+- did he was
+: Not only + ndihmëse + kryefjalë.
+? ___ I need is a good night’s sleep.
+* What
+- That
+- Which
+- It
+: Cleft me what.
+? Under no circumstances ___ this door.
+* should you open
+- you should open
+- you open
+- should open you
+: Shprehje mohuese në fillim.
+? Hardly had we sat down ___ the phone rang.
+* when
+- than
+- that
+- then
+: Hardly… when, por no sooner… than.
+?? Not until the lights came on ___ what had happened.
+* did we realise
+- we realised
+- we did realise
+- had realised we
+: Inversioni bëhet në fjalinë kryesore.
+?? “Had they left earlier, they would have caught the bus.” means:
+* If they had left earlier, they would have caught the bus.
+- They left earlier than the others, so they caught the bus.
+- They had to leave earlier because the bus was coming soon.
+- If they leave a bit earlier next time, they will catch the bus.
+: If hiqet dhe had del përpara.
+?? Complete with one word: Only after the war ___ people learn the truth.
+$$ did
+: Past simple pa ndihmëse: shtohet did, folja mbetet learn.
+?? Which sentence puts the focus on the place?
+* It was in Shkodra that they met.
+- It was they who met in Shkodra.
+- What they did was meet in Shkodra.
+- They did meet in Shkodra.
+: Ajo që vjen pas “it was” merr theksin.
+
+# gerund-infinitive | 10 | Gramatika dhe leksiku | Gerund apo infinitive? | ing to verb patterns stop remember try enjoy decide
+. Pse thuhet “I enjoy **swimming**”, por “I want **to swim**”? Secila folje e zgjedh vetë formën e saj.
+. Disa folje pranojnë të dyja, por atëherë ndryshon kuptimi.
+> -ing pas: enjoy, avoid, finish, mind, suggest, keep, dhe pas **çdo parafjale**. to + bazë pas: want, decide, hope, promise, refuse, manage, afford. Bazë pa to pas: make, let, modaleve.
+~ Zgjidh: “She apologised for ___ (be) late.”
++ Çfarë ka para? | Parafjala for.
++ Pas parafjalës | gjithmonë -ing
+= She apologised for being late.
+! “I’m used to getting up early” (jam mësuar) nuk është “I used to get up early” (dikur e bëja). Te e para to është parafjalë.
+& Folje me dy kuptime | stop smoking: e lë duhanin; stop to smoke: ndalet që të pijë. remember locking: e mbaj mend; remember to lock: nuk e harroj. try restarting: provo si zgjidhje; try to restart: përpiqu.
+& Një logjikë e dobishme | Shpesh -ing sheh prapa ose përshkruan veprimin si përvojë, kurse to sheh përpara, drejt një qëllimi. Nuk është ligj, por ndihmon: I regret saying that, I hope to see you.
+& Me person në mes | want / ask / tell / allow + person + to: They allowed us to leave. Make dhe let: pa to. Në pësore make merr to: We were made to wait.
+~ Dallo: “I forgot to call him” dhe “I’ll never forget calling him”.
++ to call | Nuk telefonova fare.
++ calling | Telefonova dhe e mbaj mend.
+= E para: nuk ndodhi. E dyta: ndodhi.
+? He suggested ___ a taxi.
+* taking
+- to take
+- take
+- us to take
+: Suggest + -ing.
+? I can’t afford ___ a new phone.
+* to buy
+- buying
+- buy
+- for buying
+: Afford + to.
+? My parents let me ___ up late on Saturdays.
+* stay
+- to stay
+- staying
+- stayed
+: Let + person + bazë.
+? She’s good at ___ problems.
+* solving
+- solve
+- to solve
+- solved
+: Pas parafjalës at.
+? They refused ___ the contract.
+* to sign
+- signing
+- sign
+- signed
+: Refuse + to.
+?? I stopped ___ a coffee, because I was tired of driving.
+* to have
+- having
+- have
+- to having
+: U ndal me qëllim që të pinte kafe.
+?? We were made ___ outside for an hour.
+* to wait
+- wait
+- waiting
+- waited
+: Në pësore, make merr to.
+?? I’m looking forward to ___ from you. (hear, one word)
+$$ hearing
+: To këtu është parafjalë, prandaj -ing.
+?? “I regret telling him.” What happened?
+* I told him and I’m sorry about it
+- I didn’t tell him and I’m sorry now
+- I must tell him now, but I don’t want to
+- I will tell him tomorrow with regret
+: Regret + -ing sheh prapa.
+
+# word-formation | 11 | Gramatika dhe leksiku | Word formation: prapashtesa dhe parashtesa | prefix suffix noun adjective adverb un dis in tion ness
+. Nga një fjalë mund të bësh dhjetë: success, successful, successfully, unsuccessful… Kjo është mënyra më e shpejtë për ta rritur fjalorin.
+. Në ushtrime pyet së pari: **çfarë pjese e ligjëratës** duhet këtu?
+> Emër: -tion, -ment, -ness, -ity, -ship. Mbiemër: -ful, -less, -able, -ous, -ive. Ndajfolje: -ly. Folje: -ise, -en, en-. Mohim: un-, in- (im-, il-, ir-), dis-, mis-.
+~ Plotëso: “Her ___ (DECIDE) surprised us.”
++ Çfarë duhet? | Pas her: emër.
++ Ndrysho drejtshkrimin | decide → decision
+= decision
+! Kontrollo edhe **kuptimin**: “He was very ___ (CARE) and broke the vase” kërkon careless, jo careful.
+& In- përshtatet me tingullin | in- bëhet im- para p, b, m (impossible, imbalance), il- para l (illegal), ir- para r (irregular). E njëjta gjë ndodh në shumë fjalë me prejardhje latine edhe në shqip: ilegal, iracional.
+& Theksi zhvendoset | PHOtograph, phoTOgraphy, photoGRAphic. Prapashtesat -ion, -ic dhe -ity e tërheqin theksin në rrokjen para tyre. Kjo ndihmon shqiptimin e fjalëve që nuk i ke dëgjuar kurrë.
+~ Plotëso: “The story was so ___ (BELIEVE) that nobody trusted him.”
++ Pjesa e ligjëratës | Pas was so: mbiemër, believable.
++ Kuptimi | Askush nuk i besoi: mohues, un-.
+= unbelievable
+? The opposite of “legal” is
+* illegal
+- unlegal
+- dislegal
+- inlegal
+: Para l: il-.
+? We were impressed by his ___. (KIND)
+* kindness
+- kindly
+- kindful
+- kindship
+: Pas his duhet emër.
+? The road is too narrow. They want to ___ it. (WIDE)
+* widen
+- width
+- widely
+- wideness
+: Folje: -en.
+? She ___ the question and gave a wrong answer. (UNDERSTAND)
+* misunderstood
+- ununderstood
+- disunderstood
+- understandable
+: Mis- do të thotë “gabim”.
+? Noun from “able” (one word):
+$$ ability
+: able → ability; e kundërta e emrit është inability.
+?? Climate change is one of the greatest ___ of our time. (THREATEN)
+* threats
+- threatens
+- threatening
+- threatenings
+: Pas “one of the” duhet emër në shumës.
+?? ___, no one was hurt in the accident. (FORTUNE)
+* Fortunately
+- Fortunate
+- Unfortunately
+- Misfortune
+: Ndajfolje për gjithë fjalinë, me kuptim pozitiv.
+?? His ___ made it hard to rely on him. (RESPONSIBLE)
+* irresponsibility
+- responsibility
+- irresponsible
+- unresponsibility
+: Emër dhe kuptim mohues, me ir-.
+?? Write the noun from “strong”:
+$$ strength
+: Si long → length, me ndryshim zanoreje.
+
+# linking-cohesion | 11 | Të shkruarit | Linking words dhe kohezioni | however although despite whereas therefore moreover kohezion paragraf
+. Ide të mira pa lidhje duken si gurë të shpërndarë. Fjalët lidhëse i bëjnë **rrugë**.
+. Por lidhëza e gabuar e ngatërron lexuesin më shumë se asnjë lidhëz.
+> Lidhëza (dy fjali në një): although, whereas, because, so. Ndajfolje (fjali e re, me presje): However, Therefore, Moreover, Nevertheless. Parafjalë (+ emër / -ing): despite, in spite of, because of, due to.
+~ Lidhi me despite: “It was raining. We went out.”
++ Pas despite duhet emër ose -ing | the rain
+= Despite the rain, we went out.
+! “Despite it was raining” është gabim. Thuaj despite the rain, ose although it was raining.
+& Pikësimi i however | “It was late, however we stayed” është gabim i shpeshtë (comma splice). Saktë: It was late. However, we stayed. Ose: It was late; however, we stayed.
+& Kohezioni pa lidhëza | Teksti lidhet edhe me përemra (this, such), me sinonime dhe me rendin **e njohur → e re**: nis fjalinë me atë që lexuesi e di, mbylle me të renë. Fjalia tjetër nis nga ajo.
+& This + emër | “This is a problem” mbetet i paqartë. “This **delay** is a problem” e përmbledh idenë e mëparshme me një emër. Është shenjë e stilit akademik.
+~ Përmirëso: “Many teenagers sleep too little. It affects their grades. It is because of phones.”
++ Emërto idenë | this lack of sleep
++ Lidh shkakun | largely due to
+= Many teenagers sleep too little, largely due to their phones. This lack of sleep affects their grades.
+? ___ she was tired, she finished the race.
+* Although
+- Despite
+- However
+- In spite of
+: Pas saj ka fjali të plotë.
+? The flight was cancelled ___ the storm.
+* because of
+- because
+- so
+- even though
+: Pas saj ka vetëm emër.
+? Tom loves football, ___ his brother prefers chess.
+* whereas
+- despite
+- therefore
+- in addition
+: Krahasim i dy personave.
+? The plan is expensive. ___, it may save money later.
+* Nevertheless
+- Therefore
+- For example
+- Because
+: Ide e kundërt pas pikës.
+? Which word adds a second argument on the same side?
+* Moreover
+- However
+- Otherwise
+- Instead
+: Moreover shton.
+?? Which sentence is punctuated correctly?
+* The test was hard; however, most people passed.
+- The test was hard, however most people passed.
+- The test was hard however, most people passed.
+- The test was hard, however, most people passed.
+: Dy fjali të plota ndahen me pikë ose pikëpresje.
+?? In spite of ___ hard, he failed.
+* having studied
+- he studied
+- he had studied
+- studied
+: Parafjalë + -ing.
+?? “Prices rose by a third. ___ increase shocked customers.” Choose the best link.
+* This
+- It
+- What
+- Which
+: This + emër përmbledh fjalinë e parë.
+?? Complete with one word: Take an umbrella; ___, you’ll get wet.
+$$ otherwise
+: Përndryshe.
+
+# reading-c1-text | 12 | Leximi | Reading C1: The cost of convenience | reading inference tone attitude paragraph vocabulary c1
+. Në nivelin C1 pyetjet nuk kërkojnë vetëm **çfarë** thotë teksti, por **çfarë qëndrimi** ka autori dhe çfarë lë të kuptohet.
+. Lexo së pari shpejt për idenë kryesore, pastaj kthehu për detajet.
+> Tri shtresa: fakti (thuhet), përfundimi (del nga teksti), qëndrimi (fjalët që zgjedh autori). Për çdo përgjigje gjej rreshtin që e mbështet.
+~ “The app is, admittedly, a marvel.” Çfarë na tregon admittedly?
++ Kuptimi | “E pranoj.”
++ Pasoja | Autori po përgatit një “por”.
+= Autori do të kritikojë, pasi pranon një pikë të mirë.
+! Përgjigjja që përsërit fjalët e tekstit është shpesh kurthi. E sakta zakonisht i thotë me fjalë të tjera.
+" When the last bakery on our street closed, nobody protested. We had stopped going there long before; bread now arrived with the rest of the groceries, summoned by a thumb. The delivery app is, admittedly, a marvel. It has given hours back to working parents and independence to people who cannot easily leave home. Yet convenience has a habit of presenting its bill late. The baker knew which of her customers lived alone and noticed when one of them failed to appear. No algorithm has yet been asked to do that. I am not suggesting we should all queue in the rain out of nostalgia. The old street was no paradise, and the bread was often gone by nine. But when we count what a service saves us, we might also ask what it quietly replaces, and whether anyone was paid to notice.
+& Si lexohet ironia | Fjalë si “summoned by a thumb” ose “presenting its bill late” nuk janë neutrale. Metafora e faturës thotë se lehtësia kushton, por ne e kuptojmë vonë. Pyet gjithmonë: pse e zgjodhi këtë fjalë dhe jo një të thjeshtë?
+& Lëshimi (concession) | Autori pranon dy herë palën tjetër: app-i ndihmon, rruga e vjetër nuk ishte parajsë. Kjo e bën argumentin më të fortë, sepse lexuesi sheh se autori i ka peshuar të dyja anët.
+~ Çfarë nënkupton fraza e fundit, “whether anyone was paid to notice”?
++ Kthehu te bukëpjekësja | Ajo vinte re kush mungonte.
++ Lidhe | Askush nuk e paguante për këtë.
+= Kujdesi njerëzor ishte një shërbim i padukshëm, që humbi bashkë me dyqanin.
+? Why did nobody protest when the bakery closed?
+* People no longer shopped there
+- The bread had become too expensive
+- They disliked the baker and her shop
+- A better bakery opened down the street
+: “We had stopped going there long before.”
+? According to the text, who benefits from delivery apps?
+* Busy parents and people who can’t go out easily
+- Only the owners
+- Mainly bakers who want to sell bread in other towns
+- Children
+: Fjalia për “working parents” dhe “people who cannot easily leave home”.
+? What did the baker notice?
+* When a lonely customer didn’t come
+- When the price of flour began to rise
+- Which customers had stolen some bread
+- Which delivery app people were using
+: “Noticed when one of them failed to appear.”
+? “Convenience has a habit of presenting its bill late” means that
+* we discover the disadvantages only later
+- the delivery bill often arrives later than the food
+- apps charge you at the end of the month
+- people forget to pay
+: Është metaforë, jo faturë e vërtetë.
+? How does the writer describe the old street?
+* It had its own faults
+- It was perfect
+- It was dangerous
+- It was full of tourists
+: “The old street was no paradise.”
+?? The writer’s attitude to delivery apps is best described as
+* balanced but concerned
+- openly hostile
+- completely enthusiastic
+- indifferent
+: Pranon të mirat, por ngre një shqetësim.
+?? Why does the writer say “the bread was often gone by nine”?
+* To avoid idealising the past
+- To show that the baker was lazy
+- To advertise the bakery
+- To explain why the shop closed
+: Është lëshim ndaj palës tjetër.
+?? In the text, “nostalgia” is closest in meaning to
+* longing for the past
+- fear of technology
+- love of bread
+- lack of money
+: Mall për të shkuarën.
+?? What would the writer most likely support?
+* Thinking about what we lose when we adopt a new service
+- Banning delivery apps so that small shops can open again
+- Paying bakers more by law
+- Moving out of cities
+: Teksti na fton të pyesim, jo të ndalojmë.
+
+# opinion-essay | 12 | Të shkruarit | Opinion essay: argumenti që bind | essay thesis paragraph counter-argument introduction conclusion
+. Një ese e mirë nuk është listë mendimesh. Është **një** pikë e qartë, e mbrojtur me dy ose tre arsye, dhe një përgjigje për kundërshtarin.
+. Lexuesi duhet ta dijë qëndrimin tënd qysh në paragrafin e parë.
+> Introduction: tema + **thesis**. Body: topic sentence → arsyeja → shembulli → lidhja me tezën. Counter-argument: pranoje, pastaj përgjigju. Conclusion: përmblidh, pa ide të reja.
+~ Shkruaj një thesis për: “Should school start later?”
++ Qëndrimi | Yes.
++ Dy arsyet | sleep, concentration
+= Schools should start later, because teenagers would sleep more and concentrate better.
+! “In this essay I will talk about…” nuk është tezë. Tezë është një pohim që dikush mund ta kundërshtojë.
+& Hedging: siguri e matur | Në stil akademik shmang always dhe everybody. Përdor tend to, is likely to, in many cases, the evidence suggests. Kështu pohimi bëhet më i saktë dhe më i vështirë për t’u rrëzuar.
+& Struktura PEEL | Point (pika), Evidence (prova), Explanation (pse e mbështet), Link (kthimi te teza). Hapi që harrohet më shpesh është E-ja e dytë: shembulli vetë nuk argumenton, duhet shpjeguar.
+& Regjistri | Shmang shkurtimet (don’t), fjalët e bisedës (a lot of kids, stuff) dhe pyetjet e shumta retorike. Zëvendëso: many children, do not, issues.
+~ Shkruaj një fjali që pranon dhe kundërshton: tema “mobile phones in class”.
++ Pranimi | It is true that phones can help students look things up.
++ Kthesa | However, this benefit is lost when messages interrupt every lesson.
+= It is true that phones can help students look things up; however, this benefit is lost when messages interrupt every lesson.
+? Which is the best thesis statement?
+* Public transport in cities should be free, as it cuts traffic and pollution.
+- This essay is about public transport and the many people who use it every day.
+- What is public transport?
+- Buses are usually blue or red.
+: Ka qëndrim dhe arsye.
+? What does a topic sentence do?
+* It states the main idea of the paragraph
+- It ends the essay
+- It gives a statistic from a newspaper
+- It repeats the title
+: Zakonisht është fjalia e parë.
+? Which phrase is too informal for an essay?
+* loads of stuff
+- a number of issues
+- in many cases
+- as a result
+: Gjuhë bisede.
+? What should a conclusion NOT contain?
+* A completely new argument
+- A summary of your points
+- Your final opinion
+- A short final thought
+: Idetë e reja u përkasin paragrafëve të mesit.
+? Which sentence introduces a counter-argument?
+* Some people argue that homework builds discipline.
+- For this reason, homework should be shorter.
+- In conclusion, homework matters.
+- For example, my class gets homework daily.
+: “Some people argue that…”
+?? Which sentence uses careful academic language best?
+* Regular reading tends to improve vocabulary.
+- Reading always makes everybody clever.
+- Everyone knows reading is the best thing ever.
+- If you don’t read, you’ll fail for sure.
+: Tends to është hedging.
+?? “My cousin gave up sport and his marks fell.” As evidence, this is weak because
+* one case doesn’t prove a general rule
+- it is about a family member’s age
+- it is written in the past tense
+- it is too long
+: Është anekdotë, dhe mund të ketë shkaqe të tjera.
+?? Put the PEEL steps in order. Which comes right after the evidence?
+* Explanation
+- Link
+- Point
+- Conclusion
+: Point, Evidence, Explanation, Link.
+
+#+ modals
+& Modalet e përfundimit | must be: jam pothuaj i sigurt. can’t be: jam i sigurt që jo. might / could be: ndoshta. “She must be at home, the light is on.” E kundërta e must këtu është can’t, jo mustn’t.
+& Për të shkuarën: modal + have + pjesore | must have left: me siguri iku. should have called: duhej të kishte telefonuar, por nuk e bëri. needn’t have bought: e bleu kot.
+~ Thuaj: “Nuk mund ta ketë parë mesazhin.”
++ Siguri mohuese | can’t
++ E shkuar | have seen
+= He can’t have seen the message.
+?? The ground is wet. It ___ last night.
+* must have rained
+- must rain
+- should have rained
+- can’t have rained
+: Përfundim nga një shenjë, për të shkuarën.
+?? You ___ me! I was really worried.
+* should have told
+- must have told
+- might tell
+- needn’t have told
+: Qortim: duhej, por nuk e bëre.
+?? “You needn’t have cooked.” What happened?
+* You cooked, but it wasn’t necessary
+- You didn’t cook, and that was a mistake
+- You must not cook for us again
+- You will have to cook later
+: Needn’t have done: u bë, por pa nevojë.
+
+#+ passive-voice
+& Pësorja me dy ndërtime | “People say that he is rich” bëhet: It is said that he is rich, ose He is said **to be** rich. Për të shkuarën: He is said **to have been** rich. Gazetat i përdorin kur burimi nuk është i sigurt.
+& Causative: have something done | “I had my hair cut” do të thotë që e preu dikush tjetër. “I cut my hair” do të thotë që e preva vetë.
+~ Ktheje: “They believe that the thief escaped through the window.”
++ Kryefjala e re | The thief is believed
++ Veprimi më i hershëm | to have escaped
+= The thief is believed to have escaped through the window.
+?? We ___ last week by a professional.
+* had the house painted
+- had painted the house
+- painted the house
+- have the house painted
+: Dikush tjetër e bëri për ne.
+?? The painting is thought ___ in the 16th century.
+* to have been made
+- to be made by hand
+- that it had been made
+- to have been making
+: Veprimi është më i hershëm se mendimi.
+?? Which sentence has no passive form?
+* She has two brothers.
+- She wrote the letter.
+- They sell shoes here.
+- Someone stole my bike.
+: Have me kuptimin “kam” nuk përdoret në pësore.
+
+#+ reported-speech
+& Folje raportuese më të sakta | Në vend të said: promised / refused / offered + to; admitted / denied / suggested + -ing; warned / advised + person + to; apologised for + -ing. Një folje e mirë kursen një fjali të tërë.
+& Kur nuk ndryshon koha | Kur fakti vlen ende, mund të mbetet e tashmja: She said that water boils at a lower temperature in the mountains. Me says ose has said nuk ka fare hap prapa.
+~ Raporto: “I didn’t break the window,” said Tom.
++ Kuptimi | E mohon.
++ Modeli | deny + -ing
+= Tom denied breaking the window.
+?? “Don’t touch the wire!” he told us. → He warned us ___ the wire.
+* not to touch
+- to not touching
+- don’t touch
+- that not touch
+: Warn + person + (not) to.
+?? “Let’s take the train,” said Ana. → Ana suggested ___ the train.
+* taking
+- to take
+- us to take
+- take
+: Suggest + -ing.
+?? “Where have you been?” she asked. → She asked me where I ___.
+* had been
+- have been
+- had I been
+- was I
+: Një hap prapa dhe pa rend pyetjeje.
